@@ -1,1 +1,49 @@
-{}
+name: Binance Spot Demo Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-spot-demo-bot
+  cancel-in-progress: false
+
+jobs:
+  run-demo-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run Binance Spot Demo Bot
+        env:
+          BINANCE_API_KEY: ${{ secrets.BINANCE_API_KEY }}
+          BINANCE_API_SECRET: ${{ secrets.BINANCE_API_SECRET }}
+          SESSION_HOURS: "5.8"
+          MAX_COINS: "100"
+          MAX_OPEN_POSITIONS: "3"
+          POSITION_FRACTION: "0.30"
+          INTERVAL: "5m"
+          SCAN_SECONDS: "60"
+          STOP_LOSS_PCT: "0.015"
+          TAKE_PROFIT_PCT: "0.03"
+          TRAILING_STOP_PCT: "0.012"
+          FEE_RATE: "0.001"
+          USDT_INR: "90"
+        run: python -u bot.py
+      - name: Commit dashboard data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trading_data.json || true
+          git diff --cached --quiet || git commit -m "Update demo trading dashboard"
+          git push
