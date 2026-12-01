@@ -3,6 +3,7 @@
           echo "GitHub Runner Public IP:"
           curl -4 -s https://api.ipify.org
           echo ""
+
 name: Binance Spot Demo Bot
 
 on:
