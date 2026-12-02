@@ -4,7 +4,7 @@
       "symbol": "QNTUSDT",
       "qty": 0.2423402464412515,
       "entry_price_inr": 13339.8,
-      "current_price_inr": 13613.4,
+      "current_price_inr": 13591.800000000001,
       "entry_fee_inr": 3.236006425902909,
       "score": 64.82,
       "entry_time": "2026-12-02T06:59:57.196638+00:00"
@@ -13,7 +13,7 @@
       "symbol": "SOPHUSDT",
       "qty": 39227.649832949945,
       "entry_price_inr": 0.0819,
-      "current_price_inr": 0.0828,
+      "current_price_inr": 0.0819,
       "entry_fee_inr": 3.215960481800401,
       "score": 60,
       "entry_time": "2026-12-02T07:26:13.314085+00:00"
@@ -22,7 +22,7 @@
       "symbol": "CBRSBUSDT",
       "qty": 0.32022179033671194,
       "entry_price_inr": 10271.699999999999,
-      "current_price_inr": 10228.5,
+      "current_price_inr": 10225.800000000001,
       "entry_fee_inr": 3.292514678480084,
       "score": 63.63,
       "entry_time": "2026-12-02T08:11:37.337693+00:00"
@@ -652,12 +652,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9822.5127,
-  "equity_inr": 10344.9838,
+  "market_value_inr": 9781.1087,
+  "equity_inr": 10303.5798,
   "available_balance_inr": 522.4711,
-  "unrealized_pnl_inr": 78.0311,
+  "unrealized_pnl_inr": 36.6271,
   "realized_pnl_inr": 266.9526,
-  "total_pnl_inr": 344.9838,
+  "total_pnl_inr": 303.5798,
   "total_fees_inr": 151.1583,
   "total_trades": 47,
   "completed_trades": 22,
@@ -677,5 +677,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9818.5868
   },
-  "updated_at": "2026-12-02T08:23:46.261229+00:00"
+  "updated_at": "2026-12-02T08:24:34.778164+00:00"
 }
