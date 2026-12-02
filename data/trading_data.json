@@ -4,7 +4,7 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.641,
+      "current_price_inr": 7.65,
       "entry_fee_inr": 3.2214372888136915,
       "score": 62.5,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PORTALUSDT",
       "qty": 2783.813722288712,
       "entry_price_inr": 1.1466,
-      "current_price_inr": 1.1403,
+      "current_price_inr": 1.1484,
       "entry_fee_inr": 3.1951159299061436,
       "score": 91.11,
       "entry_time": "2026-12-02T18:25:12.970769+00:00"
@@ -1307,8 +1307,8 @@
   "top_momentum_coins": [
     {
       "symbol": "PORTALUSDT",
-      "price_usdt": 0.01271,
-      "price_inr": 1.1439000000000001,
+      "price_usdt": 0.01267,
+      "price_inr": 1.1403,
       "candle_close_usdt": 0.01269,
       "rsi": 63.20334223886454,
       "momentum_3": 2.669902912621369,
@@ -1321,8 +1321,8 @@
     },
     {
       "symbol": "SXTUSDT",
-      "price_usdt": 0.00935,
-      "price_inr": 0.8415,
+      "price_usdt": 0.00936,
+      "price_inr": 0.8424,
       "candle_close_usdt": 0.00935,
       "rsi": 67.3371104090998,
       "momentum_3": 0.8629989212513456,
@@ -1335,8 +1335,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 139.15,
-      "price_inr": 12523.5,
+      "price_usdt": 138.91,
+      "price_inr": 12501.9,
       "candle_close_usdt": 139.08,
       "rsi": 61.00468064648954,
       "momentum_3": 0.028768699654779795,
@@ -1349,8 +1349,8 @@
     },
     {
       "symbol": "SNDKBUSDT",
-      "price_usdt": 89.2,
-      "price_inr": 8028.0,
+      "price_usdt": 89.23,
+      "price_inr": 8030.700000000001,
       "candle_close_usdt": 89.24,
       "rsi": 55.70215761126244,
       "momentum_3": 0.1683690649904479,
@@ -1363,8 +1363,8 @@
     },
     {
       "symbol": "SKHYBUSDT",
-      "price_usdt": 133.52,
-      "price_inr": 12016.800000000001,
+      "price_usdt": 133.35,
+      "price_inr": 12001.5,
       "candle_close_usdt": 133.56,
       "rsi": 55.42378915938346,
       "momentum_3": -0.11218308279111744,
@@ -1377,8 +1377,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.86,
-      "price_inr": 707.4,
+      "price_usdt": 7.87,
+      "price_inr": 708.3,
       "candle_close_usdt": 7.88,
       "rsi": 56.50784401766633,
       "momentum_3": -0.12674271229403677,
@@ -1391,8 +1391,8 @@
     },
     {
       "symbol": "SOPHUSDT",
-      "price_usdt": 0.00083,
-      "price_inr": 0.0747,
+      "price_usdt": 0.00084,
+      "price_inr": 0.0756,
       "candle_close_usdt": 0.00084,
       "rsi": 54.30264172823884,
       "momentum_3": 1.2048192771084265,
@@ -1405,8 +1405,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 110.03,
-      "price_inr": 9902.7,
+      "price_usdt": 110.33,
+      "price_inr": 9929.7,
       "candle_close_usdt": 110.03,
       "rsi": 57.98178548825688,
       "momentum_3": 0.6863103953147931,
@@ -1419,8 +1419,8 @@
     },
     {
       "symbol": "ACEUSDT",
-      "price_usdt": 0.0848,
-      "price_inr": 7.632,
+      "price_usdt": 0.0849,
+      "price_inr": 7.641,
       "candle_close_usdt": 0.0848,
       "rsi": 64.44571301460542,
       "momentum_3": -0.586166471277838,
@@ -1453,12 +1453,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6407.8328,
-  "equity_inr": 10048.3502,
+  "market_value_inr": 6434.1902,
+  "equity_inr": 10074.7076,
   "available_balance_inr": 3640.5174,
-  "unrealized_pnl_inr": -8.7204,
+  "unrealized_pnl_inr": 17.637,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 48.3502,
+  "total_pnl_inr": 74.7076,
   "total_fees_inr": 410.8187,
   "total_trades": 128,
   "completed_trades": 63,
@@ -1476,7 +1476,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6414.046
+    "market_value_inr": 6407.8328
   },
-  "updated_at": "2026-12-02T18:28:30.645296+00:00"
+  "updated_at": "2026-12-02T18:30:03.016234+00:00"
 }
