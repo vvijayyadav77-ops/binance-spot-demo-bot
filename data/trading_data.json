@@ -22,7 +22,7 @@
       "symbol": "HBARUSDT",
       "qty": 684.276007217353,
       "entry_price_inr": 4.6008,
-      "current_price_inr": 4.599,
+      "current_price_inr": 4.5972,
       "entry_fee_inr": 3.1513684224280256,
       "score": 64.11,
       "entry_time": "2026-12-02T11:10:55.953080+00:00"
@@ -832,12 +832,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9577.2019,
-  "equity_inr": 9950.1141,
+  "market_value_inr": 9575.9702,
+  "equity_inr": 9948.8824,
   "available_balance_inr": 372.9122,
-  "unrealized_pnl_inr": 2.2996,
+  "unrealized_pnl_inr": 1.0679,
   "realized_pnl_inr": -52.1856,
-  "total_pnl_inr": -49.8859,
+  "total_pnl_inr": -51.1176,
   "total_fees_inr": 209.1301,
   "total_trades": 65,
   "completed_trades": 31,
@@ -857,5 +857,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9584.6329
   },
-  "updated_at": "2026-12-02T11:16:17.414850+00:00"
+  "updated_at": "2026-12-02T11:16:41.639945+00:00"
 }
