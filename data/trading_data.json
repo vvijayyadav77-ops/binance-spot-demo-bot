@@ -4,7 +4,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.59930200003791,
       "entry_price_inr": 693.9,
-      "current_price_inr": 701.1,
+      "current_price_inr": 704.7,
       "entry_fee_inr": 3.19465030813444,
       "score": 25,
       "entry_time": "2026-12-02T13:41:25.975202+00:00"
@@ -13,7 +13,7 @@
       "symbol": "RAREUSDT",
       "qty": 2999.254515144524,
       "entry_price_inr": 1.0575,
-      "current_price_inr": 1.0494,
+      "current_price_inr": 1.0503,
       "entry_fee_inr": 3.174886536301636,
       "score": 100,
       "entry_time": "2026-12-02T14:30:23.828786+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ATUSDT",
       "qty": 626.869765600944,
       "entry_price_inr": 5.058,
-      "current_price_inr": 5.093999999999999,
+      "current_price_inr": 5.067,
       "entry_fee_inr": 3.1738811555651396,
       "score": 90.6,
       "entry_time": "2026-12-02T14:30:23.828851+00:00"
@@ -1112,12 +1112,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9565.2629,
-  "equity_inr": 10071.6939,
+  "market_value_inr": 9567.5942,
+  "equity_inr": 10074.0252,
   "available_balance_inr": 506.431,
-  "unrealized_pnl_inr": 21.8449,
+  "unrealized_pnl_inr": 24.1762,
   "realized_pnl_inr": 49.8489,
-  "total_pnl_inr": 71.6939,
+  "total_pnl_inr": 74.0252,
   "total_fees_inr": 298.4196,
   "total_trades": 93,
   "completed_trades": 45,
@@ -1137,5 +1137,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9513.1777
   },
-  "updated_at": "2026-12-02T14:31:05.943341+00:00"
+  "updated_at": "2026-12-02T14:31:23.604070+00:00"
 }
