@@ -13,7 +13,7 @@
       "symbol": "MARSCOINUSDT",
       "qty": 910.8009544374892,
       "entry_price_inr": 3.501,
-      "current_price_inr": 3.5640000000000005,
+      "current_price_inr": 3.573,
       "entry_fee_inr": 3.191906047533183,
       "score": 60,
       "entry_time": "2026-12-02T17:06:16.842511+00:00"
@@ -1332,12 +1332,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9689.4443,
-  "equity_inr": 10143.6635,
+  "market_value_inr": 9697.6416,
+  "equity_inr": 10151.8608,
   "available_balance_inr": 454.2192,
-  "unrealized_pnl_inr": 125.4709,
+  "unrealized_pnl_inr": 133.6681,
   "realized_pnl_inr": 18.1924,
-  "total_pnl_inr": 143.6635,
+  "total_pnl_inr": 151.8608,
   "total_fees_inr": 368.8361,
   "total_trades": 115,
   "completed_trades": 56,
@@ -1357,5 +1357,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9600.3112
   },
-  "updated_at": "2026-12-02T17:28:04.770258+00:00"
+  "updated_at": "2026-12-02T17:28:10.617818+00:00"
 }
