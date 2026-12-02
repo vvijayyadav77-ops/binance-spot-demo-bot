@@ -1,14 +1,5 @@
 {
   "positions": {
-    "KORUBUSDT": {
-      "symbol": "KORUBUSDT",
-      "qty": 4.59930200003791,
-      "entry_price_inr": 693.9,
-      "current_price_inr": 712.8,
-      "entry_fee_inr": 3.19465030813444,
-      "score": 46.4,
-      "entry_time": "2026-12-02T13:41:25.975202+00:00"
-    },
     "ATUSDT": {
       "symbol": "ATUSDT",
       "qty": 626.869765600944,
@@ -22,13 +13,23 @@
       "symbol": "CRCLBUSDT",
       "qty": 0.7078092287644675,
       "entry_price_inr": 4453.2,
-      "current_price_inr": 4482.0,
+      "current_price_inr": 4494.599999999999,
       "entry_fee_inr": 3.1551712287626894,
       "score": 92.54,
       "entry_time": "2026-12-02T14:42:05.477469+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T14:49:40.220219+00:00",
+      "symbol": "KORUBUSDT",
+      "side": "SELL",
+      "price_inr": 715.5,
+      "qty": 4.59930200003791,
+      "fee_inr": 3.2908005810271246,
+      "pnl_inr": 92.85947231165756,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T14:42:05.477490+00:00",
       "symbol": "CRCLBUSDT",
@@ -980,7 +981,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 468.5638,
+  "cash_inr": 3756.0735804460974,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1125,26 +1126,26 @@
       "candle_id": 1796222400000
     }
   ],
-  "status": "BUY: CRCLBUSDT",
+  "status": "SELL: KORUBUSDT - Take Profit",
   "last_processed_candle": 1796222400000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9649.6998,
-  "equity_inr": 10118.2636,
+  "market_value_inr": 6380.2358,
+  "equity_inr": 10136.3094,
   "available_balance_inr": 468.5638,
-  "unrealized_pnl_inr": 125.9972,
+  "unrealized_pnl_inr": 51.1834,
   "realized_pnl_inr": -7.7337,
-  "total_pnl_inr": 118.2636,
+  "total_pnl_inr": 136.3094,
   "total_fees_inr": 304.6952,
   "total_trades": 95,
   "completed_trades": 46,
   "winning_trades": 19,
   "losing_trades": 27,
   "win_rate": 41.3,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1157,5 +1158,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9611.3517
   },
-  "updated_at": "2026-12-02T14:49:26.517407+00:00"
+  "updated_at": "2026-12-02T14:50:01.732866+00:00"
 }
