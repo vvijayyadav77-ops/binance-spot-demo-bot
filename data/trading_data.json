@@ -22,7 +22,7 @@
       "symbol": "NVDABUSDT",
       "qty": 0.23215113259345416,
       "entry_price_inr": 13751.099999999999,
-      "current_price_inr": 13787.1,
+      "current_price_inr": 13779.0,
       "entry_fee_inr": 3.195528968374221,
       "score": 61.32,
       "entry_time": "2026-12-02T18:32:09.772850+00:00"
@@ -1472,12 +1472,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9607.2206,
-  "equity_inr": 10052.209,
+  "market_value_inr": 9605.3401,
+  "equity_inr": 10050.3285,
   "available_balance_inr": 444.9884,
-  "unrealized_pnl_inr": -4.8616,
+  "unrealized_pnl_inr": -6.742,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 52.209,
+  "total_pnl_inr": 50.3285,
   "total_fees_inr": 414.0142,
   "total_trades": 129,
   "completed_trades": 63,
@@ -1497,5 +1497,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9578.4054
   },
-  "updated_at": "2026-12-02T18:51:23.455545+00:00"
+  "updated_at": "2026-12-02T18:51:44.965513+00:00"
 }
