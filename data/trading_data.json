@@ -13,7 +13,7 @@
       "symbol": "PORTALUSDT",
       "qty": 2783.813722288712,
       "entry_price_inr": 1.1466,
-      "current_price_inr": 1.1394,
+      "current_price_inr": 1.1367,
       "entry_fee_inr": 3.1951159299061436,
       "score": 61.98,
       "entry_time": "2026-12-02T18:25:12.970769+00:00"
@@ -1472,12 +1472,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9593.3867,
-  "equity_inr": 10038.3751,
+  "market_value_inr": 9585.8704,
+  "equity_inr": 10030.8588,
   "available_balance_inr": 444.9884,
-  "unrealized_pnl_inr": -18.6955,
+  "unrealized_pnl_inr": -26.2118,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 38.3751,
+  "total_pnl_inr": 30.8588,
   "total_fees_inr": 414.0142,
   "total_trades": 129,
   "completed_trades": 63,
@@ -1497,5 +1497,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9577.2086
   },
-  "updated_at": "2026-12-02T19:02:36.138776+00:00"
+  "updated_at": "2026-12-02T19:03:21.083021+00:00"
 }
