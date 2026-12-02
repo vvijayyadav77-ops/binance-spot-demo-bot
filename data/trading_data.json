@@ -1,25 +1,26 @@
 {
   "positions": {
-    "SOPHUSDT": {
-      "symbol": "SOPHUSDT",
-      "qty": 39227.649832949945,
-      "entry_price_inr": 0.0819,
-      "current_price_inr": 0.08370000000000001,
-      "entry_fee_inr": 3.215960481800401,
-      "score": 55.49,
-      "entry_time": "2026-12-02T07:26:13.314085+00:00"
-    },
     "MUBARAKUSDT": {
       "symbol": "MUBARAKUSDT",
       "qty": 1519.9113495469496,
       "entry_price_inr": 2.1483,
-      "current_price_inr": 2.1402,
+      "current_price_inr": 2.1420000000000003,
       "entry_fee_inr": 3.26849404627799,
       "score": 62.68,
       "entry_time": "2026-12-02T08:40:20.039361+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T08:55:19.913816+00:00",
+      "symbol": "SOPHUSDT",
+      "side": "SELL",
+      "price_inr": 0.0846,
+      "qty": 39227.649832949945,
+      "fee_inr": 3.318659175867565,
+      "pnl_inr": 99.38003489129629,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T08:52:34.764196+00:00",
       "symbol": "CBRSBUSDT",
@@ -521,7 +522,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3816.9106,
+  "cash_inr": 7132.2511166916975,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -666,26 +667,26 @@
       "candle_id": 1796201100000
     }
   ],
-  "status": "SELL: CBRSBUSDT - Stop Loss",
+  "status": "SELL: SOPHUSDT - Take Profit",
   "last_processed_candle": 1796201100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6536.2686,
-  "equity_inr": 10353.1792,
+  "market_value_inr": 3255.6501,
+  "equity_inr": 10387.9012,
   "available_balance_inr": 3816.9106,
-  "unrealized_pnl_inr": 51.814,
+  "unrealized_pnl_inr": -12.8439,
   "realized_pnl_inr": 301.365,
-  "total_pnl_inr": 353.1792,
+  "total_pnl_inr": 387.9012,
   "total_fees_inr": 160.9963,
   "total_trades": 50,
   "completed_trades": 24,
   "winning_trades": 11,
   "losing_trades": 13,
   "win_rate": 45.83,
-  "open_positions": 2,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -698,5 +699,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6496.8599
   },
-  "updated_at": "2026-12-02T08:55:13.854214+00:00"
+  "updated_at": "2026-12-02T08:55:40.125964+00:00"
 }
