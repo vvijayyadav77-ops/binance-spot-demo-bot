@@ -4,7 +4,7 @@
       "symbol": "MUBARAKUSDT",
       "qty": 1519.9113495469496,
       "entry_price_inr": 2.1483,
-      "current_price_inr": 2.1357,
+      "current_price_inr": 2.1366,
       "entry_fee_inr": 3.26849404627799,
       "score": 70,
       "entry_time": "2026-12-02T08:40:20.039361+00:00"
@@ -13,7 +13,7 @@
       "symbol": "RESOLVUSDT",
       "qty": 2355.024152523444,
       "entry_price_inr": 1.3932,
-      "current_price_inr": 1.3887,
+      "current_price_inr": 1.3878,
       "entry_fee_inr": 3.284303953248912,
       "score": 75.18,
       "entry_time": "2026-12-02T09:01:49.597599+00:00"
@@ -22,7 +22,7 @@
       "symbol": "BARDUSDT",
       "qty": 420.7622630895448,
       "entry_price_inr": 7.784999999999999,
-      "current_price_inr": 7.893,
+      "current_price_inr": 7.902,
       "entry_fee_inr": 3.2789131312833892,
       "score": 100,
       "entry_time": "2026-12-02T09:06:35.771510+00:00"
@@ -712,12 +712,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9837.5733,
-  "equity_inr": 10406.6073,
+  "market_value_inr": 9840.6085,
+  "equity_inr": 10409.6425,
   "available_balance_inr": 569.034,
-  "unrealized_pnl_inr": 5.8621,
+  "unrealized_pnl_inr": 8.8974,
   "realized_pnl_inr": 400.745,
-  "total_pnl_inr": 406.6073,
+  "total_pnl_inr": 409.6425,
   "total_fees_inr": 170.8782,
   "total_trades": 53,
   "completed_trades": 25,
@@ -737,5 +737,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9782.1496
   },
-  "updated_at": "2026-12-02T09:07:23.249942+00:00"
+  "updated_at": "2026-12-02T09:07:35.386944+00:00"
 }
