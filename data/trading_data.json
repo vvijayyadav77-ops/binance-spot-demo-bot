@@ -1,19 +1,10 @@
 {
   "positions": {
-    "LITEBUSDT": {
-      "symbol": "LITEBUSDT",
-      "qty": 0.06739263748573417,
-      "entry_price_inr": 48082.5,
-      "current_price_inr": 49457.7,
-      "entry_fee_inr": 3.2436501420498627,
-      "score": 75.76,
-      "entry_time": "2026-12-02T09:20:55.550508+00:00"
-    },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
       "qty": 11.264746057408328,
       "entry_price_inr": 278.55,
-      "current_price_inr": 282.33,
+      "current_price_inr": 282.42,
       "entry_fee_inr": 3.140935950241331,
       "score": 60,
       "entry_time": "2026-12-02T11:37:14.238852+00:00"
@@ -29,6 +20,16 @@
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T12:33:41.913752+00:00",
+      "symbol": "LITEBUSDT",
+      "side": "SELL",
+      "price_inr": 49539.600000000006,
+      "qty": 0.06739263748573417,
+      "fee_inr": 3.3386043039882765,
+      "pnl_inr": 91.6155576344253,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T12:25:52.599584+00:00",
       "symbol": "SNXXBUSDT",
@@ -760,7 +761,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 350.4864,
+  "cash_inr": 3685.7520996842886,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 99,
   "top_momentum_coins": [
@@ -905,26 +906,26 @@
       "candle_id": 1796214300000
     }
   ],
-  "status": "BUY: SNXXBUSDT",
+  "status": "SELL: LITEBUSDT - Take Profit",
   "last_processed_candle": 1796214300000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9719.2643,
-  "equity_inr": 10069.7507,
+  "market_value_inr": 6387.1933,
+  "equity_inr": 10072.9454,
   "available_balance_inr": 350.4864,
-  "unrealized_pnl_inr": 156.9729,
+  "unrealized_pnl_inr": 68.5521,
   "realized_pnl_inr": -87.2223,
-  "total_pnl_inr": 69.7507,
+  "total_pnl_inr": 72.9454,
   "total_fees_inr": 234.4282,
   "total_trades": 73,
   "completed_trades": 35,
   "winning_trades": 13,
   "losing_trades": 22,
   "win_rate": 37.14,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -937,5 +938,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9707.0987
   },
-  "updated_at": "2026-12-02T12:33:31.796020+00:00"
+  "updated_at": "2026-12-02T12:34:08.784059+00:00"
 }
