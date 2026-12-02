@@ -4,7 +4,7 @@
       "symbol": "BERAUSDT",
       "qty": 465.4878762279156,
       "entry_price_inr": 6.84,
-      "current_price_inr": 6.8580000000000005,
+      "current_price_inr": 6.84,
       "entry_fee_inr": 3.187124197596539,
       "score": 25,
       "entry_time": "2026-12-02T16:26:51.898787+00:00"
@@ -13,7 +13,7 @@
       "symbol": "ATUSDT",
       "qty": 608.4831217100387,
       "entry_price_inr": 5.229,
-      "current_price_inr": 5.229,
+      "current_price_inr": 5.265000000000001,
       "entry_fee_inr": 3.1849431866084017,
       "score": 40,
       "entry_time": "2026-12-02T17:27:11.029933+00:00"
@@ -22,7 +22,7 @@
       "symbol": "MARSCOINUSDT",
       "qty": 853.4910222443269,
       "entry_price_inr": 3.7619999999999996,
-      "current_price_inr": 3.7350000000000003,
+      "current_price_inr": 3.7439999999999998,
       "entry_fee_inr": 3.214047272956114,
       "score": 86.19,
       "entry_time": "2026-12-02T18:01:59.620943+00:00"
@@ -1412,12 +1412,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9561.8631,
-  "equity_inr": 10154.9358,
+  "market_value_inr": 9583.0711,
+  "equity_inr": 10176.1438,
   "available_balance_inr": 593.0727,
-  "unrealized_pnl_inr": -24.2516,
+  "unrealized_pnl_inr": -3.0436,
   "realized_pnl_inr": 179.1871,
-  "total_pnl_inr": 154.9358,
+  "total_pnl_inr": 176.1438,
   "total_fees_inr": 394.9287,
   "total_trades": 123,
   "completed_trades": 60,
@@ -1437,5 +1437,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9556.3867
   },
-  "updated_at": "2026-12-02T18:04:38.591214+00:00"
+  "updated_at": "2026-12-02T18:05:19.581679+00:00"
 }
