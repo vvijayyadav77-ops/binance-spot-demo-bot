@@ -1,14 +1,5 @@
 {
   "positions": {
-    "NBISBUSDT": {
-      "symbol": "NBISBUSDT",
-      "qty": 0.35106741066076597,
-      "entry_price_inr": 9093.6,
-      "current_price_inr": 8982.0,
-      "entry_fee_inr": 3.1956622678525943,
-      "score": 51.5,
-      "entry_time": "2026-12-02T13:41:25.975134+00:00"
-    },
     "KORUBUSDT": {
       "symbol": "KORUBUSDT",
       "qty": 4.59930200003791,
@@ -20,6 +11,16 @@
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T14:28:04.572312+00:00",
+      "symbol": "NBISBUSDT",
+      "side": "SELL",
+      "price_inr": 8907.3,
+      "qty": 0.35106741066076597,
+      "fee_inr": 3.1270627469786407,
+      "pnl_inr": -71.72658362093212,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T14:25:57.731510+00:00",
       "symbol": "RAREUSDT",
@@ -921,7 +922,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3731.263,
+  "cash_inr": 6855.198684231662,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1066,26 +1067,26 @@
       "candle_id": 1796221200000
     }
   ],
-  "status": "SELL: RAREUSDT - Stop Loss",
+  "status": "SELL: NBISBUSDT - Stop Loss",
   "last_processed_candle": 1796221200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6324.0463,
-  "equity_inr": 10055.3092,
+  "market_value_inr": 3170.7588,
+  "equity_inr": 10025.9575,
   "available_balance_inr": 3731.263,
-  "unrealized_pnl_inr": -66.2663,
+  "unrealized_pnl_inr": -23.8915,
   "realized_pnl_inr": 121.5755,
-  "total_pnl_inr": 55.3092,
+  "total_pnl_inr": 25.9575,
   "total_fees_inr": 288.9438,
   "total_trades": 90,
   "completed_trades": 44,
   "winning_trades": 19,
   "losing_trades": 25,
   "win_rate": 43.18,
-  "open_positions": 2,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1098,5 +1099,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6324.0463
   },
-  "updated_at": "2026-12-02T14:28:03.600117+00:00"
+  "updated_at": "2026-12-02T14:29:03.208267+00:00"
 }
