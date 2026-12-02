@@ -4,7 +4,7 @@
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.5431,
+      "current_price_inr": 14.4801,
       "entry_fee_inr": 3.124654545068032,
       "score": 85.79,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -22,7 +22,7 @@
       "symbol": "WLFIUSDT",
       "qty": 2372.7343245356633,
       "entry_price_inr": 1.341,
-      "current_price_inr": 1.368,
+      "current_price_inr": 1.359,
       "entry_fee_inr": 3.1850217509532777,
       "score": 68.77,
       "entry_time": "2026-12-02T01:41:28.633407+00:00"
@@ -292,12 +292,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9585.5613,
-  "equity_inr": 10235.0786,
+  "market_value_inr": 9550.342,
+  "equity_inr": 10199.8593,
   "available_balance_inr": 649.5173,
-  "unrealized_pnl_inr": 152.2199,
+  "unrealized_pnl_inr": 117.0006,
   "realized_pnl_inr": 82.8587,
-  "total_pnl_inr": 235.0786,
+  "total_pnl_inr": 199.8593,
   "total_fees_inr": 34.8459,
   "total_trades": 11,
   "completed_trades": 4,
@@ -317,5 +317,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9539.8732
   },
-  "updated_at": "2026-12-02T02:05:22.049999+00:00"
+  "updated_at": "2026-12-02T02:05:45.516471+00:00"
 }
