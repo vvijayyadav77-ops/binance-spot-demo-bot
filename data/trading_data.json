@@ -4,7 +4,7 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48431.7,
+      "current_price_inr": 48462.3,
       "entry_fee_inr": 3.2436501420498627,
       "score": 42.83,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
@@ -22,7 +22,7 @@
       "symbol": "HBARUSDT",
       "qty": 684.276007217353,
       "entry_price_inr": 4.6008,
-      "current_price_inr": 4.5774,
+      "current_price_inr": 4.5765,
       "entry_fee_inr": 3.1513684224280256,
       "score": 72.28,
       "entry_time": "2026-12-02T11:10:55.953080+00:00"
@@ -832,12 +832,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9556.1951,
-  "equity_inr": 9929.1073,
+  "market_value_inr": 9557.6415,
+  "equity_inr": 9930.5537,
   "available_balance_inr": 372.9122,
-  "unrealized_pnl_inr": -18.7072,
+  "unrealized_pnl_inr": -17.2608,
   "realized_pnl_inr": -52.1856,
-  "total_pnl_inr": -70.8927,
+  "total_pnl_inr": -69.4463,
   "total_fees_inr": 209.1301,
   "total_trades": 65,
   "completed_trades": 31,
@@ -857,5 +857,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9566.8738
   },
-  "updated_at": "2026-12-02T11:25:25.824036+00:00"
+  "updated_at": "2026-12-02T11:26:16.566508+00:00"
 }
