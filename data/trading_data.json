@@ -13,7 +13,7 @@
       "symbol": "BERAUSDT",
       "qty": 426.06773911105387,
       "entry_price_inr": 7.659,
-      "current_price_inr": 7.6770000000000005,
+      "current_price_inr": 7.686,
       "entry_fee_inr": 3.2665193331847457,
       "score": 73.18,
       "entry_time": "2026-12-02T04:55:07.095006+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ETHFIUSDT",
       "qty": 79.27454758409036,
       "entry_price_inr": 41.300999999999995,
-      "current_price_inr": 41.391,
+      "current_price_inr": 41.427,
       "entry_fee_inr": 3.2773954852557714,
       "score": 71.37,
       "entry_time": "2026-12-02T05:02:04.218710+00:00"
@@ -512,12 +512,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9744.9642,
-  "equity_inr": 10304.6726,
+  "market_value_inr": 9751.6527,
+  "equity_inr": 10311.3611,
   "available_balance_inr": 559.7084,
-  "unrealized_pnl_inr": 19.9853,
+  "unrealized_pnl_inr": 26.6738,
   "realized_pnl_inr": 284.6873,
-  "total_pnl_inr": 304.6726,
+  "total_pnl_inr": 311.3611,
   "total_fees_inr": 105.7665,
   "total_trades": 33,
   "completed_trades": 15,
@@ -537,5 +537,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9762.5788
   },
-  "updated_at": "2026-12-02T05:07:04.835428+00:00"
+  "updated_at": "2026-12-02T05:07:44.149978+00:00"
 }
