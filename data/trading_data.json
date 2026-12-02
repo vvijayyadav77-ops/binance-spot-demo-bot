@@ -22,7 +22,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7710072063642878,
       "entry_price_inr": 4120.2,
-      "current_price_inr": 4113.0,
+      "current_price_inr": 4112.099999999999,
       "entry_fee_inr": 3.179883775437576,
       "score": 25,
       "entry_time": "2026-12-02T09:56:43.247931+00:00"
@@ -666,8 +666,8 @@
   "top_momentum_coins": [
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000582,
-      "price_inr": 0.05238,
+      "price_usdt": 0.000575,
+      "price_inr": 0.05175,
       "candle_close_usdt": 0.00058,
       "rsi": 86.48439625732547,
       "momentum_3": 6.227106227106227,
@@ -680,8 +680,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3627.71,
-      "price_inr": 326493.9,
+      "price_usdt": 3625.92,
+      "price_inr": 326332.8,
       "candle_close_usdt": 3628.64,
       "rsi": 70.84129732866643,
       "momentum_3": 0.25030528403848784,
@@ -722,8 +722,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01538,
-      "price_inr": 1.3841999999999999,
+      "price_usdt": 0.01548,
+      "price_inr": 1.3932,
       "candle_close_usdt": 0.01564,
       "rsi": 60.816226709032215,
       "momentum_3": 4.475617902471618,
@@ -736,8 +736,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3627.72,
-      "price_inr": 326494.8,
+      "price_usdt": 3626.53,
+      "price_inr": 326387.7,
       "candle_close_usdt": 3629.45,
       "rsi": 70.81197713093698,
       "momentum_3": 0.2926335917941003,
@@ -750,8 +750,8 @@
     },
     {
       "symbol": "LITEBUSDT",
-      "price_usdt": 536.53,
-      "price_inr": 48287.7,
+      "price_usdt": 536.93,
+      "price_inr": 48323.7,
       "candle_close_usdt": 536.53,
       "rsi": 62.45855007769614,
       "momentum_3": 0.3948205531230098,
@@ -792,8 +792,8 @@
     },
     {
       "symbol": "RWUSDUSDT",
-      "price_usdt": 1.0001,
-      "price_inr": 90.009,
+      "price_usdt": 1.0,
+      "price_inr": 90.0,
       "candle_close_usdt": 1.0001,
       "rsi": 56.514665932420755,
       "momentum_3": 0.0,
@@ -812,12 +812,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9610.1566,
-  "equity_inr": 10047.8291,
+  "market_value_inr": 9609.4627,
+  "equity_inr": 10047.1352,
   "available_balance_inr": 437.6725,
-  "unrealized_pnl_inr": 5.7317,
+  "unrealized_pnl_inr": 5.0378,
   "realized_pnl_inr": 42.0974,
-  "total_pnl_inr": 47.8291,
+  "total_pnl_inr": 47.1352,
   "total_fees_inr": 202.8891,
   "total_trades": 63,
   "completed_trades": 30,
@@ -835,7 +835,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9603.5671
+    "market_value_inr": 9610.1566
   },
-  "updated_at": "2026-12-02T10:38:28.179750+00:00"
+  "updated_at": "2026-12-02T10:40:44.260761+00:00"
 }
