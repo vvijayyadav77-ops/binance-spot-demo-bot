@@ -22,7 +22,7 @@
       "symbol": "RAREUSDT",
       "qty": 2937.794124980951,
       "entry_price_inr": 1.0881,
-      "current_price_inr": 1.1025,
+      "current_price_inr": 1.0953,
       "entry_fee_inr": 3.1998136009927656,
       "score": 85,
       "entry_time": "2026-12-02T14:16:26.236172+00:00"
@@ -1072,12 +1072,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9565.1123,
-  "equity_inr": 10155.7855,
+  "market_value_inr": 9543.9601,
+  "equity_inr": 10134.6333,
   "available_balance_inr": 590.6732,
-  "unrealized_pnl_inr": -25.0139,
+  "unrealized_pnl_inr": -46.166,
   "realized_pnl_inr": 180.7993,
-  "total_pnl_inr": 155.7855,
+  "total_pnl_inr": 134.6333,
   "total_fees_inr": 285.8,
   "total_trades": 89,
   "completed_trades": 43,
@@ -1097,5 +1097,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9565.5092
   },
-  "updated_at": "2026-12-02T14:23:58.860172+00:00"
+  "updated_at": "2026-12-02T14:24:24.300661+00:00"
 }
