@@ -4,7 +4,7 @@
       "symbol": "NBISBUSDT",
       "qty": 0.35106741066076597,
       "entry_price_inr": 9093.6,
-      "current_price_inr": 9024.3,
+      "current_price_inr": 9022.5,
       "entry_fee_inr": 3.1956622678525943,
       "score": 50,
       "entry_time": "2026-12-02T13:41:25.975134+00:00"
@@ -17,18 +17,19 @@
       "entry_fee_inr": 3.19465030813444,
       "score": 60,
       "entry_time": "2026-12-02T13:41:25.975202+00:00"
-    },
-    "PNUTUSDT": {
-      "symbol": "PNUTUSDT",
-      "qty": 1156.0050645076926,
-      "entry_price_inr": 2.781,
-      "current_price_inr": 2.745,
-      "entry_fee_inr": 3.218068152548442,
-      "score": 98.22,
-      "entry_time": "2026-12-02T14:02:14.053652+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T14:05:02.200885+00:00",
+      "symbol": "PNUTUSDT",
+      "side": "SELL",
+      "price_inr": 2.736,
+      "qty": 1156.0050645076926,
+      "fee_inr": 3.1628298564930475,
+      "pnl_inr": -58.40112591188712,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T14:02:14.053673+00:00",
       "symbol": "PNUTUSDT",
@@ -860,7 +861,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 577.1397,
+  "cash_inr": 3736.8067266365542,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 99,
   "top_momentum_coins": [
@@ -1005,26 +1006,26 @@
       "candle_id": 1796219700000
     }
   ],
-  "status": "BUY: PNUTUSDT",
+  "status": "SELL: PNUTUSDT - Stop Loss",
   "last_processed_candle": 1796219700000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9524.5485,
-  "equity_inr": 10101.6882,
+  "market_value_inr": 6350.6826,
+  "equity_inr": 10087.4894,
   "available_balance_inr": 577.1397,
-  "unrealized_pnl_inr": -83.8323,
+  "unrealized_pnl_inr": -39.6299,
   "realized_pnl_inr": 185.5203,
-  "total_pnl_inr": 101.6882,
+  "total_pnl_inr": 87.4894,
   "total_fees_inr": 266.6547,
   "total_trades": 83,
   "completed_trades": 40,
   "winning_trades": 18,
   "losing_trades": 22,
   "win_rate": 45.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1037,5 +1038,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9553.5715
   },
-  "updated_at": "2026-12-02T14:04:38.727676+00:00"
+  "updated_at": "2026-12-02T14:05:31.554334+00:00"
 }
