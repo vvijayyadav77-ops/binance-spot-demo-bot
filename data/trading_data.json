@@ -4,7 +4,7 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 49004.1,
+      "current_price_inr": 49050.9,
       "entry_fee_inr": 3.2436501420498627,
       "score": 77.04,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
@@ -13,7 +13,7 @@
       "symbol": "GRAMUSDT",
       "qty": 35.40653089824851,
       "entry_price_inr": 88.65,
-      "current_price_inr": 89.82,
+      "current_price_inr": 90.0,
       "entry_fee_inr": 3.141930895024756,
       "score": 61.94,
       "entry_time": "2026-12-02T11:37:14.238842+00:00"
@@ -22,7 +22,7 @@
       "symbol": "NEARUSDT",
       "qty": 11.264746057408328,
       "entry_price_inr": 278.55,
-      "current_price_inr": 280.89,
+      "current_price_inr": 281.25,
       "entry_fee_inr": 3.140935950241331,
       "score": 75.68,
       "entry_time": "2026-12-02T11:37:14.238852+00:00"
@@ -872,12 +872,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9646.8847,
-  "equity_inr": 10004.4967,
+  "market_value_inr": 9660.4671,
+  "equity_inr": 10018.0791,
   "available_balance_inr": 357.612,
-  "unrealized_pnl_inr": 120.3677,
+  "unrealized_pnl_inr": 133.9501,
   "realized_pnl_inr": -115.8712,
-  "total_pnl_inr": 4.4967,
+  "total_pnl_inr": 18.0791,
   "total_fees_inr": 221.6868,
   "total_trades": 69,
   "completed_trades": 33,
@@ -897,5 +897,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9626.4092
   },
-  "updated_at": "2026-12-02T11:49:50.057991+00:00"
+  "updated_at": "2026-12-02T11:50:44.799565+00:00"
 }
