@@ -4,16 +4,16 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48416.4,
+      "current_price_inr": 48431.7,
       "entry_fee_inr": 3.2436501420498627,
-      "score": 41.24,
+      "score": 42.83,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
     },
     "SOXSBUSDT": {
       "symbol": "SOXSBUSDT",
       "qty": 0.7710072063642878,
       "entry_price_inr": 4120.2,
-      "current_price_inr": 4105.8,
+      "current_price_inr": 4098.6,
       "entry_fee_inr": 3.179883775437576,
       "score": 40,
       "entry_time": "2026-12-02T09:56:43.247931+00:00"
@@ -22,7 +22,7 @@
       "symbol": "HBARUSDT",
       "qty": 684.276007217353,
       "entry_price_inr": 4.6008,
-      "current_price_inr": 4.5864,
+      "current_price_inr": 4.5774,
       "entry_fee_inr": 3.1513684224280256,
       "score": 72.28,
       "entry_time": "2026-12-02T11:10:55.953080+00:00"
@@ -686,17 +686,17 @@
   "top_momentum_coins": [
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.10063,
-      "price_inr": 9.0567,
-      "candle_close_usdt": 0.10031,
-      "rsi": 59.85552600607276,
-      "momentum_3": 1.0985688369280266,
-      "momentum_6": 1.323232323232304,
-      "volume_ratio": 1.9374712192818817,
-      "score": 79.46,
+      "price_usdt": 0.10075,
+      "price_inr": 9.0675,
+      "candle_close_usdt": 0.10111,
+      "rsi": 65.58624981541999,
+      "momentum_3": 2.0797576981322674,
+      "momentum_6": 2.389873417721522,
+      "volume_ratio": 2.5564407674345637,
+      "score": 87.57,
       "bullish": true,
       "bearish": false,
-      "candle_id": 1796210100000
+      "candle_id": 1796210400000
     },
     {
       "symbol": "ARBUSDT",
@@ -714,8 +714,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000909,
-      "price_inr": 0.08181,
+      "price_usdt": 0.000825,
+      "price_inr": 0.07425,
       "candle_close_usdt": 0.000839,
       "rsi": 76.70578670035584,
       "momentum_3": 53.94495412844036,
@@ -728,8 +728,8 @@
     },
     {
       "symbol": "HBARUSDT",
-      "price_usdt": 0.05107,
-      "price_inr": 4.596299999999999,
+      "price_usdt": 0.05096,
+      "price_inr": 4.5864,
       "candle_close_usdt": 0.05106,
       "rsi": 56.32113370460659,
       "momentum_3": 0.1962323390894971,
@@ -742,8 +742,8 @@
     },
     {
       "symbol": "UNIUSDT",
-      "price_usdt": 4.857,
-      "price_inr": 437.13,
+      "price_usdt": 4.861,
+      "price_inr": 437.48999999999995,
       "candle_close_usdt": 4.852,
       "rsi": 59.06346388662097,
       "momentum_3": 0.06186842647968316,
@@ -756,8 +756,8 @@
     },
     {
       "symbol": "GRAMUSDT",
-      "price_usdt": 0.98,
-      "price_inr": 88.2,
+      "price_usdt": 0.979,
+      "price_inr": 88.11,
       "candle_close_usdt": 0.979,
       "rsi": 56.83313477674403,
       "momentum_3": 0.0,
@@ -770,8 +770,8 @@
     },
     {
       "symbol": "INJUSDT",
-      "price_usdt": 6.014,
-      "price_inr": 541.26,
+      "price_usdt": 6.017,
+      "price_inr": 541.5300000000001,
       "candle_close_usdt": 6.011,
       "rsi": 54.86010893688458,
       "momentum_3": 0.11658894070620818,
@@ -784,8 +784,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0729,
-      "price_inr": 6.561000000000001,
+      "price_usdt": 0.0728,
+      "price_inr": 6.5520000000000005,
       "candle_close_usdt": 0.0729,
       "rsi": 57.97230334572432,
       "momentum_3": 0.4132231404958775,
@@ -798,8 +798,8 @@
     },
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0359,
-      "price_inr": 3.2310000000000003,
+      "price_usdt": 0.036,
+      "price_inr": 3.2399999999999998,
       "candle_close_usdt": 0.0358,
       "rsi": 52.59117546610505,
       "momentum_3": 0.0,
@@ -812,8 +812,8 @@
     },
     {
       "symbol": "AVAXUSDT",
-      "price_usdt": 6.494,
-      "price_inr": 584.46,
+      "price_usdt": 6.498,
+      "price_inr": 584.82,
       "candle_close_usdt": 6.49,
       "rsi": 55.45168954310327,
       "momentum_3": 0.15432098765431057,
@@ -826,18 +826,18 @@
     }
   ],
   "status": "BUY: HBARUSDT",
-  "last_processed_candle": 1796210100000,
+  "last_processed_candle": 1796210400000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9566.8738,
-  "equity_inr": 9939.786,
+  "market_value_inr": 9556.1951,
+  "equity_inr": 9929.1073,
   "available_balance_inr": 372.9122,
-  "unrealized_pnl_inr": -8.0286,
+  "unrealized_pnl_inr": -18.7072,
   "realized_pnl_inr": -52.1856,
-  "total_pnl_inr": -60.214,
+  "total_pnl_inr": -70.8927,
   "total_fees_inr": 209.1301,
   "total_trades": 65,
   "completed_trades": 31,
@@ -855,7 +855,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9577.3848
+    "market_value_inr": 9566.8738
   },
-  "updated_at": "2026-12-02T11:23:52.646409+00:00"
+  "updated_at": "2026-12-02T11:25:25.824036+00:00"
 }
