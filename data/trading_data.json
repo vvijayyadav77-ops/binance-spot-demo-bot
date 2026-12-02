@@ -4,31 +4,32 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.641,
+      "current_price_inr": 7.65,
       "entry_fee_inr": 3.2214372888136915,
       "score": 67.09,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
-    },
-    "PORTALUSDT": {
-      "symbol": "PORTALUSDT",
-      "qty": 2783.813722288712,
-      "entry_price_inr": 1.1466,
-      "current_price_inr": 1.1304,
-      "entry_fee_inr": 3.1951159299061436,
-      "score": 60,
-      "entry_time": "2026-12-02T18:25:12.970769+00:00"
     },
     "NVDABUSDT": {
       "symbol": "NVDABUSDT",
       "qty": 0.23215113259345416,
       "entry_price_inr": 13751.099999999999,
-      "current_price_inr": 13779.0,
+      "current_price_inr": 13776.3,
       "entry_fee_inr": 3.195528968374221,
       "score": 40.14,
       "entry_time": "2026-12-02T18:32:09.772850+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T19:10:18.938528+00:00",
+      "symbol": "PORTALUSDT",
+      "side": "SELL",
+      "price_inr": 1.1259000000000001,
+      "qty": 2783.813722288712,
+      "fee_inr": 3.1342958699248618,
+      "pnl_inr": -63.95435585120698,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T18:32:09.772870+00:00",
       "symbol": "NVDABUSDT",
@@ -1320,7 +1321,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 444.9884,
+  "cash_inr": 3576.149974054937,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1465,26 +1466,26 @@
       "candle_id": 1796238000000
     }
   ],
-  "status": "BUY: NVDABUSDT",
+  "status": "SELL: PORTALUSDT - Stop Loss",
   "last_processed_candle": 1796238000000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9579.0835,
-  "equity_inr": 10024.0719,
+  "market_value_inr": 6435.4422,
+  "equity_inr": 10011.5922,
   "available_balance_inr": 444.9884,
-  "unrealized_pnl_inr": -32.9987,
+  "unrealized_pnl_inr": 18.4759,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 24.0719,
+  "total_pnl_inr": 11.5922,
   "total_fees_inr": 414.0142,
   "total_trades": 129,
   "completed_trades": 63,
   "winning_trades": 25,
   "losing_trades": 38,
   "win_rate": 39.68,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1497,5 +1498,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9610.9118
   },
-  "updated_at": "2026-12-02T19:09:41.757671+00:00"
+  "updated_at": "2026-12-02T19:10:18.938602+00:00"
 }
