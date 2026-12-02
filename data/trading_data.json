@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4022.1,
+      "current_price_inr": 4031.9999999999995,
       "entry_fee_inr": 3.181064164132726,
       "score": 25.13,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,7 +13,7 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 10.908,
+      "current_price_inr": 10.872,
       "entry_fee_inr": 3.172549024856536,
       "score": 25,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
@@ -22,7 +22,7 @@
       "symbol": "BERAUSDT",
       "qty": 418.9221661832007,
       "entry_price_inr": 7.829999999999999,
-      "current_price_inr": 7.731000000000001,
+      "current_price_inr": 7.739999999999999,
       "entry_fee_inr": 3.283444005219681,
       "score": 91.24,
       "entry_time": "2026-12-02T04:45:49.300142+00:00"
@@ -326,28 +326,14 @@
   "top_momentum_coins": [
     {
       "symbol": "BERAUSDT",
-      "price_usdt": 0.0867,
-      "price_inr": 7.803,
+      "price_usdt": 0.0859,
+      "price_inr": 7.731000000000001,
       "candle_close_usdt": 0.087,
       "rsi": 71.82503480086314,
       "momentum_3": 2.8368794326241176,
       "momentum_6": 2.35294117647058,
       "volume_ratio": 4.2487401712545845,
       "score": 91.24,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796186400000
-    },
-    {
-      "symbol": "RESOLVUSDT",
-      "price_usdt": 0.0145,
-      "price_inr": 1.3050000000000002,
-      "candle_close_usdt": 0.01466,
-      "rsi": 74.86466813712235,
-      "momentum_3": 0.8253094910591452,
-      "momentum_6": 2.8771929824561226,
-      "volume_ratio": 2.6728119986936028,
-      "score": 82.76,
       "bullish": true,
       "bearish": false,
       "candle_id": 1796186400000
@@ -367,6 +353,20 @@
       "candle_id": 1796186400000
     },
     {
+      "symbol": "RESOLVUSDT",
+      "price_usdt": 0.01452,
+      "price_inr": 1.3068,
+      "candle_close_usdt": 0.0145,
+      "rsi": 61.39077029284669,
+      "momentum_3": -1.1588275391956393,
+      "momentum_6": 1.0452961672474004,
+      "volume_ratio": 3.503799063273851,
+      "score": 73.14,
+      "bullish": false,
+      "bearish": false,
+      "candle_id": 1796186700000
+    },
+    {
       "symbol": "WBTCUSDT",
       "price_usdt": 60219.46,
       "price_inr": 5419751.4,
@@ -382,8 +382,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3601.19,
-      "price_inr": 324107.1,
+      "price_usdt": 3600.34,
+      "price_inr": 324030.60000000003,
       "candle_close_usdt": 3602.18,
       "rsi": 69.78382468029852,
       "momentum_3": 0.20752659456091394,
@@ -395,9 +395,23 @@
       "candle_id": 1796186400000
     },
     {
+      "symbol": "ZROUSDT",
+      "price_usdt": 1.1,
+      "price_inr": 99.00000000000001,
+      "candle_close_usdt": 1.1,
+      "rsi": 52.974358318745374,
+      "momentum_3": 0.09099181073703999,
+      "momentum_6": 0.4566210045662267,
+      "volume_ratio": 1.2877559644597625,
+      "score": 71.82,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796186700000
+    },
+    {
       "symbol": "DOGEUSDT",
-      "price_usdt": 0.05929,
-      "price_inr": 5.3361,
+      "price_usdt": 0.05927,
+      "price_inr": 5.334300000000001,
       "candle_close_usdt": 0.05935,
       "rsi": 68.47254960665595,
       "momentum_3": 0.20260003376668667,
@@ -407,6 +421,20 @@
       "bullish": true,
       "bearish": false,
       "candle_id": 1796186400000
+    },
+    {
+      "symbol": "FILUSDT",
+      "price_usdt": 0.5215,
+      "price_inr": 46.934999999999995,
+      "candle_close_usdt": 0.5215,
+      "rsi": 65.61603022159468,
+      "momentum_3": 0.057559478127400254,
+      "momentum_6": 0.4623386630706827,
+      "volume_ratio": 2.431685920351544,
+      "score": 71.67,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796186700000
     },
     {
       "symbol": "ARBUSDT",
@@ -423,23 +451,9 @@
       "candle_id": 1796186400000
     },
     {
-      "symbol": "XLMUSDT",
-      "price_usdt": 0.124,
-      "price_inr": 11.16,
-      "candle_close_usdt": 0.1241,
-      "rsi": 68.11928045736421,
-      "momentum_3": 0.16142050040355294,
-      "momentum_6": 0.16142050040355294,
-      "volume_ratio": 2.2730482652144803,
-      "score": 71.29,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796186400000
-    },
-    {
       "symbol": "QTUMUSDT",
-      "price_usdt": 0.691,
-      "price_inr": 62.19,
+      "price_usdt": 0.692,
+      "price_inr": 62.279999999999994,
       "candle_close_usdt": 0.691,
       "rsi": 63.4898637652997,
       "momentum_3": -0.28860028860029363,
@@ -449,35 +463,21 @@
       "bullish": false,
       "bearish": false,
       "candle_id": 1796186400000
-    },
-    {
-      "symbol": "ASTERUSDT",
-      "price_usdt": 0.4827,
-      "price_inr": 43.443000000000005,
-      "candle_close_usdt": 0.4835,
-      "rsi": 54.08410204066333,
-      "momentum_3": -0.1239413344350293,
-      "momentum_6": 0.04138216428719588,
-      "volume_ratio": 2.646890593045931,
-      "score": 70.12,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796186400000
     }
   ],
   "status": "BUY: BERAUSDT",
-  "last_processed_candle": 1796186400000,
+  "last_processed_candle": 1796186700000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9585.5069,
-  "equity_inr": 10322.3243,
+  "market_value_inr": 9586.608,
+  "equity_inr": 10323.4254,
   "available_balance_inr": 736.8174,
-  "unrealized_pnl_inr": -51.5503,
+  "unrealized_pnl_inr": -50.4492,
   "realized_pnl_inr": 373.8745,
-  "total_pnl_inr": 322.3243,
+  "total_pnl_inr": 323.4254,
   "total_fees_inr": 92.8494,
   "total_trades": 29,
   "completed_trades": 13,
@@ -495,7 +495,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9625.9266
+    "market_value_inr": 9585.5069
   },
-  "updated_at": "2026-12-02T04:49:08.654349+00:00"
+  "updated_at": "2026-12-02T04:50:49.369858+00:00"
 }
