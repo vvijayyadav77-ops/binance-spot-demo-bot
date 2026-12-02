@@ -4,7 +4,7 @@
       "symbol": "WLFIUSDT",
       "qty": 2375.0,
       "entry_price_inr": 1.332,
-      "current_price_inr": 1.341,
+      "current_price_inr": 1.332,
       "entry_fee_inr": 3.1666666666666665,
       "score": 90.55,
       "entry_time": "2026-12-02T00:59:43.385188+00:00"
@@ -212,12 +212,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9459.0913,
-  "equity_inr": 9962.0993,
+  "market_value_inr": 9437.7163,
+  "equity_inr": 9940.7243,
   "available_balance_inr": 503.008,
-  "unrealized_pnl_inr": -37.9007,
+  "unrealized_pnl_inr": -59.2757,
   "realized_pnl_inr": 0,
-  "total_pnl_inr": -37.9007,
+  "total_pnl_inr": -59.2757,
   "total_fees_inr": 9.497,
   "total_trades": 3,
   "completed_trades": 0,
@@ -237,5 +237,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9422.9617
   },
-  "updated_at": "2026-12-02T01:09:32.434718+00:00"
+  "updated_at": "2026-12-02T01:09:59.825211+00:00"
 }
