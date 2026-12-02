@@ -13,7 +13,7 @@
       "symbol": "CRCLBUSDT",
       "qty": 0.7078092287644675,
       "entry_price_inr": 4453.2,
-      "current_price_inr": 4487.4,
+      "current_price_inr": 4491.0,
       "entry_fee_inr": 3.1551712287626894,
       "score": 89.63,
       "entry_time": "2026-12-02T14:42:05.477469+00:00"
@@ -22,7 +22,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.4703453680591565,
       "entry_price_inr": 715.5,
-      "current_price_inr": 714.6,
+      "current_price_inr": 712.8,
       "entry_fee_inr": 3.2017338446910175,
       "score": 94.81,
       "entry_time": "2026-12-02T15:05:18.470714+00:00"
@@ -1212,12 +1212,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9558.3647,
-  "equity_inr": 10049.6433,
+  "market_value_inr": 9552.8662,
+  "equity_inr": 10044.1448,
   "available_balance_inr": 491.2786,
-  "unrealized_pnl_inr": 27.5785,
+  "unrealized_pnl_inr": 22.08,
   "realized_pnl_inr": 22.0646,
-  "total_pnl_inr": 49.6433,
+  "total_pnl_inr": 44.1448,
   "total_fees_inr": 330.5192,
   "total_trades": 103,
   "completed_trades": 50,
@@ -1237,5 +1237,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9616.2582
   },
-  "updated_at": "2026-12-02T15:05:42.856910+00:00"
+  "updated_at": "2026-12-02T15:06:17.991617+00:00"
 }
