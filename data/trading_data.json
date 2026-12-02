@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4048.2,
+      "current_price_inr": 4040.1,
       "entry_fee_inr": 3.181064164132726,
       "score": 56.22,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,7 +13,7 @@
       "symbol": "BERAUSDT",
       "qty": 426.06773911105387,
       "entry_price_inr": 7.659,
-      "current_price_inr": 7.686,
+      "current_price_inr": 7.704,
       "entry_fee_inr": 3.2665193331847457,
       "score": 73.18,
       "entry_time": "2026-12-02T04:55:07.095006+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ETHFIUSDT",
       "qty": 79.27454758409036,
       "entry_price_inr": 41.300999999999995,
-      "current_price_inr": 41.427,
+      "current_price_inr": 41.480999999999995,
       "entry_fee_inr": 3.2773954852557714,
       "score": 71.37,
       "entry_time": "2026-12-02T05:02:04.218710+00:00"
@@ -366,8 +366,8 @@
   "top_momentum_coins": [
     {
       "symbol": "BERAUSDT",
-      "price_usdt": 0.086,
-      "price_inr": 7.739999999999999,
+      "price_usdt": 0.0854,
+      "price_inr": 7.686,
       "candle_close_usdt": 0.0858,
       "rsi": 59.12847673167717,
       "momentum_3": -0.6944444444444531,
@@ -380,8 +380,8 @@
     },
     {
       "symbol": "JUPUSDT",
-      "price_usdt": 0.2414,
-      "price_inr": 21.726,
+      "price_usdt": 0.2419,
+      "price_inr": 21.771,
       "candle_close_usdt": 0.2415,
       "rsi": 64.81978056771433,
       "momentum_3": 0.33236393851265866,
@@ -394,8 +394,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4599,
-      "price_inr": 41.391,
+      "price_usdt": 0.4603,
+      "price_inr": 41.427,
       "candle_close_usdt": 0.4598,
       "rsi": 63.22091220864446,
       "momentum_3": 0.2616659398168242,
@@ -422,8 +422,8 @@
     },
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 144.6,
-      "price_inr": 13014.0,
+      "price_usdt": 144.73,
+      "price_inr": 13025.699999999999,
       "candle_close_usdt": 144.6,
       "rsi": 63.15550175308038,
       "momentum_3": -0.1863739904742201,
@@ -450,8 +450,8 @@
     },
     {
       "symbol": "NEARUSDT",
-      "price_usdt": 3.135,
-      "price_inr": 282.15,
+      "price_usdt": 3.127,
+      "price_inr": 281.43,
       "candle_close_usdt": 3.132,
       "rsi": 57.72762358164328,
       "momentum_3": -0.2865329512893977,
@@ -478,8 +478,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price_usdt": 0.1168,
-      "price_inr": 10.512,
+      "price_usdt": 0.1167,
+      "price_inr": 10.503,
       "candle_close_usdt": 0.1167,
       "rsi": 58.969912534711725,
       "momentum_3": 0.0,
@@ -492,8 +492,8 @@
     },
     {
       "symbol": "AVAXUSDT",
-      "price_usdt": 6.495,
-      "price_inr": 584.55,
+      "price_usdt": 6.496,
+      "price_inr": 584.64,
       "candle_close_usdt": 6.493,
       "rsi": 53.36235766045651,
       "momentum_3": -0.1691266912668965,
@@ -512,12 +512,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9751.6527,
-  "equity_inr": 10311.3611,
+  "market_value_inr": 9757.2144,
+  "equity_inr": 10316.9228,
   "available_balance_inr": 559.7084,
-  "unrealized_pnl_inr": 26.6738,
+  "unrealized_pnl_inr": 32.2354,
   "realized_pnl_inr": 284.6873,
-  "total_pnl_inr": 311.3611,
+  "total_pnl_inr": 316.9228,
   "total_fees_inr": 105.7665,
   "total_trades": 33,
   "completed_trades": 15,
@@ -535,7 +535,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9762.5788
+    "market_value_inr": 9751.6527
   },
-  "updated_at": "2026-12-02T05:07:44.149978+00:00"
+  "updated_at": "2026-12-02T05:09:06.368308+00:00"
 }
