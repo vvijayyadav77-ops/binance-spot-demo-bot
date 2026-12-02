@@ -1,19 +1,10 @@
 {
   "positions": {
-    "WLFIUSDT": {
-      "symbol": "WLFIUSDT",
-      "qty": 2375.0,
-      "entry_price_inr": 1.332,
-      "current_price_inr": 1.368,
-      "entry_fee_inr": 3.1666666666666665,
-      "score": 65.41,
-      "entry_time": "2026-12-02T00:59:43.385188+00:00"
-    },
     "JSTUSDT": {
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.0751,
+      "current_price_inr": 14.0562,
       "entry_fee_inr": 3.124654545068032,
       "score": 61.29,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -22,13 +13,23 @@
       "symbol": "PORTALUSDT",
       "qty": 2577.8945940170443,
       "entry_price_inr": 1.2105,
-      "current_price_inr": 1.2123,
+      "current_price_inr": 1.2114,
       "entry_fee_inr": 3.1236650711287606,
       "score": 62.7,
       "entry_time": "2026-12-02T01:20:38.655514+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T01:32:59.448068+00:00",
+      "symbol": "WLFIUSDT",
+      "side": "SELL",
+      "price_inr": 1.377,
+      "qty": 2375.0,
+      "fee_inr": 3.270375,
+      "pnl_inr": 100.43795833333327,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T01:20:38.655517+00:00",
       "symbol": "PORTALUSDT",
@@ -100,7 +101,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 476.8855,
+  "cash_inr": 3743.990125,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -245,26 +246,26 @@
       "candle_id": 1796174700000
     }
   ],
-  "status": "BUY: PORTALUSDT",
+  "status": "SELL: WLFIUSDT - Take Profit",
   "last_processed_candle": 1796174700000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9471.7454,
-  "equity_inr": 9948.6309,
+  "market_value_inr": 6216.2659,
+  "equity_inr": 9960.2561,
   "available_balance_inr": 476.8855,
-  "unrealized_pnl_inr": 56.7592,
+  "unrealized_pnl_inr": -32.0537,
   "realized_pnl_inr": -108.1282,
-  "total_pnl_inr": -51.3691,
+  "total_pnl_inr": -39.7439,
   "total_fees_inr": 21.9737,
   "total_trades": 7,
   "completed_trades": 2,
   "winning_trades": 0,
   "losing_trades": 2,
   "win_rate": 0.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -277,5 +278,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9430.4953
   },
-  "updated_at": "2026-12-02T01:32:53.547694+00:00"
+  "updated_at": "2026-12-02T01:33:13.167585+00:00"
 }
