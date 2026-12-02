@@ -4,7 +4,7 @@
       "symbol": "ATUSDT",
       "qty": 626.869765600944,
       "entry_price_inr": 5.058,
-      "current_price_inr": 5.076,
+      "current_price_inr": 5.085,
       "entry_fee_inr": 3.1738811555651396,
       "score": 40,
       "entry_time": "2026-12-02T14:30:23.828851+00:00"
@@ -13,22 +13,23 @@
       "symbol": "INITUSDT",
       "qty": 352.14188594596493,
       "entry_price_inr": 8.9748,
-      "current_price_inr": 9.051300000000001,
+      "current_price_inr": 9.072899999999999,
       "entry_fee_inr": 3.163566564552398,
       "score": 70,
       "entry_time": "2026-12-02T15:16:51.356260+00:00"
-    },
-    "CRCLBUSDT": {
-      "symbol": "CRCLBUSDT",
-      "qty": 0.6976420436268244,
-      "entry_price_inr": 4606.2,
-      "current_price_inr": 4552.2,
-      "entry_fee_inr": 3.216695476830709,
-      "score": 65.11,
-      "entry_time": "2026-12-02T16:15:13.732949+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T16:25:02.404747+00:00",
+      "symbol": "CRCLBUSDT",
+      "side": "SELL",
+      "price_inr": 4535.1,
+      "qty": 0.6976420436268244,
+      "fee_inr": 3.163876432052011,
+      "pnl_inr": -55.98292121074958,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T16:15:13.732968+00:00",
       "symbol": "CRCLBUSDT",
@@ -1100,14 +1101,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 515.6046,
+  "cash_inr": 3676.3171556199595,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "MSTRBUSDT",
-      "price_usdt": 84.88,
-      "price_inr": 7639.2,
+      "price_usdt": 84.62,
+      "price_inr": 7615.8,
       "candle_close_usdt": 84.92,
       "rsi": 54.84262901939689,
       "momentum_3": -0.011774402449082899,
@@ -1120,8 +1121,8 @@
     },
     {
       "symbol": "WBTCUSDT",
-      "price_usdt": 59687.8,
-      "price_inr": 5371902.0,
+      "price_usdt": 59628.58,
+      "price_inr": 5366572.2,
       "candle_close_usdt": 59687.4,
       "rsi": 53.35660650287617,
       "momentum_3": 0.050136202512041095,
@@ -1134,8 +1135,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 138.07,
-      "price_inr": 12426.3,
+      "price_usdt": 137.73,
+      "price_inr": 12395.699999999999,
       "candle_close_usdt": 138.04,
       "rsi": 57.920632269461784,
       "momentum_3": -0.03620826996887372,
@@ -1148,8 +1149,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.10044,
-      "price_inr": 9.0396,
+      "price_usdt": 0.10057,
+      "price_inr": 9.051300000000001,
       "candle_close_usdt": 0.10036,
       "rsi": 52.91361179743979,
       "momentum_3": -1.2690605017215972,
@@ -1176,8 +1177,8 @@
     },
     {
       "symbol": "CBRSBUSDT",
-      "price_usdt": 118.62,
-      "price_inr": 10675.800000000001,
+      "price_usdt": 118.04,
+      "price_inr": 10623.6,
       "candle_close_usdt": 119.04,
       "rsi": 60.629993965798995,
       "momentum_3": 0.8130081300813163,
@@ -1190,8 +1191,8 @@
     },
     {
       "symbol": "NIGHTUSDT",
-      "price_usdt": 0.04801,
-      "price_inr": 4.3209,
+      "price_usdt": 0.04793,
+      "price_inr": 4.3137,
       "candle_close_usdt": 0.04799,
       "rsi": 62.44819225408994,
       "momentum_3": 0.5868790609934837,
@@ -1204,8 +1205,8 @@
     },
     {
       "symbol": "CRCLBUSDT",
-      "price_usdt": 50.74,
-      "price_inr": 4566.6,
+      "price_usdt": 50.58,
+      "price_inr": 4552.2,
       "candle_close_usdt": 50.73,
       "rsi": 64.1416943005964,
       "momentum_3": -0.019708316909750057,
@@ -1218,8 +1219,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4679,
-      "price_inr": 42.111,
+      "price_usdt": 0.4676,
+      "price_inr": 42.084,
       "candle_close_usdt": 0.4682,
       "rsi": 54.330744337723395,
       "momentum_3": 0.17115960633291571,
@@ -1232,8 +1233,8 @@
     },
     {
       "symbol": "BERAUSDT",
-      "price_usdt": 0.0761,
-      "price_inr": 6.849,
+      "price_usdt": 0.0763,
+      "price_inr": 6.867000000000001,
       "candle_close_usdt": 0.0761,
       "rsi": 54.952174068927455,
       "momentum_3": 0.3957783641160839,
@@ -1245,26 +1246,26 @@
       "candle_id": 1796228100000
     }
   ],
-  "status": "BUY: CRCLBUSDT",
+  "status": "SELL: CRCLBUSDT - Stop Loss",
   "last_processed_candle": 1796228100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9545.1389,
-  "equity_inr": 10060.7435,
+  "market_value_inr": 6382.5809,
+  "equity_inr": 10058.898,
   "available_balance_inr": 515.6046,
-  "unrealized_pnl_inr": -9.0043,
+  "unrealized_pnl_inr": 45.1332,
   "realized_pnl_inr": 69.7476,
-  "total_pnl_inr": 60.7435,
+  "total_pnl_inr": 58.898,
   "total_fees_inr": 343.3104,
   "total_trades": 107,
   "completed_trades": 52,
   "winning_trades": 22,
   "losing_trades": 30,
   "win_rate": 42.31,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1275,7 +1276,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9539.7812
+    "market_value_inr": 9545.1389
   },
-  "updated_at": "2026-12-02T16:23:13.825831+00:00"
+  "updated_at": "2026-12-02T16:25:04.353126+00:00"
 }
