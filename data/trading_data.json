@@ -4,7 +4,7 @@
       "symbol": "RESOLVUSDT",
       "qty": 2355.024152523444,
       "entry_price_inr": 1.3932,
-      "current_price_inr": 1.3833,
+      "current_price_inr": 1.3841999999999999,
       "entry_fee_inr": 3.284303953248912,
       "score": 40,
       "entry_time": "2026-12-02T09:01:49.597599+00:00"
@@ -13,7 +13,7 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48180.600000000006,
+      "current_price_inr": 48216.6,
       "entry_fee_inr": 3.2436501420498627,
       "score": 62.47,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
@@ -753,12 +753,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6504.7226,
-  "equity_inr": 10156.6152,
+  "market_value_inr": 6509.2683,
+  "equity_inr": 10161.1608,
   "available_balance_inr": 441.8612,
-  "unrealized_pnl_inr": -23.2315,
+  "unrealized_pnl_inr": -18.6858,
   "realized_pnl_inr": 238.3092,
-  "total_pnl_inr": 156.6152,
+  "total_pnl_inr": 161.1608,
   "total_fees_inr": 183.7481,
   "total_trades": 57,
   "completed_trades": 27,
@@ -778,5 +778,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9739.0911
   },
-  "updated_at": "2026-12-02T09:47:58.463913+00:00"
+  "updated_at": "2026-12-02T09:48:10.572302+00:00"
 }
