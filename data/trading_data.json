@@ -4,7 +4,7 @@
       "symbol": "ATUSDT",
       "qty": 608.4831217100387,
       "entry_price_inr": 5.229,
-      "current_price_inr": 5.220000000000001,
+      "current_price_inr": 5.211,
       "entry_fee_inr": 3.1849431866084017,
       "score": 41.56,
       "entry_time": "2026-12-02T17:27:11.029933+00:00"
@@ -13,7 +13,7 @@
       "symbol": "MARSCOINUSDT",
       "qty": 853.4910222443269,
       "entry_price_inr": 3.7619999999999996,
-      "current_price_inr": 3.7889999999999997,
+      "current_price_inr": 3.816,
       "entry_fee_inr": 3.214047272956114,
       "score": 71.75,
       "entry_time": "2026-12-02T18:01:59.620943+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.65,
+      "current_price_inr": 7.6770000000000005,
       "entry_fee_inr": 3.2214372888136915,
       "score": 76.58,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
@@ -1286,8 +1286,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ACEUSDT",
-      "price_usdt": 0.0845,
-      "price_inr": 7.605,
+      "price_usdt": 0.085,
+      "price_inr": 7.65,
       "candle_close_usdt": 0.0843,
       "rsi": 67.41263850998037,
       "momentum_3": 0.9580838323353325,
@@ -1300,8 +1300,8 @@
     },
     {
       "symbol": "NVDABUSDT",
-      "price_usdt": 152.65,
-      "price_inr": 13738.5,
+      "price_usdt": 152.62,
+      "price_inr": 13735.800000000001,
       "candle_close_usdt": 152.67,
       "rsi": 62.13106460982115,
       "momentum_3": 0.26269127208247145,
@@ -1314,8 +1314,8 @@
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_usdt": 43.54,
-      "price_inr": 3918.6,
+      "price_usdt": 43.49,
+      "price_inr": 3914.1000000000004,
       "candle_close_usdt": 43.62,
       "rsi": 62.03514204567147,
       "momentum_3": 0.13774104683195176,
@@ -1342,8 +1342,8 @@
     },
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0416,
-      "price_inr": 3.7439999999999998,
+      "price_usdt": 0.0421,
+      "price_inr": 3.7889999999999997,
       "candle_close_usdt": 0.0417,
       "rsi": 66.78932040421796,
       "momentum_3": 0.7246376811594235,
@@ -1356,8 +1356,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3647.46,
-      "price_inr": 328271.4,
+      "price_usdt": 3647.96,
+      "price_inr": 328316.4,
       "candle_close_usdt": 3647.46,
       "rsi": 61.43386878557975,
       "momentum_3": 0.1468928725381735,
@@ -1370,8 +1370,8 @@
     },
     {
       "symbol": "TQQQBUSDT",
-      "price_usdt": 52.79,
-      "price_inr": 4751.1,
+      "price_usdt": 52.75,
+      "price_inr": 4747.5,
       "candle_close_usdt": 52.8,
       "rsi": 61.07936240892557,
       "momentum_3": 0.07581501137225999,
@@ -1398,8 +1398,8 @@
     },
     {
       "symbol": "TIAUSDT",
-      "price_usdt": 0.3364,
-      "price_inr": 30.275999999999996,
+      "price_usdt": 0.3362,
+      "price_inr": 30.258,
       "candle_close_usdt": 0.3369,
       "rsi": 54.92306733176832,
       "momentum_3": -0.1777777777777878,
@@ -1412,8 +1412,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.88,
-      "price_inr": 709.2,
+      "price_usdt": 7.89,
+      "price_inr": 710.1,
       "candle_close_usdt": 7.88,
       "rsi": 58.237588477004174,
       "momentum_3": -0.37926675094817064,
@@ -1432,12 +1432,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9647.4179,
-  "equity_inr": 10199.8064,
+  "market_value_inr": 9676.4115,
+  "equity_inr": 10228.8,
   "available_balance_inr": 552.3885,
-  "unrealized_pnl_inr": 26.9902,
+  "unrealized_pnl_inr": 55.9837,
   "realized_pnl_inr": 172.816,
-  "total_pnl_inr": 199.8064,
+  "total_pnl_inr": 228.8,
   "total_fees_inr": 401.334,
   "total_trades": 125,
   "completed_trades": 61,
@@ -1455,7 +1455,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9617.3499
+    "market_value_inr": 9647.4179
   },
-  "updated_at": "2026-12-02T18:07:37.264534+00:00"
+  "updated_at": "2026-12-02T18:09:41.726462+00:00"
 }
