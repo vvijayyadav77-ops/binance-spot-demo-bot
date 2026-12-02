@@ -4,7 +4,7 @@
       "symbol": "QNTUSDT",
       "qty": 0.2423402464412515,
       "entry_price_inr": 13339.8,
-      "current_price_inr": 13419.0,
+      "current_price_inr": 13425.3,
       "entry_fee_inr": 3.236006425902909,
       "score": 41.99,
       "entry_time": "2026-12-02T06:59:57.196638+00:00"
@@ -632,12 +632,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9736.2021,
-  "equity_inr": 10216.1652,
+  "market_value_inr": 9737.7289,
+  "equity_inr": 10217.692,
   "available_balance_inr": 479.9631,
-  "unrealized_pnl_inr": 49.2535,
+  "unrealized_pnl_inr": 50.7803,
   "realized_pnl_inr": 166.9116,
-  "total_pnl_inr": 216.1652,
+  "total_pnl_inr": 217.692,
   "total_fees_inr": 144.5274,
   "total_trades": 45,
   "completed_trades": 21,
@@ -657,5 +657,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9744.7707
   },
-  "updated_at": "2026-12-02T07:39:05.053946+00:00"
+  "updated_at": "2026-12-02T07:39:11.106915+00:00"
 }
