@@ -13,7 +13,7 @@
       "symbol": "INITUSDT",
       "qty": 352.14188594596493,
       "entry_price_inr": 8.9748,
-      "current_price_inr": 9.062100000000001,
+      "current_price_inr": 9.0585,
       "entry_fee_inr": 3.163566564552398,
       "score": 40,
       "entry_time": "2026-12-02T15:16:51.356260+00:00"
@@ -1272,12 +1272,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9565.4518,
-  "equity_inr": 10054.6448,
+  "market_value_inr": 9564.1841,
+  "equity_inr": 10053.3771,
   "available_balance_inr": 489.193,
-  "unrealized_pnl_inr": 40.8799,
+  "unrealized_pnl_inr": 39.6121,
   "realized_pnl_inr": 13.7647,
-  "total_pnl_inr": 54.6448,
+  "total_pnl_inr": 53.3771,
   "total_fees_inr": 349.6614,
   "total_trades": 109,
   "completed_trades": 53,
@@ -1297,5 +1297,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9562.5197
   },
-  "updated_at": "2026-12-02T16:34:13.314361+00:00"
+  "updated_at": "2026-12-02T16:34:48.567659+00:00"
 }
