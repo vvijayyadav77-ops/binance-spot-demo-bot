@@ -22,7 +22,7 @@
       "symbol": "CRCLBUSDT",
       "qty": 0.7078092287644675,
       "entry_price_inr": 4453.2,
-      "current_price_inr": 4465.8,
+      "current_price_inr": 4462.2,
       "entry_fee_inr": 3.1551712287626894,
       "score": 91.3,
       "entry_time": "2026-12-02T14:42:05.477469+00:00"
@@ -1132,12 +1132,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9531.3761,
-  "equity_inr": 9999.9399,
+  "market_value_inr": 9528.828,
+  "equity_inr": 9997.3918,
   "available_balance_inr": 468.5638,
-  "unrealized_pnl_inr": 7.6734,
+  "unrealized_pnl_inr": 5.1253,
   "realized_pnl_inr": -7.7337,
-  "total_pnl_inr": -0.0601,
+  "total_pnl_inr": -2.6082,
   "total_fees_inr": 304.6952,
   "total_trades": 95,
   "completed_trades": 46,
@@ -1157,5 +1157,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9487.429
   },
-  "updated_at": "2026-12-02T14:45:21.608294+00:00"
+  "updated_at": "2026-12-02T14:45:23.572053+00:00"
 }
