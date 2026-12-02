@@ -13,22 +13,23 @@
       "symbol": "ATUSDT",
       "qty": 608.4831217100387,
       "entry_price_inr": 5.229,
-      "current_price_inr": 5.229,
+      "current_price_inr": 5.238,
       "entry_fee_inr": 3.1849431866084017,
       "score": 71.04,
       "entry_time": "2026-12-02T17:27:11.029933+00:00"
-    },
-    "MARSCOINUSDT": {
-      "symbol": "MARSCOINUSDT",
-      "qty": 884.1600504423047,
-      "entry_price_inr": 3.654,
-      "current_price_inr": 3.7619999999999996,
-      "entry_fee_inr": 3.2339547790952765,
-      "score": 98.11,
-      "entry_time": "2026-12-02T17:36:27.866230+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T17:39:18.358326+00:00",
+      "symbol": "MARSCOINUSDT",
+      "side": "SELL",
+      "price_inr": 3.7800000000000002,
+      "qty": 884.1600504423047,
+      "fee_inr": 3.342124990671912,
+      "pnl_inr": 104.82808658596376,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T17:36:27.866249+00:00",
       "symbol": "MARSCOINUSDT",
@@ -1200,7 +1201,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 594.1371,
+  "cash_inr": 3932.9199656812402,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1345,26 +1346,26 @@
       "candle_id": 1796232600000
     }
   ],
-  "status": "BUY: MARSCOINUSDT",
+  "status": "SELL: MARSCOINUSDT - Take Profit",
   "last_processed_candle": 1796232600000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9737.9887,
-  "equity_inr": 10332.1258,
+  "market_value_inr": 6417.255,
+  "equity_inr": 10350.1749,
   "available_balance_inr": 594.1371,
-  "unrealized_pnl_inr": 131.9666,
+  "unrealized_pnl_inr": 45.1876,
   "realized_pnl_inr": 200.159,
-  "total_pnl_inr": 332.1258,
+  "total_pnl_inr": 350.1749,
   "total_fees_inr": 375.4473,
   "total_trades": 117,
   "completed_trades": 57,
   "winning_trades": 24,
   "losing_trades": 33,
   "win_rate": 42.11,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1377,5 +1378,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9696.1418
   },
-  "updated_at": "2026-12-02T17:39:14.455960+00:00"
+  "updated_at": "2026-12-02T17:39:45.842059+00:00"
 }
