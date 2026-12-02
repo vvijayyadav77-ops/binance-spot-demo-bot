@@ -4,7 +4,7 @@
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.400900000000002,
+      "current_price_inr": 14.3955,
       "entry_fee_inr": 3.124654545068032,
       "score": 84.33,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PORTALUSDT",
       "qty": 2577.8945940170443,
       "entry_price_inr": 1.2105,
-      "current_price_inr": 1.2159,
+      "current_price_inr": 1.215,
       "entry_fee_inr": 3.1236650711287606,
       "score": 77.99,
       "entry_time": "2026-12-02T01:20:38.655514+00:00"
@@ -22,7 +22,7 @@
       "symbol": "WLFIUSDT",
       "qty": 2372.7343245356633,
       "entry_price_inr": 1.341,
-      "current_price_inr": 1.341,
+      "current_price_inr": 1.359,
       "entry_fee_inr": 3.1850217509532777,
       "score": 62.04,
       "entry_time": "2026-12-02T01:41:28.633407+00:00"
@@ -146,8 +146,8 @@
   "top_momentum_coins": [
     {
       "symbol": "BERAUSDT",
-      "price_usdt": 0.0822,
-      "price_inr": 7.398,
+      "price_usdt": 0.0818,
+      "price_inr": 7.362,
       "candle_close_usdt": 0.0828,
       "rsi": 74.69564382211054,
       "momentum_3": 1.9704433497536922,
@@ -160,8 +160,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.16057,
-      "price_inr": 14.4513,
+      "price_usdt": 0.16001,
+      "price_inr": 14.400900000000002,
       "candle_close_usdt": 0.15955,
       "rsi": 73.00050640041164,
       "momentum_3": 2.0728040432473893,
@@ -188,8 +188,8 @@
     },
     {
       "symbol": "PORTALUSDT",
-      "price_usdt": 0.01353,
-      "price_inr": 1.2177,
+      "price_usdt": 0.0135,
+      "price_inr": 1.215,
       "candle_close_usdt": 0.01358,
       "rsi": 60.75105945937059,
       "momentum_3": 0.5181347150259086,
@@ -202,8 +202,8 @@
     },
     {
       "symbol": "XUSDUSDT",
-      "price_usdt": 1.0011,
-      "price_inr": 90.099,
+      "price_usdt": 1.001,
+      "price_inr": 90.08999999999999,
       "candle_close_usdt": 1.0011,
       "rsi": 70.15575540179708,
       "momentum_3": 0.019982016185449147,
@@ -216,8 +216,8 @@
     },
     {
       "symbol": "ACEUSDT",
-      "price_usdt": 0.0917,
-      "price_inr": 8.253,
+      "price_usdt": 0.0923,
+      "price_inr": 8.306999999999999,
       "candle_close_usdt": 0.0918,
       "rsi": 56.73985980456888,
       "momentum_3": -1.1840688912809316,
@@ -230,8 +230,8 @@
     },
     {
       "symbol": "WLFIUSDT",
-      "price_usdt": 0.0148,
-      "price_inr": 1.332,
+      "price_usdt": 0.0149,
+      "price_inr": 1.341,
       "candle_close_usdt": 0.0148,
       "rsi": 53.87725086740777,
       "momentum_3": -1.3333333333333308,
@@ -244,8 +244,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 43.5,
-      "price_inr": 3915.0,
+      "price_usdt": 43.58,
+      "price_inr": 3922.2,
       "candle_close_usdt": 43.45,
       "rsi": 58.09809208094969,
       "momentum_3": -0.18378130025269446,
@@ -272,8 +272,8 @@
     },
     {
       "symbol": "SKYUSDT",
-      "price_usdt": 0.05131,
-      "price_inr": 4.617900000000001,
+      "price_usdt": 0.05127,
+      "price_inr": 4.6143,
       "candle_close_usdt": 0.05134,
       "rsi": 59.307506068224676,
       "momentum_3": 0.0779727095516547,
@@ -286,18 +286,18 @@
     }
   ],
   "status": "BUY: WLFIUSDT",
-  "last_processed_candle": 1796176200000,
+  "last_processed_candle": 1796176500000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9485.5627,
-  "equity_inr": 10135.08,
+  "market_value_inr": 9524.7634,
+  "equity_inr": 10174.2807,
   "available_balance_inr": 649.5173,
-  "unrealized_pnl_inr": 52.2213,
+  "unrealized_pnl_inr": 91.4221,
   "realized_pnl_inr": 82.8587,
-  "total_pnl_inr": 135.08,
+  "total_pnl_inr": 174.2807,
   "total_fees_inr": 34.8459,
   "total_trades": 11,
   "completed_trades": 4,
@@ -315,7 +315,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9479.94
+    "market_value_inr": 9483.2426
   },
-  "updated_at": "2026-12-02T01:58:44.475841+00:00"
+  "updated_at": "2026-12-02T02:00:17.567174+00:00"
 }
