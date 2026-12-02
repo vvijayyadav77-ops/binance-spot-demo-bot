@@ -4,31 +4,32 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48277.799999999996,
+      "current_price_inr": 48286.799999999996,
       "entry_fee_inr": 3.2436501420498627,
       "score": 40,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
-    },
-    "QTUMUSDT": {
-      "symbol": "QTUMUSDT",
-      "qty": 51.46922848312619,
-      "entry_price_inr": 61.74,
-      "current_price_inr": 61.2,
-      "entry_fee_inr": 3.180891057605817,
-      "score": 70,
-      "entry_time": "2026-12-02T09:56:43.247871+00:00"
     },
     "SOXSBUSDT": {
       "symbol": "SOXSBUSDT",
       "qty": 0.7710072063642878,
       "entry_price_inr": 4120.2,
-      "current_price_inr": 4116.6,
+      "current_price_inr": 4117.5,
       "entry_fee_inr": 3.179883775437576,
       "score": 40.92,
       "entry_time": "2026-12-02T09:56:43.247931+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T11:08:32.186079+00:00",
+      "symbol": "QTUMUSDT",
+      "side": "SELL",
+      "price_inr": 60.03,
+      "qty": 51.46922848312619,
+      "fee_inr": 3.0896977858420653,
+      "pnl_inr": -94.28296954959369,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T09:56:43.247934+00:00",
       "symbol": "SOXSBUSDT",
@@ -660,14 +661,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 437.6725,
+  "cash_inr": 3524.280588056223,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 99,
   "top_momentum_coins": [
     {
       "symbol": "OPGUSDT",
-      "price_usdt": 0.157,
-      "price_inr": 14.13,
+      "price_usdt": 0.1563,
+      "price_inr": 14.067,
       "candle_close_usdt": 0.157,
       "rsi": 58.790551429891124,
       "momentum_3": 0.8997429305912741,
@@ -694,8 +695,8 @@
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_usdt": 1.0012,
-      "price_inr": 90.108,
+      "price_usdt": 1.0011,
+      "price_inr": 90.099,
       "candle_close_usdt": 1.0012,
       "rsi": 54.156832363901806,
       "momentum_3": 0.009989012086708549,
@@ -708,8 +709,8 @@
     },
     {
       "symbol": "QTUMUSDT",
-      "price_usdt": 0.684,
-      "price_inr": 61.56,
+      "price_usdt": 0.677,
+      "price_inr": 60.93000000000001,
       "candle_close_usdt": 0.684,
       "rsi": 55.46700482469299,
       "momentum_3": -0.2915451895043719,
@@ -722,8 +723,8 @@
     },
     {
       "symbol": "JUPUSDT",
-      "price_usdt": 0.2414,
-      "price_inr": 21.726,
+      "price_usdt": 0.2415,
+      "price_inr": 21.735,
       "candle_close_usdt": 0.2414,
       "rsi": 56.86742789237428,
       "momentum_3": 0.3742203742203687,
@@ -736,8 +737,8 @@
     },
     {
       "symbol": "GRAMUSDT",
-      "price_usdt": 0.978,
-      "price_inr": 88.02,
+      "price_usdt": 0.977,
+      "price_inr": 87.92999999999999,
       "candle_close_usdt": 0.979,
       "rsi": 57.20095180887429,
       "momentum_3": 0.41025641025640436,
@@ -750,8 +751,8 @@
     },
     {
       "symbol": "TQQQBUSDT",
-      "price_usdt": 51.62,
-      "price_inr": 4645.8,
+      "price_usdt": 51.63,
+      "price_inr": 4646.7,
       "candle_close_usdt": 51.62,
       "rsi": 53.65929380105368,
       "momentum_3": 0.19409937888197337,
@@ -764,8 +765,8 @@
     },
     {
       "symbol": "GOOGLBUSDT",
-      "price_usdt": 296.63,
-      "price_inr": 26696.7,
+      "price_usdt": 296.43,
+      "price_inr": 26678.7,
       "candle_close_usdt": 296.63,
       "rsi": 57.365102624277135,
       "momentum_3": 0.12827004219408966,
@@ -778,8 +779,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 135.53,
-      "price_inr": 12197.7,
+      "price_usdt": 135.57,
+      "price_inr": 12201.3,
       "candle_close_usdt": 135.58,
       "rsi": 57.02922769675639,
       "momentum_3": 0.10336680448908009,
@@ -792,8 +793,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000542,
-      "price_inr": 0.04878,
+      "price_usdt": 0.000807,
+      "price_inr": 0.07263,
       "candle_close_usdt": 0.000545,
       "rsi": 74.0215928168059,
       "momentum_3": -1.8018018018018056,
@@ -805,26 +806,26 @@
       "candle_id": 1796209200000
     }
   ],
-  "status": "BUY: SOXSBUSDT",
+  "status": "SELL: QTUMUSDT - Stop Loss",
   "last_processed_candle": 1796209200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9577.4133,
-  "equity_inr": 10015.0858,
+  "market_value_inr": 6428.797,
+  "equity_inr": 9953.0776,
   "available_balance_inr": 437.6725,
-  "unrealized_pnl_inr": -27.0117,
+  "unrealized_pnl_inr": 5.2631,
   "realized_pnl_inr": 42.0974,
-  "total_pnl_inr": 15.0858,
+  "total_pnl_inr": -46.9224,
   "total_fees_inr": 202.8891,
   "total_trades": 63,
   "completed_trades": 30,
   "winning_trades": 12,
   "losing_trades": 18,
   "win_rate": 40.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -835,7 +836,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9595.9545
+    "market_value_inr": 9563.5166
   },
-  "updated_at": "2026-12-02T11:07:08.306321+00:00"
+  "updated_at": "2026-12-02T11:09:10.576899+00:00"
 }
