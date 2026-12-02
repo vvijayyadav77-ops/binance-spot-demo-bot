@@ -1,34 +1,36 @@
 {
-  "positions": {
-    "ACEUSDT": {
-      "symbol": "ACEUSDT",
-      "qty": 423.17105214002333,
-      "entry_price_inr": 7.605,
-      "current_price_inr": 7.686,
-      "entry_fee_inr": 3.2214372888136915,
-      "score": 79.88,
-      "entry_time": "2026-12-02T18:06:37.585484+00:00"
-    },
-    "NVDABUSDT": {
-      "symbol": "NVDABUSDT",
-      "qty": 0.23215113259345416,
-      "entry_price_inr": 13751.099999999999,
-      "current_price_inr": 13743.900000000001,
-      "entry_fee_inr": 3.195528968374221,
-      "score": 61.4,
-      "entry_time": "2026-12-02T18:32:09.772850+00:00"
-    },
-    "ATUSDT": {
-      "symbol": "ATUSDT",
-      "qty": 609.7972485442731,
-      "entry_price_inr": 5.265000000000001,
-      "current_price_inr": 5.238,
-      "entry_fee_inr": 3.2137963098954936,
-      "score": 72.59,
-      "entry_time": "2026-12-02T19:30:15.409392+00:00"
-    }
-  },
+  "positions": {},
   "trades": [
+    {
+      "time": "2026-12-02T19:35:10.032354+00:00",
+      "symbol": "ATUSDT",
+      "side": "SELL",
+      "price_inr": 5.238,
+      "qty": 609.7972485442731,
+      "fee_inr": 3.1941179878749026,
+      "pnl_inr": -22.87244000846585,
+      "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-02T19:35:10.032343+00:00",
+      "symbol": "NVDABUSDT",
+      "side": "SELL",
+      "price_inr": 13744.8,
+      "qty": 0.23215113259345416,
+      "fee_inr": 3.1908708872705085,
+      "pnl_inr": -7.848951990983553,
+      "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-02T19:35:10.032283+00:00",
+      "symbol": "ACEUSDT",
+      "side": "SELL",
+      "price_inr": 7.686,
+      "qty": 423.17105214002333,
+      "fee_inr": 3.2524927067482197,
+      "pnl_inr": 27.802925227779863,
+      "reason": "Session End - Automatic Square Off"
+    },
     {
       "time": "2026-12-02T19:30:15.409412+00:00",
       "symbol": "ATUSDT",
@@ -1360,7 +1362,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 455.352,
+  "cash_inr": 10083.196100311736,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1505,26 +1507,26 @@
       "candle_id": 1796239500000
     }
   ],
-  "status": "BUY: ATUSDT",
+  "status": "6 Hour Session Completed - All Positions Closed",
   "last_processed_candle": 1796239500000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9637.2726,
-  "equity_inr": 10092.6246,
-  "available_balance_inr": 455.352,
-  "unrealized_pnl_inr": 6.5101,
-  "realized_pnl_inr": 86.1144,
-  "total_pnl_inr": 92.6246,
+  "market_value_inr": 0,
+  "equity_inr": 10083.1961,
+  "available_balance_inr": 10083.1961,
+  "unrealized_pnl_inr": 0,
+  "realized_pnl_inr": 83.1959,
+  "total_pnl_inr": 83.1961,
   "total_fees_inr": 426.8004,
   "total_trades": 133,
   "completed_trades": 65,
   "winning_trades": 26,
   "losing_trades": 39,
   "win_rate": 40.0,
-  "open_positions": 3,
+  "open_positions": 0,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1532,10 +1534,10 @@
   "signal": "MULTI",
   "indicators": {},
   "open_position": {
-    "side": "BUY",
+    "side": "NONE",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9655.0059
+    "market_value_inr": 0
   },
-  "updated_at": "2026-12-02T19:35:08.069205+00:00"
+  "updated_at": "2026-12-02T19:35:10.032404+00:00"
 }
