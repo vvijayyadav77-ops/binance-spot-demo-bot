@@ -4,7 +4,7 @@
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.3127,
+      "current_price_inr": 14.2668,
       "entry_fee_inr": 3.124654545068032,
       "score": 40,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -17,18 +17,19 @@
       "entry_fee_inr": 3.1850217509532777,
       "score": 46.76,
       "entry_time": "2026-12-02T01:41:28.633407+00:00"
-    },
-    "EULUSDT": {
-      "symbol": "EULUSDT",
-      "qty": 27.143331574307645,
-      "entry_price_inr": 118.44000000000001,
-      "current_price_inr": 118.62,
-      "entry_fee_inr": 3.218074265926925,
-      "score": 100,
-      "entry_time": "2026-12-02T02:42:00.863101+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T02:44:20.527600+00:00",
+      "symbol": "EULUSDT",
+      "side": "SELL",
+      "price_inr": 112.58999999999999,
+      "qty": 27.143331574307645,
+      "fee_inr": 3.056067701951297,
+      "pnl_inr": -165.06263167757868,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T02:42:00.863120+00:00",
       "symbol": "EULUSDT",
@@ -180,14 +181,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 586.6652,
+  "cash_inr": 3639.676834249346,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "EULUSDT",
-      "price_usdt": 1.316,
-      "price_inr": 118.44000000000001,
+      "price_usdt": 1.321,
+      "price_inr": 118.89,
       "candle_close_usdt": 1.3,
       "rsi": 72.25851052886536,
       "momentum_3": 10.450297366185213,
@@ -200,8 +201,8 @@
     },
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.736,
-      "price_inr": 66.24,
+      "price_usdt": 0.732,
+      "price_inr": 65.88,
       "candle_close_usdt": 0.731,
       "rsi": 67.57331768059976,
       "momentum_3": 3.248587570621475,
@@ -214,8 +215,8 @@
     },
     {
       "symbol": "QTUMUSDT",
-      "price_usdt": 0.675,
-      "price_inr": 60.75000000000001,
+      "price_usdt": 0.68,
+      "price_inr": 61.2,
       "candle_close_usdt": 0.674,
       "rsi": 61.72725960628064,
       "momentum_3": 1.2012012012011963,
@@ -242,8 +243,8 @@
     },
     {
       "symbol": "SKYUSDT",
-      "price_usdt": 0.05196,
-      "price_inr": 4.6764,
+      "price_usdt": 0.05212,
+      "price_inr": 4.6908,
       "candle_close_usdt": 0.05183,
       "rsi": 72.35255308929041,
       "momentum_3": 0.29024767801857365,
@@ -256,8 +257,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0724,
-      "price_inr": 6.516000000000001,
+      "price_usdt": 0.0726,
+      "price_inr": 6.534,
       "candle_close_usdt": 0.0724,
       "rsi": 63.91124354085288,
       "momentum_3": 0.41608876560335073,
@@ -270,8 +271,8 @@
     },
     {
       "symbol": "BCHUSDT",
-      "price_usdt": 213.7,
-      "price_inr": 19233.0,
+      "price_usdt": 214.3,
+      "price_inr": 19287.0,
       "candle_close_usdt": 213.6,
       "rsi": 63.7653857686566,
       "momentum_3": 0.2346316283434957,
@@ -284,8 +285,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4571,
-      "price_inr": 41.139,
+      "price_usdt": 0.4581,
+      "price_inr": 41.229,
       "candle_close_usdt": 0.4571,
       "rsi": 61.05716786668235,
       "momentum_3": 0.21925016443762324,
@@ -298,8 +299,8 @@
     },
     {
       "symbol": "MMTUSDT",
-      "price_usdt": 0.1199,
-      "price_inr": 10.791,
+      "price_usdt": 0.1206,
+      "price_inr": 10.854,
       "candle_close_usdt": 0.12,
       "rsi": 56.85283423654407,
       "momentum_3": -0.24937655860349794,
@@ -312,8 +313,8 @@
     },
     {
       "symbol": "REUSDT",
-      "price_usdt": 0.213,
-      "price_inr": 19.169999999999998,
+      "price_usdt": 0.2133,
+      "price_inr": 19.197,
       "candle_close_usdt": 0.2125,
       "rsi": 64.78280312676186,
       "momentum_3": 1.0461245839277211,
@@ -325,26 +326,26 @@
       "candle_id": 1796178900000
     }
   ],
-  "status": "BUY: EULUSDT",
+  "status": "SELL: EULUSDT - Stop Loss",
   "last_processed_candle": 1796178900000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9551.4321,
-  "equity_inr": 10138.0973,
+  "market_value_inr": 6321.5887,
+  "equity_inr": 9961.2656,
   "available_balance_inr": 586.6652,
-  "unrealized_pnl_inr": 23.6816,
+  "unrealized_pnl_inr": 11.9125,
   "realized_pnl_inr": 114.4158,
-  "total_pnl_inr": 138.0973,
+  "total_pnl_inr": -38.7344,
   "total_fees_inr": 47.6863,
   "total_trades": 15,
   "completed_trades": 6,
   "winning_trades": 3,
   "losing_trades": 3,
   "win_rate": 50.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -355,7 +356,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9572.4565
+    "market_value_inr": 9558.7608
   },
-  "updated_at": "2026-12-02T02:43:00.594579+00:00"
+  "updated_at": "2026-12-02T02:44:57.707693+00:00"
 }
