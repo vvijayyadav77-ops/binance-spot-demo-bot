@@ -4,7 +4,7 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.722,
+      "current_price_inr": 7.713,
       "entry_fee_inr": 3.2214372888136915,
       "score": 78.7,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
@@ -13,7 +13,7 @@
       "symbol": "NVDABUSDT",
       "qty": 0.23215113259345416,
       "entry_price_inr": 13751.099999999999,
-      "current_price_inr": 13778.1,
+      "current_price_inr": 13780.800000000001,
       "entry_fee_inr": 3.195528968374221,
       "score": 62.76,
       "entry_time": "2026-12-02T18:32:09.772850+00:00"
@@ -1492,12 +1492,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9631.2494,
-  "equity_inr": 10036.4664,
+  "market_value_inr": 9628.0677,
+  "equity_inr": 10033.2847,
   "available_balance_inr": 405.217,
-  "unrealized_pnl_inr": 43.3502,
+  "unrealized_pnl_inr": 40.1684,
   "realized_pnl_inr": -6.8839,
-  "total_pnl_inr": 36.4664,
+  "total_pnl_inr": 33.2847,
   "total_fees_inr": 420.3194,
   "total_trades": 131,
   "completed_trades": 64,
@@ -1517,5 +1517,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9636.3956
   },
-  "updated_at": "2026-12-02T19:23:56.753017+00:00"
+  "updated_at": "2026-12-02T19:24:14.375980+00:00"
 }
