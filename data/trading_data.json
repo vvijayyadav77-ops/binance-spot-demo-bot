@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4081.5,
+      "current_price_inr": 4084.2000000000003,
       "entry_fee_inr": 3.181064164132726,
       "score": 65.89,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,7 +13,7 @@
       "symbol": "ETHFIUSDT",
       "qty": 79.27454758409036,
       "entry_price_inr": 41.300999999999995,
-      "current_price_inr": 41.418,
+      "current_price_inr": 41.391,
       "entry_fee_inr": 3.2773954852557714,
       "score": 70,
       "entry_time": "2026-12-02T05:02:04.218710+00:00"
@@ -22,7 +22,7 @@
       "symbol": "XAUTUSDT",
       "qty": 0.009992191813314668,
       "entry_price_inr": 324492.3,
-      "current_price_inr": 323593.2,
+      "current_price_inr": 323552.7,
       "entry_fee_inr": 3.2456349384821293,
       "score": 50,
       "entry_time": "2026-12-02T05:20:56.076412+00:00"
@@ -532,12 +532,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9735.8514,
-  "equity_inr": 10256.2836,
+  "market_value_inr": 9735.4358,
+  "equity_inr": 10255.868,
   "available_balance_inr": 520.4322,
-  "unrealized_pnl_inr": 31.7569,
+  "unrealized_pnl_inr": 31.3412,
   "realized_pnl_inr": 224.5267,
-  "total_pnl_inr": 256.2836,
+  "total_pnl_inr": 255.868,
   "total_fees_inr": 112.2217,
   "total_trades": 35,
   "completed_trades": 16,
@@ -557,5 +557,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9734.2589
   },
-  "updated_at": "2026-12-02T05:51:44.931792+00:00"
+  "updated_at": "2026-12-02T05:52:16.475965+00:00"
 }
