@@ -22,7 +22,7 @@
       "symbol": "NEARUSDT",
       "qty": 11.264746057408328,
       "entry_price_inr": 278.55,
-      "current_price_inr": 281.97,
+      "current_price_inr": 281.78999999999996,
       "entry_fee_inr": 3.140935950241331,
       "score": 63.98,
       "entry_time": "2026-12-02T11:37:14.238852+00:00"
@@ -872,12 +872,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9701.2928,
-  "equity_inr": 10058.9048,
+  "market_value_inr": 9699.2651,
+  "equity_inr": 10056.8771,
   "available_balance_inr": 357.612,
-  "unrealized_pnl_inr": 174.7758,
+  "unrealized_pnl_inr": 172.7481,
   "realized_pnl_inr": -115.8712,
-  "total_pnl_inr": 58.9048,
+  "total_pnl_inr": 56.8771,
   "total_fees_inr": 221.6868,
   "total_trades": 69,
   "completed_trades": 33,
@@ -897,5 +897,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9683.9994
   },
-  "updated_at": "2026-12-02T12:12:11.466026+00:00"
+  "updated_at": "2026-12-02T12:12:23.577104+00:00"
 }
