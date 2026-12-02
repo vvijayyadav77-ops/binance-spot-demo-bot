@@ -4,7 +4,7 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.659,
+      "current_price_inr": 7.65,
       "entry_fee_inr": 3.2214372888136915,
       "score": 66.07,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
@@ -1472,12 +1472,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9634.0859,
-  "equity_inr": 10079.0743,
+  "market_value_inr": 9630.2773,
+  "equity_inr": 10075.2657,
   "available_balance_inr": 444.9884,
-  "unrealized_pnl_inr": 22.0037,
+  "unrealized_pnl_inr": 18.1951,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 79.0743,
+  "total_pnl_inr": 75.2657,
   "total_fees_inr": 414.0142,
   "total_trades": 129,
   "completed_trades": 63,
@@ -1497,5 +1497,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9642.9602
   },
-  "updated_at": "2026-12-02T18:33:05.534686+00:00"
+  "updated_at": "2026-12-02T18:33:09.436394+00:00"
 }
