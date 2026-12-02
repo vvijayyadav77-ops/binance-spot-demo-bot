@@ -4,7 +4,7 @@
       "symbol": "NBISBUSDT",
       "qty": 0.35106741066076597,
       "entry_price_inr": 9093.6,
-      "current_price_inr": 9088.2,
+      "current_price_inr": 9089.1,
       "entry_fee_inr": 3.1956622678525943,
       "score": 77.92,
       "entry_time": "2026-12-02T13:41:25.975134+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ATUSDT",
       "qty": 656.4701708233183,
       "entry_price_inr": 4.86,
-      "current_price_inr": 4.8870000000000005,
+      "current_price_inr": 4.896,
       "entry_fee_inr": 3.1936386688701974,
       "score": 75.5,
       "entry_time": "2026-12-02T13:41:25.975219+00:00"
@@ -992,12 +992,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9590.1962,
-  "equity_inr": 10097.81,
+  "market_value_inr": 9596.4204,
+  "equity_inr": 10104.0342,
   "available_balance_inr": 507.6138,
-  "unrealized_pnl_inr": 6.245,
+  "unrealized_pnl_inr": 12.4692,
   "realized_pnl_inr": 91.5649,
-  "total_pnl_inr": 97.81,
+  "total_pnl_inr": 104.0342,
   "total_fees_inr": 260.1457,
   "total_trades": 81,
   "completed_trades": 39,
@@ -1017,5 +1017,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9574.3673
   },
-  "updated_at": "2026-12-02T13:42:06.097891+00:00"
+  "updated_at": "2026-12-02T13:42:26.032145+00:00"
 }
