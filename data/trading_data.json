@@ -22,7 +22,7 @@
       "symbol": "EULUSDT",
       "qty": 28.040760090774558,
       "entry_price_inr": 112.14,
-      "current_price_inr": 114.3,
+      "current_price_inr": 113.94,
       "entry_fee_inr": 3.1476384750545137,
       "score": 95.07,
       "entry_time": "2026-12-02T02:46:38.412265+00:00"
@@ -352,12 +352,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9542.0968,
-  "equity_inr": 10034.1352,
+  "market_value_inr": 9532.0021,
+  "equity_inr": 10024.0405,
   "available_balance_inr": 492.0384,
-  "unrealized_pnl_inr": 84.7821,
+  "unrealized_pnl_inr": 74.6874,
   "realized_pnl_inr": -50.6468,
-  "total_pnl_inr": 34.1352,
+  "total_pnl_inr": 24.0405,
   "total_fees_inr": 53.89,
   "total_trades": 17,
   "completed_trades": 7,
@@ -377,5 +377,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9495.7481
   },
-  "updated_at": "2026-12-02T02:52:04.531466+00:00"
+  "updated_at": "2026-12-02T02:52:20.206462+00:00"
 }
