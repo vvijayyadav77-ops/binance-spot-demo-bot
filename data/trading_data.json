@@ -1,19 +1,10 @@
 {
   "positions": {
-    "INITUSDT": {
-      "symbol": "INITUSDT",
-      "qty": 354.90961569730473,
-      "entry_price_inr": 9.1116,
-      "current_price_inr": 9.0,
-      "entry_fee_inr": 3.2370314858734353,
-      "score": 71.65,
-      "entry_time": "2026-12-02T06:59:57.196553+00:00"
-    },
     "QNTUSDT": {
       "symbol": "QNTUSDT",
       "qty": 0.2423402464412515,
       "entry_price_inr": 13339.8,
-      "current_price_inr": 13291.2,
+      "current_price_inr": 13271.400000000001,
       "entry_fee_inr": 3.236006425902909,
       "score": 61.51,
       "entry_time": "2026-12-02T06:59:57.196638+00:00"
@@ -22,13 +13,23 @@
       "symbol": "RESOLVUSDT",
       "qty": 2467.924176284209,
       "entry_price_inr": 1.3095,
-      "current_price_inr": 1.3131000000000002,
+      "current_price_inr": 1.314,
       "entry_fee_inr": 3.2349816905347066,
       "score": 72.48,
       "entry_time": "2026-12-02T06:59:57.196652+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T07:23:50.217542+00:00",
+      "symbol": "INITUSDT",
+      "side": "SELL",
+      "price_inr": 8.973899999999999,
+      "qty": 354.90961569730473,
+      "fee_inr": 3.1849234003060425,
+      "pnl_inr": -55.293008967698704,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T06:59:57.196654+00:00",
       "symbol": "RESOLVUSDT",
@@ -460,14 +461,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 514.1851,
+  "cash_inr": 3695.9235769057364,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "SOPHUSDT",
-      "price_usdt": 0.0009,
-      "price_inr": 0.081,
+      "price_usdt": 0.00091,
+      "price_inr": 0.0819,
       "candle_close_usdt": 0.0009,
       "rsi": 61.115842048829116,
       "momentum_3": 4.651162790697683,
@@ -480,8 +481,8 @@
     },
     {
       "symbol": "RAREUSDT",
-      "price_usdt": 0.0129,
-      "price_inr": 1.161,
+      "price_usdt": 0.01336,
+      "price_inr": 1.2024000000000001,
       "candle_close_usdt": 0.01291,
       "rsi": 67.45168850082024,
       "momentum_3": 0.07751937984494806,
@@ -494,8 +495,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 45.62,
-      "price_inr": 4105.8,
+      "price_usdt": 45.69,
+      "price_inr": 4112.099999999999,
       "candle_close_usdt": 45.62,
       "rsi": 64.77403203171822,
       "momentum_3": 0.7731389441130831,
@@ -508,8 +509,8 @@
     },
     {
       "symbol": "GRAMUSDT",
-      "price_usdt": 0.98,
-      "price_inr": 88.2,
+      "price_usdt": 0.979,
+      "price_inr": 88.11,
       "candle_close_usdt": 0.979,
       "rsi": 57.154492888837986,
       "momentum_3": 0.20470829068577334,
@@ -522,8 +523,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01457,
-      "price_inr": 1.3113,
+      "price_usdt": 0.01458,
+      "price_inr": 1.3122,
       "candle_close_usdt": 0.01457,
       "rsi": 60.683944819578635,
       "momentum_3": 0.20632737276478075,
@@ -536,8 +537,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.826,
-      "price_inr": 74.33999999999999,
+      "price_usdt": 0.824,
+      "price_inr": 74.16,
       "candle_close_usdt": 0.825,
       "rsi": 54.567607069404865,
       "momentum_3": 0.4872107186357999,
@@ -550,8 +551,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.10051,
-      "price_inr": 9.0459,
+      "price_usdt": 0.10015,
+      "price_inr": 9.0135,
       "candle_close_usdt": 0.10036,
       "rsi": 60.3464126265647,
       "momentum_3": -0.6435006435006385,
@@ -578,8 +579,8 @@
     },
     {
       "symbol": "ZECUSDT",
-      "price_usdt": 802.4,
-      "price_inr": 72216.0,
+      "price_usdt": 800.94,
+      "price_inr": 72084.6,
       "candle_close_usdt": 803.09,
       "rsi": 54.708617137659964,
       "momentum_3": 0.49805408516976346,
@@ -592,8 +593,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.02705,
-      "price_inr": 2.4345,
+      "price_usdt": 0.02702,
+      "price_inr": 2.4318,
       "candle_close_usdt": 0.02705,
       "rsi": 53.91224312759725,
       "momentum_3": -0.1476559616094386,
@@ -605,26 +606,26 @@
       "candle_id": 1796195700000
     }
   ],
-  "status": "BUY: RESOLVUSDT",
+  "status": "SELL: INITUSDT - Stop Loss",
   "last_processed_candle": 1796195700000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9655.8105,
-  "equity_inr": 10169.9956,
+  "market_value_inr": 6459.0467,
+  "equity_inr": 10154.9703,
   "available_balance_inr": 514.1851,
-  "unrealized_pnl_inr": -52.2091,
+  "unrealized_pnl_inr": -11.9414,
   "realized_pnl_inr": 222.2046,
-  "total_pnl_inr": 169.9956,
+  "total_pnl_inr": 154.9703,
   "total_fees_inr": 138.1265,
   "total_trades": 43,
   "completed_trades": 20,
   "winning_trades": 9,
   "losing_trades": 11,
   "win_rate": 45.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -635,7 +636,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9674.8561
+    "market_value_inr": 9657.5082
   },
-  "updated_at": "2026-12-02T07:22:25.556034+00:00"
+  "updated_at": "2026-12-02T07:23:54.267728+00:00"
 }
