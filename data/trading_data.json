@@ -4,7 +4,7 @@
       "symbol": "ATUSDT",
       "qty": 626.869765600944,
       "entry_price_inr": 5.058,
-      "current_price_inr": 5.022,
+      "current_price_inr": 5.031,
       "entry_fee_inr": 3.1738811555651396,
       "score": 40,
       "entry_time": "2026-12-02T14:30:23.828851+00:00"
@@ -1232,12 +1232,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9518.6678,
-  "equity_inr": 9989.4626,
+  "market_value_inr": 9524.3097,
+  "equity_inr": 9995.1045,
   "available_balance_inr": 470.7948,
-  "unrealized_pnl_inr": 26.0489,
+  "unrealized_pnl_inr": 31.6907,
   "realized_pnl_inr": -36.5864,
-  "total_pnl_inr": -10.5374,
+  "total_pnl_inr": -4.8955,
   "total_fees_inr": 336.829,
   "total_trades": 105,
   "completed_trades": 51,
@@ -1257,5 +1257,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9524.7956
   },
-  "updated_at": "2026-12-02T15:43:23.324396+00:00"
+  "updated_at": "2026-12-02T15:43:25.278002+00:00"
 }
