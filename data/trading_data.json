@@ -4,7 +4,7 @@
       "symbol": "ATUSDT",
       "qty": 608.4831217100387,
       "entry_price_inr": 5.229,
-      "current_price_inr": 5.229,
+      "current_price_inr": 5.256,
       "entry_fee_inr": 3.1849431866084017,
       "score": 40,
       "entry_time": "2026-12-02T17:27:11.029933+00:00"
@@ -13,7 +13,7 @@
       "symbol": "MARSCOINUSDT",
       "qty": 853.4910222443269,
       "entry_price_inr": 3.7619999999999996,
-      "current_price_inr": 3.843,
+      "current_price_inr": 3.825,
       "entry_fee_inr": 3.214047272956114,
       "score": 72.82,
       "entry_time": "2026-12-02T18:01:59.620943+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ACEUSDT",
       "qty": 423.17105214002333,
       "entry_price_inr": 7.605,
-      "current_price_inr": 7.668,
+      "current_price_inr": 7.632,
       "entry_fee_inr": 3.2214372888136915,
       "score": 84.34,
       "entry_time": "2026-12-02T18:06:37.585484+00:00"
@@ -1432,12 +1432,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9706.5999,
-  "equity_inr": 10258.9884,
+  "market_value_inr": 9692.4319,
+  "equity_inr": 10244.8204,
   "available_balance_inr": 552.3885,
-  "unrealized_pnl_inr": 86.1721,
+  "unrealized_pnl_inr": 72.0042,
   "realized_pnl_inr": 172.816,
-  "total_pnl_inr": 258.9884,
+  "total_pnl_inr": 244.8204,
   "total_fees_inr": 401.334,
   "total_trades": 125,
   "completed_trades": 61,
@@ -1457,5 +1457,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9676.4115
   },
-  "updated_at": "2026-12-02T18:11:44.351763+00:00"
+  "updated_at": "2026-12-02T18:12:15.778720+00:00"
 }
