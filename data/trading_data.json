@@ -13,7 +13,7 @@
       "symbol": "ETHFIUSDT",
       "qty": 79.27454758409036,
       "entry_price_inr": 41.300999999999995,
-      "current_price_inr": 41.283,
+      "current_price_inr": 41.292,
       "entry_fee_inr": 3.2773954852557714,
       "score": 25,
       "entry_time": "2026-12-02T05:02:04.218710+00:00"
@@ -532,12 +532,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9723.7139,
-  "equity_inr": 10244.1461,
+  "market_value_inr": 9724.4274,
+  "equity_inr": 10244.8596,
   "available_balance_inr": 520.4322,
-  "unrealized_pnl_inr": 19.6193,
+  "unrealized_pnl_inr": 20.3328,
   "realized_pnl_inr": 224.5267,
-  "total_pnl_inr": 244.1461,
+  "total_pnl_inr": 244.8596,
   "total_fees_inr": 112.2217,
   "total_trades": 35,
   "completed_trades": 16,
@@ -557,5 +557,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9716.138
   },
-  "updated_at": "2026-12-02T06:47:34.179004+00:00"
+  "updated_at": "2026-12-02T06:48:09.384287+00:00"
 }
