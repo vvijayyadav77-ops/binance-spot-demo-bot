@@ -4,7 +4,7 @@
       "symbol": "MUBARAKUSDT",
       "qty": 1519.9113495469496,
       "entry_price_inr": 2.1483,
-      "current_price_inr": 2.1429,
+      "current_price_inr": 2.1447,
       "entry_fee_inr": 3.26849404627799,
       "score": 70,
       "entry_time": "2026-12-02T08:40:20.039361+00:00"
@@ -13,7 +13,7 @@
       "symbol": "RESOLVUSDT",
       "qty": 2355.024152523444,
       "entry_price_inr": 1.3932,
-      "current_price_inr": 1.4129999999999998,
+      "current_price_inr": 1.3815000000000002,
       "entry_fee_inr": 3.284303953248912,
       "score": 66.02,
       "entry_time": "2026-12-02T09:01:49.597599+00:00"
@@ -561,14 +561,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3746.8157462480017,
+  "cash_inr": 3746.8157,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "BARDUSDT",
-      "price_usdt": 0.0854,
-      "price_inr": 7.686,
+      "price_usdt": 0.0826,
+      "price_inr": 7.434000000000001,
       "candle_close_usdt": 0.0856,
       "rsi": 64.59610069009804,
       "momentum_3": 5.03067484662576,
@@ -581,8 +581,8 @@
     },
     {
       "symbol": "TRXUSDT",
-      "price_usdt": 0.2925,
-      "price_inr": 26.325,
+      "price_usdt": 0.2924,
+      "price_inr": 26.316,
       "candle_close_usdt": 0.2925,
       "rsi": 73.3301842603062,
       "momentum_3": 0.27425437092902794,
@@ -595,8 +595,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3621.74,
-      "price_inr": 325956.6,
+      "price_usdt": 3621.55,
+      "price_inr": 325939.5,
       "candle_close_usdt": 3621.74,
       "rsi": 65.51608275761349,
       "momentum_3": 0.12218990855106249,
@@ -609,8 +609,8 @@
     },
     {
       "symbol": "RWUSDUSDT",
-      "price_usdt": 1.0001,
-      "price_inr": 90.009,
+      "price_usdt": 0.9999,
+      "price_inr": 89.991,
       "candle_close_usdt": 1.0001,
       "rsi": 64.61398322957099,
       "momentum_3": 0.009999999999998899,
@@ -651,8 +651,8 @@
     },
     {
       "symbol": "MUBARAKUSDT",
-      "price_usdt": 0.02373,
-      "price_inr": 2.1357,
+      "price_usdt": 0.02381,
+      "price_inr": 2.1429,
       "candle_close_usdt": 0.02373,
       "rsi": 57.99770109700318,
       "momentum_3": -0.2102607232968845,
@@ -679,8 +679,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01567,
-      "price_inr": 1.4102999999999999,
+      "price_usdt": 0.01572,
+      "price_inr": 1.4148,
       "candle_close_usdt": 0.01567,
       "rsi": 68.65312677844639,
       "momentum_3": 0.19181585677747748,
@@ -693,8 +693,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.16099,
-      "price_inr": 14.489099999999999,
+      "price_usdt": 0.16076,
+      "price_inr": 14.468399999999999,
       "candle_close_usdt": 0.16099,
       "rsi": 54.97643941279907,
       "momentum_3": 0.38034667664297306,
@@ -713,18 +713,18 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6584.6672,
-  "equity_inr": 10331.4829,
-  "available_balance_inr": 569.034,
-  "unrealized_pnl_inr": 31.8692,
-  "realized_pnl_inr": 400.745,
-  "total_pnl_inr": 331.4829,
-  "total_fees_inr": 170.8782,
-  "total_trades": 53,
-  "completed_trades": 25,
+  "market_value_inr": 6513.2197,
+  "equity_inr": 10260.0354,
+  "available_balance_inr": 3746.8157,
+  "unrealized_pnl_inr": -39.5783,
+  "realized_pnl_inr": 299.6136,
+  "total_pnl_inr": 260.0354,
+  "total_fees_inr": 174.0591,
+  "total_trades": 54,
+  "completed_trades": 26,
   "winning_trades": 12,
-  "losing_trades": 13,
-  "win_rate": 48.0,
+  "losing_trades": 14,
+  "win_rate": 46.15,
   "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
@@ -736,7 +736,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9801.344
+    "market_value_inr": 6588.9062
   },
-  "updated_at": "2026-12-02T09:12:21.598801+00:00"
+  "updated_at": "2026-12-02T09:14:30.377164+00:00"
 }
