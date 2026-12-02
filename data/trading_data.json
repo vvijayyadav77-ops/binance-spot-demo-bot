@@ -13,7 +13,7 @@
       "symbol": "PORTALUSDT",
       "qty": 2783.813722288712,
       "entry_price_inr": 1.1466,
-      "current_price_inr": 1.1358,
+      "current_price_inr": 1.1321999999999999,
       "entry_fee_inr": 3.1951159299061436,
       "score": 60,
       "entry_time": "2026-12-02T18:25:12.970769+00:00"
@@ -22,9 +22,9 @@
       "symbol": "NVDABUSDT",
       "qty": 0.23215113259345416,
       "entry_price_inr": 13751.099999999999,
-      "current_price_inr": 13764.6,
+      "current_price_inr": 13761.0,
       "entry_fee_inr": 3.195528968374221,
-      "score": 70,
+      "score": 61.32,
       "entry_time": "2026-12-02T18:32:09.772850+00:00"
     }
   },
@@ -1326,8 +1326,8 @@
   "top_momentum_coins": [
     {
       "symbol": "\u725b\u6765USDT",
-      "price_usdt": 0.04667,
-      "price_inr": 4.2003,
+      "price_usdt": 0.04714,
+      "price_inr": 4.2426,
       "candle_close_usdt": 0.04697,
       "rsi": 62.98278876098795,
       "momentum_3": 2.3311546840958375,
@@ -1354,8 +1354,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3647.64,
-      "price_inr": 328287.6,
+      "price_usdt": 3644.68,
+      "price_inr": 328021.2,
       "candle_close_usdt": 3647.95,
       "rsi": 59.84865962585394,
       "momentum_3": 0.061716542776424355,
@@ -1367,23 +1367,9 @@
       "candle_id": 1796236800000
     },
     {
-      "symbol": "NVDABUSDT",
-      "price_usdt": 152.86,
-      "price_inr": 13757.400000000001,
-      "candle_close_usdt": 152.47,
-      "rsi": 53.77982507805262,
-      "momentum_3": -0.13100150651731424,
-      "momentum_6": -0.19637363356680426,
-      "volume_ratio": 2.3911020520127115,
-      "score": 70,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796236500000
-    },
-    {
       "symbol": "ANTBUSDT",
-      "price_usdt": 110.26,
-      "price_inr": 9923.4,
+      "price_usdt": 109.83,
+      "price_inr": 9884.7,
       "candle_close_usdt": 110.26,
       "rsi": 58.655677785778536,
       "momentum_3": 0.20903389984550103,
@@ -1410,8 +1396,8 @@
     },
     {
       "symbol": "ACEUSDT",
-      "price_usdt": 0.0851,
-      "price_inr": 7.659,
+      "price_usdt": 0.0849,
+      "price_inr": 7.641,
       "candle_close_usdt": 0.0852,
       "rsi": 64.59907468585031,
       "momentum_3": 0.23529411764704466,
@@ -1424,8 +1410,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 139.35,
-      "price_inr": 12541.5,
+      "price_usdt": 139.32,
+      "price_inr": 12538.8,
       "candle_close_usdt": 139.35,
       "rsi": 64.46214439241315,
       "momentum_3": 0.25179856115107313,
@@ -1437,9 +1423,23 @@
       "candle_id": 1796236800000
     },
     {
+      "symbol": "NVDABUSDT",
+      "price_usdt": 152.94,
+      "price_inr": 13764.6,
+      "candle_close_usdt": 152.89,
+      "rsi": 60.011398130054246,
+      "momentum_3": 0.07199895274250245,
+      "momentum_6": 0.32152230971127516,
+      "volume_ratio": 0.23935369726620773,
+      "score": 61.32,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796236800000
+    },
+    {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3648.69,
-      "price_inr": 328382.1,
+      "price_usdt": 3644.58,
+      "price_inr": 328012.2,
       "candle_close_usdt": 3647.37,
       "rsi": 57.82817975636234,
       "momentum_3": 0.01946987106009601,
@@ -1451,18 +1451,18 @@
       "candle_id": 1796236800000
     },
     {
-      "symbol": "USD1USDT",
-      "price_usdt": 0.99986,
-      "price_inr": 89.9874,
-      "candle_close_usdt": 0.99988,
-      "rsi": 52.24777272156531,
-      "momentum_3": 0.002000280039204938,
-      "momentum_6": 0.0030004500675140378,
-      "volume_ratio": 0.13268129874730575,
-      "score": 60.02,
-      "bullish": true,
+      "symbol": "PORTALUSDT",
+      "price_usdt": 0.01261,
+      "price_inr": 1.1349,
+      "candle_close_usdt": 0.01262,
+      "rsi": 55.750757807857184,
+      "momentum_3": -1.0971786833855912,
+      "momentum_6": -1.7133956386292892,
+      "volume_ratio": 0.20156243317969522,
+      "score": 60,
+      "bullish": false,
       "bearish": false,
-      "candle_id": 1796236500000
+      "candle_id": 1796236800000
     }
   ],
   "status": "BUY: NVDABUSDT",
@@ -1472,12 +1472,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9590.7731,
-  "equity_inr": 10035.7615,
+  "market_value_inr": 9579.9156,
+  "equity_inr": 10024.904,
   "available_balance_inr": 444.9884,
-  "unrealized_pnl_inr": -21.3091,
+  "unrealized_pnl_inr": -32.1665,
   "realized_pnl_inr": 57.0704,
-  "total_pnl_inr": 35.7615,
+  "total_pnl_inr": 24.904,
   "total_fees_inr": 414.0142,
   "total_trades": 129,
   "completed_trades": 63,
@@ -1495,7 +1495,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9596.7187
+    "market_value_inr": 9588.2677
   },
-  "updated_at": "2026-12-02T18:47:05.420293+00:00"
+  "updated_at": "2026-12-02T18:49:21.880107+00:00"
 }
