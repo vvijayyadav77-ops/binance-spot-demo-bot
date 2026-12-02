@@ -4,7 +4,7 @@
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.369399999999999,
+      "current_price_inr": 14.3856,
       "entry_fee_inr": 3.124654545068032,
       "score": 75.9,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PORTALUSDT",
       "qty": 2577.8945940170443,
       "entry_price_inr": 1.2105,
-      "current_price_inr": 1.2186,
+      "current_price_inr": 1.2213,
       "entry_fee_inr": 3.1236650711287606,
       "score": 77.12,
       "entry_time": "2026-12-02T01:20:38.655514+00:00"
@@ -146,8 +146,8 @@
   "top_momentum_coins": [
     {
       "symbol": "PORTALUSDT",
-      "price_usdt": 0.01353,
-      "price_inr": 1.2177,
+      "price_usdt": 0.01354,
+      "price_inr": 1.2186,
       "candle_close_usdt": 0.01353,
       "rsi": 57.573994317383224,
       "momentum_3": 1.4242878560719818,
@@ -160,8 +160,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.16052,
-      "price_inr": 14.4468,
+      "price_usdt": 0.15966,
+      "price_inr": 14.369399999999999,
       "candle_close_usdt": 0.16135,
       "rsi": 79.16216719325735,
       "momentum_3": 2.249683143219272,
@@ -188,8 +188,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4543,
-      "price_inr": 40.887,
+      "price_usdt": 0.4547,
+      "price_inr": 40.923,
       "candle_close_usdt": 0.4557,
       "rsi": 57.3602189029926,
       "momentum_3": 0.21992522542335635,
@@ -202,8 +202,8 @@
     },
     {
       "symbol": "EULUSDT",
-      "price_usdt": 1.171,
-      "price_inr": 105.39,
+      "price_usdt": 1.173,
+      "price_inr": 105.57000000000001,
       "candle_close_usdt": 1.174,
       "rsi": 54.79061293247602,
       "momentum_3": 1.7331022530329365,
@@ -230,8 +230,8 @@
     },
     {
       "symbol": "BERAUSDT",
-      "price_usdt": 0.0826,
-      "price_inr": 7.434000000000001,
+      "price_usdt": 0.0833,
+      "price_inr": 7.497,
       "candle_close_usdt": 0.0829,
       "rsi": 69.85555605835974,
       "momentum_3": 0.2418379685610761,
@@ -258,8 +258,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01411,
-      "price_inr": 1.2699,
+      "price_usdt": 0.01414,
+      "price_inr": 1.2726,
       "candle_close_usdt": 0.01414,
       "rsi": 56.93335394929036,
       "momentum_3": 0.784034212401985,
@@ -272,8 +272,8 @@
     },
     {
       "symbol": "BCHUSDT",
-      "price_usdt": 212.5,
-      "price_inr": 19125.0,
+      "price_usdt": 212.4,
+      "price_inr": 19116.0,
       "candle_close_usdt": 212.7,
       "rsi": 53.549499463165574,
       "momentum_3": 0.0,
@@ -292,12 +292,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9528.2999,
-  "equity_inr": 10177.8172,
+  "market_value_inr": 9538.8254,
+  "equity_inr": 10188.3427,
   "available_balance_inr": 649.5173,
-  "unrealized_pnl_inr": 94.9585,
+  "unrealized_pnl_inr": 105.4841,
   "realized_pnl_inr": 82.8587,
-  "total_pnl_inr": 177.8172,
+  "total_pnl_inr": 188.3427,
   "total_fees_inr": 34.8459,
   "total_trades": 11,
   "completed_trades": 4,
@@ -315,7 +315,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9543.0135
+    "market_value_inr": 9528.2999
   },
-  "updated_at": "2026-12-02T02:08:05.019978+00:00"
+  "updated_at": "2026-12-02T02:09:25.068116+00:00"
 }
