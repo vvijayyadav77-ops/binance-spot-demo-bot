@@ -13,7 +13,7 @@
       "symbol": "CRCLBUSDT",
       "qty": 0.7078092287644675,
       "entry_price_inr": 4453.2,
-      "current_price_inr": 4476.6,
+      "current_price_inr": 4470.3,
       "entry_fee_inr": 3.1551712287626894,
       "score": 61.57,
       "entry_time": "2026-12-02T14:42:05.477469+00:00"
@@ -22,7 +22,7 @@
       "symbol": "INITUSDT",
       "qty": 352.14188594596493,
       "entry_price_inr": 8.9748,
-      "current_price_inr": 8.9622,
+      "current_price_inr": 8.9802,
       "entry_fee_inr": 3.163566564552398,
       "score": 65.82,
       "entry_time": "2026-12-02T15:16:51.356260+00:00"
@@ -1232,12 +1232,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9489.6103,
-  "equity_inr": 9960.4051,
+  "market_value_inr": 9491.4896,
+  "equity_inr": 9962.2844,
   "available_balance_inr": 470.7948,
-  "unrealized_pnl_inr": -3.0087,
+  "unrealized_pnl_inr": -1.1293,
   "realized_pnl_inr": -36.5864,
-  "total_pnl_inr": -39.5949,
+  "total_pnl_inr": -37.7156,
   "total_fees_inr": 336.829,
   "total_trades": 105,
   "completed_trades": 51,
@@ -1257,5 +1257,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9510.7663
   },
-  "updated_at": "2026-12-02T15:19:57.575068+00:00"
+  "updated_at": "2026-12-02T15:20:11.276523+00:00"
 }
