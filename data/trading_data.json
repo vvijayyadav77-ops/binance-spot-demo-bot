@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4029.3,
+      "current_price_inr": 4018.5,
       "entry_fee_inr": 3.181064164132726,
       "score": 41.82,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,22 +13,23 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 10.944,
+      "current_price_inr": 10.935,
       "entry_fee_inr": 3.172549024856536,
       "score": 25,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
-    },
-    "BERAUSDT": {
-      "symbol": "BERAUSDT",
-      "qty": 435.5238873011194,
-      "entry_price_inr": 7.506,
-      "current_price_inr": 7.722,
-      "entry_fee_inr": 3.272314612694897,
-      "score": 61.77,
-      "entry_time": "2026-12-02T03:45:17.806030+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T04:43:29.385952+00:00",
+      "symbol": "BERAUSDT",
+      "side": "SELL",
+      "price_inr": 7.794,
+      "qty": 435.5238873011194,
+      "fee_inr": 3.394473177624924,
+      "pnl_inr": 118.76409175240191,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T03:45:17.806051+00:00",
       "symbol": "BERAUSDT",
@@ -300,14 +301,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 629.1827,
+  "cash_inr": 4020.261404447299,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "PORTALUSDT",
-      "price_usdt": 0.01411,
-      "price_inr": 1.2699,
+      "price_usdt": 0.01378,
+      "price_inr": 1.2402,
       "candle_close_usdt": 0.01413,
       "rsi": 65.65048185187644,
       "momentum_3": 1.8011527377521652,
@@ -320,8 +321,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01456,
-      "price_inr": 1.3104,
+      "price_usdt": 0.0146,
+      "price_inr": 1.314,
       "candle_close_usdt": 0.01456,
       "rsi": 71.19423841912896,
       "momentum_3": 0.6915629322268302,
@@ -334,8 +335,8 @@
     },
     {
       "symbol": "PUMPUSDT",
-      "price_usdt": 0.002938,
-      "price_inr": 0.26442,
+      "price_usdt": 0.00293,
+      "price_inr": 0.2637,
       "candle_close_usdt": 0.002936,
       "rsi": 74.33507808125198,
       "momentum_3": 0.7549759780370646,
@@ -348,8 +349,8 @@
     },
     {
       "symbol": "HYPEUSDT",
-      "price_usdt": 67.61,
-      "price_inr": 6084.9,
+      "price_usdt": 67.48,
+      "price_inr": 6073.200000000001,
       "candle_close_usdt": 67.56,
       "rsi": 66.10009051823229,
       "momentum_3": 0.7606263982103068,
@@ -362,8 +363,8 @@
     },
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 144.78,
-      "price_inr": 13030.2,
+      "price_usdt": 144.6,
+      "price_inr": 13014.0,
       "candle_close_usdt": 144.74,
       "rsi": 74.43489387265463,
       "momentum_3": 0.6187000347584348,
@@ -376,22 +377,22 @@
     },
     {
       "symbol": "NEARUSDT",
-      "price_usdt": 3.148,
-      "price_inr": 283.32,
-      "candle_close_usdt": 3.137,
-      "rsi": 66.14788968551504,
-      "momentum_3": 0.8033419023136146,
-      "momentum_6": 0.9006111289803886,
-      "volume_ratio": 1.2947039750396925,
-      "score": 76.72,
+      "price_usdt": 3.138,
+      "price_inr": 282.42,
+      "candle_close_usdt": 3.145,
+      "rsi": 69.37064551976422,
+      "momentum_3": 0.70445084854307,
+      "momentum_6": 1.1904761904761862,
+      "volume_ratio": 1.6355524679291131,
+      "score": 77.09,
       "bullish": true,
       "bearish": false,
-      "candle_id": 1796185800000
+      "candle_id": 1796186100000
     },
     {
       "symbol": "UNIUSDT",
-      "price_usdt": 4.852,
-      "price_inr": 436.68,
+      "price_usdt": 4.846,
+      "price_inr": 436.14,
       "candle_close_usdt": 4.851,
       "rsi": 71.87070721052547,
       "momentum_3": 0.47638773819387303,
@@ -404,8 +405,8 @@
     },
     {
       "symbol": "JUPUSDT",
-      "price_usdt": 0.2417,
-      "price_inr": 21.753,
+      "price_usdt": 0.2413,
+      "price_inr": 21.717,
       "candle_close_usdt": 0.2414,
       "rsi": 70.99750459885745,
       "momentum_3": 0.33250207813799726,
@@ -418,8 +419,8 @@
     },
     {
       "symbol": "\u725b\u6765USDT",
-      "price_usdt": 0.0467,
-      "price_inr": 4.203,
+      "price_usdt": 0.04664,
+      "price_inr": 4.1976,
       "candle_close_usdt": 0.04664,
       "rsi": 57.55367230985028,
       "momentum_3": 0.0,
@@ -432,8 +433,8 @@
     },
     {
       "symbol": "DOTUSDT",
-      "price_usdt": 0.672,
-      "price_inr": 60.480000000000004,
+      "price_usdt": 0.671,
+      "price_inr": 60.39,
       "candle_close_usdt": 0.672,
       "rsi": 68.9068519251371,
       "momentum_3": 0.29850746268655914,
@@ -445,26 +446,26 @@
       "candle_id": 1796186100000
     }
   ],
-  "status": "BUY: BERAUSDT",
+  "status": "SELL: BERAUSDT - Take Profit",
   "last_processed_candle": 1796186100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9726.0909,
-  "equity_inr": 10355.2736,
+  "market_value_inr": 6351.8383,
+  "equity_inr": 10372.0997,
   "available_balance_inr": 629.1827,
-  "unrealized_pnl_inr": 100.1631,
+  "unrealized_pnl_inr": -1.7749,
   "realized_pnl_inr": 255.1105,
-  "total_pnl_inr": 355.2736,
+  "total_pnl_inr": 372.0997,
   "total_fees_inr": 86.1715,
   "total_trades": 27,
   "completed_trades": 12,
   "winning_trades": 7,
   "losing_trades": 5,
   "win_rate": 58.33,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -475,7 +476,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9704.1429
+    "market_value_inr": 9726.0909
   },
-  "updated_at": "2026-12-02T04:42:09.490161+00:00"
+  "updated_at": "2026-12-02T04:43:43.049214+00:00"
 }
