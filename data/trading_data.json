@@ -4,7 +4,7 @@
       "symbol": "MUBARAKUSDT",
       "qty": 1519.9113495469496,
       "entry_price_inr": 2.1483,
-      "current_price_inr": 2.1366,
+      "current_price_inr": 2.133,
       "entry_fee_inr": 3.26849404627799,
       "score": 70,
       "entry_time": "2026-12-02T08:40:20.039361+00:00"
@@ -13,7 +13,7 @@
       "symbol": "RESOLVUSDT",
       "qty": 2355.024152523444,
       "entry_price_inr": 1.3932,
-      "current_price_inr": 1.3878,
+      "current_price_inr": 1.3977,
       "entry_fee_inr": 3.284303953248912,
       "score": 75.18,
       "entry_time": "2026-12-02T09:01:49.597599+00:00"
@@ -22,7 +22,7 @@
       "symbol": "BARDUSDT",
       "qty": 420.7622630895448,
       "entry_price_inr": 7.784999999999999,
-      "current_price_inr": 7.902,
+      "current_price_inr": 7.776000000000001,
       "entry_fee_inr": 3.2789131312833892,
       "score": 100,
       "entry_time": "2026-12-02T09:06:35.771510+00:00"
@@ -566,8 +566,8 @@
   "top_momentum_coins": [
     {
       "symbol": "BARDUSDT",
-      "price_usdt": 0.0865,
-      "price_inr": 7.784999999999999,
+      "price_usdt": 0.0875,
+      "price_inr": 7.874999999999999,
       "candle_close_usdt": 0.0869,
       "rsi": 70.45901100708728,
       "momentum_3": 7.283950617283952,
@@ -580,8 +580,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01537,
-      "price_inr": 1.3833,
+      "price_usdt": 0.01542,
+      "price_inr": 1.3878,
       "candle_close_usdt": 0.01533,
       "rsi": 61.39010362168487,
       "momentum_3": -0.06518904823988869,
@@ -594,8 +594,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 45.38,
-      "price_inr": 4084.2000000000003,
+      "price_usdt": 45.4,
+      "price_inr": 4086.0,
       "candle_close_usdt": 45.39,
       "rsi": 54.32678785687738,
       "momentum_3": 0.1323626737260053,
@@ -622,8 +622,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3622.47,
-      "price_inr": 326022.3,
+      "price_usdt": 3624.06,
+      "price_inr": 326165.4,
       "candle_close_usdt": 3622.27,
       "rsi": 66.71724413182244,
       "momentum_3": 0.11165680457019267,
@@ -636,8 +636,8 @@
     },
     {
       "symbol": "TRXUSDT",
-      "price_usdt": 0.2921,
-      "price_inr": 26.289,
+      "price_usdt": 0.2923,
+      "price_inr": 26.307000000000002,
       "candle_close_usdt": 0.2921,
       "rsi": 68.52985975959825,
       "momentum_3": 0.06851661527922381,
@@ -650,8 +650,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4694,
-      "price_inr": 42.245999999999995,
+      "price_usdt": 0.4683,
+      "price_inr": 42.147,
       "candle_close_usdt": 0.4691,
       "rsi": 65.35240899647019,
       "momentum_3": 0.021321961620479613,
@@ -678,8 +678,8 @@
     },
     {
       "symbol": "MUBARAKUSDT",
-      "price_usdt": 0.02375,
-      "price_inr": 2.1375,
+      "price_usdt": 0.02374,
+      "price_inr": 2.1366,
       "candle_close_usdt": 0.02372,
       "rsi": 57.46722700606175,
       "momentum_3": -0.16835016835016203,
@@ -692,8 +692,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3621.59,
-      "price_inr": 325943.10000000003,
+      "price_usdt": 3623.8,
+      "price_inr": 326142.0,
       "candle_close_usdt": 3622.92,
       "rsi": 66.49596490451354,
       "momentum_3": 0.13487965859968476,
@@ -712,12 +712,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9840.6085,
-  "equity_inr": 10409.6425,
+  "market_value_inr": 9805.4355,
+  "equity_inr": 10374.4695,
   "available_balance_inr": 569.034,
-  "unrealized_pnl_inr": 8.8974,
+  "unrealized_pnl_inr": -26.2756,
   "realized_pnl_inr": 400.745,
-  "total_pnl_inr": 409.6425,
+  "total_pnl_inr": 374.4695,
   "total_fees_inr": 170.8782,
   "total_trades": 53,
   "completed_trades": 25,
@@ -735,7 +735,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9782.1496
+    "market_value_inr": 9829.2479
   },
-  "updated_at": "2026-12-02T09:07:35.386944+00:00"
+  "updated_at": "2026-12-02T09:09:26.215869+00:00"
 }
