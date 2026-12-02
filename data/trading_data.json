@@ -4,7 +4,7 @@
       "symbol": "NBISBUSDT",
       "qty": 0.35106741066076597,
       "entry_price_inr": 9093.6,
-      "current_price_inr": 9019.8,
+      "current_price_inr": 9008.1,
       "entry_fee_inr": 3.1956622678525943,
       "score": 35,
       "entry_time": "2026-12-02T13:41:25.975134+00:00"
@@ -22,7 +22,7 @@
       "symbol": "RAREUSDT",
       "qty": 2937.794124980951,
       "entry_price_inr": 1.0881,
-      "current_price_inr": 1.0872,
+      "current_price_inr": 1.0997999999999999,
       "entry_fee_inr": 3.1998136009927656,
       "score": 100,
       "entry_time": "2026-12-02T14:16:26.236172+00:00"
@@ -1072,12 +1072,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9527.147,
-  "equity_inr": 10117.8202,
+  "market_value_inr": 9560.0557,
+  "equity_inr": 10150.7289,
   "available_balance_inr": 590.6732,
-  "unrealized_pnl_inr": -62.9791,
+  "unrealized_pnl_inr": -30.0704,
   "realized_pnl_inr": 180.7993,
-  "total_pnl_inr": 117.8202,
+  "total_pnl_inr": 150.7289,
   "total_fees_inr": 285.8,
   "total_trades": 89,
   "completed_trades": 43,
@@ -1097,5 +1097,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9519.0131
   },
-  "updated_at": "2026-12-02T14:18:53.016554+00:00"
+  "updated_at": "2026-12-02T14:19:46.133884+00:00"
 }
