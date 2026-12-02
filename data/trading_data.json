@@ -4,7 +4,7 @@
       "symbol": "BERAUSDT",
       "qty": 465.4878762279156,
       "entry_price_inr": 6.84,
-      "current_price_inr": 6.849,
+      "current_price_inr": 6.8580000000000005,
       "entry_fee_inr": 3.187124197596539,
       "score": 25,
       "entry_time": "2026-12-02T16:26:51.898787+00:00"
@@ -13,22 +13,23 @@
       "symbol": "ATUSDT",
       "qty": 608.4831217100387,
       "entry_price_inr": 5.229,
-      "current_price_inr": 5.229,
+      "current_price_inr": 5.220000000000001,
       "entry_fee_inr": 3.1849431866084017,
       "score": 40,
       "entry_time": "2026-12-02T17:27:11.029933+00:00"
-    },
-    "\u725b\u6765USDT": {
-      "symbol": "\u725b\u6765USDT",
-      "qty": 768.76210213828,
-      "entry_price_inr": 4.2165,
-      "current_price_inr": 4.1877,
-      "entry_fee_inr": 3.2447301337998575,
-      "score": 78.33,
-      "entry_time": "2026-12-02T17:50:23.429007+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T17:57:49.164602+00:00",
+      "symbol": "\u725b\u6765USDT",
+      "side": "SELL",
+      "price_inr": 4.1508,
+      "qty": 768.76210213828,
+      "fee_inr": 3.1909777335555733,
+      "pnl_inr": -56.94337797783975,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T17:50:23.429028+00:00",
       "symbol": "\u725b\u6765USDT",
@@ -1240,7 +1241,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 619.3332,
+  "cash_inr": 3807.119955822018,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1385,26 +1386,26 @@
       "candle_id": 1796233800000
     }
   ],
-  "status": "BUY: \u725b\u6765USDT",
+  "status": "SELL: \u725b\u6765USDT - Stop Loss",
   "last_processed_candle": 1796233800000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9589.2298,
-  "equity_inr": 10208.563,
+  "market_value_inr": 6368.5978,
+  "equity_inr": 10175.7177,
   "available_balance_inr": 619.3332,
-  "unrealized_pnl_inr": -27.5678,
+  "unrealized_pnl_inr": -3.4696,
   "realized_pnl_inr": 236.1304,
-  "total_pnl_inr": 208.563,
+  "total_pnl_inr": 175.7177,
   "total_fees_inr": 388.5236,
   "total_trades": 121,
   "completed_trades": 59,
   "winning_trades": 25,
   "losing_trades": 34,
   "win_rate": 42.37,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1417,5 +1418,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9572.742
   },
-  "updated_at": "2026-12-02T17:57:31.572572+00:00"
+  "updated_at": "2026-12-02T17:58:22.430940+00:00"
 }
