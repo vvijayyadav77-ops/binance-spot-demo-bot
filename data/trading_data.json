@@ -22,7 +22,7 @@
       "symbol": "BERAUSDT",
       "qty": 426.06773911105387,
       "entry_price_inr": 7.659,
-      "current_price_inr": 7.659,
+      "current_price_inr": 7.6770000000000005,
       "entry_fee_inr": 3.2665193331847457,
       "score": 60,
       "entry_time": "2026-12-02T04:55:07.095006+00:00"
@@ -492,12 +492,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9596.1163,
-  "equity_inr": 10290.5634,
+  "market_value_inr": 9603.7856,
+  "equity_inr": 10298.2327,
   "available_balance_inr": 694.4471,
-  "unrealized_pnl_inr": -24.0162,
+  "unrealized_pnl_inr": -16.347,
   "realized_pnl_inr": 314.5795,
-  "total_pnl_inr": 290.5634,
+  "total_pnl_inr": 298.2327,
   "total_fees_inr": 99.3433,
   "total_trades": 31,
   "completed_trades": 14,
@@ -517,5 +517,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9611.5389
   },
-  "updated_at": "2026-12-02T04:57:55.915196+00:00"
+  "updated_at": "2026-12-02T04:58:27.288995+00:00"
 }
