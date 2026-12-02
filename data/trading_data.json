@@ -4,7 +4,7 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48254.399999999994,
+      "current_price_inr": 48229.2,
       "entry_fee_inr": 3.2436501420498627,
       "score": 70.99,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
@@ -812,12 +812,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9618.9142,
-  "equity_inr": 10056.5867,
+  "market_value_inr": 9617.2159,
+  "equity_inr": 10054.8884,
   "available_balance_inr": 437.6725,
-  "unrealized_pnl_inr": 14.4892,
+  "unrealized_pnl_inr": 12.791,
   "realized_pnl_inr": 42.0974,
-  "total_pnl_inr": 56.5867,
+  "total_pnl_inr": 54.8884,
   "total_fees_inr": 202.8891,
   "total_trades": 63,
   "completed_trades": 30,
@@ -837,5 +837,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9616.7276
   },
-  "updated_at": "2026-12-02T10:51:55.857846+00:00"
+  "updated_at": "2026-12-02T10:52:44.325088+00:00"
 }
