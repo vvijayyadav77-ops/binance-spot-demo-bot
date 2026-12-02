@@ -13,22 +13,23 @@
       "symbol": "CRCLBUSDT",
       "qty": 0.7078092287644675,
       "entry_price_inr": 4453.2,
-      "current_price_inr": 4557.6,
+      "current_price_inr": 4536.0,
       "entry_fee_inr": 3.1551712287626894,
       "score": 80.37,
       "entry_time": "2026-12-02T14:42:05.477469+00:00"
-    },
-    "SNXXBUSDT": {
-      "symbol": "SNXXBUSDT",
-      "qty": 16.51239690990769,
-      "entry_price_inr": 197.1,
-      "current_price_inr": 197.1,
-      "entry_fee_inr": 3.2578512822250305,
-      "score": 100,
-      "entry_time": "2026-12-02T14:56:00.008604+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T14:59:14.301938+00:00",
+      "symbol": "SNXXBUSDT",
+      "side": "SELL",
+      "price_inr": 193.5,
+      "qty": 16.51239690990769,
+      "fee_inr": 3.1951488020671377,
+      "pnl_inr": -65.89762895995989,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-02T14:56:00.008626+00:00",
       "symbol": "SNXXBUSDT",
@@ -1020,7 +1021,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 596.991,
+  "cash_inr": 3788.9446532650704,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1165,26 +1166,26 @@
       "candle_id": 1796223000000
     }
   ],
-  "status": "BUY: SNXXBUSDT",
+  "status": "SELL: SNXXBUSDT - Stop Loss",
   "last_processed_candle": 1796223000000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9673.7794,
-  "equity_inr": 10270.7704,
+  "market_value_inr": 6403.8972,
+  "equity_inr": 10192.8419,
   "available_balance_inr": 596.991,
-  "unrealized_pnl_inr": 86.8757,
+  "unrealized_pnl_inr": 74.8449,
   "realized_pnl_inr": 183.8945,
-  "total_pnl_inr": 270.7704,
+  "total_pnl_inr": 192.8419,
   "total_fees_inr": 317.7596,
   "total_trades": 99,
   "completed_trades": 48,
   "winning_trades": 21,
   "losing_trades": 27,
   "win_rate": 43.75,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1197,5 +1198,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9762.3444
   },
-  "updated_at": "2026-12-02T14:58:36.765224+00:00"
+  "updated_at": "2026-12-02T14:59:18.231023+00:00"
 }
