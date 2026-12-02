@@ -4,7 +4,7 @@
       "symbol": "QNTUSDT",
       "qty": 0.2423402464412515,
       "entry_price_inr": 13339.8,
-      "current_price_inr": 13452.3,
+      "current_price_inr": 13416.3,
       "entry_fee_inr": 3.236006425902909,
       "score": 64.2,
       "entry_time": "2026-12-02T06:59:57.196638+00:00"
@@ -13,7 +13,7 @@
       "symbol": "RESOLVUSDT",
       "qty": 2467.924176284209,
       "entry_price_inr": 1.3095,
-      "current_price_inr": 1.3076999999999999,
+      "current_price_inr": 1.3104,
       "entry_fee_inr": 3.2349816905347066,
       "score": 60.21,
       "entry_time": "2026-12-02T06:59:57.196652+00:00"
@@ -632,12 +632,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9735.3875,
-  "equity_inr": 10215.3506,
+  "market_value_inr": 9733.3267,
+  "equity_inr": 10213.2898,
   "available_balance_inr": 479.9631,
-  "unrealized_pnl_inr": 48.439,
+  "unrealized_pnl_inr": 46.3781,
   "realized_pnl_inr": 166.9116,
-  "total_pnl_inr": 215.3506,
+  "total_pnl_inr": 213.2898,
   "total_fees_inr": 144.5274,
   "total_trades": 45,
   "completed_trades": 21,
@@ -657,5 +657,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9756.3953
   },
-  "updated_at": "2026-12-02T07:55:19.792880+00:00"
+  "updated_at": "2026-12-02T07:55:54.531042+00:00"
 }
