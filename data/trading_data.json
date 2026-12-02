@@ -13,7 +13,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7710072063642878,
       "entry_price_inr": 4120.2,
-      "current_price_inr": 4122.0,
+      "current_price_inr": 4119.3,
       "entry_fee_inr": 3.179883775437576,
       "score": 50.2,
       "entry_time": "2026-12-02T09:56:43.247931+00:00"
@@ -22,7 +22,7 @@
       "symbol": "HBARUSDT",
       "qty": 684.276007217353,
       "entry_price_inr": 4.6008,
-      "current_price_inr": 4.6089,
+      "current_price_inr": 4.6107,
       "entry_fee_inr": 3.1513684224280256,
       "score": 75.71,
       "entry_time": "2026-12-02T11:10:55.953080+00:00"
@@ -832,12 +832,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9586.0262,
-  "equity_inr": 9958.9384,
+  "market_value_inr": 9585.1762,
+  "equity_inr": 9958.0884,
   "available_balance_inr": 372.9122,
-  "unrealized_pnl_inr": 11.1239,
+  "unrealized_pnl_inr": 10.2738,
   "realized_pnl_inr": -52.1856,
-  "total_pnl_inr": -41.0616,
+  "total_pnl_inr": -41.9116,
   "total_fees_inr": 209.1301,
   "total_trades": 65,
   "completed_trades": 31,
@@ -857,5 +857,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9575.6262
   },
-  "updated_at": "2026-12-02T11:11:13.114077+00:00"
+  "updated_at": "2026-12-02T11:11:55.540309+00:00"
 }
