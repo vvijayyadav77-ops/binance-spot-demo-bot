@@ -13,7 +13,7 @@
       "symbol": "INITUSDT",
       "qty": 352.14188594596493,
       "entry_price_inr": 8.9748,
-      "current_price_inr": 9.0297,
+      "current_price_inr": 9.0234,
       "entry_fee_inr": 3.163566564552398,
       "score": 42.79,
       "entry_time": "2026-12-02T15:16:51.356260+00:00"
@@ -22,7 +22,7 @@
       "symbol": "BERAUSDT",
       "qty": 465.4878762279156,
       "entry_price_inr": 6.84,
-      "current_price_inr": 6.8580000000000005,
+      "current_price_inr": 6.849,
       "entry_fee_inr": 3.187124197596539,
       "score": 62.24,
       "entry_time": "2026-12-02T16:26:51.898787+00:00"
@@ -1272,12 +1272,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9565.326,
-  "equity_inr": 10054.519,
+  "market_value_inr": 9558.9181,
+  "equity_inr": 10048.1111,
   "available_balance_inr": 489.193,
-  "unrealized_pnl_inr": 40.7541,
+  "unrealized_pnl_inr": 34.3462,
   "realized_pnl_inr": 13.7647,
-  "total_pnl_inr": 54.519,
+  "total_pnl_inr": 48.1111,
   "total_fees_inr": 349.6614,
   "total_trades": 109,
   "completed_trades": 53,
@@ -1297,5 +1297,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9564.1841
   },
-  "updated_at": "2026-12-02T16:36:16.362341+00:00"
+  "updated_at": "2026-12-02T16:37:07.310202+00:00"
 }
