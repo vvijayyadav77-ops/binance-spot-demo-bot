@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4064.3999999999996,
+      "current_price_inr": 4055.4,
       "entry_fee_inr": 3.181064164132726,
       "score": 52.76,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,7 +13,7 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 10.881,
+      "current_price_inr": 10.944,
       "entry_fee_inr": 3.172549024856536,
       "score": 65.43,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
@@ -241,14 +241,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3702.4282537123763,
+  "cash_inr": 3702.4283,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "EULUSDT",
-      "price_usdt": 1.336,
-      "price_inr": 120.24000000000001,
+      "price_usdt": 1.33,
+      "price_inr": 119.7,
       "candle_close_usdt": 1.336,
       "rsi": 68.96139647732005,
       "momentum_3": 4.212168486739465,
@@ -261,8 +261,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.16165,
-      "price_inr": 14.548499999999999,
+      "price_usdt": 0.1623,
+      "price_inr": 14.607,
       "candle_close_usdt": 0.16166,
       "rsi": 68.44131839541075,
       "momentum_3": 0.6851021425012371,
@@ -275,8 +275,8 @@
     },
     {
       "symbol": "REUSDT",
-      "price_usdt": 0.2165,
-      "price_inr": 19.485,
+      "price_usdt": 0.2168,
+      "price_inr": 19.512,
       "candle_close_usdt": 0.2161,
       "rsi": 69.8246020526726,
       "momentum_3": 0.8870214752567662,
@@ -289,8 +289,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01417,
-      "price_inr": 1.2753,
+      "price_usdt": 0.01419,
+      "price_inr": 1.2771,
       "candle_close_usdt": 0.01416,
       "rsi": 57.834800414134364,
       "momentum_3": 0.0,
@@ -303,8 +303,8 @@
     },
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.744,
-      "price_inr": 66.96,
+      "price_usdt": 0.756,
+      "price_inr": 68.04,
       "candle_close_usdt": 0.733,
       "rsi": 62.33437296642141,
       "momentum_3": 1.5235457063711877,
@@ -317,8 +317,8 @@
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_usdt": 1.0011,
-      "price_inr": 90.099,
+      "price_usdt": 1.001,
+      "price_inr": 90.08999999999999,
       "candle_close_usdt": 1.0011,
       "rsi": 55.036167248356726,
       "momentum_3": 0.0,
@@ -331,8 +331,8 @@
     },
     {
       "symbol": "LTCUSDT",
-      "price_usdt": 43.06,
-      "price_inr": 3875.4,
+      "price_usdt": 43.04,
+      "price_inr": 3873.6,
       "candle_close_usdt": 43.06,
       "rsi": 56.87488867784991,
       "momentum_3": -0.09280742459396585,
@@ -359,8 +359,8 @@
     },
     {
       "symbol": "MMTUSDT",
-      "price_usdt": 0.1208,
-      "price_inr": 10.872,
+      "price_usdt": 0.1212,
+      "price_inr": 10.908,
       "candle_close_usdt": 0.1211,
       "rsi": 58.878515106850266,
       "momentum_3": 1.085141903171949,
@@ -373,8 +373,8 @@
     },
     {
       "symbol": "QTUMUSDT",
-      "price_usdt": 0.677,
-      "price_inr": 60.93000000000001,
+      "price_usdt": 0.679,
+      "price_inr": 61.11000000000001,
       "candle_close_usdt": 0.677,
       "rsi": 59.98603005402629,
       "momentum_3": 0.14792899408284654,
@@ -393,18 +393,18 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6372.3234,
-  "equity_inr": 10074.7517,
-  "available_balance_inr": 490.2302,
-  "unrealized_pnl_inr": 18.7102,
-  "realized_pnl_inr": -31.5021,
-  "total_pnl_inr": 74.7517,
-  "total_fees_inr": 66.6018,
-  "total_trades": 21,
-  "completed_trades": 9,
-  "winning_trades": 4,
+  "market_value_inr": 6383.5604,
+  "equity_inr": 10085.9887,
+  "available_balance_inr": 3702.4283,
+  "unrealized_pnl_inr": 29.9472,
+  "realized_pnl_inr": 56.0414,
+  "total_pnl_inr": 85.9887,
+  "total_fees_inr": 69.8172,
+  "total_trades": 22,
+  "completed_trades": 10,
+  "winning_trades": 5,
   "losing_trades": 5,
-  "win_rate": 44.44,
+  "win_rate": 50.0,
   "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
@@ -416,7 +416,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9564.3527
+    "market_value_inr": 6380.1814
   },
-  "updated_at": "2026-12-02T03:22:48.906185+00:00"
+  "updated_at": "2026-12-02T03:24:33.036275+00:00"
 }
