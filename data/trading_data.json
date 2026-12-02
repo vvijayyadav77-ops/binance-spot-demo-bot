@@ -15,7 +15,7 @@
       "entry_price_inr": 693.9,
       "current_price_inr": 692.1,
       "entry_fee_inr": 3.19465030813444,
-      "score": 69.99,
+      "score": 61.57,
       "entry_time": "2026-12-02T13:41:25.975202+00:00"
     },
     "ATUSDT": {
@@ -846,8 +846,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0551,
-      "price_inr": 4.9590000000000005,
+      "price_usdt": 0.0552,
+      "price_inr": 4.968,
       "candle_close_usdt": 0.0552,
       "rsi": 73.78848057553651,
       "momentum_3": 2.0332717190388205,
@@ -857,20 +857,6 @@
       "bullish": true,
       "bearish": false,
       "candle_id": 1796219100000
-    },
-    {
-      "symbol": "SOXLBUSDT",
-      "price_usdt": 42.59,
-      "price_inr": 3833.1000000000004,
-      "candle_close_usdt": 43.13,
-      "rsi": 69.07800023649997,
-      "momentum_3": 0.7474889044615685,
-      "momentum_6": 2.9355608591885574,
-      "volume_ratio": 2.29508956270514,
-      "score": 82.54,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796218800000
     },
     {
       "symbol": "MARSCOINUSDT",
@@ -887,37 +873,9 @@
       "candle_id": 1796219100000
     },
     {
-      "symbol": "PEPEUSDT",
-      "price_usdt": 3.5e-06,
-      "price_inr": 0.000315,
-      "candle_close_usdt": 3.5e-06,
-      "rsi": 63.975724360675734,
-      "momentum_3": 0.5747126436781658,
-      "momentum_6": 0.8645533141210304,
-      "volume_ratio": 2.939360034908667,
-      "score": 75.47,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796218800000
-    },
-    {
-      "symbol": "SKHYBUSDT",
-      "price_usdt": 132.33,
-      "price_inr": 11909.7,
-      "candle_close_usdt": 132.98,
-      "rsi": 69.30205359632548,
-      "momentum_3": 0.2563329312424534,
-      "momentum_6": 0.9795732401852719,
-      "volume_ratio": 1.8036021152932593,
-      "score": 74.22,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796218800000
-    },
-    {
       "symbol": "CHIPUSDT",
-      "price_usdt": 0.02984,
-      "price_inr": 2.6856,
+      "price_usdt": 0.02981,
+      "price_inr": 2.6829,
       "candle_close_usdt": 0.02975,
       "rsi": 65.6557833080879,
       "momentum_3": 0.30343897505056283,
@@ -930,8 +888,8 @@
     },
     {
       "symbol": "ICPUSDT",
-      "price_usdt": 1.974,
-      "price_inr": 177.66,
+      "price_usdt": 1.971,
+      "price_inr": 177.39000000000001,
       "candle_close_usdt": 1.973,
       "rsi": 73.32295596884744,
       "momentum_3": 0.3560528992879064,
@@ -944,8 +902,8 @@
     },
     {
       "symbol": "CBRSBUSDT",
-      "price_usdt": 114.53,
-      "price_inr": 10307.7,
+      "price_usdt": 114.24,
+      "price_inr": 10281.6,
       "candle_close_usdt": 114.53,
       "rsi": 65.48922463930543,
       "momentum_3": 0.12238832065740723,
@@ -957,32 +915,74 @@
       "candle_id": 1796219100000
     },
     {
-      "symbol": "NVDABUSDT",
-      "price_usdt": 154.66,
-      "price_inr": 13919.4,
-      "candle_close_usdt": 155.11,
-      "rsi": 67.29208625212453,
-      "momentum_3": 0.21320584054789204,
-      "momentum_6": 0.727319955841299,
-      "volume_ratio": 1.2088945421884705,
-      "score": 73.25,
+      "symbol": "XAUTUSDT",
+      "price_usdt": 3658.12,
+      "price_inr": 329230.8,
+      "candle_close_usdt": 3661.63,
+      "rsi": 70.7532976328636,
+      "momentum_3": 0.2906037216996893,
+      "momentum_6": 0.6528527603989032,
+      "volume_ratio": 3.847659465367644,
+      "score": 73.41,
       "bullish": true,
       "bearish": false,
-      "candle_id": 1796218800000
+      "candle_id": 1796219100000
     },
     {
-      "symbol": "ENAUSDT",
-      "price_usdt": 0.1061,
-      "price_inr": 9.549,
-      "candle_close_usdt": 0.1065,
-      "rsi": 57.29115445284262,
-      "momentum_3": 0.28248587570620654,
-      "momentum_6": 0.56657223796035,
-      "volume_ratio": 2.4107374972693485,
-      "score": 73.11,
+      "symbol": "PAXGUSDT",
+      "price_usdt": 3659.03,
+      "price_inr": 329312.7,
+      "candle_close_usdt": 3662.08,
+      "rsi": 69.71707139596049,
+      "momentum_3": 0.2883706918979545,
+      "momentum_6": 0.625668052460493,
+      "volume_ratio": 2.1039029213791296,
+      "score": 73.32,
       "bullish": true,
       "bearish": false,
-      "candle_id": 1796218800000
+      "candle_id": 1796219100000
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "price_usdt": 3.5e-06,
+      "price_inr": 0.000315,
+      "candle_close_usdt": 3.5e-06,
+      "rsi": 64.00079801703112,
+      "momentum_3": 0.2865329512893977,
+      "momentum_6": 0.5747126436781658,
+      "volume_ratio": 6.948862472600481,
+      "score": 73.16,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796219100000
+    },
+    {
+      "symbol": "LITEBUSDT",
+      "price_usdt": 550.58,
+      "price_inr": 49552.200000000004,
+      "candle_close_usdt": 550.41,
+      "rsi": 58.86305137177503,
+      "momentum_3": 0.023624336701311144,
+      "momentum_6": 0.6657278197413907,
+      "volume_ratio": 2.809049802674677,
+      "score": 72.12,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796219100000
+    },
+    {
+      "symbol": "INJUSDT",
+      "price_usdt": 6.094,
+      "price_inr": 548.46,
+      "candle_close_usdt": 6.096,
+      "rsi": 62.33035924543733,
+      "momentum_3": 0.16431153466973658,
+      "momentum_6": 0.4283360790774182,
+      "volume_ratio": 2.1391943040463794,
+      "score": 72.11,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796219100000
     }
   ],
   "status": "BUY: ATUSDT",
@@ -1015,7 +1015,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9610.2257
+    "market_value_inr": 9612.6584
   },
-  "updated_at": "2026-12-02T13:51:44.295320+00:00"
+  "updated_at": "2026-12-02T13:53:24.477371+00:00"
 }
