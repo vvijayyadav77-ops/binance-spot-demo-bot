@@ -13,7 +13,7 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 11.079,
+      "current_price_inr": 11.07,
       "entry_fee_inr": 3.172549024856536,
       "score": 77.46,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
@@ -452,12 +452,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9679.9509,
-  "equity_inr": 10309.1336,
+  "market_value_inr": 9677.3316,
+  "equity_inr": 10306.5143,
   "available_balance_inr": 629.1827,
-  "unrealized_pnl_inr": 54.0231,
+  "unrealized_pnl_inr": 51.4038,
   "realized_pnl_inr": 255.1105,
-  "total_pnl_inr": 309.1336,
+  "total_pnl_inr": 306.5143,
   "total_fees_inr": 86.1715,
   "total_trades": 27,
   "completed_trades": 12,
@@ -477,5 +477,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9667.042
   },
-  "updated_at": "2026-12-02T04:07:11.078092+00:00"
+  "updated_at": "2026-12-02T04:07:14.980709+00:00"
 }
