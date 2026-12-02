@@ -1,34 +1,36 @@
 {
-  "positions": {
-    "SOXSBUSDT": {
-      "symbol": "SOXSBUSDT",
-      "qty": 0.7886935944130725,
-      "entry_price_inr": 4029.3,
-      "current_price_inr": 4059.0,
-      "entry_fee_inr": 3.181064164132726,
-      "score": 41.33,
-      "entry_time": "2026-12-02T02:56:00.200428+00:00"
-    },
-    "XAUTUSDT": {
-      "symbol": "XAUTUSDT",
-      "qty": 0.009992191813314668,
-      "entry_price_inr": 324492.3,
-      "current_price_inr": 324850.5,
-      "entry_fee_inr": 3.2456349384821293,
-      "score": 61.01,
-      "entry_time": "2026-12-02T05:20:56.076412+00:00"
-    },
-    "TRUMPUSDT": {
-      "symbol": "TRUMPUSDT",
-      "qty": 43.60654068610558,
-      "entry_price_inr": 74.25,
-      "current_price_inr": 74.33999999999999,
-      "entry_fee_inr": 3.241026672615955,
-      "score": 76.58,
-      "entry_time": "2026-12-02T06:51:47.944033+00:00"
-    }
-  },
+  "positions": {},
   "trades": [
+    {
+      "time": "2026-12-02T06:54:11.148507+00:00",
+      "symbol": "TRUMPUSDT",
+      "side": "SELL",
+      "price_inr": 74.33999999999999,
+      "qty": 43.60654068610558,
+      "fee_inr": 3.2417102346050886,
+      "pnl_inr": -2.5581482454726046,
+      "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-02T06:54:11.148485+00:00",
+      "symbol": "XAUTUSDT",
+      "side": "SELL",
+      "price_inr": 324756.89999999997,
+      "qty": 0.009992191813314668,
+      "fee_inr": 3.24503323749745,
+      "pnl_inr": -3.8467342221766954,
+      "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-02T06:54:11.148423+00:00",
+      "symbol": "SOXSBUSDT",
+      "side": "SELL",
+      "price_inr": 4057.2,
+      "qty": 0.7886935944130725,
+      "fee_inr": 3.199887651252718,
+      "pnl_inr": 15.623599468739053,
+      "reason": "Session End - Automatic Square Off"
+    },
     {
       "time": "2026-12-02T06:51:47.944038+00:00",
       "symbol": "TRUMPUSDT",
@@ -400,14 +402,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 545.2602,
+  "cash_inr": 10222.2046922319,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.825,
-      "price_inr": 74.25,
+      "price_usdt": 0.826,
+      "price_inr": 74.33999999999999,
       "candle_close_usdt": 0.827,
       "rsi": 57.55507271555977,
       "momentum_3": 0.730816077953711,
@@ -420,8 +422,8 @@
     },
     {
       "symbol": "ZECUSDT",
-      "price_usdt": 802.81,
-      "price_inr": 72252.9,
+      "price_usdt": 804.27,
+      "price_inr": 72384.3,
       "candle_close_usdt": 801.49,
       "rsi": 52.13854210325275,
       "momentum_3": 0.07366712448495516,
@@ -434,8 +436,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.0145,
-      "price_inr": 1.3050000000000002,
+      "price_usdt": 0.01447,
+      "price_inr": 1.3023,
       "candle_close_usdt": 0.0145,
       "rsi": 57.88037986397777,
       "momentum_3": 0.6245662734212454,
@@ -476,8 +478,8 @@
     },
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 147.31,
-      "price_inr": 13257.9,
+      "price_usdt": 148.75,
+      "price_inr": 13387.5,
       "candle_close_usdt": 147.28,
       "rsi": 64.94120158713336,
       "momentum_3": 0.2655047995098414,
@@ -504,8 +506,8 @@
     },
     {
       "symbol": "DASHUSDT",
-      "price_usdt": 35.8,
-      "price_inr": 3221.9999999999995,
+      "price_usdt": 35.87,
+      "price_inr": 3228.2999999999997,
       "candle_close_usdt": 35.8,
       "rsi": 56.10580490537768,
       "momentum_3": 0.252030243629231,
@@ -518,8 +520,8 @@
     },
     {
       "symbol": "ASTERUSDT",
-      "price_usdt": 0.4834,
-      "price_inr": 43.506,
+      "price_usdt": 0.4841,
+      "price_inr": 43.568999999999996,
       "candle_close_usdt": 0.4833,
       "rsi": 58.772881872787515,
       "momentum_3": -0.06203473945408655,
@@ -532,8 +534,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3609.05,
-      "price_inr": 324814.5,
+      "price_usdt": 3609.26,
+      "price_inr": 324833.4,
       "candle_close_usdt": 3609.28,
       "rsi": 61.63340794510873,
       "momentum_3": 0.03242694928924372,
@@ -545,26 +547,26 @@
       "candle_id": 1796193900000
     }
   ],
-  "status": "BUY: TRUMPUSDT",
+  "status": "6 Hour Session Completed - All Positions Closed",
   "last_processed_candle": 1796193900000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9688.986,
-  "equity_inr": 10234.2462,
-  "available_balance_inr": 545.2602,
-  "unrealized_pnl_inr": 21.2603,
-  "realized_pnl_inr": 212.9859,
-  "total_pnl_inr": 234.2462,
+  "market_value_inr": 0,
+  "equity_inr": 10222.2047,
+  "available_balance_inr": 10222.2047,
+  "unrealized_pnl_inr": 0,
+  "realized_pnl_inr": 222.2046,
+  "total_pnl_inr": 222.2047,
   "total_fees_inr": 118.7319,
   "total_trades": 37,
   "completed_trades": 17,
   "winning_trades": 8,
   "losing_trades": 9,
   "win_rate": 47.06,
-  "open_positions": 3,
+  "open_positions": 0,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -572,10 +574,10 @@
   "signal": "MULTI",
   "indicators": {},
   "open_position": {
-    "side": "BUY",
+    "side": "NONE",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9686.3198
+    "market_value_inr": 0
   },
-  "updated_at": "2026-12-02T06:52:48.114593+00:00"
+  "updated_at": "2026-12-02T06:54:11.148535+00:00"
 }
