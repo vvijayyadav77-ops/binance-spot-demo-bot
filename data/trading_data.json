@@ -4,7 +4,7 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 48663.00000000001,
+      "current_price_inr": 48672.899999999994,
       "entry_fee_inr": 3.2436501420498627,
       "score": 76.56,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
@@ -13,7 +13,7 @@
       "symbol": "GRAMUSDT",
       "qty": 35.40653089824851,
       "entry_price_inr": 88.65,
-      "current_price_inr": 88.65,
+      "current_price_inr": 88.56,
       "entry_fee_inr": 3.141930895024756,
       "score": 74.09,
       "entry_time": "2026-12-02T11:37:14.238842+00:00"
@@ -22,7 +22,7 @@
       "symbol": "NEARUSDT",
       "qty": 11.264746057408328,
       "entry_price_inr": 278.55,
-      "current_price_inr": 277.65,
+      "current_price_inr": 278.09999999999997,
       "entry_fee_inr": 3.140935950241331,
       "score": 73.87,
       "entry_time": "2026-12-02T11:37:14.238852+00:00"
@@ -725,9 +725,23 @@
   "scanned_coins": 99,
   "top_momentum_coins": [
     {
+      "symbol": "ANIMEUSDT",
+      "price_usdt": 0.002583,
+      "price_inr": 0.23246999999999998,
+      "candle_close_usdt": 0.002795,
+      "rsi": 85.89657928896432,
+      "momentum_3": 21.363438992618345,
+      "momentum_6": 23.236331569664912,
+      "volume_ratio": 5.8792347739127395,
+      "score": 85,
+      "bullish": false,
+      "bearish": false,
+      "candle_id": 1796211000000
+    },
+    {
       "symbol": "LITEBUSDT",
-      "price_usdt": 541.01,
-      "price_inr": 48690.9,
+      "price_usdt": 540.7,
+      "price_inr": 48663.00000000001,
       "candle_close_usdt": 540.87,
       "rsi": 70.6515491170696,
       "momentum_3": 0.7525659892330783,
@@ -740,8 +754,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000752,
-      "price_inr": 0.06767999999999999,
+      "price_usdt": 0.000788,
+      "price_inr": 0.07092,
       "candle_close_usdt": 0.000745,
       "rsi": 65.39973829961423,
       "momentum_3": -11.203814064362339,
@@ -768,8 +782,8 @@
     },
     {
       "symbol": "NEARUSDT",
-      "price_usdt": 3.095,
-      "price_inr": 278.55,
+      "price_usdt": 3.088,
+      "price_inr": 277.92,
       "candle_close_usdt": 3.09,
       "rsi": 56.18417547872776,
       "momentum_3": 0.422489437764062,
@@ -782,8 +796,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.09991,
-      "price_inr": 8.9919,
+      "price_usdt": 0.09941,
+      "price_inr": 8.9469,
       "candle_close_usdt": 0.09987,
       "rsi": 52.75976061061226,
       "momentum_3": -0.4386402153324642,
@@ -796,8 +810,8 @@
     },
     {
       "symbol": "LINKUSDT",
-      "price_usdt": 8.959,
-      "price_inr": 806.31,
+      "price_usdt": 8.956,
+      "price_inr": 806.04,
       "candle_close_usdt": 8.963,
       "rsi": 62.458454358874015,
       "momentum_3": 0.212432915921279,
@@ -810,8 +824,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price_usdt": 0.1176,
-      "price_inr": 10.584,
+      "price_usdt": 0.1174,
+      "price_inr": 10.566,
       "candle_close_usdt": 0.1175,
       "rsi": 58.27811348214755,
       "momentum_3": -0.2546689303905003,
@@ -824,8 +838,8 @@
     },
     {
       "symbol": "WBTCUSDT",
-      "price_usdt": 59866.19,
-      "price_inr": 5387957.100000001,
+      "price_usdt": 59835.57,
+      "price_inr": 5385201.3,
       "candle_close_usdt": 59866.19,
       "rsi": 56.101877362348226,
       "momentum_3": 0.2155432531998791,
@@ -838,28 +852,14 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 135.73,
-      "price_inr": 12215.699999999999,
+      "price_usdt": 135.76,
+      "price_inr": 12218.4,
       "candle_close_usdt": 135.76,
       "rsi": 61.43708108442251,
       "momentum_3": 0.14753614635585333,
       "momentum_6": 0.13276294438706593,
       "volume_ratio": 1.2773015891577113,
       "score": 71.14,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796211000000
-    },
-    {
-      "symbol": "ETHUSDT",
-      "price_usdt": 1674.66,
-      "price_inr": 150719.4,
-      "candle_close_usdt": 1674.7,
-      "rsi": 58.519916191799055,
-      "momentum_3": 0.1542951462813802,
-      "momentum_6": 0.11717302150962006,
-      "volume_ratio": 1.952020236530733,
-      "score": 71.12,
       "bullish": true,
       "bearish": false,
       "candle_id": 1796211000000
@@ -872,12 +872,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9545.9736,
-  "equity_inr": 9903.5856,
+  "market_value_inr": 9548.5234,
+  "equity_inr": 9906.1354,
   "available_balance_inr": 357.612,
-  "unrealized_pnl_inr": 19.4566,
+  "unrealized_pnl_inr": 22.0064,
   "realized_pnl_inr": -115.8712,
-  "total_pnl_inr": -96.4144,
+  "total_pnl_inr": -93.8646,
   "total_fees_inr": 221.6868,
   "total_trades": 69,
   "completed_trades": 33,
@@ -895,7 +895,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9557.9922
+    "market_value_inr": 9549.0151
   },
-  "updated_at": "2026-12-02T11:38:13.337459+00:00"
+  "updated_at": "2026-12-02T11:39:41.247065+00:00"
 }
