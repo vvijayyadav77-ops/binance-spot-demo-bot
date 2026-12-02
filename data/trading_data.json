@@ -4,7 +4,7 @@
       "symbol": "QNTUSDT",
       "qty": 0.2423402464412515,
       "entry_price_inr": 13339.8,
-      "current_price_inr": 13611.6,
+      "current_price_inr": 13618.8,
       "entry_fee_inr": 3.236006425902909,
       "score": 69.21,
       "entry_time": "2026-12-02T06:59:57.196638+00:00"
@@ -22,7 +22,7 @@
       "symbol": "CBRSBUSDT",
       "qty": 0.32022179033671194,
       "entry_price_inr": 10271.699999999999,
-      "current_price_inr": 10256.4,
+      "current_price_inr": 10251.0,
       "entry_fee_inr": 3.292514678480084,
       "score": 70.61,
       "entry_time": "2026-12-02T08:11:37.337693+00:00"
@@ -506,8 +506,8 @@
   "top_momentum_coins": [
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01506,
-      "price_inr": 1.3554,
+      "price_usdt": 0.01494,
+      "price_inr": 1.3446,
       "candle_close_usdt": 0.01503,
       "rsi": 72.0867692396928,
       "momentum_3": 2.8747433264887157,
@@ -520,8 +520,8 @@
     },
     {
       "symbol": "MUBARAKUSDT",
-      "price_usdt": 0.02376,
-      "price_inr": 2.1384,
+      "price_usdt": 0.02368,
+      "price_inr": 2.1311999999999998,
       "candle_close_usdt": 0.02376,
       "rsi": 74.93364121810944,
       "momentum_3": 1.6253207869974196,
@@ -534,8 +534,8 @@
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_usdt": 42.01,
-      "price_inr": 3780.8999999999996,
+      "price_usdt": 41.96,
+      "price_inr": 3776.4,
       "candle_close_usdt": 41.97,
       "rsi": 59.23681328920851,
       "momentum_3": 1.278957528957525,
@@ -548,8 +548,8 @@
     },
     {
       "symbol": "ENAUSDT",
-      "price_usdt": 0.1071,
-      "price_inr": 9.639,
+      "price_usdt": 0.1074,
+      "price_inr": 9.666,
       "candle_close_usdt": 0.107,
       "rsi": 72.55394479502161,
       "momentum_3": 1.1342155009451682,
@@ -562,8 +562,8 @@
     },
     {
       "symbol": "FILUSDT",
-      "price_usdt": 0.5266,
-      "price_inr": 47.394,
+      "price_usdt": 0.5278,
+      "price_inr": 47.502,
       "candle_close_usdt": 0.5265,
       "rsi": 67.8198291137717,
       "momentum_3": 0.8620689655172376,
@@ -576,8 +576,8 @@
     },
     {
       "symbol": "NILUSDT",
-      "price_usdt": 0.04347,
-      "price_inr": 3.9123,
+      "price_usdt": 0.0434,
+      "price_inr": 3.906,
       "candle_close_usdt": 0.04347,
       "rsi": 60.988456213429245,
       "momentum_3": 0.7883143983306251,
@@ -590,8 +590,8 @@
     },
     {
       "symbol": "AVAXUSDT",
-      "price_usdt": 6.525,
-      "price_inr": 587.25,
+      "price_usdt": 6.531,
+      "price_inr": 587.79,
       "candle_close_usdt": 6.524,
       "rsi": 68.38275994313162,
       "momentum_3": 0.7100957085520276,
@@ -604,8 +604,8 @@
     },
     {
       "symbol": "INTCBUSDT",
-      "price_usdt": 60.6,
-      "price_inr": 5454.0,
+      "price_usdt": 60.61,
+      "price_inr": 5454.9,
       "candle_close_usdt": 60.57,
       "rsi": 59.28925026225564,
       "momentum_3": 0.5311203319502189,
@@ -632,8 +632,8 @@
     },
     {
       "symbol": "CRCLBUSDT",
-      "price_usdt": 49.19,
-      "price_inr": 4427.099999999999,
+      "price_usdt": 49.28,
+      "price_inr": 4435.2,
       "candle_close_usdt": 49.18,
       "rsi": 64.65205399087293,
       "momentum_3": 0.18333672845791682,
@@ -652,12 +652,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9831.0107,
-  "equity_inr": 10353.4818,
+  "market_value_inr": 9831.0263,
+  "equity_inr": 10353.4974,
   "available_balance_inr": 522.4711,
-  "unrealized_pnl_inr": 86.5291,
+  "unrealized_pnl_inr": 86.5447,
   "realized_pnl_inr": 266.9526,
-  "total_pnl_inr": 353.4818,
+  "total_pnl_inr": 353.4974,
   "total_fees_inr": 151.1583,
   "total_trades": 47,
   "completed_trades": 22,
@@ -675,7 +675,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9829.8422
+    "market_value_inr": 9831.0107
   },
-  "updated_at": "2026-12-02T08:17:24.299023+00:00"
+  "updated_at": "2026-12-02T08:19:41.742832+00:00"
 }
