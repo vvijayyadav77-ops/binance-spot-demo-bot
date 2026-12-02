@@ -4,7 +4,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7886935944130725,
       "entry_price_inr": 4029.3,
-      "current_price_inr": 4085.1,
+      "current_price_inr": 4077.9,
       "entry_fee_inr": 3.181064164132726,
       "score": 62.42,
       "entry_time": "2026-12-02T02:56:00.200428+00:00"
@@ -13,22 +13,23 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 11.061,
+      "current_price_inr": 11.133000000000001,
       "entry_fee_inr": 3.172549024856536,
       "score": 83.2,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
-    },
-    "VANAUSDT": {
-      "symbol": "VANAUSDT",
-      "qty": 47.216691557344205,
-      "entry_price_inr": 67.59,
-      "current_price_inr": 67.59,
-      "entry_fee_inr": 3.1945707531140095,
-      "score": 90.73,
-      "entry_time": "2026-12-02T03:26:35.066228+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T03:38:19.188440+00:00",
+      "symbol": "VANAUSDT",
+      "side": "SELL",
+      "price_inr": 69.66,
+      "qty": 47.216691557344205,
+      "fee_inr": 3.289114733884597,
+      "pnl_inr": 91.25486603670335,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T03:26:35.066251+00:00",
       "symbol": "VANAUSDT",
@@ -260,7 +261,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 507.8575,
+  "cash_inr": 3793.6831191507126,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -268,20 +269,20 @@
       "symbol": "VANAUSDT",
       "price_usdt": 0.751,
       "price_inr": 67.59,
-      "candle_close_usdt": 0.747,
-      "rsi": 64.91044535117081,
-      "momentum_3": 3.176795580110503,
-      "momentum_6": 1.9099590723056004,
-      "volume_ratio": 1.309873146360442,
-      "score": 90.73,
+      "candle_close_usdt": 0.755,
+      "rsi": 68.17035466741933,
+      "momentum_3": 3.00136425648021,
+      "momentum_6": 4.570637119113585,
+      "volume_ratio": 1.5883579126140643,
+      "score": 98.71,
       "bullish": true,
       "bearish": false,
-      "candle_id": 1796181900000
+      "candle_id": 1796182200000
     },
     {
       "symbol": "MMTUSDT",
-      "price_usdt": 0.1226,
-      "price_inr": 11.034,
+      "price_usdt": 0.1229,
+      "price_inr": 11.061,
       "candle_close_usdt": 0.1226,
       "rsi": 65.56875029831377,
       "momentum_3": 1.2386457473162693,
@@ -308,8 +309,8 @@
     },
     {
       "symbol": "MUBARAKUSDT",
-      "price_usdt": 0.02389,
-      "price_inr": 2.1501,
+      "price_usdt": 0.02392,
+      "price_inr": 2.1528,
       "candle_close_usdt": 0.02384,
       "rsi": 63.34360326360212,
       "momentum_3": -0.6252605252188403,
@@ -322,8 +323,8 @@
     },
     {
       "symbol": "REUSDT",
-      "price_usdt": 0.2152,
-      "price_inr": 19.368,
+      "price_usdt": 0.2145,
+      "price_inr": 19.305,
       "candle_close_usdt": 0.2152,
       "rsi": 63.43820582501752,
       "momentum_3": -0.41647385469689713,
@@ -335,23 +336,9 @@
       "candle_id": 1796182200000
     },
     {
-      "symbol": "EULUSDT",
-      "price_usdt": 1.269,
-      "price_inr": 114.21,
-      "candle_close_usdt": 1.282,
-      "rsi": 57.16420335400654,
-      "momentum_3": -1.912777352716133,
-      "momentum_6": -0.5430566330488662,
-      "volume_ratio": 1.673649128675517,
-      "score": 70,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796181900000
-    },
-    {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.16186,
-      "price_inr": 14.567400000000001,
+      "price_usdt": 0.16145,
+      "price_inr": 14.530500000000002,
       "candle_close_usdt": 0.16186,
       "rsi": 64.51187707321245,
       "momentum_3": 0.12371644191513376,
@@ -364,8 +351,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 45.21,
-      "price_inr": 4068.9,
+      "price_usdt": 45.39,
+      "price_inr": 4085.1,
       "candle_close_usdt": 45.21,
       "rsi": 70.11141277748365,
       "momentum_3": 0.11071744906998582,
@@ -378,8 +365,8 @@
     },
     {
       "symbol": "QTUMUSDT",
-      "price_usdt": 0.677,
-      "price_inr": 60.93000000000001,
+      "price_usdt": 0.676,
+      "price_inr": 60.84,
       "candle_close_usdt": 0.678,
       "rsi": 59.71073644022516,
       "momentum_3": 0.1477104874446189,
@@ -392,8 +379,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01418,
-      "price_inr": 1.2762,
+      "price_usdt": 0.01417,
+      "price_inr": 1.2753,
       "candle_close_usdt": 0.01418,
       "rsi": 58.27301306642781,
       "momentum_3": 0.14124293785309217,
@@ -403,28 +390,42 @@
       "bullish": true,
       "bearish": false,
       "candle_id": 1796182200000
+    },
+    {
+      "symbol": "XUSDUSDT",
+      "price_usdt": 1.0011,
+      "price_inr": 90.099,
+      "candle_close_usdt": 1.0011,
+      "rsi": 67.70963302655255,
+      "momentum_3": 0.0,
+      "momentum_6": 0.009990009990024085,
+      "volume_ratio": 0.0,
+      "score": 60.03,
+      "bullish": false,
+      "bearish": false,
+      "candle_id": 1796182200000
     }
   ],
-  "status": "BUY: VANAUSDT",
+  "status": "SELL: VANAUSDT - Take Profit",
   "last_processed_candle": 1796182200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9632.4119,
-  "equity_inr": 10140.2694,
+  "market_value_inr": 6456.3117,
+  "equity_inr": 10249.9948,
   "available_balance_inr": 507.8575,
-  "unrealized_pnl_inr": 84.228,
+  "unrealized_pnl_inr": 102.6985,
   "realized_pnl_inr": 56.0414,
-  "total_pnl_inr": 140.2694,
+  "total_pnl_inr": 249.9948,
   "total_fees_inr": 73.0118,
   "total_trades": 23,
   "completed_trades": 10,
   "winning_trades": 5,
   "losing_trades": 5,
   "win_rate": 50.0,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -435,7 +436,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9611.7771
+    "market_value_inr": 9632.4119
   },
-  "updated_at": "2026-12-02T03:36:57.111797+00:00"
+  "updated_at": "2026-12-02T03:38:46.610542+00:00"
 }
