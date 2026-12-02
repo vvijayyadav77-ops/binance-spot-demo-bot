@@ -4,31 +4,32 @@
       "symbol": "LITEBUSDT",
       "qty": 0.06739263748573417,
       "entry_price_inr": 48082.5,
-      "current_price_inr": 49063.5,
+      "current_price_inr": 49158.00000000001,
       "entry_fee_inr": 3.2436501420498627,
       "score": 75.76,
       "entry_time": "2026-12-02T09:20:55.550508+00:00"
-    },
-    "GRAMUSDT": {
-      "symbol": "GRAMUSDT",
-      "qty": 35.40653089824851,
-      "entry_price_inr": 88.65,
-      "current_price_inr": 90.9,
-      "entry_fee_inr": 3.141930895024756,
-      "score": 64.67,
-      "entry_time": "2026-12-02T11:37:14.238842+00:00"
     },
     "NEARUSDT": {
       "symbol": "NEARUSDT",
       "qty": 11.264746057408328,
       "entry_price_inr": 278.55,
-      "current_price_inr": 281.78999999999996,
+      "current_price_inr": 282.33,
       "entry_fee_inr": 3.140935950241331,
       "score": 63.98,
       "entry_time": "2026-12-02T11:37:14.238852+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T12:14:07.906349+00:00",
+      "symbol": "GRAMUSDT",
+      "side": "SELL",
+      "price_inr": 91.35,
+      "qty": 35.40653089824851,
+      "fee_inr": 3.2343865975550017,
+      "pnl_inr": 89.22131593269125,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T11:37:14.238854+00:00",
       "symbol": "NEARUSDT",
@@ -720,14 +721,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 357.612,
+  "cash_inr": 3588.7642109574467,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 99,
   "top_momentum_coins": [
     {
       "symbol": "SXTUSDT",
-      "price_usdt": 0.00931,
-      "price_inr": 0.8379000000000001,
+      "price_usdt": 0.00935,
+      "price_inr": 0.8415,
       "candle_close_usdt": 0.00931,
       "rsi": 63.001292827227644,
       "momentum_3": 0.6486486486486642,
@@ -740,8 +741,8 @@
     },
     {
       "symbol": "ANIMEUSDT",
-      "price_usdt": 0.002619,
-      "price_inr": 0.23570999999999998,
+      "price_usdt": 0.002553,
+      "price_inr": 0.22977,
       "candle_close_usdt": 0.002615,
       "rsi": 60.69828169132619,
       "momentum_3": 8.822305451518941,
@@ -754,8 +755,8 @@
     },
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0368,
-      "price_inr": 3.312,
+      "price_usdt": 0.0369,
+      "price_inr": 3.321,
       "candle_close_usdt": 0.0368,
       "rsi": 68.14059566993305,
       "momentum_3": 1.6574585635358963,
@@ -768,8 +769,8 @@
     },
     {
       "symbol": "PNUTUSDT",
-      "price_usdt": 0.0295,
-      "price_inr": 2.655,
+      "price_usdt": 0.0294,
+      "price_inr": 2.646,
       "candle_close_usdt": 0.0295,
       "rsi": 62.62444755186739,
       "momentum_3": 0.682593856655278,
@@ -796,8 +797,8 @@
     },
     {
       "symbol": "NBISBUSDT",
-      "price_usdt": 99.21,
-      "price_inr": 8928.9,
+      "price_usdt": 99.11,
+      "price_inr": 8919.9,
       "candle_close_usdt": 99.21,
       "rsi": 63.18677848768431,
       "momentum_3": -0.20118700331959172,
@@ -810,8 +811,8 @@
     },
     {
       "symbol": "DOTUSDT",
-      "price_usdt": 0.667,
-      "price_inr": 60.03,
+      "price_usdt": 0.666,
+      "price_inr": 59.940000000000005,
       "candle_close_usdt": 0.667,
       "rsi": 63.16648018028985,
       "momentum_3": 0.0,
@@ -838,8 +839,8 @@
     },
     {
       "symbol": "ZROUSDT",
-      "price_usdt": 1.076,
-      "price_inr": 96.84,
+      "price_usdt": 1.075,
+      "price_inr": 96.75,
       "candle_close_usdt": 1.076,
       "rsi": 52.603839720794944,
       "momentum_3": -0.37037037037036535,
@@ -852,8 +853,8 @@
     },
     {
       "symbol": "ADAUSDT",
-      "price_usdt": 0.1487,
-      "price_inr": 13.383,
+      "price_usdt": 0.1486,
+      "price_inr": 13.374,
       "candle_close_usdt": 0.1487,
       "rsi": 56.92309312871131,
       "momentum_3": -0.201342281879191,
@@ -865,26 +866,26 @@
       "candle_id": 1796213100000
     }
   ],
-  "status": "BUY: NEARUSDT",
+  "status": "SELL: GRAMUSDT - Take Profit",
   "last_processed_candle": 1796213100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9699.2651,
-  "equity_inr": 10056.8771,
+  "market_value_inr": 6493.263,
+  "equity_inr": 10082.0272,
   "available_balance_inr": 357.612,
-  "unrealized_pnl_inr": 172.7481,
+  "unrealized_pnl_inr": 108.6769,
   "realized_pnl_inr": -115.8712,
-  "total_pnl_inr": 56.8771,
+  "total_pnl_inr": 82.0272,
   "total_fees_inr": 221.6868,
   "total_trades": 69,
   "completed_trades": 33,
   "winning_trades": 12,
   "losing_trades": 21,
   "win_rate": 36.36,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -895,7 +896,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9683.9994
+    "market_value_inr": 9699.2651
   },
-  "updated_at": "2026-12-02T12:12:23.577104+00:00"
+  "updated_at": "2026-12-02T12:14:13.958570+00:00"
 }
