@@ -13,7 +13,7 @@
       "symbol": "MMTUSDT",
       "qty": 291.0354890570872,
       "entry_price_inr": 10.89,
-      "current_price_inr": 11.07,
+      "current_price_inr": 11.034,
       "entry_fee_inr": 3.172549024856536,
       "score": 78.21,
       "entry_time": "2026-12-02T03:00:41.582199+00:00"
@@ -22,7 +22,7 @@
       "symbol": "VANAUSDT",
       "qty": 47.216691557344205,
       "entry_price_inr": 67.59,
-      "current_price_inr": 67.68,
+      "current_price_inr": 67.59,
       "entry_fee_inr": 3.1945707531140095,
       "score": 90.73,
       "entry_time": "2026-12-02T03:26:35.066228+00:00"
@@ -412,12 +412,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9626.5039,
-  "equity_inr": 10134.3614,
+  "market_value_inr": 9611.7771,
+  "equity_inr": 10119.6346,
   "available_balance_inr": 507.8575,
-  "unrealized_pnl_inr": 78.32,
+  "unrealized_pnl_inr": 63.5932,
   "realized_pnl_inr": 56.0414,
-  "total_pnl_inr": 134.3614,
+  "total_pnl_inr": 119.6346,
   "total_fees_inr": 73.0118,
   "total_trades": 23,
   "completed_trades": 10,
@@ -437,5 +437,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9592.9006
   },
-  "updated_at": "2026-12-02T03:33:41.215618+00:00"
+  "updated_at": "2026-12-02T03:34:34.636781+00:00"
 }
