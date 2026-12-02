@@ -4,7 +4,7 @@
       "symbol": "JSTUSDT",
       "qty": 220.0740193544109,
       "entry_price_inr": 14.184,
-      "current_price_inr": 14.3487,
+      "current_price_inr": 14.3397,
       "entry_fee_inr": 3.124654545068032,
       "score": 40.35,
       "entry_time": "2026-12-02T01:20:38.655487+00:00"
@@ -17,18 +17,19 @@
       "entry_fee_inr": 3.1850217509532777,
       "score": 25,
       "entry_time": "2026-12-02T01:41:28.633407+00:00"
-    },
-    "EULUSDT": {
-      "symbol": "EULUSDT",
-      "qty": 28.040760090774558,
-      "entry_price_inr": 112.14,
-      "current_price_inr": 113.58,
-      "entry_fee_inr": 3.1476384750545137,
-      "score": 95.07,
-      "entry_time": "2026-12-02T02:46:38.412265+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-02T02:54:30.163305+00:00",
+      "symbol": "EULUSDT",
+      "side": "SELL",
+      "price_inr": 115.56,
+      "qty": 28.040760090774558,
+      "fee_inr": 3.2403902360899077,
+      "pnl_inr": 89.51137079930453,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-02T02:46:38.412284+00:00",
       "symbol": "EULUSDT",
@@ -200,7 +201,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 492.0384,
+  "cash_inr": 3729.188245853818,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -345,26 +346,26 @@
       "candle_id": 1796179500000
     }
   ],
-  "status": "BUY: EULUSDT",
+  "status": "SELL: EULUSDT - Take Profit",
   "last_processed_candle": 1796179500000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9503.1277,
-  "equity_inr": 9995.1661,
+  "market_value_inr": 6316.2775,
+  "equity_inr": 10045.4658,
   "available_balance_inr": 492.0384,
-  "unrealized_pnl_inr": 45.813,
+  "unrealized_pnl_inr": 6.6012,
   "realized_pnl_inr": -50.6468,
-  "total_pnl_inr": -4.8339,
+  "total_pnl_inr": 45.4658,
   "total_fees_inr": 53.89,
   "total_trades": 17,
   "completed_trades": 7,
   "winning_trades": 3,
   "losing_trades": 4,
   "win_rate": 42.86,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -377,5 +378,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9532.0021
   },
-  "updated_at": "2026-12-02T02:54:05.488010+00:00"
+  "updated_at": "2026-12-02T02:54:39.958337+00:00"
 }
