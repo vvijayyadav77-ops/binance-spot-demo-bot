@@ -4,7 +4,7 @@
       "symbol": "NBISBUSDT",
       "qty": 0.35106741066076597,
       "entry_price_inr": 9093.6,
-      "current_price_inr": 9006.3,
+      "current_price_inr": 8982.0,
       "entry_fee_inr": 3.1956622678525943,
       "score": 51.5,
       "entry_time": "2026-12-02T13:41:25.975134+00:00"
@@ -1073,12 +1073,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6332.5772,
-  "equity_inr": 10063.8402,
+  "market_value_inr": 6324.0463,
+  "equity_inr": 10055.3092,
   "available_balance_inr": 590.6732,
-  "unrealized_pnl_inr": -57.7354,
+  "unrealized_pnl_inr": -66.2663,
   "realized_pnl_inr": 180.7993,
-  "total_pnl_inr": 63.8402,
+  "total_pnl_inr": 55.3092,
   "total_fees_inr": 285.8,
   "total_trades": 89,
   "completed_trades": 43,
@@ -1098,5 +1098,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9543.9601
   },
-  "updated_at": "2026-12-02T14:26:01.636176+00:00"
+  "updated_at": "2026-12-02T14:26:45.369433+00:00"
 }
