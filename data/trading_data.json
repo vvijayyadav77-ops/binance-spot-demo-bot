@@ -4,7 +4,7 @@
       "symbol": "NBISBUSDT",
       "qty": 0.35106741066076597,
       "entry_price_inr": 9093.6,
-      "current_price_inr": 9016.2,
+      "current_price_inr": 9029.7,
       "entry_fee_inr": 3.1956622678525943,
       "score": 35,
       "entry_time": "2026-12-02T13:41:25.975134+00:00"
@@ -13,7 +13,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.59930200003791,
       "entry_price_inr": 693.9,
-      "current_price_inr": 689.4,
+      "current_price_inr": 690.3,
       "entry_fee_inr": 3.19465030813444,
       "score": 25,
       "entry_time": "2026-12-02T13:41:25.975202+00:00"
@@ -22,7 +22,7 @@
       "symbol": "RAREUSDT",
       "qty": 2937.794124980951,
       "entry_price_inr": 1.0881,
-      "current_price_inr": 1.0962,
+      "current_price_inr": 1.0827,
       "entry_fee_inr": 3.1998136009927656,
       "score": 100,
       "entry_time": "2026-12-02T14:16:26.236172+00:00"
@@ -1072,12 +1072,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9556.4627,
-  "equity_inr": 10147.1359,
+  "market_value_inr": 9525.6813,
+  "equity_inr": 10116.3545,
   "available_balance_inr": 590.6732,
-  "unrealized_pnl_inr": -33.6635,
+  "unrealized_pnl_inr": -64.4449,
   "realized_pnl_inr": 180.7993,
-  "total_pnl_inr": 147.1359,
+  "total_pnl_inr": 116.3545,
   "total_fees_inr": 285.8,
   "total_trades": 89,
   "completed_trades": 43,
@@ -1097,5 +1097,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9510.8015
   },
-  "updated_at": "2026-12-02T14:16:50.652092+00:00"
+  "updated_at": "2026-12-02T14:17:25.850915+00:00"
 }
