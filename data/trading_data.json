@@ -4,7 +4,7 @@
       "symbol": "MUBARAKUSDT",
       "qty": 1519.9113495469496,
       "entry_price_inr": 2.1483,
-      "current_price_inr": 2.1438,
+      "current_price_inr": 2.1456,
       "entry_fee_inr": 3.26849404627799,
       "score": 62.29,
       "entry_time": "2026-12-02T08:40:20.039361+00:00"
@@ -674,12 +674,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 3258.386,
-  "equity_inr": 10390.6371,
+  "market_value_inr": 3261.1218,
+  "equity_inr": 10393.3729,
   "available_balance_inr": 7132.2511,
-  "unrealized_pnl_inr": -10.1081,
+  "unrealized_pnl_inr": -7.3723,
   "realized_pnl_inr": 400.745,
-  "total_pnl_inr": 390.6371,
+  "total_pnl_inr": 393.3729,
   "total_fees_inr": 164.315,
   "total_trades": 51,
   "completed_trades": 25,
@@ -699,5 +699,5 @@
     "entry_price_inr": null,
     "market_value_inr": 3255.6501
   },
-  "updated_at": "2026-12-02T08:57:15.033103+00:00"
+  "updated_at": "2026-12-02T08:58:03.434435+00:00"
 }
