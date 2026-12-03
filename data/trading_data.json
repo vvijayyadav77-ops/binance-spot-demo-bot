@@ -22,7 +22,7 @@
       "symbol": "AMPUSDT",
       "qty": 75683.74137826351,
       "entry_price_inr": 0.04212,
-      "current_price_inr": 0.04176,
+      "current_price_inr": 0.04167,
       "entry_fee_inr": 3.1909901770294886,
       "score": 60,
       "entry_time": "2026-12-02T23:55:22.407573+00:00"
@@ -1572,12 +1572,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9520.2676,
-  "equity_inr": 10027.4604,
+  "market_value_inr": 9513.4561,
+  "equity_inr": 10020.6489,
   "available_balance_inr": 507.1928,
-  "unrealized_pnl_inr": -55.7356,
+  "unrealized_pnl_inr": -62.5471,
   "realized_pnl_inr": 83.1959,
-  "total_pnl_inr": 27.4604,
+  "total_pnl_inr": 20.6489,
   "total_fees_inr": 446.0139,
   "total_trades": 139,
   "completed_trades": 68,
@@ -1597,5 +1597,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9520.2676
   },
-  "updated_at": "2026-12-03T00:04:37.392453+00:00"
+  "updated_at": "2026-12-03T00:05:37.065135+00:00"
 }
