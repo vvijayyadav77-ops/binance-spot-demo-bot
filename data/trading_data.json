@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.8237,
+      "current_price_inr": 7.8498,
       "entry_fee_inr": 3.0205136587237553,
       "score": 43.42,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,22 +13,23 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 335127.6,
+      "current_price_inr": 334735.2,
       "entry_fee_inr": 3.0003337170745286,
       "score": 40.28,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
-    },
-    "ALGOUSDT": {
-      "symbol": "ALGOUSDT",
-      "qty": 344.37789642314124,
-      "entry_price_inr": 9.135,
-      "current_price_inr": 9.045,
-      "entry_fee_inr": 3.1490411249503456,
-      "score": 88.03,
-      "entry_time": "2026-12-03T11:57:03.351890+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T12:09:28.486028+00:00",
+      "symbol": "ALGOUSDT",
+      "side": "SELL",
+      "price_inr": 8.927999999999999,
+      "qty": 344.37789642314124,
+      "fee_inr": 3.0746058592658048,
+      "pnl_inr": -77.50987154380684,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-03T11:57:03.351907+00:00",
       "symbol": "ALGOUSDT",
@@ -2140,14 +2141,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 695.5852,
+  "cash_inr": 3767.1164534065388,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000946,
-      "price_inr": 0.08514000000000001,
+      "price_usdt": 0.000931,
+      "price_inr": 0.08379,
       "candle_close_usdt": 0.000947,
       "rsi": 65.77840005432576,
       "momentum_3": 4.180418041804179,
@@ -2160,8 +2161,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.1019,
-      "price_inr": 9.171000000000001,
+      "price_usdt": 0.1005,
+      "price_inr": 9.045,
       "candle_close_usdt": 0.1009,
       "rsi": 66.3841979143109,
       "momentum_3": 1.0010010010010006,
@@ -2174,8 +2175,8 @@
     },
     {
       "symbol": "APEUSDT",
-      "price_usdt": 0.053,
-      "price_inr": 4.77,
+      "price_usdt": 0.0527,
+      "price_inr": 4.742999999999999,
       "candle_close_usdt": 0.053,
       "rsi": 58.54495384580219,
       "momentum_3": 0.37878787878786735,
@@ -2188,8 +2189,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 46.03,
-      "price_inr": 4142.7,
+      "price_usdt": 45.91,
+      "price_inr": 4131.9,
       "candle_close_usdt": 45.96,
       "rsi": 66.40485306143904,
       "momentum_3": 1.2780960775672146,
@@ -2202,8 +2203,8 @@
     },
     {
       "symbol": "PNUTUSDT",
-      "price_usdt": 0.0276,
-      "price_inr": 2.484,
+      "price_usdt": 0.0275,
+      "price_inr": 2.475,
       "candle_close_usdt": 0.0276,
       "rsi": 63.477825323033265,
       "momentum_3": 0.7299270072992581,
@@ -2216,8 +2217,8 @@
     },
     {
       "symbol": "SENTUSDT",
-      "price_usdt": 0.02445,
-      "price_inr": 2.2005,
+      "price_usdt": 0.02442,
+      "price_inr": 2.1978,
       "candle_close_usdt": 0.02448,
       "rsi": 56.769125622259885,
       "momentum_3": 0.0,
@@ -2230,8 +2231,8 @@
     },
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.468e-05,
-      "price_inr": 0.0022212,
+      "price_usdt": 2.45e-05,
+      "price_inr": 0.002205,
       "candle_close_usdt": 2.476e-05,
       "rsi": 60.802531880939945,
       "momentum_3": 0.5278116118554665,
@@ -2244,8 +2245,8 @@
     },
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0555,
-      "price_inr": 4.995,
+      "price_usdt": 0.0552,
+      "price_inr": 4.968,
       "candle_close_usdt": 0.0557,
       "rsi": 64.87396268061917,
       "momentum_3": 0.3603603603603567,
@@ -2258,8 +2259,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03251,
-      "price_inr": 2.9259,
+      "price_usdt": 0.03259,
+      "price_inr": 2.9331,
       "candle_close_usdt": 0.03246,
       "rsi": 59.77310234620886,
       "momentum_3": 0.8387698042870539,
@@ -2272,8 +2273,8 @@
     },
     {
       "symbol": "NIGHTUSDT",
-      "price_usdt": 0.04595,
-      "price_inr": 4.1354999999999995,
+      "price_usdt": 0.04584,
+      "price_inr": 4.1255999999999995,
       "candle_close_usdt": 0.04601,
       "rsi": 66.15943662842886,
       "momentum_3": 0.7665352606220033,
@@ -2285,26 +2286,26 @@
       "candle_id": 1796299200000
     }
   ],
-  "status": "BUY: ALGOUSDT",
+  "status": "SELL: ALGOUSDT - Stop Loss",
   "last_processed_candle": 1796299200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9233.7336,
-  "equity_inr": 9929.3188,
+  "market_value_inr": 6125.5272,
+  "equity_inr": 9892.6437,
   "available_balance_inr": 695.5852,
-  "unrealized_pnl_inr": 63.8451,
+  "unrealized_pnl_inr": 104.6799,
   "realized_pnl_inr": -134.5264,
-  "total_pnl_inr": -70.6812,
+  "total_pnl_inr": -107.3563,
   "total_fees_inr": 667.7035,
   "total_trades": 211,
   "completed_trades": 104,
   "winning_trades": 38,
   "losing_trades": 66,
   "win_rate": 36.54,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2315,7 +2316,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9269.2259
+    "market_value_inr": 9234.7946
   },
-  "updated_at": "2026-12-03T12:07:41.681953+00:00"
+  "updated_at": "2026-12-03T12:09:50.411280+00:00"
 }
