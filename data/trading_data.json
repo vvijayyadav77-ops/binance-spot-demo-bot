@@ -13,7 +13,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12714.300000000001,
+      "current_price_inr": 12705.3,
       "entry_fee_inr": 3.0752291653910877,
       "score": 70.57,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ATUSDT",
       "qty": 613.123537952493,
       "entry_price_inr": 5.04,
-      "current_price_inr": 5.085,
+      "current_price_inr": 5.093999999999999,
       "entry_fee_inr": 3.0932358671477123,
       "score": 63.23,
       "entry_time": "2026-12-03T04:35:45.297186+00:00"
@@ -1972,12 +1972,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9268.5529,
-  "equity_inr": 9799.5403,
+  "market_value_inr": 9271.8931,
+  "equity_inr": 9802.8805,
   "available_balance_inr": 530.9874,
-  "unrealized_pnl_inr": 24.8211,
+  "unrealized_pnl_inr": 28.1614,
   "realized_pnl_inr": -225.2809,
-  "total_pnl_inr": -200.4597,
+  "total_pnl_inr": -197.1195,
   "total_fees_inr": 570.0245,
   "total_trades": 179,
   "completed_trades": 88,
@@ -1997,5 +1997,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9263.892
   },
-  "updated_at": "2026-12-03T04:57:03.459189+00:00"
+  "updated_at": "2026-12-03T04:57:34.903403+00:00"
 }
