@@ -13,7 +13,7 @@
       "symbol": "ZECUSDT",
       "qty": 0.043504535944253755,
       "entry_price_inr": 70239.6,
-      "current_price_inr": 70157.7,
+      "current_price_inr": 70144.2,
       "entry_fee_inr": 3.0588000029129194,
       "score": 25,
       "entry_time": "2026-12-03T03:05:21.744719+00:00"
@@ -1893,12 +1893,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6144.7135,
-  "equity_inr": 9747.3161,
+  "market_value_inr": 6144.1262,
+  "equity_inr": 9746.7288,
   "available_balance_inr": 573.9697,
-  "unrealized_pnl_inr": 4.9018,
+  "unrealized_pnl_inr": 4.3145,
   "realized_pnl_inr": -171.6589,
-  "total_pnl_inr": -252.6839,
+  "total_pnl_inr": -253.2712,
   "total_fees_inr": 545.3968,
   "total_trades": 171,
   "completed_trades": 84,
@@ -1918,5 +1918,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9258.3677
   },
-  "updated_at": "2026-12-03T03:57:07.542643+00:00"
+  "updated_at": "2026-12-03T03:57:19.323101+00:00"
 }
