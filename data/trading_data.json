@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 408.51816675779236,
       "entry_price_inr": 7.469099999999999,
-      "current_price_inr": 7.4772,
+      "current_price_inr": 7.506,
       "entry_fee_inr": 3.0543173566873145,
       "score": 76.53,
       "entry_time": "2026-12-03T05:31:32.311509+00:00"
@@ -1994,12 +1994,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 3054.572,
-  "equity_inr": 9645.4673,
+  "market_value_inr": 3066.3374,
+  "equity_inr": 9657.2327,
   "available_balance_inr": 6590.8953,
-  "unrealized_pnl_inr": 0.2547,
+  "unrealized_pnl_inr": 12.02,
   "realized_pnl_inr": -354.7873,
-  "total_pnl_inr": -354.5327,
+  "total_pnl_inr": -342.7673,
   "total_fees_inr": 582.2022,
   "total_trades": 183,
   "completed_trades": 91,
@@ -2019,5 +2019,5 @@
     "entry_price_inr": null,
     "market_value_inr": 3051.263
   },
-  "updated_at": "2026-12-03T05:31:37.198725+00:00"
+  "updated_at": "2026-12-03T05:32:32.360359+00:00"
 }
