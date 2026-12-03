@@ -4,16 +4,16 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.8246,
+      "current_price_inr": 7.874099999999999,
       "entry_fee_inr": 3.0205136587237553,
-      "score": 43.26,
+      "score": 48.16,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
     },
     "PAXGUSDT": {
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 338642.1,
+      "current_price_inr": 338419.8,
       "entry_fee_inr": 3.0003337170745286,
       "score": 72.57,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -22,7 +22,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1362322.482691852,
       "entry_price_inr": 0.0022833,
-      "current_price_inr": 0.0023228999999999997,
+      "current_price_inr": 0.0023265,
       "entry_fee_inr": 3.113704629359665,
       "score": 91.23,
       "entry_time": "2026-12-03T13:10:06.430165+00:00"
@@ -2186,8 +2186,8 @@
   "top_momentum_coins": [
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0414,
-      "price_inr": 3.726,
+      "price_usdt": 0.0418,
+      "price_inr": 3.7619999999999996,
       "candle_close_usdt": 0.0409,
       "rsi": 65.9807365539217,
       "momentum_3": 4.071246819338414,
@@ -2200,8 +2200,8 @@
     },
     {
       "symbol": "INJUSDT",
-      "price_usdt": 6.232,
-      "price_inr": 560.88,
+      "price_usdt": 6.189,
+      "price_inr": 557.01,
       "candle_close_usdt": 6.202,
       "rsi": 69.06762397258032,
       "momentum_3": 5.118644067796607,
@@ -2214,8 +2214,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000974,
-      "price_inr": 0.08766,
+      "price_usdt": 0.000982,
+      "price_inr": 0.08838,
       "candle_close_usdt": 0.000974,
       "rsi": 64.27436643554068,
       "momentum_3": 5.297297297297288,
@@ -2228,8 +2228,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.1081,
-      "price_inr": 9.729000000000001,
+      "price_usdt": 0.1078,
+      "price_inr": 9.702,
       "candle_close_usdt": 0.1089,
       "rsi": 73.61250342901351,
       "momentum_3": 4.812319538017307,
@@ -2242,8 +2242,8 @@
     },
     {
       "symbol": "NEARUSDT",
-      "price_usdt": 3.222,
-      "price_inr": 289.98,
+      "price_usdt": 3.269,
+      "price_inr": 294.21000000000004,
       "candle_close_usdt": 3.187,
       "rsi": 61.16337503219172,
       "momentum_3": 4.014360313315923,
@@ -2256,8 +2256,8 @@
     },
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.554e-05,
-      "price_inr": 0.0022986,
+      "price_usdt": 2.584e-05,
+      "price_inr": 0.0023256,
       "candle_close_usdt": 2.558e-05,
       "rsi": 65.62287095759322,
       "momentum_3": 3.8149350649350655,
@@ -2270,8 +2270,8 @@
     },
     {
       "symbol": "HBARUSDT",
-      "price_usdt": 0.04919,
-      "price_inr": 4.427099999999999,
+      "price_usdt": 0.0494,
+      "price_inr": 4.446,
       "candle_close_usdt": 0.04897,
       "rsi": 60.954775954945354,
       "momentum_3": 2.6624737945492694,
@@ -2284,8 +2284,8 @@
     },
     {
       "symbol": "APTUSDT",
-      "price_usdt": 0.3635,
-      "price_inr": 32.714999999999996,
+      "price_usdt": 0.3652,
+      "price_inr": 32.868,
       "candle_close_usdt": 0.363,
       "rsi": 59.30202861248853,
       "momentum_3": 2.8328611898017053,
@@ -2297,9 +2297,23 @@
       "candle_id": 1796303100000
     },
     {
+      "symbol": "COINBUSDT",
+      "price_usdt": 95.03,
+      "price_inr": 8552.7,
+      "candle_close_usdt": 94.98,
+      "rsi": 60.2808206080771,
+      "momentum_3": 2.43744607420191,
+      "momentum_6": 2.1510002151000185,
+      "volume_ratio": 1.576229649555719,
+      "score": 88.64,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796303400000
+    },
+    {
       "symbol": "APEUSDT",
-      "price_usdt": 0.0531,
-      "price_inr": 4.779,
+      "price_usdt": 0.0536,
+      "price_inr": 4.824,
       "candle_close_usdt": 0.0529,
       "rsi": 57.108872667512685,
       "momentum_3": 2.7184466019417597,
@@ -2309,35 +2323,21 @@
       "bullish": true,
       "bearish": false,
       "candle_id": 1796303100000
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price_usdt": 0.03666,
-      "price_inr": 3.2994,
-      "candle_close_usdt": 0.03646,
-      "rsi": 82.56863546580583,
-      "momentum_3": 7.806031933766988,
-      "momentum_6": 8.965929468021528,
-      "volume_ratio": 1.7771792529706882,
-      "score": 85,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796303100000
     }
   ],
   "status": "BUY: DOGSUSDT",
-  "last_processed_candle": 1796303100000,
+  "last_processed_candle": 1796303400000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9315.6549,
-  "equity_inr": 9914.2639,
+  "market_value_inr": 9337.9916,
+  "equity_inr": 9936.6006,
   "available_balance_inr": 598.609,
-  "unrealized_pnl_inr": 181.1029,
+  "unrealized_pnl_inr": 203.4396,
   "realized_pnl_inr": -266.8391,
-  "total_pnl_inr": -85.7361,
+  "total_pnl_inr": -63.3994,
   "total_fees_inr": 680.105,
   "total_trades": 215,
   "completed_trades": 106,
@@ -2355,7 +2355,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9273.4778
+    "market_value_inr": 9318.8345
   },
-  "updated_at": "2026-12-03T13:13:42.441097+00:00"
+  "updated_at": "2026-12-03T13:15:52.996604+00:00"
 }
