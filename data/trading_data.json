@@ -13,7 +13,7 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 338317.2,
+      "current_price_inr": 338155.2,
       "entry_fee_inr": 3.0003337170745286,
       "score": 70.95,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -2333,12 +2333,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6159.4819,
-  "equity_inr": 9805.5529,
+  "market_value_inr": 6158.0102,
+  "equity_inr": 9804.0812,
   "available_balance_inr": 598.609,
-  "unrealized_pnl_inr": 138.6345,
+  "unrealized_pnl_inr": 137.1629,
   "realized_pnl_inr": -266.8391,
-  "total_pnl_inr": -194.4471,
+  "total_pnl_inr": -195.9188,
   "total_fees_inr": 680.105,
   "total_trades": 215,
   "completed_trades": 106,
@@ -2358,5 +2358,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9231.5105
   },
-  "updated_at": "2026-12-03T13:37:15.442972+00:00"
+  "updated_at": "2026-12-03T13:38:12.481461+00:00"
 }
