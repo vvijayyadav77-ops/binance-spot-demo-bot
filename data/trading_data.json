@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.753500000000001,
+      "current_price_inr": 7.7445,
       "entry_fee_inr": 3.0205136587237553,
       "score": 62.81,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,22 +13,23 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 336076.2,
+      "current_price_inr": 336117.6,
       "entry_fee_inr": 3.0003337170745286,
       "score": 47.04,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
-    },
-    "STRKUSDT": {
-      "symbol": "STRKUSDT",
-      "qty": 1060.1120216082975,
-      "entry_price_inr": 2.8611,
-      "current_price_inr": 2.9268,
-      "entry_fee_inr": 3.0361226276511517,
-      "score": 89.35,
-      "entry_time": "2026-12-03T11:16:29.418938+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T11:18:50.413524+00:00",
+      "symbol": "STRKUSDT",
+      "side": "SELL",
+      "price_inr": 2.9556,
+      "qty": 1060.1120216082975,
+      "fee_inr": 3.1332670910654845,
+      "pnl_inr": 94.01119632326775,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-03T11:16:29.418964+00:00",
       "symbol": "STRKUSDT",
@@ -2080,14 +2081,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 444.8071,
+  "cash_inr": 3574.9409239744186,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03179,
-      "price_inr": 2.8611,
+      "price_usdt": 0.03257,
+      "price_inr": 2.9313000000000002,
       "candle_close_usdt": 0.03176,
       "rsi": 67.32752194481786,
       "momentum_3": 3.3181522446323886,
@@ -2100,8 +2101,8 @@
     },
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.7,
-      "price_inr": 62.99999999999999,
+      "price_usdt": 0.689,
+      "price_inr": 62.01,
       "candle_close_usdt": 0.7,
       "rsi": 63.5702382653997,
       "momentum_3": 0.5747126436781658,
@@ -2114,8 +2115,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 44.68,
-      "price_inr": 4021.2,
+      "price_usdt": 44.87,
+      "price_inr": 4038.2999999999997,
       "candle_close_usdt": 44.67,
       "rsi": 56.04739811599196,
       "momentum_3": -0.2901785714285565,
@@ -2142,8 +2143,8 @@
     },
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0535,
-      "price_inr": 4.8149999999999995,
+      "price_usdt": 0.0539,
+      "price_inr": 4.851,
       "candle_close_usdt": 0.0535,
       "rsi": 55.157787234946525,
       "momentum_3": -0.5576208178438735,
@@ -2156,8 +2157,8 @@
     },
     {
       "symbol": "FFUSDT",
-      "price_usdt": 0.08639,
-      "price_inr": 7.775099999999999,
+      "price_usdt": 0.08615,
+      "price_inr": 7.753500000000001,
       "candle_close_usdt": 0.08634,
       "rsi": 60.90418828081427,
       "momentum_3": -0.4037374553005013,
@@ -2212,8 +2213,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3731.01,
-      "price_inr": 335790.9,
+      "price_usdt": 3733.03,
+      "price_inr": 335972.7,
       "candle_close_usdt": 3731.01,
       "rsi": 80.43689847230729,
       "momentum_3": 0.2194561141494189,
@@ -2225,26 +2226,26 @@
       "candle_id": 1796296200000
     }
   ],
-  "status": "BUY: STRKUSDT",
+  "status": "SELL: STRKUSDT - Take Profit",
   "last_processed_candle": 1796296200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9202.6027,
-  "equity_inr": 9647.4098,
+  "market_value_inr": 6096.7063,
+  "equity_inr": 9671.6472,
   "available_balance_inr": 444.8071,
-  "unrealized_pnl_inr": 145.6327,
+  "unrealized_pnl_inr": 75.8589,
   "realized_pnl_inr": -498.2229,
-  "total_pnl_inr": -352.5902,
+  "total_pnl_inr": -328.3528,
   "total_fees_inr": 648.8188,
   "total_trades": 205,
   "completed_trades": 101,
   "winning_trades": 35,
   "losing_trades": 66,
   "win_rate": 34.65,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2255,7 +2256,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9139.9125
+    "market_value_inr": 9207.3732
   },
-  "updated_at": "2026-12-03T11:17:28.564267+00:00"
+  "updated_at": "2026-12-03T11:19:02.163066+00:00"
 }
