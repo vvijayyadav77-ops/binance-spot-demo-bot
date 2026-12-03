@@ -22,7 +22,7 @@
       "symbol": "ARBUSDT",
       "qty": 299.7757253296855,
       "entry_price_inr": 10.539,
-      "current_price_inr": 10.557,
+      "current_price_inr": 10.575,
       "entry_fee_inr": 3.1624988681176736,
       "score": 86.11,
       "entry_time": "2026-12-03T14:11:07.452156+00:00"
@@ -2412,12 +2412,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9406.795,
-  "equity_inr": 9959.7156,
+  "market_value_inr": 9412.191,
+  "equity_inr": 9965.1116,
   "available_balance_inr": 552.9206,
-  "unrealized_pnl_inr": 68.8549,
+  "unrealized_pnl_inr": 74.2509,
   "realized_pnl_inr": -109.1394,
-  "total_pnl_inr": -40.2844,
+  "total_pnl_inr": -34.8884,
   "total_fees_inr": 705.1834,
   "total_trades": 223,
   "completed_trades": 110,
@@ -2437,5 +2437,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9431.5182
   },
-  "updated_at": "2026-12-03T14:16:53.961861+00:00"
+  "updated_at": "2026-12-03T14:17:08.619392+00:00"
 }
