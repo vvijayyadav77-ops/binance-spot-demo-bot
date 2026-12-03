@@ -4,7 +4,7 @@
       "symbol": "SNDKBUSDT",
       "qty": 0.36869490085667395,
       "entry_price_inr": 8278.2,
-      "current_price_inr": 8198.1,
+      "current_price_inr": 8197.2,
       "entry_fee_inr": 3.0551853135853038,
       "score": 55,
       "entry_time": "2026-12-03T09:23:23.043267+00:00"
@@ -13,7 +13,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.6734,
+      "current_price_inr": 7.6725,
       "entry_fee_inr": 3.0205136587237553,
       "score": 84.25,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -2113,12 +2113,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6037.9688,
-  "equity_inr": 9481.1156,
+  "market_value_inr": 6037.2833,
+  "equity_inr": 9480.4301,
   "available_balance_inr": 447.3587,
-  "unrealized_pnl_inr": -37.7302,
+  "unrealized_pnl_inr": -38.4157,
   "realized_pnl_inr": -419.8212,
-  "total_pnl_inr": -518.8844,
+  "total_pnl_inr": -519.5699,
   "total_fees_inr": 612.6844,
   "total_trades": 193,
   "completed_trades": 95,
@@ -2138,5 +2138,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9049.5702
   },
-  "updated_at": "2026-12-03T09:45:25.845321+00:00"
+  "updated_at": "2026-12-03T09:45:35.904906+00:00"
 }
