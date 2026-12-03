@@ -13,7 +13,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.374829863183656,
       "entry_price_inr": 711.0,
-      "current_price_inr": 718.2,
+      "current_price_inr": 717.3,
       "entry_fee_inr": 3.1136176503739534,
       "score": 84.66,
       "entry_time": "2026-12-03T00:30:08.682678+00:00"
@@ -1713,12 +1713,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6345.5401,
-  "equity_inr": 9685.6529,
+  "market_value_inr": 6341.6028,
+  "equity_inr": 9681.7155,
   "available_balance_inr": 308.6355,
-  "unrealized_pnl_inr": 66.0791,
+  "unrealized_pnl_inr": 62.1418,
   "realized_pnl_inr": -326.1393,
-  "total_pnl_inr": -314.3471,
+  "total_pnl_inr": -318.2845,
   "total_fees_inr": 489.6774,
   "total_trades": 153,
   "completed_trades": 75,
@@ -1738,5 +1738,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9432.7979
   },
-  "updated_at": "2026-12-03T01:07:34.878221+00:00"
+  "updated_at": "2026-12-03T01:08:12.120922+00:00"
 }
