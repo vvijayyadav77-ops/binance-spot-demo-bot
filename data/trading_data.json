@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.7499,
+      "current_price_inr": 7.753500000000001,
       "entry_fee_inr": 3.0205136587237553,
       "score": 40.64,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ALGOUSDT",
       "qty": 353.5427365564399,
       "entry_price_inr": 8.766,
-      "current_price_inr": 8.963999999999999,
+      "current_price_inr": 9.0,
       "entry_fee_inr": 3.1022578865402926,
       "score": 72.18,
       "entry_time": "2026-12-03T11:35:46.787508+00:00"
@@ -2272,12 +2272,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9264.2163,
-  "equity_inr": 9853.851,
+  "market_value_inr": 9278.3585,
+  "equity_inr": 9867.9932,
   "available_balance_inr": 589.6347,
-  "unrealized_pnl_inr": 141.111,
+  "unrealized_pnl_inr": 155.2532,
   "realized_pnl_inr": -287.2601,
-  "total_pnl_inr": -146.149,
+  "total_pnl_inr": -132.0068,
   "total_fees_inr": 661.2962,
   "total_trades": 209,
   "completed_trades": 103,
@@ -2297,5 +2297,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9234.5164
   },
-  "updated_at": "2026-12-03T11:50:31.905440+00:00"
+  "updated_at": "2026-12-03T11:51:01.603000+00:00"
 }
