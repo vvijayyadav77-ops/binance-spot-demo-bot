@@ -4,7 +4,7 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.7565999999999997,
+      "current_price_inr": 3.7548,
       "entry_fee_inr": 3.1549275619569515,
       "score": 63.61,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
@@ -13,7 +13,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.123657039046052,
       "entry_price_inr": 761.4000000000001,
-      "current_price_inr": 765.0,
+      "current_price_inr": 765.9,
       "entry_fee_inr": 3.1428953648945592,
       "score": 78.2,
       "entry_time": "2026-12-03T14:47:03.576243+00:00"
@@ -2493,12 +2493,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6310.9074,
-  "equity_inr": 10006.6535,
+  "market_value_inr": 6313.1063,
+  "equity_inr": 10008.8524,
   "available_balance_inr": 3695.7461,
-  "unrealized_pnl_inr": 13.0844,
+  "unrealized_pnl_inr": 15.2834,
   "realized_pnl_inr": -6.4311,
-  "total_pnl_inr": 6.6535,
+  "total_pnl_inr": 8.8524,
   "total_fees_inr": 733.6502,
   "total_trades": 232,
   "completed_trades": 115,
@@ -2518,5 +2518,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6364.0394
   },
-  "updated_at": "2026-12-03T14:59:36.980931+00:00"
+  "updated_at": "2026-12-03T15:00:08.714138+00:00"
 }
