@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1352282.6922664081,
       "entry_price_inr": 0.0022761,
-      "current_price_inr": 0.0023022,
+      "current_price_inr": 0.002304,
       "entry_fee_inr": 3.0810116475150866,
       "score": 78.56,
       "entry_time": "2026-12-03T02:12:02.578390+00:00"
@@ -13,7 +13,7 @@
       "symbol": "ZECUSDT",
       "qty": 0.043504535944253755,
       "entry_price_inr": 70239.6,
-      "current_price_inr": 70377.3,
+      "current_price_inr": 70334.1,
       "entry_fee_inr": 3.0588000029129194,
       "score": 40.59,
       "entry_time": "2026-12-03T03:05:21.744719+00:00"
@@ -22,7 +22,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.382099999999999,
+      "current_price_inr": 4.3713,
       "entry_fee_inr": 3.0752666758712834,
       "score": 81.55,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -1932,12 +1932,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9259.8198,
-  "equity_inr": 9731.719,
+  "market_value_inr": 9252.7717,
+  "equity_inr": 9724.6709,
   "available_balance_inr": 471.8992,
-  "unrealized_pnl_inr": 44.7415,
+  "unrealized_pnl_inr": 37.6934,
   "realized_pnl_inr": -313.0225,
-  "total_pnl_inr": -268.281,
+  "total_pnl_inr": -275.3291,
   "total_fees_inr": 557.6222,
   "total_trades": 175,
   "completed_trades": 86,
@@ -1957,5 +1957,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9273.1321
   },
-  "updated_at": "2026-12-03T04:10:21.804618+00:00"
+  "updated_at": "2026-12-03T04:11:18.582352+00:00"
 }
