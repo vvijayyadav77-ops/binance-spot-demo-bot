@@ -22,7 +22,7 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13385.699999999999,
+      "current_price_inr": 13377.599999999999,
       "entry_fee_inr": 3.16584333489261,
       "score": 74.07,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
@@ -1592,12 +1592,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9537.6488,
-  "equity_inr": 10009.1719,
+  "market_value_inr": 9535.7235,
+  "equity_inr": 10007.2466,
   "available_balance_inr": 471.5231,
-  "unrealized_pnl_inr": -13.2076,
+  "unrealized_pnl_inr": -15.133,
   "realized_pnl_inr": 22.3793,
-  "total_pnl_inr": 9.1719,
+  "total_pnl_inr": 7.2466,
   "total_fees_inr": 452.3131,
   "total_trades": 141,
   "completed_trades": 69,
@@ -1617,5 +1617,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9533.3023
   },
-  "updated_at": "2026-12-03T00:14:45.149882+00:00"
+  "updated_at": "2026-12-03T00:14:51.027628+00:00"
 }
