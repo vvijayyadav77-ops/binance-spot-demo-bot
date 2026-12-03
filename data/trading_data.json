@@ -13,7 +13,7 @@
       "symbol": "VANAUSDT",
       "qty": 50.25673979100325,
       "entry_price_inr": 60.75000000000001,
-      "current_price_inr": 60.93000000000001,
+      "current_price_inr": 60.84,
       "entry_fee_inr": 3.0561530953988463,
       "score": 76.39,
       "entry_time": "2026-12-03T09:23:23.043256+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SNDKBUSDT",
       "qty": 0.36869490085667395,
       "entry_price_inr": 8278.2,
-      "current_price_inr": 8299.8,
+      "current_price_inr": 8300.7,
       "entry_fee_inr": 3.0551853135853038,
       "score": 47.14,
       "entry_time": "2026-12-03T09:23:23.043267+00:00"
@@ -1946,8 +1946,8 @@
   "top_momentum_coins": [
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.679,
-      "price_inr": 61.11000000000001,
+      "price_usdt": 0.677,
+      "price_inr": 60.93000000000001,
       "candle_close_usdt": 0.678,
       "rsi": 59.52313367441808,
       "momentum_3": 0.7429420505200568,
@@ -1974,8 +1974,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 43.95,
-      "price_inr": 3955.5000000000005,
+      "price_usdt": 43.68,
+      "price_inr": 3931.2,
       "candle_close_usdt": 43.82,
       "rsi": 57.0834324286725,
       "momentum_3": 0.991011753860338,
@@ -1988,8 +1988,8 @@
     },
     {
       "symbol": "FFUSDT",
-      "price_usdt": 0.08414,
-      "price_inr": 7.5726,
+      "price_usdt": 0.08404,
+      "price_inr": 7.5636,
       "candle_close_usdt": 0.08397,
       "rsi": 57.76600056659388,
       "momentum_3": -0.09518143961927406,
@@ -2002,8 +2002,8 @@
     },
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0425,
-      "price_inr": 3.825,
+      "price_usdt": 0.0418,
+      "price_inr": 3.7619999999999996,
       "candle_close_usdt": 0.0427,
       "rsi": 55.68677227425973,
       "momentum_3": 0.23474178403757318,
@@ -2030,8 +2030,8 @@
     },
     {
       "symbol": "PARTIUSDT",
-      "price_usdt": 0.0298,
-      "price_inr": 2.682,
+      "price_usdt": 0.0299,
+      "price_inr": 2.691,
       "candle_close_usdt": 0.0298,
       "rsi": 53.194100044712606,
       "momentum_3": -0.9966777408637828,
@@ -2058,8 +2058,8 @@
     },
     {
       "symbol": "SNXXBUSDT",
-      "price_usdt": 2.19,
-      "price_inr": 197.1,
+      "price_usdt": 2.21,
+      "price_inr": 198.9,
       "candle_close_usdt": 2.2,
       "rsi": 50.35936216950019,
       "momentum_3": -1.7857142857142905,
@@ -2072,8 +2072,8 @@
     },
     {
       "symbol": "SNDKBUSDT",
-      "price_usdt": 91.69,
-      "price_inr": 8252.1,
+      "price_usdt": 92.22,
+      "price_inr": 8299.8,
       "candle_close_usdt": 91.86,
       "rsi": 49.5835792367941,
       "momentum_3": -1.0342598577892659,
@@ -2086,18 +2086,18 @@
     }
   ],
   "status": "BUY: SNDKBUSDT",
-  "last_processed_candle": 1796289900000,
+  "last_processed_candle": 1796290200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9176.3012,
-  "equity_inr": 9661.9085,
+  "market_value_inr": 9172.1099,
+  "equity_inr": 9657.7172,
   "available_balance_inr": 485.6073,
-  "unrealized_pnl_inr": 7.8416,
+  "unrealized_pnl_inr": 3.6503,
   "realized_pnl_inr": -345.9331,
-  "total_pnl_inr": -338.0915,
+  "total_pnl_inr": -342.2828,
   "total_fees_inr": 606.6787,
   "total_trades": 191,
   "completed_trades": 94,
@@ -2115,7 +2115,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9140.122
+    "market_value_inr": 9176.3012
   },
-  "updated_at": "2026-12-03T09:33:42.386864+00:00"
+  "updated_at": "2026-12-03T09:35:17.402156+00:00"
 }
