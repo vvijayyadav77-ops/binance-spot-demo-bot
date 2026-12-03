@@ -4,7 +4,7 @@
       "symbol": "SNXXBUSDT",
       "qty": 15.994325812158907,
       "entry_price_inr": 193.5,
-      "current_price_inr": 197.1,
+      "current_price_inr": 198.00000000000003,
       "entry_fee_inr": 3.098000044697446,
       "score": 47.41,
       "entry_time": "2026-12-03T01:46:34.177650+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ZECUSDT",
       "qty": 0.043504535944253755,
       "entry_price_inr": 70239.6,
-      "current_price_inr": 70240.5,
+      "current_price_inr": 70263.0,
       "entry_fee_inr": 3.0588000029129194,
       "score": 40.09,
       "entry_time": "2026-12-03T03:05:21.744719+00:00"
@@ -1852,12 +1852,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9269.1538,
-  "equity_inr": 9664.4486,
+  "market_value_inr": 9284.5276,
+  "equity_inr": 9679.8224,
   "available_balance_inr": 395.2948,
-  "unrealized_pnl_inr": 31.3422,
+  "unrealized_pnl_inr": 46.7159,
   "realized_pnl_inr": -366.8937,
-  "total_pnl_inr": -335.5514,
+  "total_pnl_inr": -320.1776,
   "total_fees_inr": 532.8171,
   "total_trades": 167,
   "completed_trades": 82,
@@ -1877,5 +1877,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9253.8551
   },
-  "updated_at": "2026-12-03T03:40:52.103739+00:00"
+  "updated_at": "2026-12-03T03:41:06.592297+00:00"
 }
