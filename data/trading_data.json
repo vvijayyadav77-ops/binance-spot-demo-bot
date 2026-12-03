@@ -22,7 +22,7 @@
       "symbol": "MEMEUSDT",
       "qty": 54490.41047243027,
       "entry_price_inr": 0.056069999999999995,
-      "current_price_inr": 0.05661,
+      "current_price_inr": 0.05598,
       "entry_fee_inr": 3.058335650840005,
       "score": 90,
       "entry_time": "2026-12-03T02:42:10.110742+00:00"
@@ -1832,12 +1832,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9286.3246,
-  "equity_inr": 9737.1897,
+  "market_value_inr": 9251.9956,
+  "equity_inr": 9702.8607,
   "available_balance_inr": 450.8651,
-  "unrealized_pnl_inr": 48.9773,
+  "unrealized_pnl_inr": 14.6483,
   "realized_pnl_inr": -311.7877,
-  "total_pnl_inr": -262.8103,
+  "total_pnl_inr": -297.1393,
   "total_fees_inr": 526.7521,
   "total_trades": 165,
   "completed_trades": 81,
@@ -1857,5 +1857,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9269.5315
   },
-  "updated_at": "2026-12-03T02:47:05.384100+00:00"
+  "updated_at": "2026-12-03T02:47:46.539897+00:00"
 }
