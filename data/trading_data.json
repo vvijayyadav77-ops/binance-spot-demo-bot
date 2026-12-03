@@ -4,7 +4,7 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.7692,
+      "current_price_inr": 3.7863,
       "entry_fee_inr": 3.1549275619569515,
       "score": 60,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
@@ -13,7 +13,7 @@
       "symbol": "ZECUSDT",
       "qty": 0.04113391325461444,
       "entry_price_inr": 76354.2,
-      "current_price_inr": 77579.1,
+      "current_price_inr": 78321.6,
       "entry_fee_inr": 3.143890930355838,
       "score": 81.77,
       "entry_time": "2026-12-03T14:47:03.576198+00:00"
@@ -2492,12 +2492,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9520.0485,
-  "equity_inr": 9981.5874,
+  "market_value_inr": 9564.9579,
+  "equity_inr": 10026.4968,
   "available_balance_inr": 461.5389,
-  "unrealized_pnl_inr": 78.3346,
+  "unrealized_pnl_inr": 123.244,
   "realized_pnl_inr": -96.7473,
-  "total_pnl_inr": -18.4126,
+  "total_pnl_inr": 26.4968,
   "total_fees_inr": 730.4128,
   "total_trades": 231,
   "completed_trades": 114,
@@ -2517,5 +2517,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9506.2043
   },
-  "updated_at": "2026-12-03T14:54:31.376990+00:00"
+  "updated_at": "2026-12-03T14:55:17.977809+00:00"
 }
