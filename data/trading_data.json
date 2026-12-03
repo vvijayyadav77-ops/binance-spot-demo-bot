@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.8921,
+      "current_price_inr": 7.8839999999999995,
       "entry_fee_inr": 3.0205136587237553,
       "score": 62.32,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,22 +13,23 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 335899.8,
+      "current_price_inr": 336027.6,
       "entry_fee_inr": 3.0003337170745286,
       "score": 25,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
-    },
-    "ZECUSDT": {
-      "symbol": "ZECUSDT",
-      "qty": 0.045907230104314946,
-      "entry_price_inr": 68210.1,
-      "current_price_inr": 69998.4,
-      "entry_fee_inr": 3.134471227365699,
-      "score": 76.38,
-      "entry_time": "2026-12-03T13:46:49.433393+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T14:02:17.251580+00:00",
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "price_inr": 70288.2,
+      "qty": 0.045907230104314946,
+      "fee_inr": 3.22673657101811,
+      "pnl_inr": 89.03860708139301,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-03T13:46:49.433413+00:00",
       "symbol": "ZECUSDT",
@@ -2220,7 +2221,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 600.0973,
+  "cash_inr": 3823.6071344470915,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -2365,26 +2366,26 @@
       "candle_id": 1796306100000
     }
   ],
-  "status": "BUY: ZECUSDT",
+  "status": "SELL: ZECUSDT - Take Profit",
   "last_processed_candle": 1796306100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9366.1619,
-  "equity_inr": 9966.2592,
+  "market_value_inr": 6150.7072,
+  "equity_inr": 9974.3143,
   "available_balance_inr": 600.0973,
-  "unrealized_pnl_inr": 210.8433,
+  "unrealized_pnl_inr": 129.8598,
   "realized_pnl_inr": -244.5843,
-  "total_pnl_inr": -33.7408,
+  "total_pnl_inr": -25.6857,
   "total_fees_inr": 692.5894,
   "total_trades": 219,
   "completed_trades": 108,
   "winning_trades": 39,
   "losing_trades": 69,
   "win_rate": 36.11,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2397,5 +2398,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9317.5919
   },
-  "updated_at": "2026-12-03T14:01:38.457521+00:00"
+  "updated_at": "2026-12-03T14:02:21.180545+00:00"
 }
