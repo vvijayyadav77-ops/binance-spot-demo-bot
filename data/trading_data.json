@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1352282.6922664081,
       "entry_price_inr": 0.0022761,
-      "current_price_inr": 0.00234,
+      "current_price_inr": 0.0023409,
       "entry_fee_inr": 3.0810116475150866,
       "score": 77.21,
       "entry_time": "2026-12-03T02:12:02.578390+00:00"
@@ -13,7 +13,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.372199999999999,
+      "current_price_inr": 4.3731,
       "entry_fee_inr": 3.0752666758712834,
       "score": 73.26,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12717.9,
+      "current_price_inr": 12711.6,
       "entry_fee_inr": 3.0752291653910877,
       "score": 70.89,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -1952,12 +1952,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9319.8338,
-  "equity_inr": 9753.6998,
+  "market_value_inr": 9320.1599,
+  "equity_inr": 9754.0259,
   "available_balance_inr": 433.866,
-  "unrealized_pnl_inr": 88.3263,
+  "unrealized_pnl_inr": 88.6524,
   "realized_pnl_inr": -334.6266,
-  "total_pnl_inr": -246.3002,
+  "total_pnl_inr": -245.9741,
   "total_fees_inr": 563.7377,
   "total_trades": 177,
   "completed_trades": 87,
@@ -1977,5 +1977,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9299.9334
   },
-  "updated_at": "2026-12-03T04:29:38.451062+00:00"
+  "updated_at": "2026-12-03T04:29:48.302941+00:00"
 }
