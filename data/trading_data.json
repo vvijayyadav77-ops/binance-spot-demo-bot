@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.8290999999999995,
+      "current_price_inr": 7.7958,
       "entry_fee_inr": 3.0205136587237553,
       "score": 35,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,7 +13,7 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.7683,
+      "current_price_inr": 3.7521,
       "entry_fee_inr": 3.1549275619569515,
       "score": 63.45,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ARBUSDT",
       "qty": 299.7757253296855,
       "entry_price_inr": 10.539,
-      "current_price_inr": 10.683,
+      "current_price_inr": 10.647,
       "entry_fee_inr": 3.1624988681176736,
       "score": 85.12,
       "entry_time": "2026-12-03T14:11:07.452156+00:00"
@@ -2412,12 +2412,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9445.1999,
-  "equity_inr": 9998.1205,
+  "market_value_inr": 9407.7109,
+  "equity_inr": 9960.6315,
   "available_balance_inr": 552.9206,
-  "unrealized_pnl_inr": 107.2598,
+  "unrealized_pnl_inr": 69.7708,
   "realized_pnl_inr": -109.1394,
-  "total_pnl_inr": -1.8795,
+  "total_pnl_inr": -39.3685,
   "total_fees_inr": 705.1834,
   "total_trades": 223,
   "completed_trades": 110,
@@ -2437,5 +2437,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9415.1262
   },
-  "updated_at": "2026-12-03T14:20:58.073256+00:00"
+  "updated_at": "2026-12-03T14:21:51.413131+00:00"
 }
