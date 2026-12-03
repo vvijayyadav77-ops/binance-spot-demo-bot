@@ -4,7 +4,7 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.7881,
+      "current_price_inr": 3.7844999999999995,
       "entry_fee_inr": 3.1549275619569515,
       "score": 78.83,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
@@ -2454,12 +2454,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 3182.7762,
-  "equity_inr": 9931.1014,
+  "market_value_inr": 3179.7514,
+  "equity_inr": 9928.0766,
   "available_balance_inr": 6748.3252,
-  "unrealized_pnl_inr": 27.8486,
+  "unrealized_pnl_inr": 24.8239,
   "realized_pnl_inr": -96.7473,
-  "total_pnl_inr": -68.8986,
+  "total_pnl_inr": -71.9234,
   "total_fees_inr": 724.126,
   "total_trades": 229,
   "completed_trades": 114,
@@ -2479,5 +2479,5 @@
     "entry_price_inr": null,
     "market_value_inr": 3175.9705
   },
-  "updated_at": "2026-12-03T14:45:22.721210+00:00"
+  "updated_at": "2026-12-03T14:45:42.440753+00:00"
 }
