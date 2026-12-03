@@ -4,7 +4,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.338900000000001,
+      "current_price_inr": 4.3398,
       "entry_fee_inr": 3.0752666758712834,
       "score": 40,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -13,7 +13,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12687.3,
+      "current_price_inr": 12690.0,
       "entry_fee_inr": 3.0752291653910877,
       "score": 40,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ATUSDT",
       "qty": 613.123537952493,
       "entry_price_inr": 5.04,
-      "current_price_inr": 5.022,
+      "current_price_inr": 5.031,
       "entry_fee_inr": 3.0932358671477123,
       "score": 55,
       "entry_time": "2026-12-03T04:35:45.297186+00:00"
@@ -1826,8 +1826,8 @@
   "top_momentum_coins": [
     {
       "symbol": "RAREUSDT",
-      "price_usdt": 0.01117,
-      "price_inr": 1.0052999999999999,
+      "price_usdt": 0.01104,
+      "price_inr": 0.9935999999999999,
       "candle_close_usdt": 0.01133,
       "rsi": 72.48688685267906,
       "momentum_3": 2.5339366515837014,
@@ -1840,8 +1840,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01375,
-      "price_inr": 1.2375,
+      "price_usdt": 0.01371,
+      "price_inr": 1.2339,
       "candle_close_usdt": 0.01379,
       "rsi": 62.77040202117015,
       "momentum_3": 0.8040935672514626,
@@ -1868,8 +1868,8 @@
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_usdt": 1.0012,
-      "price_inr": 90.108,
+      "price_usdt": 1.0013,
+      "price_inr": 90.117,
       "candle_close_usdt": 1.0013,
       "rsi": 53.51143774786313,
       "momentum_3": 0.0,
@@ -1896,8 +1896,8 @@
     },
     {
       "symbol": "SENTUSDT",
-      "price_usdt": 0.02668,
-      "price_inr": 2.4012,
+      "price_usdt": 0.02663,
+      "price_inr": 2.3967,
       "candle_close_usdt": 0.02667,
       "rsi": 56.34260192208911,
       "momentum_3": -0.7812500000000111,
@@ -1910,8 +1910,8 @@
     },
     {
       "symbol": "SXTUSDT",
-      "price_usdt": 0.00942,
-      "price_inr": 0.8478,
+      "price_usdt": 0.00941,
+      "price_inr": 0.8469,
       "candle_close_usdt": 0.00943,
       "rsi": 63.52191924638369,
       "momentum_3": 1.0718113612004254,
@@ -1924,8 +1924,8 @@
     },
     {
       "symbol": "ANIMEUSDT",
-      "price_usdt": 0.002248,
-      "price_inr": 0.20232,
+      "price_usdt": 0.002235,
+      "price_inr": 0.20115,
       "candle_close_usdt": 0.002245,
       "rsi": 48.47036127476178,
       "momentum_3": -0.04452359750668489,
@@ -1938,8 +1938,8 @@
     },
     {
       "symbol": "BARDUSDT",
-      "price_usdt": 0.0695,
-      "price_inr": 6.255000000000001,
+      "price_usdt": 0.0691,
+      "price_inr": 6.218999999999999,
       "candle_close_usdt": 0.0695,
       "rsi": 45.84872032844837,
       "momentum_3": -0.9971509971509862,
@@ -1952,8 +1952,8 @@
     },
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0559,
-      "price_inr": 5.031,
+      "price_usdt": 0.0558,
+      "price_inr": 5.022,
       "candle_close_usdt": 0.056,
       "rsi": 50.377463379302604,
       "momentum_3": -0.7092198581560294,
@@ -1972,12 +1972,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9203.7516,
-  "equity_inr": 9734.739,
+  "market_value_inr": 9210.5567,
+  "equity_inr": 9741.5441,
   "available_balance_inr": 530.9874,
-  "unrealized_pnl_inr": -39.9801,
+  "unrealized_pnl_inr": -33.175,
   "realized_pnl_inr": -225.2809,
-  "total_pnl_inr": -265.261,
+  "total_pnl_inr": -258.4559,
   "total_fees_inr": 570.0245,
   "total_trades": 179,
   "completed_trades": 88,
@@ -1995,7 +1995,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9209.5271
+    "market_value_inr": 9204.3852
   },
-  "updated_at": "2026-12-03T05:18:30.516732+00:00"
+  "updated_at": "2026-12-03T05:20:25.781293+00:00"
 }
