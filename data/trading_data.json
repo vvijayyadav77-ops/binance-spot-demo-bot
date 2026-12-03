@@ -13,7 +13,7 @@
       "symbol": "ACEUSDT",
       "qty": 420.299061073104,
       "entry_price_inr": 7.587,
-      "current_price_inr": 7.542,
+      "current_price_inr": 7.5329999999999995,
       "entry_fee_inr": 3.192000977338979,
       "score": 20,
       "entry_time": "2026-12-02T23:55:22.407530+00:00"
@@ -22,7 +22,7 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13345.2,
+      "current_price_inr": 13385.699999999999,
       "entry_fee_inr": 3.16584333489261,
       "score": 74.07,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
@@ -1446,8 +1446,8 @@
   "top_momentum_coins": [
     {
       "symbol": "SAHARAUSDT",
-      "price_usdt": 0.0052,
-      "price_inr": 0.46799999999999997,
+      "price_usdt": 0.00523,
+      "price_inr": 0.4707,
       "candle_close_usdt": 0.00517,
       "rsi": 57.7941623351457,
       "momentum_3": 1.1741682974559797,
@@ -1460,8 +1460,8 @@
     },
     {
       "symbol": "EWYBUSDT",
-      "price_usdt": 147.84,
-      "price_inr": 13305.6,
+      "price_usdt": 148.35,
+      "price_inr": 13351.5,
       "candle_close_usdt": 148.02,
       "rsi": 55.64667016688731,
       "momentum_3": 0.4887983706721055,
@@ -1474,8 +1474,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 46.68,
-      "price_inr": 4201.2,
+      "price_usdt": 46.53,
+      "price_inr": 4187.7,
       "candle_close_usdt": 46.55,
       "rsi": 66.26327555635595,
       "momentum_3": 0.02148689299525941,
@@ -1488,8 +1488,8 @@
     },
     {
       "symbol": "ANIMEUSDT",
-      "price_usdt": 0.00225,
-      "price_inr": 0.20249999999999999,
+      "price_usdt": 0.002248,
+      "price_inr": 0.20232,
       "candle_close_usdt": 0.002247,
       "rsi": 59.45922726307186,
       "momentum_3": 0.223015165031204,
@@ -1502,8 +1502,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.71,
-      "price_inr": 693.9,
+      "price_usdt": 7.77,
+      "price_inr": 699.3,
       "candle_close_usdt": 7.71,
       "rsi": 54.35919354924972,
       "momentum_3": 1.4473684210526416,
@@ -1516,8 +1516,8 @@
     },
     {
       "symbol": "RAREUSDT",
-      "price_usdt": 0.01131,
-      "price_inr": 1.0179,
+      "price_usdt": 0.01126,
+      "price_inr": 1.0133999999999999,
       "candle_close_usdt": 0.01131,
       "rsi": 57.530685442623415,
       "momentum_3": 0.8021390374331583,
@@ -1530,8 +1530,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.15683,
-      "price_inr": 14.1147,
+      "price_usdt": 0.15665,
+      "price_inr": 14.098500000000001,
       "candle_close_usdt": 0.15683,
       "rsi": 60.0872491126566,
       "momentum_3": 0.46764894298527704,
@@ -1544,8 +1544,8 @@
     },
     {
       "symbol": "BARDUSDT",
-      "price_usdt": 0.072,
-      "price_inr": 6.4799999999999995,
+      "price_usdt": 0.0703,
+      "price_inr": 6.327,
       "candle_close_usdt": 0.0721,
       "rsi": 52.67963301314014,
       "momentum_3": 0.557880055788007,
@@ -1572,8 +1572,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01375,
-      "price_inr": 1.2375,
+      "price_usdt": 0.01379,
+      "price_inr": 1.2411,
       "candle_close_usdt": 0.01375,
       "rsi": 57.450743997945125,
       "momentum_3": 0.07278020378456151,
@@ -1592,12 +1592,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9531.8048,
-  "equity_inr": 10003.3279,
+  "market_value_inr": 9537.6488,
+  "equity_inr": 10009.1719,
   "available_balance_inr": 471.5231,
-  "unrealized_pnl_inr": -19.0516,
+  "unrealized_pnl_inr": -13.2076,
   "realized_pnl_inr": 22.3793,
-  "total_pnl_inr": 3.3279,
+  "total_pnl_inr": 9.1719,
   "total_fees_inr": 452.3131,
   "total_trades": 141,
   "completed_trades": 69,
@@ -1615,7 +1615,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9522.7111
+    "market_value_inr": 9533.3023
   },
-  "updated_at": "2026-12-03T00:12:32.356414+00:00"
+  "updated_at": "2026-12-03T00:14:45.149882+00:00"
 }
