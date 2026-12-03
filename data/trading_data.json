@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.7445,
+      "current_price_inr": 7.732799999999999,
       "entry_fee_inr": 3.0205136587237553,
       "score": 62.81,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 336117.6,
+      "current_price_inr": 336158.10000000003,
       "entry_fee_inr": 3.0003337170745286,
       "score": 47.04,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -2233,12 +2233,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6096.7063,
-  "equity_inr": 9671.6472,
+  "market_value_inr": 6092.4765,
+  "equity_inr": 9667.4174,
   "available_balance_inr": 444.8071,
-  "unrealized_pnl_inr": 75.8589,
+  "unrealized_pnl_inr": 71.6291,
   "realized_pnl_inr": -498.2229,
-  "total_pnl_inr": -328.3528,
+  "total_pnl_inr": -332.5826,
   "total_fees_inr": 648.8188,
   "total_trades": 205,
   "completed_trades": 101,
@@ -2258,5 +2258,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9207.3732
   },
-  "updated_at": "2026-12-03T11:19:02.163066+00:00"
+  "updated_at": "2026-12-03T11:19:50.216470+00:00"
 }
