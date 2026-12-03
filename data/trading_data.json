@@ -6,14 +6,14 @@
       "entry_price_inr": 7.678799999999999,
       "current_price_inr": 7.6383,
       "entry_fee_inr": 3.0205136587237553,
-      "score": 40,
+      "score": 40.83,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
     },
     "PAXGUSDT": {
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 334511.1,
+      "current_price_inr": 334512.0,
       "entry_fee_inr": 3.0003337170745286,
       "score": 55.53,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -2066,8 +2066,8 @@
   "top_momentum_coins": [
     {
       "symbol": "MUBUSDT",
-      "price_usdt": 739.57,
-      "price_inr": 66561.3,
+      "price_usdt": 740.56,
+      "price_inr": 66650.4,
       "candle_close_usdt": 739.43,
       "rsi": 54.590044105598686,
       "momentum_3": -0.09322812516889822,
@@ -2080,8 +2080,8 @@
     },
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.682,
-      "price_inr": 61.38,
+      "price_usdt": 0.69,
+      "price_inr": 62.099999999999994,
       "candle_close_usdt": 0.68,
       "rsi": 59.142984400276674,
       "momentum_3": 0.7407407407407307,
@@ -2094,8 +2094,8 @@
     },
     {
       "symbol": "PARTIUSDT",
-      "price_usdt": 0.0304,
-      "price_inr": 2.736,
+      "price_usdt": 0.0306,
+      "price_inr": 2.754,
       "candle_close_usdt": 0.0303,
       "rsi": 60.617338225241575,
       "momentum_3": 1.0000000000000009,
@@ -2107,23 +2107,9 @@
       "candle_id": 1796293800000
     },
     {
-      "symbol": "BFUSDUSDT",
-      "price_usdt": 1.0,
-      "price_inr": 90.0,
-      "candle_close_usdt": 1.0001,
-      "rsi": 55.6311836657027,
-      "momentum_3": -0.009998000399913387,
-      "momentum_6": -0.009998000399913387,
-      "volume_ratio": 33.85023186954344,
-      "score": 70,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796293800000
-    },
-    {
       "symbol": "SKHYBUSDT",
-      "price_usdt": 136.1,
-      "price_inr": 12249.0,
+      "price_usdt": 136.23,
+      "price_inr": 12260.699999999999,
       "candle_close_usdt": 136.25,
       "rsi": 56.85543140081329,
       "momentum_3": 0.16172903036095754,
@@ -2136,8 +2122,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 117.44,
-      "price_inr": 10569.6,
+      "price_usdt": 117.35,
+      "price_inr": 10561.5,
       "candle_close_usdt": 117.17,
       "rsi": 57.79556117597613,
       "momentum_3": 0.23096663815225238,
@@ -2150,8 +2136,8 @@
     },
     {
       "symbol": "SNDKBUSDT",
-      "price_usdt": 92.14,
-      "price_inr": 8292.6,
+      "price_usdt": 92.13,
+      "price_inr": 8291.699999999999,
       "candle_close_usdt": 92.08,
       "rsi": 52.98388489977094,
       "momentum_3": 0.04345936549325913,
@@ -2164,8 +2150,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.0946,
-      "price_inr": 8.514000000000001,
+      "price_usdt": 0.0936,
+      "price_inr": 8.424,
       "candle_close_usdt": 0.0939,
       "rsi": 58.32330871497891,
       "momentum_3": -1.778242677824271,
@@ -2178,8 +2164,8 @@
     },
     {
       "symbol": "USD1USDT",
-      "price_usdt": 0.99987,
-      "price_inr": 89.98830000000001,
+      "price_usdt": 0.99994,
+      "price_inr": 89.9946,
       "candle_close_usdt": 0.99988,
       "rsi": 54.38424739638991,
       "momentum_3": 0.002000280039204938,
@@ -2192,8 +2178,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3715.59,
-      "price_inr": 334403.10000000003,
+      "price_usdt": 3716.8,
+      "price_inr": 334512.0,
       "candle_close_usdt": 3711.33,
       "rsi": 78.06084998840853,
       "momentum_3": -0.13158532056767314,
@@ -2203,21 +2189,35 @@
       "bullish": false,
       "bearish": false,
       "candle_id": 1796293800000
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "price_usdt": 2.21,
+      "price_inr": 198.9,
+      "candle_close_usdt": 2.2,
+      "rsi": 51.54650561999259,
+      "momentum_3": 0.0,
+      "momentum_6": 1.85185185185186,
+      "volume_ratio": 0.9092374577822965,
+      "score": 50.56,
+      "bullish": false,
+      "bearish": false,
+      "candle_id": 1796293800000
     }
   ],
   "status": "BUY: VANAUSDT",
-  "last_processed_candle": 1796293800000,
+  "last_processed_candle": 1796294100000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9047.3843,
-  "equity_inr": 9459.0119,
+  "market_value_inr": 9047.3925,
+  "equity_inr": 9459.0201,
   "available_balance_inr": 411.6276,
-  "unrealized_pnl_inr": 42.6962,
+  "unrealized_pnl_inr": 42.7044,
   "realized_pnl_inr": -583.6843,
-  "total_pnl_inr": -540.9881,
+  "total_pnl_inr": -540.9799,
   "total_fees_inr": 642.7103,
   "total_trades": 203,
   "completed_trades": 100,
@@ -2235,7 +2235,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9010.4784
+    "market_value_inr": 9047.3925
   },
-  "updated_at": "2026-12-03T10:39:01.813742+00:00"
+  "updated_at": "2026-12-03T10:40:24.191158+00:00"
 }
