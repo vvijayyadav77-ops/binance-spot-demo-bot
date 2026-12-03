@@ -4,7 +4,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12637.8,
+      "current_price_inr": 12638.7,
       "entry_fee_inr": 3.0752291653910877,
       "score": 35,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -1974,12 +1974,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 3058.2153,
-  "equity_inr": 9648.9236,
+  "market_value_inr": 3058.4331,
+  "equity_inr": 9649.1414,
   "available_balance_inr": 6590.7083,
-  "unrealized_pnl_inr": -17.0138,
+  "unrealized_pnl_inr": -16.796,
   "realized_pnl_inr": -334.0626,
-  "total_pnl_inr": -351.0764,
+  "total_pnl_inr": -350.8586,
   "total_fees_inr": 576.0903,
   "total_trades": 181,
   "completed_trades": 90,
@@ -1999,5 +1999,5 @@
     "entry_price_inr": null,
     "market_value_inr": 3060.611
   },
-  "updated_at": "2026-12-03T05:29:33.026407+00:00"
+  "updated_at": "2026-12-03T05:30:12.540314+00:00"
 }
