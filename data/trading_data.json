@@ -4,7 +4,7 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.861,
+      "current_price_inr": 3.8529,
       "entry_fee_inr": 3.1549275619569515,
       "score": 75.42,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
@@ -13,7 +13,7 @@
       "symbol": "NEARUSDT",
       "qty": 10.09363202614056,
       "entry_price_inr": 313.83,
-      "current_price_inr": 314.55,
+      "current_price_inr": 314.1,
       "entry_fee_inr": 3.17085539415785,
       "score": 85,
       "entry_time": "2026-12-03T14:35:06.903112+00:00"
@@ -2433,12 +2433,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6418.979,
-  "equity_inr": 10112.9822,
+  "market_value_inr": 6407.6312,
+  "equity_inr": 10101.6344,
   "available_balance_inr": 3694.0032,
-  "unrealized_pnl_inr": 93.196,
+  "unrealized_pnl_inr": 81.8482,
   "realized_pnl_inr": 19.7861,
-  "total_pnl_inr": 112.9822,
+  "total_pnl_inr": 101.6344,
   "total_fees_inr": 714.6725,
   "total_trades": 226,
   "completed_trades": 112,
@@ -2458,5 +2458,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6374.4912
   },
-  "updated_at": "2026-12-03T14:38:16.274645+00:00"
+  "updated_at": "2026-12-03T14:38:29.977338+00:00"
 }
