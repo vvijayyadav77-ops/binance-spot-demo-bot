@@ -4,7 +4,7 @@
       "symbol": "UUSDT",
       "qty": 35.445978890484795,
       "entry_price_inr": 89.991,
-      "current_price_inr": 90.0,
+      "current_price_inr": 89.991,
       "entry_fee_inr": 3.193012098432049,
       "score": 60.05,
       "entry_time": "2026-12-02T23:50:44.549678+00:00"
@@ -13,22 +13,23 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13373.1,
+      "current_price_inr": 13369.500000000002,
       "entry_fee_inr": 3.16584333489261,
       "score": 76.35,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
-    },
-    "MEMEUSDT": {
-      "symbol": "MEMEUSDT",
-      "qty": 53933.04106454141,
-      "entry_price_inr": 0.05868,
-      "current_price_inr": 0.05841,
-      "entry_fee_inr": 3.1679588084757655,
-      "score": 100,
-      "entry_time": "2026-12-03T00:16:12.159896+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T00:18:31.555332+00:00",
+      "symbol": "MEMEUSDT",
+      "side": "SELL",
+      "price_inr": 0.057510000000000006,
+      "qty": 53933.04106454141,
+      "fee_inr": 3.101689191621777,
+      "pnl_inr": -69.37130604561071,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-03T00:16:12.159899+00:00",
       "symbol": "MEMEUSDT",
@@ -1460,14 +1461,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 466.511,
+  "cash_inr": 3565.098502430155,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000652,
-      "price_inr": 0.05868,
+      "price_usdt": 0.000649,
+      "price_inr": 0.05841,
       "candle_close_usdt": 0.00065,
       "rsi": 69.86449442743901,
       "momentum_3": 7.438016528925617,
@@ -1480,8 +1481,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.81,
-      "price_inr": 702.9,
+      "price_usdt": 7.8,
+      "price_inr": 702.0,
       "candle_close_usdt": 7.81,
       "rsi": 62.36066827695695,
       "momentum_3": 1.958224543080922,
@@ -1494,8 +1495,8 @@
     },
     {
       "symbol": "SAHARAUSDT",
-      "price_usdt": 0.00524,
-      "price_inr": 0.47159999999999996,
+      "price_usdt": 0.00535,
+      "price_inr": 0.4815,
       "candle_close_usdt": 0.00525,
       "rsi": 66.33670828979524,
       "momentum_3": 2.5390625,
@@ -1508,8 +1509,8 @@
     },
     {
       "symbol": "EWYBUSDT",
-      "price_usdt": 148.64,
-      "price_inr": 13377.599999999999,
+      "price_usdt": 148.59,
+      "price_inr": 13373.1,
       "candle_close_usdt": 148.64,
       "rsi": 63.41878933906416,
       "momentum_3": 0.7114303137068845,
@@ -1522,8 +1523,8 @@
     },
     {
       "symbol": "RAREUSDT",
-      "price_usdt": 0.01131,
-      "price_inr": 1.0179,
+      "price_usdt": 0.01132,
+      "price_inr": 1.0188,
       "candle_close_usdt": 0.0113,
       "rsi": 56.353330883846574,
       "momentum_3": 0.5338078291814874,
@@ -1535,9 +1536,23 @@
       "candle_id": 1796256600000
     },
     {
+      "symbol": "USD1USDT",
+      "price_usdt": 0.99985,
+      "price_inr": 89.9865,
+      "candle_close_usdt": 0.99985,
+      "rsi": 52.93392766939947,
+      "momentum_3": 0.004000760144440285,
+      "momentum_6": 0.0010001600256215326,
+      "volume_ratio": 1.3224632710787099,
+      "score": 70.02,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796256600000
+    },
+    {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.15676,
-      "price_inr": 14.108400000000001,
+      "price_usdt": 0.15691,
+      "price_inr": 14.1219,
       "candle_close_usdt": 0.15676,
       "rsi": 58.61399443756973,
       "momentum_3": 0.32640000000001557,
@@ -1550,8 +1565,8 @@
     },
     {
       "symbol": "RESOLVUSDT",
-      "price_usdt": 0.01376,
-      "price_inr": 1.2384,
+      "price_usdt": 0.01377,
+      "price_inr": 1.2392999999999998,
       "candle_close_usdt": 0.01376,
       "rsi": 58.693390347863094,
       "momentum_3": 0.14556040756914523,
@@ -1564,8 +1579,8 @@
     },
     {
       "symbol": "TRXUSDT",
-      "price_usdt": 0.2916,
-      "price_inr": 26.244000000000003,
+      "price_usdt": 0.2917,
+      "price_inr": 26.253,
       "candle_close_usdt": 0.2916,
       "rsi": 58.034177584656874,
       "momentum_3": 0.0686341798215695,
@@ -1589,42 +1604,28 @@
       "bullish": false,
       "bearish": false,
       "candle_id": 1796256600000
-    },
-    {
-      "symbol": "RWUSDUSDT",
-      "price_usdt": 1.0001,
-      "price_inr": 90.009,
-      "candle_close_usdt": 1.0001,
-      "rsi": 59.55340546543717,
-      "momentum_3": 0.020002000200025627,
-      "momentum_6": 0.020002000200025627,
-      "volume_ratio": 0.0651979709221229,
-      "score": 60.16,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796256600000
     }
   ],
-  "status": "BUY: MEMEUSDT",
+  "status": "SELL: MEMEUSDT - Stop Loss",
   "last_processed_candle": 1796256600000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9519.0889,
-  "equity_inr": 9985.5999,
+  "market_value_inr": 6367.6853,
+  "equity_inr": 9932.7838,
   "available_balance_inr": 466.511,
-  "unrealized_pnl_inr": -7.7253,
+  "unrealized_pnl_inr": 8.8299,
   "realized_pnl_inr": -6.6749,
-  "total_pnl_inr": -14.4001,
+  "total_pnl_inr": -67.2162,
   "total_fees_inr": 458.6472,
   "total_trades": 143,
   "completed_trades": 70,
   "winning_trades": 27,
   "losing_trades": 43,
   "win_rate": 38.57,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1635,7 +1636,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9534.4015
+    "market_value_inr": 9519.0889
   },
-  "updated_at": "2026-12-03T00:17:11.970384+00:00"
+  "updated_at": "2026-12-03T00:18:49.206356+00:00"
 }
