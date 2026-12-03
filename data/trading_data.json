@@ -22,7 +22,7 @@
       "symbol": "SNXXBUSDT",
       "qty": 15.994325812158907,
       "entry_price_inr": 193.5,
-      "current_price_inr": 194.4,
+      "current_price_inr": 193.5,
       "entry_fee_inr": 3.098000044697446,
       "score": 80.52,
       "entry_time": "2026-12-03T01:46:34.177650+00:00"
@@ -1752,12 +1752,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9379.3277,
-  "equity_inr": 9775.7117,
+  "market_value_inr": 9364.9328,
+  "equity_inr": 9761.3168,
   "available_balance_inr": 396.384,
-  "unrealized_pnl_inr": 48.2931,
+  "unrealized_pnl_inr": 33.8982,
   "realized_pnl_inr": -272.5816,
-  "total_pnl_inr": -224.2883,
+  "total_pnl_inr": -238.6832,
   "total_fees_inr": 502.1018,
   "total_trades": 157,
   "completed_trades": 77,
@@ -1777,5 +1777,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9354.4175
   },
-  "updated_at": "2026-12-03T01:56:17.469851+00:00"
+  "updated_at": "2026-12-03T01:56:49.869839+00:00"
 }
