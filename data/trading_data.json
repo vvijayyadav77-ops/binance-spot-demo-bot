@@ -1666,8 +1666,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ASTERUSDT",
-      "price_usdt": 0.4728,
-      "price_inr": 42.552,
+      "price_usdt": 0.473,
+      "price_inr": 42.57,
       "candle_close_usdt": 0.4731,
       "rsi": 56.75601367461659,
       "momentum_3": 0.6167588260314716,
@@ -1694,8 +1694,8 @@
     },
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.531e-05,
-      "price_inr": 0.0022779,
+      "price_usdt": 2.528e-05,
+      "price_inr": 0.0022752,
       "candle_close_usdt": 2.524e-05,
       "rsi": 61.74738153043312,
       "momentum_3": 0.2781088597536563,
@@ -1708,8 +1708,8 @@
     },
     {
       "symbol": "NEIROUSDT",
-      "price_usdt": 5.021e-05,
-      "price_inr": 0.0045189,
+      "price_usdt": 5.022e-05,
+      "price_inr": 0.0045198,
       "candle_close_usdt": 5.029e-05,
       "rsi": 57.95375497888079,
       "momentum_3": 0.23918676499901093,
@@ -1722,8 +1722,8 @@
     },
     {
       "symbol": "ADAUSDT",
-      "price_usdt": 0.1449,
-      "price_inr": 13.041,
+      "price_usdt": 0.1448,
+      "price_inr": 13.032000000000002,
       "candle_close_usdt": 0.1446,
       "rsi": 57.13799760947076,
       "momentum_3": 0.20790020790020236,
@@ -1736,8 +1736,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0733,
-      "price_inr": 6.597,
+      "price_usdt": 0.0732,
+      "price_inr": 6.588,
       "candle_close_usdt": 0.0734,
       "rsi": 63.09802986684633,
       "momentum_3": 0.13642564802183177,
@@ -1750,8 +1750,8 @@
     },
     {
       "symbol": "SUIUSDT",
-      "price_usdt": 0.6649,
-      "price_inr": 59.841,
+      "price_usdt": 0.6645,
+      "price_inr": 59.805,
       "candle_close_usdt": 0.6646,
       "rsi": 52.00731402041423,
       "momentum_3": 0.09036144578311589,
@@ -1764,8 +1764,8 @@
     },
     {
       "symbol": "ZECUSDT",
-      "price_usdt": 778.26,
-      "price_inr": 70043.4,
+      "price_usdt": 778.41,
+      "price_inr": 70056.9,
       "candle_close_usdt": 778.02,
       "rsi": 52.69432568306794,
       "momentum_3": -0.043681586926358484,
@@ -1835,7 +1835,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9206.0233
+    "market_value_inr": 9202.3721
   },
-  "updated_at": "2026-12-03T02:38:32.670417+00:00"
+  "updated_at": "2026-12-03T02:39:57.983766+00:00"
 }
