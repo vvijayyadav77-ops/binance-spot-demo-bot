@@ -4,7 +4,7 @@
       "symbol": "SNXXBUSDT",
       "qty": 15.994325812158907,
       "entry_price_inr": 193.5,
-      "current_price_inr": 191.7,
+      "current_price_inr": 192.60000000000002,
       "entry_fee_inr": 3.098000044697446,
       "score": 60,
       "entry_time": "2026-12-03T01:46:34.177650+00:00"
@@ -13,7 +13,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1352282.6922664081,
       "entry_price_inr": 0.0022761,
-      "current_price_inr": 0.0022743,
+      "current_price_inr": 0.0022779,
       "entry_fee_inr": 3.0810116475150866,
       "score": 65.51,
       "entry_time": "2026-12-03T02:12:02.578390+00:00"
@@ -1812,12 +1812,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9186.7602,
-  "equity_inr": 9643.5773,
+  "market_value_inr": 9206.0233,
+  "equity_inr": 9662.8404,
   "available_balance_inr": 456.8171,
-  "unrealized_pnl_inr": -61.047,
+  "unrealized_pnl_inr": -41.7839,
   "realized_pnl_inr": -295.3758,
-  "total_pnl_inr": -356.4227,
+  "total_pnl_inr": -337.1596,
   "total_fees_inr": 520.6383,
   "total_trades": 163,
   "completed_trades": 80,
@@ -1837,5 +1837,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9190.4113
   },
-  "updated_at": "2026-12-03T02:35:54.040394+00:00"
+  "updated_at": "2026-12-03T02:36:13.646634+00:00"
 }
