@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.7319,
+      "current_price_inr": 7.642799999999999,
       "entry_fee_inr": 3.0205136587237553,
       "score": 86.83,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 331649.1,
+      "current_price_inr": 331871.4,
       "entry_fee_inr": 3.0003337170745286,
       "score": 59.17,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7451745224638147,
       "entry_price_inr": 4034.7,
-      "current_price_inr": 4088.7,
+      "current_price_inr": 4108.5,
       "entry_fee_inr": 3.0095652109957487,
       "score": 84.37,
       "entry_time": "2026-12-03T09:56:45.804210+00:00"
@@ -2046,8 +2046,8 @@
   "top_momentum_coins": [
     {
       "symbol": "FFUSDT",
-      "price_usdt": 0.08617,
-      "price_inr": 7.7553,
+      "price_usdt": 0.08591,
+      "price_inr": 7.7319,
       "candle_close_usdt": 0.08654,
       "rsi": 74.54999785913996,
       "momentum_3": 1.4774859287054465,
@@ -2060,8 +2060,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000519,
-      "price_inr": 0.04671,
+      "price_usdt": 0.000526,
+      "price_inr": 0.04734,
       "candle_close_usdt": 0.000522,
       "rsi": 53.49965876690992,
       "momentum_3": -4.744525547445255,
@@ -2074,8 +2074,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 44.83,
-      "price_inr": 4034.7,
+      "price_usdt": 45.44,
+      "price_inr": 4089.6,
       "candle_close_usdt": 44.77,
       "rsi": 67.24027865148162,
       "momentum_3": 1.8657565415244548,
@@ -2102,8 +2102,8 @@
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_usdt": 1.0018,
-      "price_inr": 90.162,
+      "price_usdt": 1.0019,
+      "price_inr": 90.171,
       "candle_close_usdt": 1.0018,
       "rsi": 53.64381812968284,
       "momentum_3": 0.009983028850957254,
@@ -2116,8 +2116,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3674.26,
-      "price_inr": 330683.4,
+      "price_usdt": 3683.79,
+      "price_inr": 331541.1,
       "candle_close_usdt": 3676.58,
       "rsi": 76.17380192975702,
       "momentum_3": 0.49529036807836047,
@@ -2130,8 +2130,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3674.96,
-      "price_inr": 330746.4,
+      "price_usdt": 3683.98,
+      "price_inr": 331558.2,
       "candle_close_usdt": 3675.99,
       "rsi": 75.96006167477942,
       "momentum_3": 0.44264834867573377,
@@ -2158,8 +2158,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.02922,
-      "price_inr": 2.6298,
+      "price_usdt": 0.02967,
+      "price_inr": 2.6702999999999997,
       "candle_close_usdt": 0.0295,
       "rsi": 52.208387691240006,
       "momentum_3": -1.0731052984574108,
@@ -2172,8 +2172,8 @@
     },
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0527,
-      "price_inr": 4.742999999999999,
+      "price_usdt": 0.0526,
+      "price_inr": 4.734,
       "candle_close_usdt": 0.0528,
       "rsi": 44.82774215281177,
       "momentum_3": -1.1235955056179803,
@@ -2192,12 +2192,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9097.9568,
-  "equity_inr": 9540.1251,
+  "market_value_inr": 9079.7175,
+  "equity_inr": 9521.8858,
   "available_balance_inr": 442.1683,
-  "unrealized_pnl_inr": 67.5442,
+  "unrealized_pnl_inr": 49.305,
   "realized_pnl_inr": -527.4192,
-  "total_pnl_inr": -459.8749,
+  "total_pnl_inr": -478.1142,
   "total_fees_inr": 636.7702,
   "total_trades": 201,
   "completed_trades": 99,
@@ -2215,7 +2215,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9058.7123
+    "market_value_inr": 9097.8016
   },
-  "updated_at": "2026-12-03T09:57:45.458269+00:00"
+  "updated_at": "2026-12-03T09:59:42.645913+00:00"
 }
