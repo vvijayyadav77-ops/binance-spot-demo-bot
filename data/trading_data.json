@@ -13,22 +13,23 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13448.7,
+      "current_price_inr": 13429.8,
       "entry_fee_inr": 3.16584333489261,
       "score": 69.48,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
-    },
-    "SAHARAUSDT": {
-      "symbol": "SAHARAUSDT",
-      "qty": 6700.1194560238955,
-      "entry_price_inr": 0.4671,
-      "current_price_inr": 0.46259999999999996,
-      "entry_fee_inr": 3.132758556465227,
-      "score": 55,
-      "entry_time": "2026-12-03T00:25:28.872615+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T00:28:30.973794+00:00",
+      "symbol": "SAHARAUSDT",
+      "side": "SELL",
+      "price_inr": 0.4599,
+      "qty": 6700.1194560238955,
+      "fee_inr": 3.0813849378253897,
+      "pnl_inr": -54.45500357766311,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-03T00:25:28.872644+00:00",
       "symbol": "SAHARAUSDT",
@@ -1500,7 +1501,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 371.8359,
+  "cash_inr": 3450.139452887564,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1645,26 +1646,26 @@
       "candle_id": 1796257200000
     }
   ],
-  "status": "BUY: SAHARAUSDT",
+  "status": "SELL: SAHARAUSDT - Stop Loss",
   "last_processed_candle": 1796257200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9486.305,
-  "equity_inr": 9858.1409,
+  "market_value_inr": 6382.3373,
+  "equity_inr": 9832.4768,
   "available_balance_inr": 371.8359,
-  "unrealized_pnl_inr": -5.309,
+  "unrealized_pnl_inr": 23.4819,
   "realized_pnl_inr": -136.5502,
-  "total_pnl_inr": -141.8591,
+  "total_pnl_inr": -167.5232,
   "total_fees_inr": 471.1159,
   "total_trades": 147,
   "completed_trades": 72,
   "winning_trades": 27,
   "losing_trades": 45,
   "win_rate": 37.5,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1677,5 +1678,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9521.8037
   },
-  "updated_at": "2026-12-03T00:27:57.606735+00:00"
+  "updated_at": "2026-12-03T00:28:48.639536+00:00"
 }
