@@ -4,7 +4,7 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13603.5,
+      "current_price_inr": 13607.999999999998,
       "entry_fee_inr": 3.16584333489261,
       "score": 71.36,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
@@ -13,7 +13,7 @@
       "symbol": "APEUSDT",
       "qty": 574.1285314979618,
       "entry_price_inr": 5.337,
-      "current_price_inr": 5.301,
+      "current_price_inr": 5.328,
       "entry_fee_inr": 3.06719116376839,
       "score": 61.01,
       "entry_time": "2026-12-03T01:11:49.531720+00:00"
@@ -1733,12 +1733,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6276.9422,
-  "equity_inr": 9771.3262,
+  "market_value_inr": 6293.5133,
+  "equity_inr": 9787.8973,
   "available_balance_inr": 272.9216,
-  "unrealized_pnl_inr": 43.9077,
+  "unrealized_pnl_inr": 60.4788,
   "realized_pnl_inr": -380.4264,
-  "total_pnl_inr": -228.6738,
+  "total_pnl_inr": -212.1027,
   "total_fees_inr": 495.7791,
   "total_trades": 155,
   "completed_trades": 76,
@@ -1758,5 +1758,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9495.9258
   },
-  "updated_at": "2026-12-03T01:42:06.430406+00:00"
+  "updated_at": "2026-12-03T01:42:57.343614+00:00"
 }
