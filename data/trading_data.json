@@ -4,7 +4,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.3632,
+      "current_price_inr": 4.3623,
       "entry_fee_inr": 3.0752666758712834,
       "score": 51.03,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -13,7 +13,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12671.099999999999,
+      "current_price_inr": 12683.7,
       "entry_fee_inr": 3.0752291653910877,
       "score": 35,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ATUSDT",
       "qty": 613.123537952493,
       "entry_price_inr": 5.04,
-      "current_price_inr": 5.076,
+      "current_price_inr": 5.058,
       "entry_fee_inr": 3.0932358671477123,
       "score": 72.68,
       "entry_time": "2026-12-03T04:35:45.297186+00:00"
@@ -1972,12 +1972,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9250.0465,
-  "equity_inr": 9781.0339,
+  "market_value_inr": 9241.4258,
+  "equity_inr": 9772.4132,
   "available_balance_inr": 530.9874,
-  "unrealized_pnl_inr": 6.3148,
+  "unrealized_pnl_inr": -2.3059,
   "realized_pnl_inr": -225.2809,
-  "total_pnl_inr": -218.9661,
+  "total_pnl_inr": -227.5868,
   "total_fees_inr": 570.0245,
   "total_trades": 179,
   "completed_trades": 88,
@@ -1997,5 +1997,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9256.006
   },
-  "updated_at": "2026-12-03T05:06:12.387294+00:00"
+  "updated_at": "2026-12-03T05:06:55.790970+00:00"
 }
