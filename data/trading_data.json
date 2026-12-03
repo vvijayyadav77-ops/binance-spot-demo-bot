@@ -1,14 +1,5 @@
 {
   "positions": {
-    "NIGHTUSDT": {
-      "symbol": "NIGHTUSDT",
-      "qty": 703.9690678938183,
-      "entry_price_inr": 4.3641,
-      "current_price_inr": 4.3038,
-      "entry_fee_inr": 3.0752666758712834,
-      "score": 25,
-      "entry_time": "2026-12-03T04:05:41.277611+00:00"
-    },
     "SPCXBUSDT": {
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
@@ -17,18 +8,29 @@
       "entry_fee_inr": 3.0752291653910877,
       "score": 35,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
-    },
-    "ATUSDT": {
-      "symbol": "ATUSDT",
-      "qty": 613.123537952493,
-      "entry_price_inr": 5.04,
-      "current_price_inr": 4.968,
-      "entry_fee_inr": 3.0932358671477123,
-      "score": 35,
-      "entry_time": "2026-12-03T04:35:45.297186+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T05:27:51.911702+00:00",
+      "symbol": "NIGHTUSDT",
+      "side": "SELL",
+      "price_inr": 4.2975,
+      "qty": 703.9690678938183,
+      "fee_inr": 3.0253070692736843,
+      "pnl_inr": -52.98491366687315,
+      "reason": "Stop Loss"
+    },
+    {
+      "time": "2026-12-03T05:27:40.132438+00:00",
+      "symbol": "ATUSDT",
+      "side": "SELL",
+      "price_inr": 4.9590000000000005,
+      "qty": 613.123537952493,
+      "fee_inr": 3.040479624706413,
+      "pnl_inr": -55.796722066005884,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-03T04:35:45.297199+00:00",
       "symbol": "ATUSDT",
@@ -1820,7 +1822,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 530.9874,
+  "cash_inr": 6590.708307286117,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -1965,26 +1967,26 @@
       "candle_id": 1796275200000
     }
   ],
-  "status": "BUY: ATUSDT",
+  "status": "SELL: NIGHTUSDT - Stop Loss",
   "last_processed_candle": 1796275200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9136.3508,
-  "equity_inr": 9667.3382,
+  "market_value_inr": 3060.611,
+  "equity_inr": 9651.3193,
   "available_balance_inr": 530.9874,
-  "unrealized_pnl_inr": -107.3809,
+  "unrealized_pnl_inr": -14.6181,
   "realized_pnl_inr": -225.2809,
-  "total_pnl_inr": -332.6618,
+  "total_pnl_inr": -348.6807,
   "total_fees_inr": 570.0245,
   "total_trades": 179,
   "completed_trades": 88,
   "winning_trades": 32,
   "losing_trades": 56,
   "win_rate": 36.36,
-  "open_positions": 3,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -1997,5 +1999,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9147.3988
   },
-  "updated_at": "2026-12-03T05:27:32.322939+00:00"
+  "updated_at": "2026-12-03T05:27:53.876687+00:00"
 }
