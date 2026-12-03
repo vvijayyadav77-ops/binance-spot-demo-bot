@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.6257,
+      "current_price_inr": 7.632,
       "entry_fee_inr": 3.0205136587237553,
       "score": 60,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 334457.1,
+      "current_price_inr": 334530.0,
       "entry_fee_inr": 3.0003337170745286,
       "score": 50.28,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.7451745224638147,
       "entry_price_inr": 4034.7,
-      "current_price_inr": 3999.6,
+      "current_price_inr": 3978.0000000000005,
       "entry_fee_inr": 3.0095652109957487,
       "score": 61.56,
       "entry_time": "2026-12-03T09:56:45.804210+00:00"
@@ -2192,12 +2192,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9015.3376,
-  "equity_inr": 9457.5059,
+  "market_value_inr": 9002.3798,
+  "equity_inr": 9444.5481,
   "available_balance_inr": 442.1683,
-  "unrealized_pnl_inr": -15.0749,
+  "unrealized_pnl_inr": -28.0328,
   "realized_pnl_inr": -527.4192,
-  "total_pnl_inr": -542.4941,
+  "total_pnl_inr": -555.4519,
   "total_fees_inr": 636.7702,
   "total_trades": 201,
   "completed_trades": 99,
@@ -2217,5 +2217,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9023.6612
   },
-  "updated_at": "2026-12-03T10:22:04.860913+00:00"
+  "updated_at": "2026-12-03T10:22:15.476046+00:00"
 }
