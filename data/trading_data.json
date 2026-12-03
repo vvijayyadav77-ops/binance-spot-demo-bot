@@ -4,7 +4,7 @@
       "symbol": "EWYBUSDT",
       "qty": 0.2376952179201026,
       "entry_price_inr": 13305.6,
-      "current_price_inr": 13556.699999999999,
+      "current_price_inr": 13563.900000000001,
       "entry_fee_inr": 3.16584333489261,
       "score": 71.36,
       "entry_time": "2026-12-03T00:11:32.434824+00:00"
@@ -13,7 +13,7 @@
       "symbol": "KORUBUSDT",
       "qty": 4.374829863183656,
       "entry_price_inr": 711.0,
-      "current_price_inr": 729.9,
+      "current_price_inr": 730.8,
       "entry_fee_inr": 3.1136176503739534,
       "score": 84.93,
       "entry_time": "2026-12-03T00:30:08.682678+00:00"
@@ -22,7 +22,7 @@
       "symbol": "APEUSDT",
       "qty": 574.1285314979618,
       "entry_price_inr": 5.337,
-      "current_price_inr": 5.319,
+      "current_price_inr": 5.346,
       "entry_fee_inr": 3.06719116376839,
       "score": 63.05,
       "entry_time": "2026-12-03T01:11:49.531720+00:00"
@@ -1586,8 +1586,8 @@
   "top_momentum_coins": [
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.707,
-      "price_inr": 63.629999999999995,
+      "price_usdt": 0.709,
+      "price_inr": 63.809999999999995,
       "candle_close_usdt": 0.705,
       "rsi": 59.661800144817605,
       "momentum_3": 4.135893648449018,
@@ -1614,8 +1614,8 @@
     },
     {
       "symbol": "SPKUSDT",
-      "price_usdt": 0.013744,
-      "price_inr": 1.2369599999999998,
+      "price_usdt": 0.013769,
+      "price_inr": 1.23921,
       "candle_close_usdt": 0.013772,
       "rsi": 73.44467786407112,
       "momentum_3": 1.4362524858215986,
@@ -1628,8 +1628,8 @@
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_usdt": 42.99,
-      "price_inr": 3869.1000000000004,
+      "price_usdt": 42.89,
+      "price_inr": 3860.1,
       "candle_close_usdt": 42.98,
       "rsi": 73.07569283796195,
       "momentum_3": 2.577565632458234,
@@ -1642,8 +1642,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 140.1,
-      "price_inr": 12609.0,
+      "price_usdt": 140.25,
+      "price_inr": 12622.5,
       "candle_close_usdt": 140.1,
       "rsi": 73.60530440606964,
       "momentum_3": 0.4949429739616873,
@@ -1656,8 +1656,8 @@
     },
     {
       "symbol": "SKHYBUSDT",
-      "price_usdt": 133.6,
-      "price_inr": 12024.0,
+      "price_usdt": 133.62,
+      "price_inr": 12025.800000000001,
       "candle_close_usdt": 133.65,
       "rsi": 67.08446894575263,
       "momentum_3": 0.6703826453751338,
@@ -1670,8 +1670,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0729,
-      "price_inr": 6.561000000000001,
+      "price_usdt": 0.0731,
+      "price_inr": 6.579,
       "candle_close_usdt": 0.0729,
       "rsi": 64.2944714104404,
       "momentum_3": 0.5517241379310533,
@@ -1698,8 +1698,8 @@
     },
     {
       "symbol": "INJUSDT",
-      "price_usdt": 6.121,
-      "price_inr": 550.89,
+      "price_usdt": 6.146,
+      "price_inr": 553.14,
       "candle_close_usdt": 6.123,
       "rsi": 57.08324339050464,
       "momentum_3": 0.7072368421052744,
@@ -1712,8 +1712,8 @@
     },
     {
       "symbol": "CRCLBUSDT",
-      "price_usdt": 50.18,
-      "price_inr": 4516.2,
+      "price_usdt": 50.25,
+      "price_inr": 4522.5,
       "candle_close_usdt": 50.24,
       "rsi": 64.00864441897042,
       "momentum_3": 0.5001000200040018,
@@ -1732,12 +1732,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9469.3407,
-  "equity_inr": 9742.2623,
+  "market_value_inr": 9490.491,
+  "equity_inr": 9763.4126,
   "available_balance_inr": 272.9216,
-  "unrealized_pnl_inr": 122.6886,
+  "unrealized_pnl_inr": 143.8388,
   "realized_pnl_inr": -380.4264,
-  "total_pnl_inr": -257.7377,
+  "total_pnl_inr": -236.5874,
   "total_fees_inr": 495.7791,
   "total_trades": 155,
   "completed_trades": 76,
@@ -1755,7 +1755,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9484.4144
+    "market_value_inr": 9469.3407
   },
-  "updated_at": "2026-12-03T01:38:20.011399+00:00"
+  "updated_at": "2026-12-03T01:40:03.060788+00:00"
 }
