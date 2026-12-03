@@ -4,31 +4,33 @@
       "symbol": "\u725b\u6765USDT",
       "qty": 840.203837277403,
       "entry_price_inr": 3.7512000000000003,
-      "current_price_inr": 3.8169000000000004,
+      "current_price_inr": 3.7836000000000003,
       "entry_fee_inr": 3.1549275619569515,
       "score": 78.83,
       "entry_time": "2026-12-03T14:06:24.045514+00:00"
-    },
-    "NEARUSDT": {
-      "symbol": "NEARUSDT",
-      "qty": 10.09363202614056,
-      "entry_price_inr": 313.83,
-      "current_price_inr": 310.32,
-      "entry_fee_inr": 3.17085539415785,
-      "score": 83.95,
-      "entry_time": "2026-12-03T14:35:06.903112+00:00"
-    },
-    "STRKUSDT": {
-      "symbol": "STRKUSDT",
-      "qty": 894.6200107091177,
-      "entry_price_inr": 3.5694,
-      "current_price_inr": 3.5307,
-      "entry_fee_inr": 3.1964531193444685,
-      "score": 100,
-      "entry_time": "2026-12-03T14:42:15.695579+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-03T14:43:07.188979+00:00",
+      "symbol": "STRKUSDT",
+      "side": "SELL",
+      "price_inr": 3.5090999999999997,
+      "qty": 894.6200107091177,
+      "fee_inr": 3.1393110795793646,
+      "pnl_inr": -60.2813508446835,
+      "reason": "Stop Loss"
+    },
+    {
+      "time": "2026-12-03T14:42:34.284036+00:00",
+      "symbol": "NEARUSDT",
+      "side": "SELL",
+      "price_inr": 308.88,
+      "qty": 10.09363202614056,
+      "fee_inr": 3.117721060234296,
+      "pnl_inr": -56.25205498378755,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-03T14:42:15.695605+00:00",
       "symbol": "STRKUSDT",
@@ -2300,7 +2302,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 497.5501,
+  "cash_inr": 6748.325207673847,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -2445,26 +2447,26 @@
       "candle_id": 1796308500000
     }
   ],
-  "status": "BUY: STRKUSDT",
+  "status": "SELL: STRKUSDT - Stop Loss",
   "last_processed_candle": 1796308500000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9497.8648,
-  "equity_inr": 9995.4149,
+  "market_value_inr": 3178.9952,
+  "equity_inr": 9927.3204,
   "available_balance_inr": 497.5501,
-  "unrealized_pnl_inr": -24.3713,
+  "unrealized_pnl_inr": 24.0677,
   "realized_pnl_inr": 19.7861,
-  "total_pnl_inr": -4.5851,
+  "total_pnl_inr": -72.6796,
   "total_fees_inr": 717.8689,
   "total_trades": 227,
   "completed_trades": 112,
   "winning_trades": 43,
   "losing_trades": 69,
   "win_rate": 38.39,
-  "open_positions": 3,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2477,5 +2479,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9593.3159
   },
-  "updated_at": "2026-12-03T14:42:20.561063+00:00"
+  "updated_at": "2026-12-03T14:43:15.044682+00:00"
 }
