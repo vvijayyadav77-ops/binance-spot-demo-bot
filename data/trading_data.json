@@ -4,7 +4,7 @@
       "symbol": "FFUSDT",
       "qty": 392.9641539127249,
       "entry_price_inr": 7.678799999999999,
-      "current_price_inr": 7.8138,
+      "current_price_inr": 7.7966999999999995,
       "entry_fee_inr": 3.0205136587237553,
       "score": 42.7,
       "entry_time": "2026-12-03T09:42:15.896341+00:00"
@@ -13,7 +13,7 @@
       "symbol": "PAXGUSDT",
       "qty": 0.009084306698870252,
       "entry_price_inr": 329946.3,
-      "current_price_inr": 335736.0,
+      "current_price_inr": 335221.2,
       "entry_fee_inr": 3.0003337170745286,
       "score": 50.77,
       "entry_time": "2026-12-03T09:46:56.103034+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ALGOUSDT",
       "qty": 344.37789642314124,
       "entry_price_inr": 9.135,
-      "current_price_inr": 9.288,
+      "current_price_inr": 9.18,
       "entry_fee_inr": 3.1490411249503456,
       "score": 86.93,
       "entry_time": "2026-12-03T11:57:03.351890+00:00"
@@ -2146,8 +2146,8 @@
   "top_momentum_coins": [
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03275,
-      "price_inr": 2.9475000000000002,
+      "price_usdt": 0.03256,
+      "price_inr": 2.9303999999999997,
       "candle_close_usdt": 0.03291,
       "rsi": 65.04742264259082,
       "momentum_3": 3.981042654028455,
@@ -2160,8 +2160,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.103,
-      "price_inr": 9.27,
+      "price_usdt": 0.1032,
+      "price_inr": 9.288,
       "candle_close_usdt": 0.102,
       "rsi": 71.28128653820205,
       "momentum_3": 4.7227926078028615,
@@ -2188,8 +2188,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 45.91,
-      "price_inr": 4131.9,
+      "price_usdt": 46.12,
+      "price_inr": 4150.8,
       "candle_close_usdt": 45.77,
       "rsi": 64.56041677919335,
       "momentum_3": 0.859409431467606,
@@ -2202,8 +2202,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0705,
-      "price_inr": 6.345,
+      "price_usdt": 0.0702,
+      "price_inr": 6.318,
       "candle_close_usdt": 0.0705,
       "rsi": 53.3811732264616,
       "momentum_3": 1.0028653295128809,
@@ -2216,8 +2216,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000938,
-      "price_inr": 0.08442000000000001,
+      "price_usdt": 0.000949,
+      "price_inr": 0.08541,
       "candle_close_usdt": 0.000939,
       "rsi": 64.02091046660283,
       "momentum_3": 1.2944983818770295,
@@ -2244,8 +2244,8 @@
     },
     {
       "symbol": "APEUSDT",
-      "price_usdt": 0.0527,
-      "price_inr": 4.742999999999999,
+      "price_usdt": 0.0528,
+      "price_inr": 4.752,
       "candle_close_usdt": 0.0526,
       "rsi": 54.304826965624606,
       "momentum_3": 1.348747591522148,
@@ -2258,8 +2258,8 @@
     },
     {
       "symbol": "ATUSDT",
-      "price_usdt": 0.0553,
-      "price_inr": 4.977,
+      "price_usdt": 0.0554,
+      "price_inr": 4.986,
       "candle_close_usdt": 0.0553,
       "rsi": 62.33194318977387,
       "momentum_3": 0.5454545454545379,
@@ -2272,8 +2272,8 @@
     },
     {
       "symbol": "SAHARAUSDT",
-      "price_usdt": 0.00448,
-      "price_inr": 0.40319999999999995,
+      "price_usdt": 0.00449,
+      "price_inr": 0.4041,
       "candle_close_usdt": 0.00448,
       "rsi": 55.87147766682104,
       "momentum_3": 0.9009009009008917,
@@ -2292,12 +2292,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9319.054,
-  "equity_inr": 10014.6392,
+  "market_value_inr": 9270.4649,
+  "equity_inr": 9966.0501,
   "available_balance_inr": 695.5852,
-  "unrealized_pnl_inr": 149.1655,
+  "unrealized_pnl_inr": 100.5764,
   "realized_pnl_inr": -134.5264,
-  "total_pnl_inr": 14.6392,
+  "total_pnl_inr": -33.9499,
   "total_fees_inr": 667.7035,
   "total_trades": 211,
   "completed_trades": 104,
@@ -2315,7 +2315,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9302.6523
+    "market_value_inr": 9319.054
   },
-  "updated_at": "2026-12-03T12:02:50.470027+00:00"
+  "updated_at": "2026-12-03T12:04:47.189220+00:00"
 }
