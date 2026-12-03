@@ -4,7 +4,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.3713,
+      "current_price_inr": 4.374,
       "entry_fee_inr": 3.0752666758712834,
       "score": 70,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -1972,12 +1972,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9261.9912,
-  "equity_inr": 9792.9786,
+  "market_value_inr": 9263.892,
+  "equity_inr": 9794.8794,
   "available_balance_inr": 530.9874,
-  "unrealized_pnl_inr": 18.2595,
+  "unrealized_pnl_inr": 20.1602,
   "realized_pnl_inr": -225.2809,
-  "total_pnl_inr": -207.0214,
+  "total_pnl_inr": -205.1206,
   "total_fees_inr": 570.0245,
   "total_trades": 179,
   "completed_trades": 88,
@@ -1997,5 +1997,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9268.9884
   },
-  "updated_at": "2026-12-03T04:55:00.948500+00:00"
+  "updated_at": "2026-12-03T04:55:16.659461+00:00"
 }
