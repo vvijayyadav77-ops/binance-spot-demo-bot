@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1352282.6922664081,
       "entry_price_inr": 0.0022761,
-      "current_price_inr": 0.0023283,
+      "current_price_inr": 0.00234,
       "entry_fee_inr": 3.0810116475150866,
       "score": 77.21,
       "entry_time": "2026-12-03T02:12:02.578390+00:00"
@@ -13,7 +13,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 703.9690678938183,
       "entry_price_inr": 4.3641,
-      "current_price_inr": 4.3695,
+      "current_price_inr": 4.372199999999999,
       "entry_fee_inr": 3.0752666758712834,
       "score": 73.26,
       "entry_time": "2026-12-03T04:05:41.277611+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SPCXBUSDT",
       "qty": 0.2419895344948325,
       "entry_price_inr": 12695.4,
-      "current_price_inr": 12708.900000000001,
+      "current_price_inr": 12717.9,
       "entry_fee_inr": 3.0752291653910877,
       "score": 70.89,
       "entry_time": "2026-12-03T04:26:29.133900+00:00"
@@ -1806,8 +1806,8 @@
   "top_momentum_coins": [
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.578e-05,
-      "price_inr": 0.0023202,
+      "price_usdt": 2.587e-05,
+      "price_inr": 0.0023283,
       "candle_close_usdt": 2.577e-05,
       "rsi": 71.68977707629702,
       "momentum_3": 0.6640624999999956,
@@ -1834,8 +1834,8 @@
     },
     {
       "symbol": "REUSDT",
-      "price_usdt": 0.1994,
-      "price_inr": 17.945999999999998,
+      "price_usdt": 0.2005,
+      "price_inr": 18.045,
       "candle_close_usdt": 0.1991,
       "rsi": 56.06298264250267,
       "momentum_3": -0.05020080321284093,
@@ -1848,8 +1848,8 @@
     },
     {
       "symbol": "NIGHTUSDT",
-      "price_usdt": 0.04837,
-      "price_inr": 4.3533,
+      "price_usdt": 0.04855,
+      "price_inr": 4.3695,
       "candle_close_usdt": 0.04841,
       "rsi": 62.35322805112152,
       "momentum_3": -0.49331963001026935,
@@ -1876,8 +1876,8 @@
     },
     {
       "symbol": "PEPEUSDT",
-      "price_usdt": 3.42e-06,
-      "price_inr": 0.0003078,
+      "price_usdt": 3.43e-06,
+      "price_inr": 0.0003087,
       "candle_close_usdt": 3.42e-06,
       "rsi": 64.35040436567907,
       "momentum_3": 0.0,
@@ -1890,8 +1890,8 @@
     },
     {
       "symbol": "FILUSDT",
-      "price_usdt": 0.5216,
-      "price_inr": 46.943999999999996,
+      "price_usdt": 0.5235,
+      "price_inr": 47.114999999999995,
       "candle_close_usdt": 0.5216,
       "rsi": 62.1258858984672,
       "momentum_3": -0.15313935681470214,
@@ -1904,8 +1904,8 @@
     },
     {
       "symbol": "TIAUSDT",
-      "price_usdt": 0.3314,
-      "price_inr": 29.825999999999997,
+      "price_usdt": 0.3322,
+      "price_inr": 29.898,
       "candle_close_usdt": 0.3314,
       "rsi": 56.32392731410424,
       "momentum_3": -0.30084235860409203,
@@ -1918,8 +1918,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 141.06,
-      "price_inr": 12695.4,
+      "price_usdt": 141.21,
+      "price_inr": 12708.900000000001,
       "candle_close_usdt": 141.06,
       "rsi": 60.57482597011447,
       "momentum_3": 0.0709421112372155,
@@ -1932,8 +1932,8 @@
     },
     {
       "symbol": "ICPUSDT",
-      "price_usdt": 1.968,
-      "price_inr": 177.12,
+      "price_usdt": 1.973,
+      "price_inr": 177.57000000000002,
       "candle_close_usdt": 1.968,
       "rsi": 56.6598594722663,
       "momentum_3": -0.15220700152207556,
@@ -1952,12 +1952,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9299.9334,
-  "equity_inr": 9733.7994,
+  "market_value_inr": 9319.8338,
+  "equity_inr": 9753.6998,
   "available_balance_inr": 433.866,
-  "unrealized_pnl_inr": 68.4259,
+  "unrealized_pnl_inr": 88.3263,
   "realized_pnl_inr": -334.6266,
-  "total_pnl_inr": -266.2006,
+  "total_pnl_inr": -246.3002,
   "total_fees_inr": 563.7377,
   "total_trades": 177,
   "completed_trades": 87,
@@ -1975,7 +1975,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9274.3088
+    "market_value_inr": 9299.9334
   },
-  "updated_at": "2026-12-03T04:27:29.630113+00:00"
+  "updated_at": "2026-12-03T04:29:38.451062+00:00"
 }
