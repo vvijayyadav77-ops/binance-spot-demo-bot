@@ -4,7 +4,7 @@
       "symbol": "HYPEUSDT",
       "qty": 0.5314640659316611,
       "entry_price_inr": 5739.3,
-      "current_price_inr": 5787.0,
+      "current_price_inr": 5823.9,
       "entry_fee_inr": 3.0532849986001827,
       "score": 63.85,
       "entry_time": "2026-12-04T07:36:03.223199+00:00"
@@ -13,7 +13,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 682.666354779205,
       "entry_price_inr": 4.4667,
-      "current_price_inr": 4.4658,
+      "current_price_inr": 4.4613000000000005,
       "entry_fee_inr": 3.0523181250172926,
       "score": 64.88,
       "entry_time": "2026-12-04T07:36:03.223217+00:00"
@@ -3112,12 +3112,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9140.2823,
-  "equity_inr": 9550.3886,
+  "market_value_inr": 9156.8213,
+  "equity_inr": 9566.9276,
   "available_balance_inr": 410.1063,
-  "unrealized_pnl_inr": 24.2074,
+  "unrealized_pnl_inr": 40.7465,
   "realized_pnl_inr": -473.8192,
-  "total_pnl_inr": -449.6114,
+  "total_pnl_inr": -433.0724,
   "total_fees_inr": 923.5992,
   "total_trades": 293,
   "completed_trades": 145,
@@ -3137,5 +3137,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9085.2546
   },
-  "updated_at": "2026-12-04T07:46:39.152250+00:00"
+  "updated_at": "2026-12-04T07:47:06.672821+00:00"
 }
