@@ -13,22 +13,23 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11019.6,
+      "current_price_inr": 10994.4,
       "entry_fee_inr": 3.161691716102489,
       "score": 62.35,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
-    },
-    "PARTIUSDT": {
-      "symbol": "PARTIUSDT",
-      "qty": 1213.1046679328424,
-      "entry_price_inr": 2.6100000000000003,
-      "current_price_inr": 2.601,
-      "entry_fee_inr": 3.16937255586058,
-      "score": 94.68,
-      "entry_time": "2026-12-04T00:16:28.462829+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T00:18:35.178671+00:00",
+      "symbol": "PARTIUSDT",
+      "side": "SELL",
+      "price_inr": 2.565,
+      "qty": 1213.1046679328424,
+      "fee_inr": 3.1116134732477407,
+      "pnl_inr": -60.87069608608667,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-04T00:16:28.462843+00:00",
       "symbol": "PARTIUSDT",
@@ -2460,14 +2461,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 535.762,
+  "cash_inr": 3644.2638597744926,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "PARTIUSDT",
-      "price_usdt": 0.029,
-      "price_inr": 2.6100000000000003,
+      "price_usdt": 0.0289,
+      "price_inr": 2.601,
       "candle_close_usdt": 0.0288,
       "rsi": 68.94586913773841,
       "momentum_3": 3.597122302158273,
@@ -2480,8 +2481,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000473,
-      "price_inr": 0.042570000000000004,
+      "price_usdt": 0.000468,
+      "price_inr": 0.04212,
       "candle_close_usdt": 0.000467,
       "rsi": 57.12447915611383,
       "momentum_3": 1.7429193899782147,
@@ -2508,8 +2509,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 39.25,
-      "price_inr": 3532.5,
+      "price_usdt": 39.24,
+      "price_inr": 3531.6000000000004,
       "candle_close_usdt": 39.26,
       "rsi": 57.945447304003686,
       "momentum_3": 0.7700205338808885,
@@ -2522,8 +2523,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 122.32,
-      "price_inr": 11008.8,
+      "price_usdt": 122.44,
+      "price_inr": 11019.6,
       "candle_close_usdt": 122.33,
       "rsi": 59.31785767660697,
       "momentum_3": -0.3665092034533357,
@@ -2564,8 +2565,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.15109,
-      "price_inr": 13.5981,
+      "price_usdt": 0.15105,
+      "price_inr": 13.594499999999998,
       "candle_close_usdt": 0.15108,
       "rsi": 44.90085963828246,
       "momentum_3": -0.415265967965206,
@@ -2578,8 +2579,8 @@
     },
     {
       "symbol": "ZAMAUSDT",
-      "price_usdt": 0.05403,
-      "price_inr": 4.8627,
+      "price_usdt": 0.054,
+      "price_inr": 4.86,
       "candle_close_usdt": 0.05403,
       "rsi": 64.56705006884475,
       "momentum_3": 0.8022388059701457,
@@ -2592,8 +2593,8 @@
     },
     {
       "symbol": "SKHYBUSDT",
-      "price_usdt": 142.63,
-      "price_inr": 12836.699999999999,
+      "price_usdt": 142.65,
+      "price_inr": 12838.5,
       "candle_close_usdt": 142.79,
       "rsi": 57.117915243539606,
       "momentum_3": 0.42903361935573425,
@@ -2605,26 +2606,26 @@
       "candle_id": 1796343000000
     }
   ],
-  "status": "BUY: PARTIUSDT",
+  "status": "SELL: PARTIUSDT - Stop Loss",
   "last_processed_candle": 1796343000000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9461.7799,
-  "equity_inr": 9997.5419,
+  "market_value_inr": 6299.298,
+  "equity_inr": 9943.5619,
   "available_balance_inr": 535.762,
-  "unrealized_pnl_inr": -31.9776,
+  "unrealized_pnl_inr": -25.0869,
   "realized_pnl_inr": 29.5194,
-  "total_pnl_inr": -2.4581,
+  "total_pnl_inr": -56.4381,
   "total_fees_inr": 768.5301,
   "total_trades": 243,
   "completed_trades": 120,
   "winning_trades": 46,
   "losing_trades": 74,
   "win_rate": 38.33,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2635,7 +2636,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9469.6136
+    "market_value_inr": 9461.7799
   },
-  "updated_at": "2026-12-04T00:17:28.887371+00:00"
+  "updated_at": "2026-12-04T00:18:59.079460+00:00"
 }
