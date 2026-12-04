@@ -4,7 +4,7 @@
       "symbol": "RLUSDUSDT",
       "qty": 35.00715205708732,
       "entry_price_inr": 90.153,
-      "current_price_inr": 90.171,
+      "current_price_inr": 90.18,
       "entry_fee_inr": 3.159158938340934,
       "score": 60.16,
       "entry_time": "2026-12-04T01:40:53.118115+00:00"
@@ -13,9 +13,9 @@
       "symbol": "INITUSDT",
       "qty": 304.00604869754204,
       "entry_price_inr": 10.3581,
-      "current_price_inr": 10.331100000000001,
+      "current_price_inr": 10.3644,
       "entry_fee_inr": 3.152077130144155,
-      "score": 2.98,
+      "score": 26.15,
       "entry_time": "2026-12-04T02:41:13.621314+00:00"
     },
     "TRUMPUSDT": {
@@ -2626,8 +2626,8 @@
   "top_momentum_coins": [
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 42.46,
-      "price_inr": 3821.4,
+      "price_usdt": 42.69,
+      "price_inr": 3842.1,
       "candle_close_usdt": 41.86,
       "rsi": 78.52072341472291,
       "momentum_3": 1.9235451667884096,
@@ -2640,8 +2640,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.83,
-      "price_inr": 74.7,
+      "price_usdt": 0.829,
+      "price_inr": 74.61,
       "candle_close_usdt": 0.831,
       "rsi": 55.85741690950473,
       "momentum_3": 0.36231884057971175,
@@ -2651,6 +2651,20 @@
       "bullish": true,
       "bearish": false,
       "candle_id": 1796352300000
+    },
+    {
+      "symbol": "DOGSUSDT",
+      "price_usdt": 2.52e-05,
+      "price_inr": 0.002268,
+      "candle_close_usdt": 2.526e-05,
+      "rsi": 53.06784465220605,
+      "momentum_3": 0.5573248407643172,
+      "momentum_6": 0.7177033492822948,
+      "volume_ratio": 1.1572027283004636,
+      "score": 64.94,
+      "bullish": true,
+      "bearish": false,
+      "candle_id": 1796352600000
     },
     {
       "symbol": "RLUSDUSDT",
@@ -2749,35 +2763,21 @@
       "bullish": false,
       "bearish": false,
       "candle_id": 1796352300000
-    },
-    {
-      "symbol": "USD1USDT",
-      "price_usdt": 0.9998,
-      "price_inr": 89.982,
-      "candle_close_usdt": 0.99979,
-      "rsi": 46.528849202430386,
-      "momentum_3": 0.0030007201728299293,
-      "momentum_6": 0.0060016204375124005,
-      "volume_ratio": 0.7890982080594703,
-      "score": 20.03,
-      "bullish": false,
-      "bearish": false,
-      "candle_id": 1796352300000
     }
   ],
   "status": "BUY: TRUMPUSDT",
-  "last_processed_candle": 1796352300000,
+  "last_processed_candle": 1796352600000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9431.1623,
-  "equity_inr": 9932.4927,
+  "market_value_inr": 9441.6007,
+  "equity_inr": 9942.9311,
   "available_balance_inr": 501.3304,
-  "unrealized_pnl_inr": -24.5943,
+  "unrealized_pnl_inr": -14.1558,
   "realized_pnl_inr": -42.9131,
-  "total_pnl_inr": -67.5073,
+  "total_pnl_inr": -57.0689,
   "total_fees_inr": 818.9508,
   "total_trades": 259,
   "completed_trades": 128,
@@ -2795,7 +2795,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9437.1314
+    "market_value_inr": 9431.1623
   },
-  "updated_at": "2026-12-04T02:54:14.617643+00:00"
+  "updated_at": "2026-12-04T02:55:42.252767+00:00"
 }
