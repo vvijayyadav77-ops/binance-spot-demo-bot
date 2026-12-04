@@ -4,22 +4,23 @@
       "symbol": "RLUSDUSDT",
       "qty": 35.00715205708732,
       "entry_price_inr": 90.153,
-      "current_price_inr": 90.162,
+      "current_price_inr": 90.153,
       "entry_fee_inr": 3.159158938340934,
       "score": 40,
       "entry_time": "2026-12-04T01:40:53.118115+00:00"
-    },
-    "SOXSBUSDT": {
-      "symbol": "SOXSBUSDT",
-      "qty": 0.8737406538471236,
-      "entry_price_inr": 3588.2999999999997,
-      "current_price_inr": 3693.6,
-      "entry_fee_inr": 3.1383819701698035,
-      "score": 98.01,
-      "entry_time": "2026-12-04T02:21:05.917870+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T02:35:43.351288+00:00",
+      "symbol": "SOXSBUSDT",
+      "side": "SELL",
+      "price_inr": 3696.3,
+      "qty": 0.8737406538471236,
+      "fee_inr": 3.2296075788151235,
+      "pnl_inr": 87.99600106650519,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-04T02:29:11.396474+00:00",
       "symbol": "ANTBUSDT",
@@ -2581,7 +2582,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3571.55,
+  "cash_inr": 6797.927971236309,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -2726,26 +2727,26 @@
       "candle_id": 1796351100000
     }
   ],
-  "status": "SELL: ANTBUSDT - Stop Loss",
+  "status": "SELL: SOXSBUSDT - Take Profit",
   "last_processed_candle": 1796351400000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6383.5633,
-  "equity_inr": 9955.1133,
+  "market_value_inr": 3155.9998,
+  "equity_inr": 9953.9278,
   "available_balance_inr": 3571.55,
-  "unrealized_pnl_inr": 86.0224,
+  "unrealized_pnl_inr": -3.1592,
   "realized_pnl_inr": -130.9091,
-  "total_pnl_inr": -44.8867,
+  "total_pnl_inr": -46.0722,
   "total_fees_inr": 809.4246,
   "total_trades": 256,
   "completed_trades": 127,
   "winning_trades": 47,
   "losing_trades": 80,
   "win_rate": 37.01,
-  "open_positions": 2,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2758,5 +2759,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6360.4436
   },
-  "updated_at": "2026-12-04T02:35:14.278271+00:00"
+  "updated_at": "2026-12-04T02:36:14.068077+00:00"
 }
