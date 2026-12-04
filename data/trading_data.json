@@ -3339,5 +3339,17 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-04T13:30:06.787554+00:00"
+  "updated_at": "2026-12-04T13:30:06.787554+00:00",
+  "entry_fee_inr": 0.0,
+  "equity_high_watermark_inr": 9594.029703851069,
+  "btc_price_samples": [],
+  "trading_halted": false,
+  "emergency_square_off": false,
+  "square_off_completed": false,
+  "square_off_reason": null,
+  "btc_protection": "Monitoring",
+  "session_status": "RUNNING",
+  "btc_protection_reason": "Watching rolling 5-minute BTC movement",
+  "session_started_at": "2026-12-04T22:03:16.392703+00:00",
+  "session_end_at": "2026-12-05T03:58:16.392722+00:00"
 }
