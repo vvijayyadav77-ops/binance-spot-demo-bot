@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1357541.1700987844,
       "entry_price_inr": 0.0022932,
-      "current_price_inr": 0.0022968,
+      "current_price_inr": 0.0022941000000000003,
       "entry_fee_inr": 3.1162296409114436,
       "score": 25,
       "entry_time": "2026-12-04T03:25:26.003115+00:00"
@@ -2933,12 +2933,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6161.0071,
-  "equity_inr": 9782.0601,
+  "market_value_inr": 6157.3417,
+  "equity_inr": 9778.3947,
   "available_balance_inr": 3621.053,
-  "unrealized_pnl_inr": -22.8783,
+  "unrealized_pnl_inr": -26.5437,
   "realized_pnl_inr": -195.0617,
-  "total_pnl_inr": -217.9399,
+  "total_pnl_inr": -221.6053,
   "total_fees_inr": 871.5662,
   "total_trades": 276,
   "completed_trades": 137,
@@ -2958,5 +2958,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6162.2289
   },
-  "updated_at": "2026-12-04T04:13:38.010721+00:00"
+  "updated_at": "2026-12-04T04:14:36.186217+00:00"
 }
