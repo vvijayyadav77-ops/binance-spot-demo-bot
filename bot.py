@@ -4,7 +4,7 @@ import time
 import urllib.request
 import urllib.parse
 
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 DATA_FILE = Path("data/trading_data.json")
@@ -18,12 +18,20 @@ USDT_INR = float(os.getenv("USDT_INR", "90"))
 
 FEE_RATE = 0.001
 
-STOP_LOSS_PCT = 0.015
-TAKE_PROFIT_PCT = 0.03
+# Risk management
+STOP_LOSS_PCT = 0.015                 # Initial stop loss: 1.5%
+TRAILING_ACTIVATION_PCT = 0.01        # Activate trailing SL at +1%
+TRAILING_DISTANCE_PCT = 0.008         # Trail 0.8% below the highest price
+PARTIAL_PROFIT_PCT = 0.015            # Book partial profit at +1.5%
+PARTIAL_SELL_FRACTION = 0.50          # Sell 50% once
+
+BTC_DROP_PCT = 0.02                   # BTC down 2% over rolling 5 minutes
+BTC_LOOKBACK_SECONDS = 5 * 60
+PORTFOLIO_DRAWDOWN_PCT = 0.008        # 0.8% below portfolio equity high-water mark
 
 POSITION_FRACTION = 0.95
-
 CHECK_INTERVAL = 60
+LIVE_MONITOR_INTERVAL = 1
 
 API_BASE = os.getenv(
     "BINANCE_BASE_URL",
@@ -37,122 +45,79 @@ EXCLUDED = {
 }
 
 
+def utc_now():
+    return datetime.now(timezone.utc).isoformat()
+
+
 # ---------------- API ----------------
 
 def api_get(path, params=None):
-
     query = urllib.parse.urlencode(params or {})
-
     url = f"{API_BASE}{path}"
-
     if query:
         url += "?" + query
 
     req = urllib.request.Request(
         url,
-        headers={
-            "User-Agent": "Momentum-Paper-Bot/2.0"
-        }
+        headers={"User-Agent": "Momentum-Paper-Bot/3.0"}
     )
 
-    with urllib.request.urlopen(
-        req,
-        timeout=25
-    ) as response:
-
-        return json.loads(
-            response.read().decode()
-        )
+    with urllib.request.urlopen(req, timeout=25) as response:
+        return json.loads(response.read().decode())
 
 
 # ---------------- INDICATORS ----------------
 
 def ema(values, period):
-
     alpha = 2 / (period + 1)
-
     result = [values[0]]
-
     for value in values[1:]:
-
-        result.append(
-            alpha * value +
-            (1 - alpha) * result[-1]
-        )
-
+        result.append(alpha * value + (1 - alpha) * result[-1])
     return result
 
 
 def rsi(values, period=14):
+    if len(values) <= period:
+        return [50.0] * len(values)
 
     gains = []
     losses = []
 
     for i in range(1, len(values)):
-
         change = values[i] - values[i - 1]
-
         gains.append(max(change, 0))
         losses.append(max(-change, 0))
 
     avg_gain = sum(gains[:period]) / period
     avg_loss = sum(losses[:period]) / period
-
     result = [50.0] * period
 
     for i in range(period, len(gains)):
-
-        avg_gain = (
-            avg_gain * (period - 1) + gains[i]
-        ) / period
-
-        avg_loss = (
-            avg_loss * (period - 1) + losses[i]
-        ) / period
-
-        rs = (
-            avg_gain / avg_loss
-            if avg_loss else 999999
-        )
-
-        result.append(
-            100 - (100 / (1 + rs))
-        )
+        avg_gain = (avg_gain * (period - 1) + gains[i]) / period
+        avg_loss = (avg_loss * (period - 1) + losses[i]) / period
+        rs = avg_gain / avg_loss if avg_loss else 999999
+        result.append(100 - (100 / (1 + rs)))
 
     return result
 
 
 def macd(values):
-
     fast = ema(values, 12)
     slow = ema(values, 26)
-
-    line = [
-        a - b
-        for a, b in zip(fast, slow)
-    ]
-
+    line = [a - b for a, b in zip(fast, slow)]
     signal = ema(line, 9)
-
     return line, signal
 
 
 # ---------------- LIVE PRICES ----------------
 
 def get_live_prices():
-
     data = api_get("/api/v3/ticker/price")
-
     prices = {}
 
     for item in data:
-
         try:
-
-            prices[item["symbol"]] = float(
-                item["price"]
-            )
-
+            prices[item["symbol"]] = float(item["price"])
         except (KeyError, ValueError, TypeError):
             continue
 
@@ -162,340 +127,296 @@ def get_live_prices():
 # ---------------- TOP 100 COINS ----------------
 
 def get_top_coins():
-
     data = api_get("/api/v3/ticker/24hr")
-
-    exchange = api_get(
-        "/api/v3/exchangeInfo"
-    )
+    exchange = api_get("/api/v3/exchangeInfo")
 
     allowed = {
-
         item["symbol"]
-
         for item in exchange["symbols"]
-
-        if item["status"] == "TRADING"
-
-        and item["quoteAsset"] == "USDT"
-
-        and item["isSpotTradingAllowed"]
-
+        if item.get("status") == "TRADING"
+        and item.get("quoteAsset") == "USDT"
+        and item.get("isSpotTradingAllowed")
     }
 
     coins = []
 
     for item in data:
+        symbol = item.get("symbol", "")
 
-        symbol = item["symbol"]
-
-        if symbol not in allowed:
+        if symbol not in allowed or symbol in EXCLUDED:
             continue
 
-        if symbol in EXCLUDED:
+        if any(symbol.startswith(x) for x in ("UP", "DOWN", "BULL", "BEAR")):
             continue
 
-        if any(
-            symbol.startswith(x)
-            for x in ("UP", "DOWN", "BULL", "BEAR")
-        ):
+        try:
+            volume = float(item["quoteVolume"])
+        except (KeyError, ValueError, TypeError):
             continue
 
-        volume = float(item["quoteVolume"])
-
-        if volume < 1000000:
+        if volume < 1_000_000:
             continue
 
-        coins.append({
-            "symbol": symbol,
-            "volume": volume
-        })
+        coins.append({"symbol": symbol, "volume": volume})
 
-    coins.sort(
-        key=lambda x: x["volume"],
-        reverse=True
-    )
-
+    coins.sort(key=lambda x: x["volume"], reverse=True)
     return coins[:MAX_COINS]
 
 
 # ---------------- ANALYZE COIN ----------------
 
 def analyze_coin(symbol, live_prices):
-
     klines = api_get(
         "/api/v3/klines",
-        {
-            "symbol": symbol,
-            "interval": INTERVAL,
-            "limit": 100
-        }
+        {"symbol": symbol, "interval": INTERVAL, "limit": 100}
     )
 
     if len(klines) < 50:
         return None
 
-    # Only closed candles for indicators.
-
+    # Indicators are calculated only from completed candles.
     closed = klines[:-1]
+    closes = [float(x[4]) for x in closed]
+    volumes = [float(x[5]) for x in closed]
 
-    closes = [
-        float(x[4])
-        for x in closed
-    ]
-
-    volumes = [
-        float(x[5])
-        for x in closed
-    ]
-
-    candle_close = closes[-1]
-
-    # Actual latest market price.
+    if len(closes) < 30:
+        return None
 
     live_price = live_prices.get(symbol)
-
     if live_price is None or live_price <= 0:
         return None
 
     fast = ema(closes, 9)
     slow = ema(closes, 21)
-
     rsi_values = rsi(closes)
-
     macd_line, macd_signal = macd(closes)
 
-    momentum_3 = (
-        candle_close / closes[-4] - 1
-    ) * 100
+    candle_close = closes[-1]
+    momentum_3 = (candle_close / closes[-4] - 1) * 100
+    momentum_6 = (candle_close / closes[-7] - 1) * 100
 
-    momentum_6 = (
-        candle_close / closes[-7] - 1
-    ) * 100
-
-    volume_avg = sum(
-        volumes[-21:-1]
-    ) / 20
-
-    volume_ratio = (
-        volumes[-1] / volume_avg
-        if volume_avg > 0 else 0
-    )
+    volume_avg = sum(volumes[-21:-1]) / 20
+    volume_ratio = volumes[-1] / volume_avg if volume_avg > 0 else 0
 
     current_rsi = rsi_values[-1]
 
-    bullish = (
-
+    ema_trend_up = (
         fast[-1] > slow[-1]
+        and slow[-1] > slow[-4]
+    )
+    bullish_macd = macd_line[-1] > macd_signal[-1]
+    rsi_ok = 52 <= current_rsi <= 70
+    volume_ok = volume_ratio >= 1.2
 
-        and macd_line[-1] > macd_signal[-1]
-
-        and 52 <= current_rsi <= 75
-
+    # Strict Option B entry confirmation. No reversal entries.
+    bullish = (
+        ema_trend_up
+        and bullish_macd
+        and rsi_ok
+        and volume_ok
         and momentum_3 > 0
-
         and momentum_6 > 0
-
     )
 
-    bearish = (
-
+    # Trend/momentum weakness exit signal, evaluated on a new candle.
+    weak_trend = (
         fast[-1] < slow[-1]
-
-        and macd_line[-1] < macd_signal[-1]
-
-        and current_rsi < 48
-
+        or slow[-1] <= slow[-4]
+        or macd_line[-1] < macd_signal[-1]
+        or current_rsi < 48
     )
 
     score = 0
-
     if fast[-1] > slow[-1]:
-        score += 25
-
-    if macd_line[-1] > macd_signal[-1]:
         score += 20
-
-    if 52 <= current_rsi <= 75:
+    if slow[-1] > slow[-4]:
         score += 15
-
+    if bullish_macd:
+        score += 20
+    if rsi_ok:
+        score += 15
     if momentum_3 > 0:
-        score += min(momentum_3 * 5, 15)
-
+        score += min(momentum_3 * 5, 10)
     if momentum_6 > 0:
-        score += min(momentum_6 * 3, 15)
-
-    if volume_ratio >= 1.2:
+        score += min(momentum_6 * 3, 10)
+    if volume_ok:
         score += 10
 
     return {
-
         "symbol": symbol,
-
         "price_usdt": live_price,
-
         "price_inr": live_price * USDT_INR,
-
         "candle_close_usdt": candle_close,
-
-        "rsi": current_rsi,
-
-        "momentum_3": momentum_3,
-
-        "momentum_6": momentum_6,
-
-        "volume_ratio": volume_ratio,
-
+        "rsi": round(current_rsi, 3),
+        "momentum_3": round(momentum_3, 3),
+        "momentum_6": round(momentum_6, 3),
+        "volume_ratio": round(volume_ratio, 3),
+        "ema9": fast[-1],
+        "ema21": slow[-1],
+        "ema21_slope_up": slow[-1] > slow[-4],
+        "macd_bullish": bullish_macd,
+        "volume_confirmed": volume_ok,
         "score": round(score, 2),
-
         "bullish": bullish,
-
-        "bearish": bearish,
-
+        "weak_trend": weak_trend,
         "candle_id": int(closed[-1][0])
-
     }
 
 
 # ---------------- DEFAULT STATE ----------------
 
 def default_state():
-
     return {
-
         "initial_balance_inr": INITIAL_BALANCE_INR,
-
         "cash_inr": INITIAL_BALANCE_INR,
-
         "btc_qty": 0.0,
-
         "entry_price_inr": None,
-
         "entry_fee_inr": 0.0,
-
         "positions": {},
-
         "trades": [],
-
         "last_processed_candle": None,
-
         "updated_at": None,
-
         "status": "Scanning Momentum Coins",
-
-        "strategy": "Top 100 Multi-Coin Live Momentum",
-
+        "strategy": "Momentum + Trend Confirmation",
         "symbol": "MULTI",
-
         "interval": INTERVAL,
-
         "usdt_inr": USDT_INR,
-
-        "fee_rate": FEE_RATE
-
+        "fee_rate": FEE_RATE,
+        "equity_high_watermark_inr": INITIAL_BALANCE_INR,
+        "btc_price_samples": [],
+        "trading_halted": False,
+        "emergency_square_off": False,
+        "square_off_completed": False,
+        "square_off_reason": None,
+        "btc_protection": "Monitoring",
+        "session_status": "RUNNING"
     }
 
 
-# ---------------- LOAD STATE ----------------
+# ---------------- LOAD / SAVE STATE ----------------
 
 def load_state():
+    if not DATA_FILE.exists():
+        return default_state()
 
-    if DATA_FILE.exists():
+    state = json.loads(DATA_FILE.read_text())
 
-        try:
+    defaults = default_state()
+    for key, value in defaults.items():
+        state.setdefault(key, value)
 
-            state = json.loads(
-                DATA_FILE.read_text()
-            )
+    state.setdefault("positions", {})
+    state.setdefault("trades", [])
+    return state
 
-            state.setdefault("positions", {})
-            state.setdefault("trades", [])
-
-            state.setdefault(
-                "cash_inr",
-                INITIAL_BALANCE_INR
-            )
-
-            state.setdefault(
-                "initial_balance_inr",
-                INITIAL_BALANCE_INR
-            )
-
-            return state
-
-        except Exception as error:
-
-            print(
-                "State error:",
-                error,
-                flush=True
-            )
-
-            raise
-
-    return default_state()
-
-
-# ---------------- SAVE STATE ----------------
 
 def save_state(state):
-
-    DATA_FILE.parent.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     temp = DATA_FILE.with_suffix(".tmp")
-
-    temp.write_text(
-        json.dumps(
-            state,
-            indent=2
-        )
-    )
-
+    temp.write_text(json.dumps(state, indent=2))
     temp.replace(DATA_FILE)
 
 
-# ---------------- BUY ----------------
+def initialize_session(state):
+    # A fresh Actions run is a new paper-trading session.
+    state["trading_halted"] = False
+    state["emergency_square_off"] = False
+    state["square_off_completed"] = False
+    state["square_off_reason"] = None
+    state["btc_protection"] = "Monitoring"
+    state["btc_protection_reason"] = "Watching rolling 5-minute BTC movement"
+    state["session_status"] = "RUNNING"
+    state["btc_price_samples"] = []
+    state["equity_high_watermark_inr"] = portfolio_equity(state)
+    state["session_started_at"] = utc_now()
+    state["session_end_at"] = (
+        datetime.now(timezone.utc) +
+        timedelta(seconds=RUN_DURATION_SECONDS)
+    ).isoformat()
+
+
+# ---------------- PORTFOLIO HELPERS ----------------
+
+def portfolio_equity(state):
+    market_value = sum(
+        float(p.get("qty", 0)) * float(p.get("current_price_inr", p.get("entry_price_inr", 0)))
+        for p in state.get("positions", {}).values()
+    )
+    return float(state.get("cash_inr", 0)) + market_value
+
+
+def update_portfolio_metrics(state):
+    positions = state["positions"]
+    market_value = sum(
+        p["qty"] * p["current_price_inr"] for p in positions.values()
+    )
+
+    unrealized = sum(
+        (p["current_price_inr"] - p["entry_price_inr"]) * p["qty"]
+        - p.get("entry_fee_inr", 0)
+        for p in positions.values()
+    )
+
+    equity = float(state["cash_inr"]) + market_value
+    closed_trades = [t for t in state["trades"] if t.get("side") == "SELL"]
+    wins = sum(1 for t in closed_trades if float(t.get("pnl_inr", 0)) > 0)
+    losses = sum(1 for t in closed_trades if float(t.get("pnl_inr", 0)) <= 0)
+    realized = sum(float(t.get("pnl_inr", 0)) for t in closed_trades)
+    fees = sum(float(t.get("fee_inr", 0)) for t in state["trades"])
+
+    btc_position = positions.get("BTCUSDT", {})
+
+    state.update({
+        "cash_inr": round(float(state["cash_inr"]), 4),
+        "market_value_inr": round(market_value, 4),
+        "equity_inr": round(equity, 4),
+        "available_balance_inr": round(float(state["cash_inr"]), 4),
+        "unrealized_pnl_inr": round(unrealized, 4),
+        "realized_pnl_inr": round(realized, 4),
+        "total_pnl_inr": round(equity - float(state["initial_balance_inr"]), 4),
+        "total_fees_inr": round(fees, 4),
+        "total_trades": len(state["trades"]),
+        "completed_trades": len(closed_trades),
+        "winning_trades": wins,
+        "losing_trades": losses,
+        "win_rate": round(wins / len(closed_trades) * 100, 2) if closed_trades else 0,
+        "open_positions": len(positions),
+        "btc_qty": btc_position.get("qty", 0),
+        "entry_price_inr": btc_position.get("entry_price_inr"),
+        "open_position": {
+            "side": "BUY" if positions else "NONE",
+            "qty_btc": btc_position.get("qty", 0),
+            "entry_price_inr": btc_position.get("entry_price_inr"),
+            "market_value_inr": round(market_value, 4)
+        },
+        "positions": positions,
+        "updated_at": utc_now()
+    })
+    return equity
+
+
+# ---------------- BUY / SELL ----------------
 
 def open_position(state, coin):
-
     positions = state["positions"]
-
-    if len(positions) >= MAX_OPEN_POSITIONS:
-        return
-
     symbol = coin["symbol"]
 
+    if state.get("trading_halted") or len(positions) >= MAX_OPEN_POSITIONS:
+        return
     if symbol in positions:
         return
 
-    equity = float(state["cash_inr"])
-
-    for position in positions.values():
-
-        equity += (
-            position["qty"] *
-            position["current_price_inr"]
-        )
-
+    equity = portfolio_equity(state)
     spend = min(
-
         float(state["cash_inr"]),
-
-        equity * POSITION_FRACTION /
-        MAX_OPEN_POSITIONS
-
+        equity * POSITION_FRACTION / MAX_OPEN_POSITIONS
     )
 
     if spend < 100:
         return
 
-    price = coin["price_inr"]
-
+    price = float(coin["price_inr"])
     fee = spend * FEE_RATE
-
     qty = (spend - fee) / price
 
     if qty <= 0:
@@ -504,683 +425,430 @@ def open_position(state, coin):
     state["cash_inr"] -= spend
 
     positions[symbol] = {
-
         "symbol": symbol,
-
         "qty": qty,
-
         "entry_price_inr": price,
-
         "current_price_inr": price,
-
         "entry_fee_inr": fee,
-
         "score": coin["score"],
-
-        "entry_time": datetime.now(
-            timezone.utc
-        ).isoformat()
-
+        "entry_time": utc_now(),
+        "highest_price_inr": price,
+        "trailing_active": False,
+        "trailing_stop_price_inr": None,
+        "active_stop_loss_price_inr": price * (1 - STOP_LOSS_PCT),
+        "partial_profit_booked": False,
+        "partial_target_price_inr": price * (1 + PARTIAL_PROFIT_PCT),
+        "initial_stop_loss_price_inr": price * (1 - STOP_LOSS_PCT)
     }
 
     state["trades"].insert(0, {
-
-        "time": datetime.now(
-            timezone.utc
-        ).isoformat(),
-
+        "time": utc_now(),
         "symbol": symbol,
-
         "side": "BUY",
-
         "price_inr": price,
-
         "qty": qty,
-
         "fee_inr": fee,
-
         "pnl_inr": 0,
-
-        "reason": "Strong Momentum"
-
+        "reason": "Momentum + Trend Confirmation"
     })
 
     state["status"] = f"BUY: {symbol}"
-
-    print(
-        f"BUY {symbol} @ ₹{price:.6f}",
-        flush=True
-    )
+    print(f"BUY {symbol} @ ₹{price:.6f}", flush=True)
 
 
-# ---------------- SELL ----------------
-
-def close_position(state, symbol, price, reason):
-
+def sell_position_fraction(state, symbol, price, fraction, reason):
     position = state["positions"].get(symbol)
-
     if not position:
-        return
+        return False
 
-    qty = position["qty"]
+    fraction = min(max(float(fraction), 0), 1)
+    if fraction <= 0:
+        return False
 
-    gross = qty * price
+    old_qty = float(position["qty"])
+    sell_qty = old_qty * fraction
+    allocated_entry_fee = float(position.get("entry_fee_inr", 0)) * fraction
 
+    gross = sell_qty * price
     exit_fee = gross * FEE_RATE
-
     proceeds = gross - exit_fee
-
-    entry_value = (
-        qty * position["entry_price_inr"]
-    )
-
-    pnl = (
-
-        proceeds
-
-        - entry_value
-
-        - position["entry_fee_inr"]
-
-    )
+    entry_value = sell_qty * float(position["entry_price_inr"])
+    pnl = proceeds - entry_value - allocated_entry_fee
 
     state["cash_inr"] += proceeds
 
     state["trades"].insert(0, {
-
-        "time": datetime.now(
-            timezone.utc
-        ).isoformat(),
-
+        "time": utc_now(),
         "symbol": symbol,
-
         "side": "SELL",
-
         "price_inr": price,
-
-        "qty": qty,
-
+        "qty": sell_qty,
         "fee_inr": exit_fee,
-
         "pnl_inr": pnl,
-
-        "reason": reason
-
+        "reason": reason,
+        "partial": fraction < 0.999999
     })
 
-    del state["positions"][symbol]
+    remaining_qty = old_qty - sell_qty
+    remaining_entry_fee = float(position.get("entry_fee_inr", 0)) - allocated_entry_fee
+
+    if remaining_qty <= 1e-12:
+        del state["positions"][symbol]
+    else:
+        position["qty"] = remaining_qty
+        position["entry_fee_inr"] = max(0.0, remaining_entry_fee)
 
     state["status"] = f"SELL: {symbol} - {reason}"
-
     print(
         f"SELL {symbol} @ ₹{price:.6f} "
-        f"PNL=₹{pnl:.2f} Reason={reason}",
+        f"QTY={sell_qty:.8f} PNL=₹{pnl:.2f} Reason={reason}",
         flush=True
     )
+    return True
 
 
-# ---------------- 1 SECOND LIVE MONITOR ----------------
+def close_position(state, symbol, price, reason):
+    return sell_position_fraction(state, symbol, price, 1.0, reason)
 
-def monitor_live_positions():
 
-    state = load_state()
+# ---------------- PROTECTION / SQUARE-OFF ----------------
 
-    if not state["positions"]:
+def square_off_all(state, live_prices, reason):
+    state["emergency_square_off"] = True
+    state["trading_halted"] = True
+    state["square_off_reason"] = reason
+    state["status"] = f"EMERGENCY SQUARE-OFF: {reason}"
+
+    for symbol in list(state["positions"].keys()):
+        live_usdt = live_prices.get(symbol)
+        if live_usdt is None or live_usdt <= 0:
+            state["square_off_completed"] = False
+            state["session_status"] = "SQUARE_OFF_PENDING_PRICE_ERROR"
+            print(f"Square-off pending: no fresh price for {symbol}", flush=True)
+            continue
+
+        close_position(
+            state,
+            symbol,
+            live_usdt * USDT_INR,
+            reason
+        )
+
+    state["square_off_completed"] = len(state["positions"]) == 0
+    if state["square_off_completed"]:
+        state["session_status"] = "HALTED - ALL POSITIONS CLOSED"
+    else:
+        state["session_status"] = "SQUARE_OFF_PENDING"
+    update_portfolio_metrics(state)
+    save_state(state)
+
+
+def update_btc_guard(state, live_prices):
+    btc_usdt = live_prices.get("BTCUSDT")
+    if btc_usdt is None or btc_usdt <= 0:
+        return False
+
+    now = time.time()
+    samples = state.setdefault("btc_price_samples", [])
+    samples.append({"time": now, "price": btc_usdt})
+
+    cutoff = now - BTC_LOOKBACK_SECONDS - 30
+    samples[:] = [x for x in samples if x["time"] >= cutoff]
+
+    eligible = [x for x in samples if x["time"] <= now - BTC_LOOKBACK_SECONDS]
+
+    if eligible:
+        baseline = min(eligible, key=lambda x: abs((now - x["time"]) - BTC_LOOKBACK_SECONDS))
+        drop = (btc_usdt / baseline["price"]) - 1
+        state["btc_5m_change_pct"] = round(drop * 100, 4)
+        state["btc_protection"] = "Monitoring"
+
+        if drop <= -BTC_DROP_PCT:
+            state["btc_protection"] = "TRIGGERED"
+            state["btc_protection_reason"] = (
+                f"BTC fell {abs(drop) * 100:.2f}% over rolling 5 minutes"
+            )
+            return True
+    else:
+        state["btc_protection"] = "Collecting 5-minute baseline"
+        state["btc_protection_reason"] = "Waiting for a full rolling 5-minute BTC sample window"
+
+    return False
+
+
+def check_portfolio_drawdown(state):
+    equity = portfolio_equity(state)
+    high = max(
+        float(state.get("equity_high_watermark_inr", equity)),
+        equity
+    )
+    state["equity_high_watermark_inr"] = high
+
+    if high > 0:
+        drawdown = (equity / high) - 1
+    else:
+        drawdown = 0
+
+    state["portfolio_drawdown_pct"] = round(drawdown * 100, 4)
+    state["portfolio_high_watermark_inr"] = round(high, 4)
+
+    return drawdown <= -PORTFOLIO_DRAWDOWN_PCT
+
+
+def refresh_live_prices_and_protect(state, live_prices):
+    # Update every open position with the newest available ticker price.
+    for symbol, position in list(state["positions"].items()):
+        live_usdt = live_prices.get(symbol)
+        if live_usdt is None or live_usdt <= 0:
+            continue
+
+        price = live_usdt * USDT_INR
+        position["current_price_inr"] = price
+        position["highest_price_inr"] = max(
+            float(position.get("highest_price_inr", position["entry_price_inr"])),
+            price
+        )
+
+    btc_triggered = update_btc_guard(state, live_prices)
+    drawdown_triggered = check_portfolio_drawdown(state)
+
+    if not state.get("trading_halted"):
+        if btc_triggered:
+            square_off_all(state, live_prices, "BTC 5-Minute Drop >= 2%")
+            return
+        if drawdown_triggered:
+            square_off_all(state, live_prices, "Portfolio Drawdown >= 0.8% From Peak")
+            return
+
+    # If an emergency close is pending because a price was unavailable,
+    # retry on the next one-second monitor pass.
+    if state.get("emergency_square_off") and state["positions"]:
+        square_off_all(
+            state,
+            live_prices,
+            state.get("square_off_reason") or "Emergency Square-Off Retry"
+        )
         return
 
+    for symbol in list(state["positions"].keys()):
+        position = state["positions"].get(symbol)
+        if not position:
+            continue
+
+        price = float(position["current_price_inr"])
+        entry = float(position["entry_price_inr"])
+        change = (price / entry) - 1
+
+        # Partial profit booking: sell half once at +1.5%.
+        if (
+            not position.get("partial_profit_booked", False)
+            and change >= PARTIAL_PROFIT_PCT
+        ):
+            did_sell = sell_position_fraction(
+                state, symbol, price, PARTIAL_SELL_FRACTION,
+                "Partial Profit Booking +1.5% (50%)"
+            )
+            if did_sell and symbol in state["positions"]:
+                state["positions"][symbol]["partial_profit_booked"] = True
+                position = state["positions"][symbol]
+
+        if symbol not in state["positions"]:
+            continue
+
+        position = state["positions"][symbol]
+        highest = float(position.get("highest_price_inr", price))
+
+        # Activate trailing stop after price reaches +1%.
+        if highest >= entry * (1 + TRAILING_ACTIVATION_PCT):
+            position["trailing_active"] = True
+            trailing_stop = highest * (1 - TRAILING_DISTANCE_PCT)
+            position["trailing_stop_price_inr"] = trailing_stop
+            position["active_stop_loss_price_inr"] = max(
+                float(position.get("initial_stop_loss_price_inr", entry * (1 - STOP_LOSS_PCT))),
+                trailing_stop
+            )
+        else:
+            position["active_stop_loss_price_inr"] = entry * (1 - STOP_LOSS_PCT)
+
+        active_sl = float(position["active_stop_loss_price_inr"])
+
+        if price <= active_sl:
+            reason = "Trailing Stop Loss" if position.get("trailing_active") else "Initial Stop Loss"
+            close_position(state, symbol, price, reason)
+
+    update_portfolio_metrics(state)
+    save_state(state)
+
+
+# ---------------- 1-SECOND LIVE MONITOR ----------------
+
+def monitor_live_positions():
+    state = load_state()
+
+    # Keep BTC guard monitoring even when no coin position is open.
     try:
         live_prices = get_live_prices()
-
     except Exception as error:
         print("Live price error:", error, flush=True)
         return
 
-    for symbol in list(state["positions"].keys()):
-
-        position = state["positions"].get(symbol)
-
-        if not position:
-            continue
-
-        live_usdt = live_prices.get(symbol)
-
-        if live_usdt is None or live_usdt <= 0:
-            continue
-
-        current_price = live_usdt * USDT_INR
-
-        position["current_price_inr"] = current_price
-
-        entry = position["entry_price_inr"]
-        qty = position["qty"]
-
-        change = (current_price - entry) / entry
-
-        reason = None
-
-        if change <= -STOP_LOSS_PCT:
-            reason = "Stop Loss"
-
-        elif change >= TAKE_PROFIT_PCT:
-            reason = "Take Profit"
-
-        if reason:
-
-            close_position(
-                state,
-                symbol,
-                current_price,
-                reason
-            )
-
-    # Recalculate portfolio
-
-    market_value = sum(
-        p["qty"] * p["current_price_inr"]
-        for p in state["positions"].values()
-    )
-
-    unrealized = sum(
-        (
-            p["current_price_inr"] -
-            p["entry_price_inr"]
-        ) * p["qty"]
-        - p.get("entry_fee_inr", 0)
-        for p in state["positions"].values()
-    )
-
-    equity = state["cash_inr"] + market_value
-
-    state.update({
-
-        "market_value_inr": round(market_value, 4),
-
-        "equity_inr": round(equity, 4),
-
-        "unrealized_pnl_inr": round(unrealized, 4),
-
-        "total_pnl_inr": round(
-            equity - state["initial_balance_inr"], 4
-        ),
-
-        "open_positions": len(state["positions"]),
-
-        "updated_at": datetime.now(
-            timezone.utc
-        ).isoformat()
-
-    })
-
-    save_state(state)
+    refresh_live_prices_and_protect(state, live_prices)
 
 
 # ---------------- MAIN PROCESS ----------------
 
 def process_once():
-
     state = load_state()
 
-    print(
-        "Scanning top 100 coins...",
-        flush=True
-    )
+    if state.get("trading_halted"):
+        print("Trading halted for this session; scan skipped.", flush=True)
+        return
 
-    # Get latest prices in one request.
+    print("Scanning top 100 coins...", flush=True)
 
     live_prices = get_live_prices()
-
-    # Get top 100 coins.
-
     coins = get_top_coins()
-
     analyzed = []
 
     for coin in coins:
-
         try:
-
-            result = analyze_coin(
-                coin["symbol"],
-                live_prices
-            )
-
+            result = analyze_coin(coin["symbol"], live_prices)
             if result:
                 analyzed.append(result)
-
         except Exception as error:
-
-            print(
-                f"Skipping {coin['symbol']}: {error}",
-                flush=True
-            )
-
+            print(f"Skipping {coin['symbol']}: {error}", flush=True)
         time.sleep(0.05)
 
     if not analyzed:
+        raise ValueError("No coins analyzed successfully")
 
-        raise ValueError(
-            "No coins analyzed successfully"
-        )
-
-    analyzed.sort(
-        key=lambda x: x["score"],
-        reverse=True
-    )
-
+    analyzed.sort(key=lambda x: x["score"], reverse=True)
     state["scanned_coins"] = len(analyzed)
-
     state["top_momentum_coins"] = analyzed[:10]
 
-    latest_candle = max(
-        x["candle_id"]
-        for x in analyzed
-    )
+    latest_candle = max(x["candle_id"] for x in analyzed)
+    new_candle = state.get("last_processed_candle") != latest_candle
 
-    new_candle = (
-
-        state.get("last_processed_candle")
-        != latest_candle
-
-    )
-
-    # ---------------- UPDATE EXISTING POSITIONS ----------------
-
+    # Refresh positions and apply trend exits only on a new completed candle.
     for symbol in list(state["positions"].keys()):
-
-        position = state["positions"][symbol]
-
-        live_usdt = live_prices.get(symbol)
-
-        # Update even when coin is outside top 100.
-
-        if live_usdt is None or live_usdt <= 0:
+        position = state["positions"].get(symbol)
+        if not position:
             continue
 
-        price = live_usdt * USDT_INR
-
-        position["current_price_inr"] = price
-
-        coin = next(
-            (
-                x for x in analyzed
-                if x["symbol"] == symbol
-            ),
-            None
-        )
-
+        coin = next((x for x in analyzed if x["symbol"] == symbol), None)
         if coin:
             position["score"] = coin["score"]
+            if new_candle and coin["weak_trend"]:
+                close_position(
+                    state,
+                    symbol,
+                    float(position["current_price_inr"]),
+                    "Trend/Momentum Weakness"
+                )
 
-        entry = position["entry_price_inr"]
+    if new_candle and not state.get("trading_halted"):
+        candidates = [
+            x for x in analyzed
+            if x["bullish"] and x["score"] >= 75
+        ]
 
-        change = (price - entry) / entry
+        for coin in candidates:
+            if len(state["positions"]) >= MAX_OPEN_POSITIONS:
+                break
+            open_position(state, coin)
 
-        reason = None
+        state["last_processed_candle"] = latest_candle
 
-        if change <= -STOP_LOSS_PCT:
+    update_portfolio_metrics(state)
+    state.update({
+        "symbol": "MULTI",
+        "strategy": "Momentum + Trend Confirmation",
+        "interval": INTERVAL,
+        "usdt_inr": USDT_INR,
+        "fee_rate": FEE_RATE,
+        "current_price_inr": None,
+        "current_price_usdt": None,
+        "signal": "MULTI",
+        "indicators": {},
+        "status": state.get("status") or "Scanning Momentum Coins"
+    })
 
-            reason = "Stop Loss"
+    state["trades"] = state["trades"][:5000]
+    save_state(state)
 
-        elif change >= TAKE_PROFIT_PCT:
+    print(
+        f"Scanned={len(analyzed)} "
+        f"Open={len(state['positions'])} "
+        f"Cash=₹{state['cash_inr']:.2f} "
+        f"Equity=₹{state['equity_inr']:.2f} "
+        f"PNL=₹{state['total_pnl_inr']:.2f}",
+        flush=True
+    )
 
-            reason = "Take Profit"
 
-        elif new_candle and coin and coin["bearish"]:
+# ---------------- AUTOMATIC SESSION SQUARE-OFF ----------------
 
-            reason = "Momentum Reversal"
+def finalize_session():
+    state = load_state()
+    state["trading_halted"] = True
+    state["session_status"] = "SESSION_END_SQUARE_OFF"
+    state["square_off_reason"] = "Session End - Automatic Square Off"
 
-        if reason:
+    print("SESSION COMPLETED: Closing all open positions...", flush=True)
+
+    # Retry for fresh prices. Never pretend a stale price is a successful sale.
+    for attempt in range(1, 6):
+        if not state["positions"]:
+            break
+
+        try:
+            live_prices = get_live_prices()
+        except Exception as error:
+            print(f"Square-off price request failed (attempt {attempt}/5): {error}", flush=True)
+            live_prices = {}
+
+        for symbol in list(state["positions"].keys()):
+            live_usdt = live_prices.get(symbol)
+            if live_usdt is None or live_usdt <= 0:
+                continue
 
             close_position(
                 state,
                 symbol,
-                price,
-                reason
+                live_usdt * USDT_INR,
+                "Session End - Automatic Square Off"
             )
 
-    # ---------------- BUY NEW POSITIONS ----------------
+        update_portfolio_metrics(state)
+        save_state(state)
+
+        if state["positions"]:
+            time.sleep(2)
+
+    if state["positions"]:
+        state["square_off_completed"] = False
+        state["session_status"] = "SQUARE_OFF_PENDING_PRICE_ERROR"
+        state["status"] = "Session ended - Square-off pending fresh market prices"
+        update_portfolio_metrics(state)
+        save_state(state)
 
-    if new_candle:
-
-        candidates = [
-
-            x for x in analyzed
-
-            if x["bullish"]
-
-            and x["score"] >= 65
-
-        ]
-
-        for coin in candidates:
-
-            if len(state["positions"]) >= MAX_OPEN_POSITIONS:
-                break
-
-            open_position(
-                state,
-                coin
-            )
-
-        state["last_processed_candle"] = latest_candle
-
-    # ---------------- PORTFOLIO ----------------
-
-    market_value = sum(
-
-        p["qty"] * p["current_price_inr"]
-
-        for p in state["positions"].values()
-
-    )
-
-    unrealized = sum(
-
-        (
-            p["current_price_inr"] -
-            p["entry_price_inr"]
-        ) * p["qty"]
-
-        - p.get("entry_fee_inr", 0)
-
-        for p in state["positions"].values()
-
-    )
-
-    equity = state["cash_inr"] + market_value
-
-    closed_trades = [
-
-        t for t in state["trades"]
-
-        if t["side"] == "SELL"
-
-    ]
-
-    wins = sum(
-
-        1 for t in closed_trades
-
-        if t["pnl_inr"] > 0
-
-    )
-
-    losses = sum(
-
-        1 for t in closed_trades
-
-        if t["pnl_inr"] <= 0
-
-    )
-
-    closed_pnl = sum(
-
-        t["pnl_inr"]
-
-        for t in closed_trades
-
-    )
-
-    fees = sum(
-
-        t.get("fee_inr", 0)
-
-        for t in state["trades"]
-
-    )
-
-    btc_position = state["positions"].get(
-        "BTCUSDT",
-        {}
-    )
-
-    # ---------------- DASHBOARD DATA ----------------
-
-    state.update({
-
-        "symbol": "MULTI",
-
-        "strategy": "Top 100 Multi-Coin Live Momentum",
-
-        "interval": INTERVAL,
-
-        "usdt_inr": USDT_INR,
-
-        "fee_rate": FEE_RATE,
-
-        "cash_inr": round(
-            state["cash_inr"], 4
-        ),
-
-        "market_value_inr": round(
-            market_value, 4
-        ),
-
-        "equity_inr": round(
-            equity, 4
-        ),
-
-        "available_balance_inr": round(
-            state["cash_inr"], 4
-        ),
-
-        "unrealized_pnl_inr": round(
-            unrealized, 4
-        ),
-
-        "realized_pnl_inr": round(
-            closed_pnl, 4
-        ),
-
-        "total_pnl_inr": round(
-            equity - state["initial_balance_inr"],
-            4
-        ),
-
-        "total_fees_inr": round(
-            fees, 4
-        ),
-
-        # Count BUY and SELL actions.
-
-        "total_trades": len(state["trades"]),
-
-        "completed_trades": len(closed_trades),
-
-        "winning_trades": wins,
-
-        "losing_trades": losses,
-
-        "win_rate": round(
-
-            wins / len(closed_trades) * 100
-
-            if closed_trades else 0,
-
-            2
-
-        ),
-
-        "open_positions": len(
-            state["positions"]
-        ),
-
-        "btc_qty": btc_position.get(
-            "qty", 0
-        ),
-
-        "entry_price_inr": btc_position.get(
-            "entry_price_inr"
-        ),
-
-        "current_price_inr": None,
-
-        "current_price_usdt": None,
-
-        "signal": "MULTI",
-
-        "indicators": {},
-
-        "open_position": {
-
-            "side": (
-                "BUY"
-                if state["positions"]
-                else "NONE"
-            ),
-
-            "qty_btc": btc_position.get(
-                "qty", 0
-            ),
-
-            "entry_price_inr": btc_position.get(
-                "entry_price_inr"
-            ),
-
-            "market_value_inr": round(
-                market_value, 4
-            )
-
-        },
-
-        "positions": state["positions"],
-
-        "updated_at": datetime.now(
-            timezone.utc
-        ).isoformat()
-
-    })
-
-    # Keep sufficient trade history.
-
-    state["trades"] = state["trades"][:5000]
-
-    save_state(state)
-
-    print(
-
-        f"Scanned={len(analyzed)} "
-
-        f"Open={len(state['positions'])} "
-
-        f"Cash=₹{state['cash_inr']:.2f} "
-
-        f"Equity=₹{equity:.2f} "
-
-        f"PNL=₹{equity - state['initial_balance_inr']:.2f}",
-
-        flush=True
-
-    )
-
-
-# ---------------- AUTOMATIC SESSION SQUARE OFF ----------------
-
-def finalize_session():
-
-    state = load_state()
-
-    print(
-        "SESSION COMPLETED: Closing all open positions...",
-        flush=True
-    )
-
-    try:
-        live_prices = get_live_prices()
-    except Exception as error:
         print(
-            "Live price error during square off:",
-            error,
+            "WARNING: Some positions remain open because fresh prices were unavailable. "
+            "They have NOT been marked as closed.",
             flush=True
         )
-        live_prices = {}
+        return
 
-    for symbol in list(state["positions"].keys()):
-
-        position = state["positions"][symbol]
-
-        live_usdt = live_prices.get(symbol)
-
-        if live_usdt is not None and live_usdt > 0:
-
-            price = live_usdt * USDT_INR
-
-        else:
-
-            # Use last available price if API fails.
-            price = position["current_price_inr"]
-
-        close_position(
-            state,
-            symbol,
-            price,
-            "Session End - Automatic Square Off"
-        )
-
-    # Final portfolio calculation
-
-    state["positions"] = {}
-
-    state["market_value_inr"] = 0
-
-    state["unrealized_pnl_inr"] = 0
-
-    state["available_balance_inr"] = round(
-        state["cash_inr"], 4
-    )
-
-    state["equity_inr"] = round(
-        state["cash_inr"], 4
-    )
-
-    state["total_pnl_inr"] = round(
-        state["cash_inr"] -
-        state["initial_balance_inr"], 4
-    )
-
-    state["realized_pnl_inr"] = round(
-        sum(
-            t["pnl_inr"]
-            for t in state["trades"]
-            if t["side"] == "SELL"
-        ), 4
-    )
-
-    state["open_positions"] = 0
-
-    state["btc_qty"] = 0
-
-    state["entry_price_inr"] = None
-
-    state["open_position"] = {
-        "side": "NONE",
-        "qty_btc": 0,
-        "entry_price_inr": None,
-        "market_value_inr": 0
-    }
-
+    state["square_off_completed"] = True
+    state["emergency_square_off"] = True
+    state["session_status"] = "COMPLETED - ALL POSITIONS CLOSED"
     state["status"] = "6 Hour Session Completed - All Positions Closed"
-
-    state["updated_at"] = datetime.now(
-        timezone.utc
-    ).isoformat()
-
+    update_portfolio_metrics(state)
     save_state(state)
 
-    print(
-        "ALL POSITIONS SUCCESSFULLY SQUARED OFF",
-        flush=True
-    )
-
-    print(
-        f"FINAL CASH: ₹{state['cash_inr']:.2f}",
-        flush=True
-    )
-
-    print(
-        f"FINAL PNL: ₹{state['total_pnl_inr']:.2f}",
-        flush=True
-    )
+    print("ALL POSITIONS SUCCESSFULLY SQUARED OFF", flush=True)
+    print(f"FINAL CASH: ₹{state['cash_inr']:.2f}", flush=True)
+    print(f"FINAL PNL: ₹{state['total_pnl_inr']:.2f}", flush=True)
 
 
 # ---------------- RUN BOT ----------------
@@ -1189,61 +857,43 @@ RUN_DURATION_SECONDS = 5 * 60 * 60 + 55 * 60
 
 
 def main():
+    state = load_state()
+    initialize_session(state)
+    save_state(state)
 
+    print("Multi-Coin Live Momentum Paper Trading Bot Started", flush=True)
+    print("Strategy: Momentum + Trend Confirmation (No Reversal)", flush=True)
+    print("Live Price Monitoring: 1 Second", flush=True)
     print(
-        "Multi-Coin Live Momentum Paper Trading Bot Started",
-        flush=True
-    )
-
-    print(
-        "Live Price Monitoring: 1 Second",
+        "Risk: SL 1.5% | Trail activates +1%, distance 0.8% | "
+        "Partial booking +1.5% (50%) | BTC 5m drop 2% | "
+        "Portfolio drawdown 0.8%",
         flush=True
     )
 
     start_time = time.time()
-
     next_scan = 0
 
     while time.time() - start_time < RUN_DURATION_SECONDS:
-
         try:
-
-            # Momentum scan every 60 seconds
-
-            if time.time() >= next_scan:
-
+            if time.time() >= next_scan and not state.get("trading_halted"):
                 process_once()
-
                 next_scan = time.time() + CHECK_INTERVAL
-
-            # Live price monitoring
 
             monitor_live_positions()
 
         except KeyboardInterrupt:
-
             print("Bot stopped manually.", flush=True)
-
             break
 
         except Exception as error:
+            print("Bot Error:", error, flush=True)
 
-            print(
-                "Bot Error:",
-                error,
-                flush=True
-            )
+        time.sleep(LIVE_MONITOR_INTERVAL)
 
-        time.sleep(1)
-
-    print(
-        "6 Hour Session Completed.",
-        flush=True
-    )
-
+    print("6 Hour Session Completed.", flush=True)
     finalize_session()
 
 
 if __name__ == "__main__":
-
     main()
