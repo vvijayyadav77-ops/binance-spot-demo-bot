@@ -22,7 +22,7 @@
       "symbol": "FILUSDT",
       "qty": 67.9968320337603,
       "entry_price_inr": 45.395999999999994,
-      "current_price_inr": 45.044999999999995,
+      "current_price_inr": 45.018,
       "entry_fee_inr": 3.089874061065647,
       "score": 64.5,
       "entry_time": "2026-12-04T03:35:29.876548+00:00"
@@ -2852,12 +2852,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9349.1355,
-  "equity_inr": 9726.5598,
+  "market_value_inr": 9347.2996,
+  "equity_inr": 9724.7239,
   "available_balance_inr": 377.4243,
-  "unrealized_pnl_inr": -16.1271,
+  "unrealized_pnl_inr": -17.963,
   "realized_pnl_inr": -257.3132,
-  "total_pnl_inr": -273.4402,
+  "total_pnl_inr": -275.2761,
   "total_fees_inr": 843.7301,
   "total_trades": 267,
   "completed_trades": 132,
@@ -2877,5 +2877,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9358.3065
   },
-  "updated_at": "2026-12-04T03:43:52.138672+00:00"
+  "updated_at": "2026-12-04T03:44:27.973036+00:00"
 }
