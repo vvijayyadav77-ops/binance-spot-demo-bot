@@ -4,7 +4,7 @@
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.32,
+      "current_price_inr": 76.23,
       "entry_fee_inr": 3.0409259766086647,
       "score": 40,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -13,7 +13,7 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11710033625504446,
       "entry_price_inr": 26100.0,
-      "current_price_inr": 26113.499999999996,
+      "current_price_inr": 26114.4,
       "entry_fee_inr": 3.0593781544110716,
       "score": 40.02,
       "entry_time": "2026-12-04T12:06:39.323186+00:00"
@@ -22,7 +22,7 @@
       "symbol": "CKBUSDT",
       "qty": 35480.34128874681,
       "entry_price_inr": 0.08568,
-      "current_price_inr": 0.08613,
+      "current_price_inr": 0.08585999999999999,
       "entry_fee_inr": 3.0429986402600866,
       "score": 65.8,
       "entry_time": "2026-12-04T12:57:17.252744+00:00"
@@ -3166,8 +3166,8 @@
   "top_momentum_coins": [
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 133.89,
-      "price_inr": 12050.099999999999,
+      "price_usdt": 133.69,
+      "price_inr": 12032.1,
       "candle_close_usdt": 133.84,
       "rsi": 60.48044476571992,
       "momentum_3": 0.1796407185628901,
@@ -3194,8 +3194,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price_usdt": 0.1216,
-      "price_inr": 10.944,
+      "price_usdt": 0.1211,
+      "price_inr": 10.899,
       "candle_close_usdt": 0.1215,
       "rsi": 62.67949261529566,
       "momentum_3": 0.0,
@@ -3208,8 +3208,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000955,
-      "price_inr": 0.08595,
+      "price_usdt": 0.000957,
+      "price_inr": 0.08613,
       "candle_close_usdt": 0.000956,
       "rsi": 67.57773965552076,
       "momentum_3": 0.525762355415349,
@@ -3236,8 +3236,8 @@
     },
     {
       "symbol": "PEPEUSDT",
-      "price_usdt": 3.25e-06,
-      "price_inr": 0.0002925,
+      "price_usdt": 3.24e-06,
+      "price_inr": 0.0002916,
       "candle_close_usdt": 3.26e-06,
       "rsi": 62.03483427678006,
       "momentum_3": 0.3076923076923199,
@@ -3250,8 +3250,8 @@
     },
     {
       "symbol": "NEARUSDT",
-      "price_usdt": 3.315,
-      "price_inr": 298.35,
+      "price_usdt": 3.306,
+      "price_inr": 297.54,
       "candle_close_usdt": 3.32,
       "rsi": 58.22882877832533,
       "momentum_3": 0.24154589371980784,
@@ -3264,8 +3264,8 @@
     },
     {
       "symbol": "ASTERUSDT",
-      "price_usdt": 0.4044,
-      "price_inr": 36.396,
+      "price_usdt": 0.4029,
+      "price_inr": 36.260999999999996,
       "candle_close_usdt": 0.4052,
       "rsi": 57.99757562940671,
       "momentum_3": 0.3218618469918333,
@@ -3278,8 +3278,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.14933,
-      "price_inr": 13.439699999999998,
+      "price_usdt": 0.14935,
+      "price_inr": 13.441500000000001,
       "candle_close_usdt": 0.14952,
       "rsi": 65.58854510777219,
       "momentum_3": -0.03342916360233872,
@@ -3292,8 +3292,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.826,
-      "price_inr": 74.33999999999999,
+      "price_usdt": 0.825,
+      "price_inr": 74.25,
       "candle_close_usdt": 0.826,
       "rsi": 61.5454870319062,
       "momentum_3": 0.24271844660195274,
@@ -3312,12 +3312,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9180.6387,
-  "equity_inr": 9618.8093,
+  "market_value_inr": 9167.5479,
+  "equity_inr": 9605.7185,
   "available_balance_inr": 438.1706,
-  "unrealized_pnl_inr": 37.3359,
+  "unrealized_pnl_inr": 24.2451,
   "realized_pnl_inr": -418.5272,
-  "total_pnl_inr": -381.1907,
+  "total_pnl_inr": -394.2815,
   "total_fees_inr": 984.4927,
   "total_trades": 313,
   "completed_trades": 155,
@@ -3335,7 +3335,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9175.6223
+    "market_value_inr": 9177.0222
   },
-  "updated_at": "2026-12-04T13:13:28.060909+00:00"
+  "updated_at": "2026-12-04T13:15:00.094885+00:00"
 }
