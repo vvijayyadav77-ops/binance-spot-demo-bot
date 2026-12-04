@@ -13,7 +13,7 @@
       "symbol": "JSTUSDT",
       "qty": 232.23274723895386,
       "entry_price_inr": 13.3056,
-      "current_price_inr": 13.2678,
+      "current_price_inr": 13.266,
       "entry_fee_inr": 3.093089130793418,
       "score": 55,
       "entry_time": "2026-12-04T04:25:37.157101+00:00"
@@ -3032,12 +3032,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9213.3173,
-  "equity_inr": 9618.3568,
+  "market_value_inr": 9212.8993,
+  "equity_inr": 9617.9388,
   "available_balance_inr": 405.0395,
-  "unrealized_pnl_inr": -41.5515,
+  "unrealized_pnl_inr": -41.9695,
   "realized_pnl_inr": -340.0919,
-  "total_pnl_inr": -381.6432,
+  "total_pnl_inr": -382.0612,
   "total_fees_inr": 899.2413,
   "total_trades": 285,
   "completed_trades": 141,
@@ -3057,5 +3057,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9209.4414
   },
-  "updated_at": "2026-12-04T04:52:35.838616+00:00"
+  "updated_at": "2026-12-04T04:52:47.809318+00:00"
 }
