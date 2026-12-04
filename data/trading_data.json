@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1357541.1700987844,
       "entry_price_inr": 0.0022932,
-      "current_price_inr": 0.0022833,
+      "current_price_inr": 0.0022761,
       "entry_fee_inr": 3.1162296409114436,
       "score": 35,
       "entry_time": "2026-12-04T03:25:26.003115+00:00"
@@ -13,7 +13,7 @@
       "symbol": "JSTUSDT",
       "qty": 232.23274723895386,
       "entry_price_inr": 13.3056,
-      "current_price_inr": 13.3137,
+      "current_price_inr": 13.2993,
       "entry_fee_inr": 3.093089130793418,
       "score": 72.14,
       "entry_time": "2026-12-04T04:25:37.157101+00:00"
@@ -3013,12 +3013,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6191.5509,
-  "equity_inr": 9642.1404,
+  "market_value_inr": 6178.4324,
+  "equity_inr": 9629.0219,
   "available_balance_inr": 3450.5895,
-  "unrealized_pnl_inr": -17.7679,
+  "unrealized_pnl_inr": -30.8863,
   "realized_pnl_inr": -340.0919,
-  "total_pnl_inr": -357.8596,
+  "total_pnl_inr": -370.9781,
   "total_fees_inr": 896.1958,
   "total_trades": 284,
   "completed_trades": 141,
@@ -3038,5 +3038,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6195.0072
   },
-  "updated_at": "2026-12-04T04:30:02.917136+00:00"
+  "updated_at": "2026-12-04T04:30:38.775605+00:00"
 }
