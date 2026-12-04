@@ -4,7 +4,7 @@
       "symbol": "XPLUSDT",
       "qty": 733.9388476115546,
       "entry_price_inr": 4.0977,
-      "current_price_inr": 4.2156,
+      "current_price_inr": 4.1895,
       "entry_fee_inr": 3.0104716875454125,
       "score": 80.36,
       "entry_time": "2026-12-04T07:41:03.915161+00:00"
@@ -13,22 +13,23 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2827982167975548,
       "entry_price_inr": 10563.300000000001,
-      "current_price_inr": 10726.2,
+      "current_price_inr": 10772.1,
       "entry_fee_inr": 2.990272676173785,
       "score": 66.77,
       "entry_time": "2026-12-04T08:26:31.066333+00:00"
-    },
-    "ZECUSDT": {
-      "symbol": "ZECUSDT",
-      "qty": 0.03564025896912843,
-      "entry_price_inr": 85737.6,
-      "current_price_inr": 84609.0,
-      "entry_fee_inr": 3.058769036427974,
-      "score": 99.98,
-      "entry_time": "2026-12-04T10:27:21.316148+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T10:30:31.228904+00:00",
+      "symbol": "ZECUSDT",
+      "side": "SELL",
+      "price_inr": 84421.8,
+      "qty": 0.03564025896912843,
+      "fee_inr": 3.0088148146399667,
+      "pnl_inr": -52.963036602647435,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-04T10:27:21.316164+00:00",
       "symbol": "ZECUSDT",
@@ -3020,14 +3021,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 470.3591,
+  "cash_inr": 3476.1650998253267,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "ZECUSDT",
-      "price_usdt": 952.64,
-      "price_inr": 85737.6,
+      "price_usdt": 940.13,
+      "price_inr": 84611.7,
       "candle_close_usdt": 950.66,
       "rsi": 72.65062232316933,
       "momentum_3": 4.554302996975523,
@@ -3040,8 +3041,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.11781,
-      "price_inr": 10.6029,
+      "price_usdt": 0.11798,
+      "price_inr": 10.6182,
       "candle_close_usdt": 0.11759,
       "rsi": 70.06273312892202,
       "momentum_3": 1.6686840740100406,
@@ -3054,8 +3055,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4333,
-      "price_inr": 38.997,
+      "price_usdt": 0.4329,
+      "price_inr": 38.961,
       "candle_close_usdt": 0.4322,
       "rsi": 69.49180825204935,
       "momentum_3": 2.247456825171512,
@@ -3068,8 +3069,8 @@
     },
     {
       "symbol": "MSTRBUSDT",
-      "price_usdt": 71.21,
-      "price_inr": 6408.9,
+      "price_usdt": 71.32,
+      "price_inr": 6418.799999999999,
       "candle_close_usdt": 70.77,
       "rsi": 64.68404635277489,
       "momentum_3": 2.4909485879797133,
@@ -3082,8 +3083,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03315,
-      "price_inr": 2.9835,
+      "price_usdt": 0.03314,
+      "price_inr": 2.9826,
       "candle_close_usdt": 0.03289,
       "rsi": 66.57477662514444,
       "momentum_3": 2.8455284552845628,
@@ -3096,8 +3097,8 @@
     },
     {
       "symbol": "DASHUSDT",
-      "price_usdt": 32.29,
-      "price_inr": 2906.1,
+      "price_usdt": 32.13,
+      "price_inr": 2891.7000000000003,
       "candle_close_usdt": 32.19,
       "rsi": 68.18864579681942,
       "momentum_3": 2.2229279136233737,
@@ -3124,8 +3125,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.43,
-      "price_inr": 668.6999999999999,
+      "price_usdt": 7.41,
+      "price_inr": 666.9,
       "candle_close_usdt": 7.42,
       "rsi": 67.48951182730016,
       "momentum_3": 1.5047879616963078,
@@ -3138,8 +3139,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price_usdt": 0.1196,
-      "price_inr": 10.764,
+      "price_usdt": 0.1199,
+      "price_inr": 10.791,
       "candle_close_usdt": 0.1193,
       "rsi": 61.48488070971546,
       "momentum_3": 1.7918088737201465,
@@ -3165,26 +3166,26 @@
       "candle_id": 1796379600000
     }
   ],
-  "status": "BUY: ZECUSDT",
+  "status": "SELL: ZECUSDT - Stop Loss",
   "last_processed_candle": 1796379600000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9142.8295,
-  "equity_inr": 9613.1886,
+  "market_value_inr": 6121.1675,
+  "equity_inr": 9597.3326,
   "available_balance_inr": 470.3591,
-  "unrealized_pnl_inr": 83.3161,
+  "unrealized_pnl_inr": 120.4231,
   "realized_pnl_inr": -470.1278,
-  "total_pnl_inr": -386.8114,
+  "total_pnl_inr": -402.6674,
   "total_fees_inr": 941.7561,
   "total_trades": 299,
   "completed_trades": 148,
   "winning_trades": 52,
   "losing_trades": 96,
   "win_rate": 35.14,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -3195,7 +3196,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9185.8528
+    "market_value_inr": 9141.6046
   },
-  "updated_at": "2026-12-04T10:28:20.355686+00:00"
+  "updated_at": "2026-12-04T10:30:48.730127+00:00"
 }
