@@ -4,7 +4,7 @@
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.59,
+      "current_price_inr": 76.5,
       "entry_fee_inr": 3.0409259766086647,
       "score": 62.83,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -22,7 +22,7 @@
       "symbol": "ALGOUSDT",
       "qty": 314.3999769561301,
       "entry_price_inr": 9.756,
-      "current_price_inr": 9.828000000000001,
+      "current_price_inr": 9.792,
       "entry_fee_inr": 3.0703565317157215,
       "score": 86.56,
       "entry_time": "2026-12-04T12:47:06.854442+00:00"
@@ -3292,12 +3292,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9232.8668,
-  "equity_inr": 9703.5257,
+  "market_value_inr": 9217.9319,
+  "equity_inr": 9688.5908,
   "available_balance_inr": 470.6589,
-  "unrealized_pnl_inr": 62.2061,
+  "unrealized_pnl_inr": 47.2712,
   "realized_pnl_inr": -358.6809,
-  "total_pnl_inr": -296.4743,
+  "total_pnl_inr": -311.4092,
   "total_fees_inr": 978.4361,
   "total_trades": 311,
   "completed_trades": 154,
@@ -3317,5 +3317,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9222.1335
   },
-  "updated_at": "2026-12-04T12:47:37.394603+00:00"
+  "updated_at": "2026-12-04T12:48:06.783976+00:00"
 }
