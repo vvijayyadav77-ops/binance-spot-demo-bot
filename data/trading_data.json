@@ -4,22 +4,23 @@
       "symbol": "DOGSUSDT",
       "qty": 1357541.1700987844,
       "entry_price_inr": 0.0022932,
-      "current_price_inr": 0.0022824,
+      "current_price_inr": 0.0022842,
       "entry_fee_inr": 3.1162296409114436,
       "score": 35,
       "entry_time": "2026-12-04T03:25:26.003115+00:00"
-    },
-    "CKBUSDT": {
-      "symbol": "CKBUSDT",
-      "qty": 32705.153715456814,
-      "entry_price_inr": 0.09504000000000001,
-      "current_price_inr": 0.09432000000000001,
-      "entry_fee_inr": 3.1114092183353517,
-      "score": 87.14,
-      "entry_time": "2026-12-04T04:21:36.692346+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T04:23:37.961447+00:00",
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "price_inr": 0.09333,
+      "qty": 32705.153715456814,
+      "fee_inr": 3.052371996263584,
+      "pnl_inr": -62.089594068030834,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-04T04:21:36.692353+00:00",
       "symbol": "CKBUSDT",
@@ -2821,14 +2822,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3629.0813,
+  "cash_inr": 6678.40092426732,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.001056,
-      "price_inr": 0.09504000000000001,
+      "price_usdt": 0.001046,
+      "price_inr": 0.09414,
       "candle_close_usdt": 0.001055,
       "rsi": 70.7579815346337,
       "momentum_3": 2.427184466019394,
@@ -2841,8 +2842,8 @@
     },
     {
       "symbol": "ETHFIUSDT",
-      "price_usdt": 0.4327,
-      "price_inr": 38.943,
+      "price_usdt": 0.4325,
+      "price_inr": 38.925,
       "candle_close_usdt": 0.432,
       "rsi": 53.01031248561659,
       "momentum_3": 0.34843205574912606,
@@ -2855,8 +2856,8 @@
     },
     {
       "symbol": "ASTERUSDT",
-      "price_usdt": 0.3986,
-      "price_inr": 35.874,
+      "price_usdt": 0.3976,
+      "price_inr": 35.784,
       "candle_close_usdt": 0.3986,
       "rsi": 53.77374544697,
       "momentum_3": 0.20110608345902392,
@@ -2883,8 +2884,8 @@
     },
     {
       "symbol": "USD1USDT",
-      "price_usdt": 0.99982,
-      "price_inr": 89.9838,
+      "price_usdt": 0.99983,
+      "price_inr": 89.9847,
       "candle_close_usdt": 0.99982,
       "rsi": 53.497587572003,
       "momentum_3": 0.0,
@@ -2897,8 +2898,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 43.47,
-      "price_inr": 3912.2999999999997,
+      "price_usdt": 43.46,
+      "price_inr": 3911.4,
       "candle_close_usdt": 43.57,
       "rsi": 73.4393695445959,
       "momentum_3": 0.6468006468006493,
@@ -2939,8 +2940,8 @@
     },
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.525e-05,
-      "price_inr": 0.0022725,
+      "price_usdt": 2.536e-05,
+      "price_inr": 0.0022824,
       "candle_close_usdt": 2.525e-05,
       "rsi": 44.6638569145549,
       "momentum_3": -0.6296733569460811,
@@ -2953,8 +2954,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3672.57,
-      "price_inr": 330531.3,
+      "price_usdt": 3671.69,
+      "price_inr": 330452.1,
       "candle_close_usdt": 3673.08,
       "rsi": 27.60221697737157,
       "momentum_3": -0.05714005844611458,
@@ -2966,26 +2967,26 @@
       "candle_id": 1796357700000
     }
   ],
-  "status": "BUY: CKBUSDT",
+  "status": "SELL: CKBUSDT - Stop Loss",
   "last_processed_candle": 1796357700000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6183.2021,
-  "equity_inr": 9812.2834,
+  "market_value_inr": 3100.8955,
+  "equity_inr": 9779.2965,
   "available_balance_inr": 3629.0813,
-  "unrealized_pnl_inr": -44.4368,
+  "unrealized_pnl_inr": -15.3341,
   "realized_pnl_inr": -143.28,
-  "total_pnl_inr": -187.7166,
+  "total_pnl_inr": -220.7035,
   "total_fees_inr": 883.994,
   "total_trades": 280,
   "completed_trades": 139,
   "winning_trades": 51,
   "losing_trades": 88,
   "win_rate": 36.69,
-  "open_positions": 2,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2996,7 +2997,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6193.3101
+    "market_value_inr": 6177.3151
   },
-  "updated_at": "2026-12-04T04:22:37.152736+00:00"
+  "updated_at": "2026-12-04T04:23:53.356348+00:00"
 }
