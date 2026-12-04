@@ -4,7 +4,7 @@
       "symbol": "XAUTUSDT",
       "qty": 0.008931285146709465,
       "entry_price_inr": 339824.7,
-      "current_price_inr": 339595.2,
+      "current_price_inr": 339443.10000000003,
       "entry_fee_inr": 3.0381094049999997,
       "score": 70.34,
       "entry_time": "2026-12-04T22:07:06.767374+00:00",
@@ -20,7 +20,7 @@
       "symbol": "MSTRBUSDT",
       "qty": 0.5191906655260631,
       "entry_price_inr": 5841.000000000001,
-      "current_price_inr": 5802.3,
+      "current_price_inr": 5807.7,
       "entry_fee_inr": 3.035628305643378,
       "score": 85.13,
       "entry_time": "2026-12-04T22:11:58.783120+00:00",
@@ -36,7 +36,7 @@
       "symbol": "ACTUSDT",
       "qty": 3977.8723526823055,
       "entry_price_inr": 0.7614000000000001,
-      "current_price_inr": 0.7640999999999999,
+      "current_price_inr": 0.7623,
       "entry_fee_inr": 3.0317837931254332,
       "score": 96.14,
       "entry_time": "2026-12-04T22:16:52.104761+00:00",
@@ -3464,12 +3464,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9085.0138,
-  "equity_inr": 9574.6077,
+  "market_value_inr": 9079.2988,
+  "equity_inr": 9568.8927,
   "available_balance_inr": 489.5939,
-  "unrealized_pnl_inr": -20.5077,
+  "unrealized_pnl_inr": -26.2227,
   "realized_pnl_inr": -404.8851,
-  "total_pnl_inr": -425.3923,
+  "total_pnl_inr": -431.1073,
   "total_fees_inr": 1008.8405,
   "total_trades": 321,
   "completed_trades": 159,
@@ -3487,60 +3487,12 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9085.0138
+    "market_value_inr": 9079.2988
   },
-  "updated_at": "2026-12-04T22:17:24.064215+00:00",
+  "updated_at": "2026-12-04T22:17:52.832141+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9606.861300343446,
   "btc_price_samples": [
-    {
-      "time": 1796422319.874901,
-      "price": 48490.0
-    },
-    {
-      "time": 1796422321.9073284,
-      "price": 48505.06
-    },
-    {
-      "time": 1796422323.9571404,
-      "price": 48475.47
-    },
-    {
-      "time": 1796422326.0129378,
-      "price": 48456.12
-    },
-    {
-      "time": 1796422328.0430608,
-      "price": 48454.0
-    },
-    {
-      "time": 1796422330.0876634,
-      "price": 48456.95
-    },
-    {
-      "time": 1796422332.1703465,
-      "price": 48459.75
-    },
-    {
-      "time": 1796422334.218739,
-      "price": 48448.26
-    },
-    {
-      "time": 1796422336.4289167,
-      "price": 48408.8
-    },
-    {
-      "time": 1796422338.486606,
-      "price": 48420.13
-    },
-    {
-      "time": 1796422340.5254948,
-      "price": 48412.69
-    },
-    {
-      "time": 1796422342.5656416,
-      "price": 48421.0
-    },
     {
       "time": 1796422344.5884857,
       "price": 48421.95
@@ -3796,6 +3748,62 @@
     {
       "time": 1796422644.0640717,
       "price": 48063.4
+    },
+    {
+      "time": 1796422646.1097782,
+      "price": 48043.43
+    },
+    {
+      "time": 1796422648.1602507,
+      "price": 48062.48
+    },
+    {
+      "time": 1796422650.2240343,
+      "price": 48042.14
+    },
+    {
+      "time": 1796422652.2874246,
+      "price": 48054.27
+    },
+    {
+      "time": 1796422654.3075922,
+      "price": 48060.58
+    },
+    {
+      "time": 1796422656.3442538,
+      "price": 48132.79
+    },
+    {
+      "time": 1796422658.4095507,
+      "price": 48125.63
+    },
+    {
+      "time": 1796422660.4554167,
+      "price": 48128.52
+    },
+    {
+      "time": 1796422662.538227,
+      "price": 48150.9
+    },
+    {
+      "time": 1796422664.6167457,
+      "price": 48130.17
+    },
+    {
+      "time": 1796422666.6836286,
+      "price": 48148.36
+    },
+    {
+      "time": 1796422668.7405941,
+      "price": 48165.84
+    },
+    {
+      "time": 1796422670.780686,
+      "price": 48186.0
+    },
+    {
+      "time": 1796422672.8319993,
+      "price": 48168.12
     }
   ],
   "trading_halted": false,
@@ -3807,7 +3815,7 @@
   "btc_protection_reason": "Waiting for a full rolling 5-minute BTC sample window",
   "session_started_at": "2026-12-04T22:03:16.392703+00:00",
   "session_end_at": "2026-12-05T03:58:16.392722+00:00",
-  "portfolio_drawdown_pct": -0.3357,
+  "portfolio_drawdown_pct": -0.3952,
   "portfolio_high_watermark_inr": 9606.8613,
-  "btc_5m_change_pct": -0.7385
+  "btc_5m_change_pct": -0.5437
 }
