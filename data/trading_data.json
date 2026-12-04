@@ -13,9 +13,9 @@
       "symbol": "INITUSDT",
       "qty": 304.00604869754204,
       "entry_price_inr": 10.3581,
-      "current_price_inr": 10.35,
+      "current_price_inr": 10.3095,
       "entry_fee_inr": 3.152077130144155,
-      "score": 77.68,
+      "score": 36.76,
       "entry_time": "2026-12-04T02:41:13.621314+00:00"
     }
   },
@@ -2607,8 +2607,8 @@
   "top_momentum_coins": [
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 41.6,
-      "price_inr": 3744.0,
+      "price_usdt": 41.86,
+      "price_inr": 3767.4,
       "candle_close_usdt": 41.65,
       "rsi": 78.21230049693048,
       "momentum_3": 3.839441535776622,
@@ -2620,23 +2620,9 @@
       "candle_id": 1796351700000
     },
     {
-      "symbol": "INITUSDT",
-      "price_usdt": 0.11536,
-      "price_inr": 10.3824,
-      "candle_close_usdt": 0.11557,
-      "rsi": 54.14544139763733,
-      "momentum_3": 0.8112351709699928,
-      "momentum_6": 1.208512128907957,
-      "volume_ratio": 1.8231419761858336,
-      "score": 77.68,
-      "bullish": true,
-      "bearish": false,
-      "candle_id": 1796351700000
-    },
-    {
       "symbol": "WLFIUSDT",
-      "price_usdt": 0.0109,
-      "price_inr": 0.981,
+      "price_usdt": 0.011,
+      "price_inr": 0.99,
       "candle_close_usdt": 0.011,
       "rsi": 51.839913698063626,
       "momentum_3": 2.8037383177569986,
@@ -2663,8 +2649,8 @@
     },
     {
       "symbol": "XUSDUSDT",
-      "price_usdt": 1.0016,
-      "price_inr": 90.144,
+      "price_usdt": 1.0017,
+      "price_inr": 90.153,
       "candle_close_usdt": 1.0016,
       "rsi": 60.05191937412436,
       "momentum_3": 0.0,
@@ -2677,8 +2663,8 @@
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_usdt": 1.0017,
-      "price_inr": 90.153,
+      "price_usdt": 1.0018,
+      "price_inr": 90.162,
       "candle_close_usdt": 1.0017,
       "rsi": 54.287362272751906,
       "momentum_3": 0.0,
@@ -2688,6 +2674,20 @@
       "bullish": false,
       "bearish": false,
       "candle_id": 1796351700000
+    },
+    {
+      "symbol": "INITUSDT",
+      "price_usdt": 0.11499,
+      "price_inr": 10.3491,
+      "candle_close_usdt": 0.11461,
+      "rsi": 48.37854559296293,
+      "momentum_3": -0.813500649069665,
+      "momentum_6": 0.5880287870809298,
+      "volume_ratio": 1.8118651943971142,
+      "score": 36.76,
+      "bullish": false,
+      "bearish": false,
+      "candle_id": 1796352000000
     },
     {
       "symbol": "BFUSDUSDT",
@@ -2719,8 +2719,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.826,
-      "price_inr": 74.33999999999999,
+      "price_usdt": 0.83,
+      "price_inr": 74.7,
       "candle_close_usdt": 0.827,
       "rsi": 50.58449481589768,
       "momentum_3": 0.0,
@@ -2733,8 +2733,8 @@
     },
     {
       "symbol": "USD1USDT",
-      "price_usdt": 0.9998,
-      "price_inr": 89.982,
+      "price_usdt": 0.99979,
+      "price_inr": 89.9811,
       "candle_close_usdt": 0.99976,
       "rsi": 42.487985037101105,
       "momentum_3": -0.0010002300529166064,
@@ -2747,18 +2747,18 @@
     }
   ],
   "status": "BUY: INITUSDT",
-  "last_processed_candle": 1796351700000,
+  "last_processed_candle": 1796352000000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6302.7774,
-  "equity_inr": 9948.6283,
+  "market_value_inr": 6290.4652,
+  "equity_inr": 9936.3161,
   "available_balance_inr": 3645.8509,
-  "unrealized_pnl_inr": -8.4586,
+  "unrealized_pnl_inr": -20.7709,
   "realized_pnl_inr": -42.9131,
-  "total_pnl_inr": -51.3717,
+  "total_pnl_inr": -63.6839,
   "total_fees_inr": 815.8063,
   "total_trades": 258,
   "completed_trades": 128,
@@ -2776,7 +2776,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6312.3122
+    "market_value_inr": 6302.5038
   },
-  "updated_at": "2026-12-04T02:44:15.008660+00:00"
+  "updated_at": "2026-12-04T02:45:28.489291+00:00"
 }
