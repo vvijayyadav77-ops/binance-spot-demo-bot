@@ -1,19 +1,10 @@
 {
   "positions": {
-    "PARTIUSDT": {
-      "symbol": "PARTIUSDT",
-      "qty": 1138.8119762418494,
-      "entry_price_inr": 2.664,
-      "current_price_inr": 2.736,
-      "entry_fee_inr": 3.0368319366449317,
-      "score": 75.43,
-      "entry_time": "2026-12-04T10:56:10.320670+00:00"
-    },
     "GRAMUSDT": {
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.41,
+      "current_price_inr": 76.59,
       "entry_fee_inr": 3.0409259766086647,
       "score": 66.55,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -22,13 +13,23 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11710033625504446,
       "entry_price_inr": 26100.0,
-      "current_price_inr": 26080.199999999997,
+      "current_price_inr": 26078.399999999998,
       "entry_fee_inr": 3.0593781544110716,
       "score": 63.26,
       "entry_time": "2026-12-04T12:06:39.323186+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T12:19:14.327733+00:00",
+      "symbol": "PARTIUSDT",
+      "side": "SELL",
+      "price_inr": 2.7630000000000003,
+      "qty": 1138.8119762418494,
+      "fee_inr": 3.14653749035623,
+      "pnl_inr": 106.55901622094179,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-04T12:06:39.323192+00:00",
       "symbol": "GOOGLBUSDT",
@@ -3100,14 +3101,14 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 450.5574,
+  "cash_inr": 3593.948352865874,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.0387,
-      "price_inr": 3.4829999999999997,
+      "price_usdt": 0.0385,
+      "price_inr": 3.465,
       "candle_close_usdt": 0.0386,
       "rsi": 70.6972685022858,
       "momentum_3": 3.7634408602150726,
@@ -3120,8 +3121,8 @@
     },
     {
       "symbol": "SNXXBUSDT",
-      "price_usdt": 2.43,
-      "price_inr": 218.70000000000002,
+      "price_usdt": 2.42,
+      "price_inr": 217.79999999999998,
       "candle_close_usdt": 2.43,
       "rsi": 64.18696720366918,
       "momentum_3": 2.9661016949152685,
@@ -3134,8 +3135,8 @@
     },
     {
       "symbol": "ACTUSDT",
-      "price_usdt": 0.00771,
-      "price_inr": 0.6939,
+      "price_usdt": 0.00774,
+      "price_inr": 0.6966,
       "candle_close_usdt": 0.0077,
       "rsi": 60.078678042365624,
       "momentum_3": 4.336043360433606,
@@ -3148,8 +3149,8 @@
     },
     {
       "symbol": "WLFIUSDT",
-      "price_usdt": 0.0103,
-      "price_inr": 0.927,
+      "price_usdt": 0.0104,
+      "price_inr": 0.9359999999999999,
       "candle_close_usdt": 0.0103,
       "rsi": 53.36619292746903,
       "momentum_3": 1.980198019801982,
@@ -3162,8 +3163,8 @@
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_usdt": 41.25,
-      "price_inr": 3712.5,
+      "price_usdt": 41.16,
+      "price_inr": 3704.3999999999996,
       "candle_close_usdt": 41.3,
       "rsi": 61.609985116642086,
       "momentum_3": 1.8495684340320562,
@@ -3176,8 +3177,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03438,
-      "price_inr": 3.0942000000000003,
+      "price_usdt": 0.03439,
+      "price_inr": 3.0950999999999995,
       "candle_close_usdt": 0.03438,
       "rsi": 65.9417344193553,
       "momentum_3": 2.7495517035266204,
@@ -3190,8 +3191,8 @@
     },
     {
       "symbol": "SNDKBUSDT",
-      "price_usdt": 97.2,
-      "price_inr": 8748.0,
+      "price_usdt": 96.99,
+      "price_inr": 8729.1,
       "candle_close_usdt": 97.22,
       "rsi": 64.72847878813307,
       "momentum_3": 1.3764337851928987,
@@ -3204,8 +3205,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.53,
-      "price_inr": 677.7,
+      "price_usdt": 7.5,
+      "price_inr": 675.0,
       "candle_close_usdt": 7.53,
       "rsi": 68.32797696386399,
       "momentum_3": 1.2096774193548265,
@@ -3218,8 +3219,8 @@
     },
     {
       "symbol": "INJUSDT",
-      "price_usdt": 6.184,
-      "price_inr": 556.5600000000001,
+      "price_usdt": 6.202,
+      "price_inr": 558.18,
       "candle_close_usdt": 6.179,
       "rsi": 57.12806774861354,
       "momentum_3": 0.53693459160431,
@@ -3245,26 +3246,26 @@
       "candle_id": 1796386200000
     }
   ],
-  "status": "BUY: GOOGLBUSDT",
+  "status": "SELL: PARTIUSDT - Take Profit",
   "last_processed_candle": 1796386200000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9240.2236,
-  "equity_inr": 9690.781,
+  "market_value_inr": 6131.4563,
+  "equity_inr": 9725.4046,
   "available_balance_inr": 450.5574,
-  "unrealized_pnl_inr": 103.0875,
+  "unrealized_pnl_inr": 31.1522,
   "realized_pnl_inr": -412.3069,
-  "total_pnl_inr": -309.219,
+  "total_pnl_inr": -274.5954,
   "total_fees_inr": 966.1062,
   "total_trades": 307,
   "completed_trades": 152,
   "winning_trades": 55,
   "losing_trades": 97,
   "win_rate": 36.18,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -3275,7 +3276,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9235.7307
+    "market_value_inr": 9240.2236
   },
-  "updated_at": "2026-12-04T12:17:44.521350+00:00"
+  "updated_at": "2026-12-04T12:19:16.412417+00:00"
 }
