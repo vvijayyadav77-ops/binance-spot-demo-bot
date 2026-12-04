@@ -22,7 +22,7 @@
       "symbol": "STRKUSDT",
       "qty": 1036.5229281832949,
       "entry_price_inr": 2.8863000000000003,
-      "current_price_inr": 2.8638,
+      "current_price_inr": 2.871,
       "entry_fee_inr": 2.9947108384538983,
       "score": 72.21,
       "entry_time": "2026-12-04T09:22:01.093607+00:00"
@@ -3152,12 +3152,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 8991.7659,
-  "equity_inr": 9436.18,
+  "market_value_inr": 8999.2288,
+  "equity_inr": 9443.6429,
   "available_balance_inr": 444.4141,
-  "unrealized_pnl_inr": -3.6893,
+  "unrealized_pnl_inr": 3.7736,
   "realized_pnl_inr": -560.131,
-  "total_pnl_inr": -563.82,
+  "total_pnl_inr": -556.3571,
   "total_fees_inr": 935.6095,
   "total_trades": 297,
   "completed_trades": 147,
@@ -3177,5 +3177,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9026.7845
   },
-  "updated_at": "2026-12-04T09:33:01.175325+00:00"
+  "updated_at": "2026-12-04T09:33:07.496294+00:00"
 }
