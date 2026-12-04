@@ -4,7 +4,7 @@
       "symbol": "HYPEUSDT",
       "qty": 0.5314640659316611,
       "entry_price_inr": 5739.3,
-      "current_price_inr": 5760.900000000001,
+      "current_price_inr": 5757.3,
       "entry_fee_inr": 3.0532849986001827,
       "score": 77.19,
       "entry_time": "2026-12-04T07:36:03.223199+00:00"
@@ -3112,12 +3112,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9117.3941,
-  "equity_inr": 9527.5004,
+  "market_value_inr": 9115.4809,
+  "equity_inr": 9525.5872,
   "available_balance_inr": 410.1063,
-  "unrealized_pnl_inr": 1.3193,
+  "unrealized_pnl_inr": -0.5939,
   "realized_pnl_inr": -473.8192,
-  "total_pnl_inr": -472.4996,
+  "total_pnl_inr": -474.4128,
   "total_fees_inr": 923.5992,
   "total_trades": 293,
   "completed_trades": 145,
@@ -3137,5 +3137,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9089.706
   },
-  "updated_at": "2026-12-04T08:04:52.554605+00:00"
+  "updated_at": "2026-12-04T08:04:56.755836+00:00"
 }
