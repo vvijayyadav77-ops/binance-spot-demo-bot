@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1357541.1700987844,
       "entry_price_inr": 0.0022932,
-      "current_price_inr": 0.0022878,
+      "current_price_inr": 0.0022868999999999997,
       "entry_fee_inr": 3.1162296409114436,
       "score": 61.54,
       "entry_time": "2026-12-04T03:25:26.003115+00:00"
@@ -13,7 +13,7 @@
       "symbol": "FILUSDT",
       "qty": 67.9968320337603,
       "entry_price_inr": 45.395999999999994,
-      "current_price_inr": 44.829,
+      "current_price_inr": 44.757000000000005,
       "entry_fee_inr": 3.089874061065647,
       "score": 45.6,
       "entry_time": "2026-12-04T03:35:29.876548+00:00"
@@ -22,7 +22,7 @@
       "symbol": "PARTIUSDT",
       "qty": 1198.9781516665103,
       "entry_price_inr": 2.556,
-      "current_price_inr": 2.556,
+      "current_price_inr": 2.565,
       "entry_fee_inr": 3.0676558114710715,
       "score": 66.75,
       "entry_time": "2026-12-04T03:51:30.219679+00:00"
@@ -2726,8 +2726,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ASTERUSDT",
-      "price_usdt": 0.399,
-      "price_inr": 35.910000000000004,
+      "price_usdt": 0.3998,
+      "price_inr": 35.982,
       "candle_close_usdt": 0.3996,
       "rsi": 57.92258273438726,
       "momentum_3": -0.02501876407304815,
@@ -2768,8 +2768,8 @@
     },
     {
       "symbol": "POLUSDT",
-      "price_usdt": 0.06862,
-      "price_inr": 6.1758,
+      "price_usdt": 0.06872,
+      "price_inr": 6.1848,
       "candle_close_usdt": 0.06871,
       "rsi": 58.31843458955232,
       "momentum_3": 0.0,
@@ -2782,8 +2782,8 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price_usdt": 0.3688,
-      "price_inr": 33.192,
+      "price_usdt": 0.3684,
+      "price_inr": 33.156,
       "candle_close_usdt": 0.3688,
       "rsi": 53.197688560173795,
       "momentum_3": -0.24344062753582918,
@@ -2796,8 +2796,8 @@
     },
     {
       "symbol": "DOGSUSDT",
-      "price_usdt": 2.545e-05,
-      "price_inr": 0.0022905,
+      "price_usdt": 2.542e-05,
+      "price_inr": 0.0022878,
       "candle_close_usdt": 2.545e-05,
       "rsi": 53.24891561585182,
       "momentum_3": -0.7797270955165803,
@@ -2810,8 +2810,8 @@
     },
     {
       "symbol": "MONUSDT",
-      "price_usdt": 0.008488,
-      "price_inr": 0.76392,
+      "price_usdt": 0.008514,
+      "price_inr": 0.76626,
       "candle_close_usdt": 0.008511,
       "rsi": 56.22245477555124,
       "momentum_3": 0.9369070208728569,
@@ -2824,8 +2824,8 @@
     },
     {
       "symbol": "XPLUSDT",
-      "price_usdt": 0.04552,
-      "price_inr": 4.0968,
+      "price_usdt": 0.04547,
+      "price_inr": 4.0923,
       "candle_close_usdt": 0.04557,
       "rsi": 49.35083982759008,
       "momentum_3": -0.5239030779305764,
@@ -2852,8 +2852,8 @@
     },
     {
       "symbol": "VANAUSDT",
-      "price_usdt": 0.641,
-      "price_inr": 57.69,
+      "price_usdt": 0.64,
+      "price_inr": 57.6,
       "candle_close_usdt": 0.644,
       "rsi": 51.49305540827398,
       "momentum_3": -0.9230769230769265,
@@ -2872,12 +2872,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9218.6008,
-  "equity_inr": 9681.2131,
+  "market_value_inr": 9223.2741,
+  "equity_inr": 9685.8864,
   "available_balance_inr": 462.6123,
-  "unrealized_pnl_inr": -55.1587,
+  "unrealized_pnl_inr": -50.4854,
   "realized_pnl_inr": -263.6283,
-  "total_pnl_inr": -318.7869,
+  "total_pnl_inr": -314.1136,
   "total_fees_inr": 849.9537,
   "total_trades": 269,
   "completed_trades": 133,
@@ -2895,7 +2895,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9221.6542
+    "market_value_inr": 9218.6008
   },
-  "updated_at": "2026-12-04T03:52:30.641977+00:00"
+  "updated_at": "2026-12-04T03:54:08.548740+00:00"
 }
