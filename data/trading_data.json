@@ -4,7 +4,7 @@
       "symbol": "NIGHTUSDT",
       "qty": 682.666354779205,
       "entry_price_inr": 4.4667,
-      "current_price_inr": 4.4352,
+      "current_price_inr": 4.4307,
       "entry_fee_inr": 3.0523181250172926,
       "score": 25,
       "entry_time": "2026-12-04T07:36:03.223217+00:00"
@@ -13,7 +13,7 @@
       "symbol": "XPLUSDT",
       "qty": 733.9388476115546,
       "entry_price_inr": 4.0977,
-      "current_price_inr": 4.1453999999999995,
+      "current_price_inr": 4.1445,
       "entry_fee_inr": 3.0104716875454125,
       "score": 66.26,
       "entry_time": "2026-12-04T07:41:03.915161+00:00"
@@ -2986,8 +2986,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.1003,
-      "price_inr": 9.027,
+      "price_usdt": 0.1009,
+      "price_inr": 9.081,
       "candle_close_usdt": 0.0995,
       "rsi": 56.65616913791654,
       "momentum_3": 2.2610483042137863,
@@ -3000,8 +3000,8 @@
     },
     {
       "symbol": "MARSCOINUSDT",
-      "price_usdt": 0.037,
-      "price_inr": 3.3299999999999996,
+      "price_usdt": 0.0373,
+      "price_inr": 3.357,
       "candle_close_usdt": 0.0372,
       "rsi": 58.018661827229934,
       "momentum_3": 1.6393442622950616,
@@ -3014,8 +3014,8 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03168,
-      "price_inr": 2.8512,
+      "price_usdt": 0.03189,
+      "price_inr": 2.8701000000000003,
       "candle_close_usdt": 0.03153,
       "rsi": 57.065345004429815,
       "momentum_3": 1.9398642095053376,
@@ -3028,8 +3028,8 @@
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.27,
-      "price_inr": 654.3,
+      "price_usdt": 7.25,
+      "price_inr": 652.5,
       "candle_close_usdt": 7.28,
       "rsi": 54.823676471594226,
       "momentum_3": 1.392757660167132,
@@ -3042,8 +3042,8 @@
     },
     {
       "symbol": "XPLUSDT",
-      "price_usdt": 0.04595,
-      "price_inr": 4.1354999999999995,
+      "price_usdt": 0.04607,
+      "price_inr": 4.1463,
       "candle_close_usdt": 0.04606,
       "rsi": 63.856821818168584,
       "momentum_3": 0.5676855895196509,
@@ -3056,8 +3056,8 @@
     },
     {
       "symbol": "MUBUSDT",
-      "price_usdt": 726.68,
-      "price_inr": 65401.2,
+      "price_usdt": 725.2,
+      "price_inr": 65268.00000000001,
       "candle_close_usdt": 726.91,
       "rsi": 56.161607132782805,
       "momentum_3": 0.6368456756794316,
@@ -3070,8 +3070,8 @@
     },
     {
       "symbol": "DODOUSDT",
-      "price_usdt": 0.03918,
-      "price_inr": 3.5262,
+      "price_usdt": 0.03917,
+      "price_inr": 3.5253,
       "candle_close_usdt": 0.03918,
       "rsi": 62.52758888773199,
       "momentum_3": 0.4615384615384688,
@@ -3084,8 +3084,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 117.26,
-      "price_inr": 10553.4,
+      "price_usdt": 117.13,
+      "price_inr": 10541.699999999999,
       "candle_close_usdt": 117.31,
       "rsi": 56.459842175118176,
       "momentum_3": 0.6002915701912359,
@@ -3098,8 +3098,8 @@
     },
     {
       "symbol": "GOOGLBUSDT",
-      "price_usdt": 285.66,
-      "price_inr": 25709.4,
+      "price_usdt": 285.96,
+      "price_inr": 25736.399999999998,
       "candle_close_usdt": 286.04,
       "rsi": 59.94941454950821,
       "momentum_3": 0.495379966974685,
@@ -3132,12 +3132,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9051.4059,
-  "equity_inr": 9472.5484,
+  "market_value_inr": 9047.6733,
+  "equity_inr": 9468.8158,
   "available_balance_inr": 421.1425,
-  "unrealized_pnl_inr": -1.6566,
+  "unrealized_pnl_inr": -5.3892,
   "realized_pnl_inr": -525.7953,
-  "total_pnl_inr": -527.4516,
+  "total_pnl_inr": -531.1842,
   "total_fees_inr": 929.5938,
   "total_trades": 295,
   "completed_trades": 146,
@@ -3155,7 +3155,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9044.991
+    "market_value_inr": 9052.0664
   },
-  "updated_at": "2026-12-04T09:17:59.642766+00:00"
+  "updated_at": "2026-12-04T09:19:51.938390+00:00"
 }
