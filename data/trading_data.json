@@ -4,7 +4,7 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11009.7,
+      "current_price_inr": 10980.9,
       "entry_fee_inr": 3.161691716102489,
       "score": 35,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
@@ -22,7 +22,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.8737406538471236,
       "entry_price_inr": 3588.2999999999997,
-      "current_price_inr": 3609.9,
+      "current_price_inr": 3606.3,
       "entry_fee_inr": 3.1383819701698035,
       "score": 96.28,
       "entry_time": "2026-12-04T02:21:05.917870+00:00"
@@ -2586,8 +2586,8 @@
   "top_momentum_coins": [
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 39.83,
-      "price_inr": 3584.7,
+      "price_usdt": 40.15,
+      "price_inr": 3613.5,
       "candle_close_usdt": 40.0,
       "rsi": 67.36678443929598,
       "momentum_3": 4.11244143675169,
@@ -2628,8 +2628,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000951,
-      "price_inr": 0.08559,
+      "price_usdt": 0.000941,
+      "price_inr": 0.08469,
       "candle_close_usdt": 0.000945,
       "rsi": 55.35861742878522,
       "momentum_3": 1.2861736334405016,
@@ -2642,8 +2642,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.0994,
-      "price_inr": 8.946,
+      "price_usdt": 0.0992,
+      "price_inr": 8.927999999999999,
       "candle_close_usdt": 0.0982,
       "rsi": 55.71731268025038,
       "momentum_3": -0.20325203252032908,
@@ -2656,8 +2656,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 123.0,
-      "price_inr": 11070.0,
+      "price_usdt": 122.33,
+      "price_inr": 11009.7,
       "candle_close_usdt": 122.65,
       "rsi": 44.19741229942097,
       "momentum_3": -1.517584711739206,
@@ -2670,8 +2670,8 @@
     },
     {
       "symbol": "\u725b\u6765USDT",
-      "price_usdt": 0.04095,
-      "price_inr": 3.6855,
+      "price_usdt": 0.04085,
+      "price_inr": 3.6765,
       "candle_close_usdt": 0.0408,
       "rsi": 48.19069506329187,
       "momentum_3": -0.24449877750610804,
@@ -2684,8 +2684,8 @@
     },
     {
       "symbol": "ZROUSDT",
-      "price_usdt": 0.914,
-      "price_inr": 82.26,
+      "price_usdt": 0.913,
+      "price_inr": 82.17,
       "candle_close_usdt": 0.907,
       "rsi": 44.444640029962244,
       "momentum_3": -0.8743169398907069,
@@ -2698,8 +2698,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.83,
-      "price_inr": 74.7,
+      "price_usdt": 0.826,
+      "price_inr": 74.33999999999999,
       "candle_close_usdt": 0.824,
       "rsi": 47.05102580681073,
       "momentum_3": -0.9615384615384581,
@@ -2726,18 +2726,18 @@
     }
   ],
   "status": "BUY: SOXSBUSDT",
-  "last_processed_candle": 1796350500000,
+  "last_processed_candle": 1796350800000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9454.253,
-  "equity_inr": 9918.1896,
+  "market_value_inr": 9442.8829,
+  "equity_inr": 9906.8195,
   "available_balance_inr": 463.9366,
-  "unrealized_pnl_inr": -4.9796,
+  "unrealized_pnl_inr": -16.3497,
   "realized_pnl_inr": -76.8308,
-  "total_pnl_inr": -81.8104,
+  "total_pnl_inr": -93.1805,
   "total_fees_inr": 806.3139,
   "total_trades": 255,
   "completed_trades": 126,
@@ -2755,7 +2755,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9449.4552
+    "market_value_inr": 9457.3985
   },
-  "updated_at": "2026-12-04T02:24:06.979351+00:00"
+  "updated_at": "2026-12-04T02:26:00.382616+00:00"
 }
