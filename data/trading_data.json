@@ -4,7 +4,7 @@
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.5,
+      "current_price_inr": 76.32,
       "entry_fee_inr": 3.0409259766086647,
       "score": 40,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -13,7 +13,7 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11710033625504446,
       "entry_price_inr": 26100.0,
-      "current_price_inr": 26135.999999999996,
+      "current_price_inr": 26127.9,
       "entry_fee_inr": 3.0593781544110716,
       "score": 50,
       "entry_time": "2026-12-04T12:06:39.323186+00:00"
@@ -22,7 +22,7 @@
       "symbol": "CKBUSDT",
       "qty": 35480.34128874681,
       "entry_price_inr": 0.08568,
-      "current_price_inr": 0.08514000000000001,
+      "current_price_inr": 0.08505,
       "entry_fee_inr": 3.0429986402600866,
       "score": 61.26,
       "entry_time": "2026-12-04T12:57:17.252744+00:00"
@@ -3312,12 +3312,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9155.381,
-  "equity_inr": 9593.5516,
+  "market_value_inr": 9144.0062,
+  "equity_inr": 9582.1768,
   "available_balance_inr": 438.1706,
-  "unrealized_pnl_inr": 12.0782,
+  "unrealized_pnl_inr": 0.7034,
   "realized_pnl_inr": -418.5272,
-  "total_pnl_inr": -406.4484,
+  "total_pnl_inr": -417.8232,
   "total_fees_inr": 984.4927,
   "total_trades": 313,
   "completed_trades": 155,
@@ -3337,5 +3337,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9174.7809
   },
-  "updated_at": "2026-12-04T13:18:02.182498+00:00"
+  "updated_at": "2026-12-04T13:18:27.485682+00:00"
 }
