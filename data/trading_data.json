@@ -20,7 +20,7 @@
       "symbol": "MSTRBUSDT",
       "qty": 0.5191906655260631,
       "entry_price_inr": 5841.000000000001,
-      "current_price_inr": 5821.200000000001,
+      "current_price_inr": 5816.7,
       "entry_fee_inr": 3.035628305643378,
       "score": 87.61,
       "entry_time": "2026-12-04T22:11:58.783120+00:00",
@@ -3438,12 +3438,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6055.0127,
-  "equity_inr": 9576.3904,
+  "market_value_inr": 6052.6764,
+  "equity_inr": 9574.0541,
   "available_balance_inr": 3521.3777,
-  "unrealized_pnl_inr": -18.725,
+  "unrealized_pnl_inr": -21.0613,
   "realized_pnl_inr": -404.8851,
-  "total_pnl_inr": -423.6096,
+  "total_pnl_inr": -425.9459,
   "total_fees_inr": 1005.8087,
   "total_trades": 320,
   "completed_trades": 159,
@@ -3461,20 +3461,12 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6055.0127
+    "market_value_inr": 6052.6764
   },
-  "updated_at": "2026-12-04T22:15:22.622402+00:00",
+  "updated_at": "2026-12-04T22:15:26.758630+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9606.861300343446,
   "btc_price_samples": [
-    {
-      "time": 1796422194.1299105,
-      "price": 48473.66
-    },
-    {
-      "time": 1796422196.145507,
-      "price": 48463.73
-    },
     {
       "time": 1796422198.1790996,
       "price": 48475.04
@@ -3778,6 +3770,14 @@
     {
       "time": 1796422522.622235,
       "price": 48251.85
+    },
+    {
+      "time": 1796422524.6937003,
+      "price": 48222.72
+    },
+    {
+      "time": 1796422526.7584863,
+      "price": 48225.72
     }
   ],
   "trading_halted": false,
@@ -3789,7 +3789,7 @@
   "btc_protection_reason": "Waiting for a full rolling 5-minute BTC sample window",
   "session_started_at": "2026-12-04T22:03:16.392703+00:00",
   "session_end_at": "2026-12-05T03:58:16.392722+00:00",
-  "portfolio_drawdown_pct": -0.3172,
+  "portfolio_drawdown_pct": -0.3415,
   "portfolio_high_watermark_inr": 9606.8613,
-  "btc_5m_change_pct": -0.4873
+  "btc_5m_change_pct": -0.5512
 }
