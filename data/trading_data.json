@@ -13,7 +13,7 @@
       "symbol": "XPLUSDT",
       "qty": 733.9388476115546,
       "entry_price_inr": 4.0977,
-      "current_price_inr": 4.0815,
+      "current_price_inr": 4.0824,
       "entry_fee_inr": 3.0104716875454125,
       "score": 25.66,
       "entry_time": "2026-12-04T07:41:03.915161+00:00"
@@ -3132,12 +3132,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9006.9305,
-  "equity_inr": 9428.073,
+  "market_value_inr": 9007.5911,
+  "equity_inr": 9428.7336,
   "available_balance_inr": 421.1425,
-  "unrealized_pnl_inr": -46.132,
+  "unrealized_pnl_inr": -45.4714,
   "realized_pnl_inr": -525.7953,
-  "total_pnl_inr": -571.927,
+  "total_pnl_inr": -571.2664,
   "total_fees_inr": 929.5938,
   "total_trades": 295,
   "completed_trades": 146,
@@ -3157,5 +3157,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9007.4028
   },
-  "updated_at": "2026-12-04T08:52:28.603185+00:00"
+  "updated_at": "2026-12-04T08:52:37.119504+00:00"
 }
