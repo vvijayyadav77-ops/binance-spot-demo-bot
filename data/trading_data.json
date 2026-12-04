@@ -8,18 +8,19 @@
       "entry_fee_inr": 3.159158938340934,
       "score": 40,
       "entry_time": "2026-12-04T01:40:53.118115+00:00"
-    },
-    "WLFIUSDT": {
-      "symbol": "WLFIUSDT",
-      "qty": 3081.5736497566895,
-      "entry_price_inr": 1.017,
-      "current_price_inr": 1.008,
-      "entry_fee_inr": 3.1370974993018548,
-      "score": 75.47,
-      "entry_time": "2026-12-04T03:15:24.581154+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T03:18:23.240631+00:00",
+      "symbol": "WLFIUSDT",
+      "side": "SELL",
+      "price_inr": 0.999,
+      "qty": 3081.5736497566895,
+      "fee_inr": 3.078492076106933,
+      "pnl_inr": -61.683915271028944,
+      "reason": "Stop Loss"
+    },
     {
       "time": "2026-12-04T03:16:11.477752+00:00",
       "symbol": "TRUMPUSDT",
@@ -2641,7 +2642,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3564.7601,
+  "cash_inr": 6640.173684030826,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -2786,26 +2787,26 @@
       "candle_id": 1796353800000
     }
   ],
-  "status": "SELL: TRUMPUSDT - Stop Loss",
+  "status": "SELL: WLFIUSDT - Stop Loss",
   "last_processed_candle": 1796353800000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6262.5411,
-  "equity_inr": 9827.3012,
+  "market_value_inr": 3156.3148,
+  "equity_inr": 9796.4885,
   "available_balance_inr": 3564.7601,
-  "unrealized_pnl_inr": -33.7154,
+  "unrealized_pnl_inr": -2.8441,
   "realized_pnl_inr": -138.9836,
-  "total_pnl_inr": -172.6988,
+  "total_pnl_inr": -203.5115,
   "total_fees_inr": 828.2946,
   "total_trades": 262,
   "completed_trades": 130,
   "winning_trades": 48,
   "losing_trades": 82,
   "win_rate": 36.92,
-  "open_positions": 2,
+  "open_positions": 1,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2818,5 +2819,5 @@
     "entry_price_inr": null,
     "market_value_inr": 6262.5411
   },
-  "updated_at": "2026-12-04T03:18:14.715544+00:00"
+  "updated_at": "2026-12-04T03:18:24.945564+00:00"
 }
