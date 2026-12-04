@@ -13,7 +13,7 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11710033625504446,
       "entry_price_inr": 26100.0,
-      "current_price_inr": 26168.399999999998,
+      "current_price_inr": 26167.5,
       "entry_fee_inr": 3.0593781544110716,
       "score": 70.76,
       "entry_time": "2026-12-04T12:06:39.323186+00:00"
@@ -3312,12 +3312,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9196.2239,
-  "equity_inr": 9634.3945,
+  "market_value_inr": 9196.1185,
+  "equity_inr": 9634.2891,
   "available_balance_inr": 438.1706,
-  "unrealized_pnl_inr": 52.9211,
+  "unrealized_pnl_inr": 52.8158,
   "realized_pnl_inr": -418.5272,
-  "total_pnl_inr": -365.6055,
+  "total_pnl_inr": -365.7109,
   "total_fees_inr": 984.4927,
   "total_trades": 313,
   "completed_trades": 155,
@@ -3337,5 +3337,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9209.2111
   },
-  "updated_at": "2026-12-04T13:05:51.087558+00:00"
+  "updated_at": "2026-12-04T13:05:55.258221+00:00"
 }
