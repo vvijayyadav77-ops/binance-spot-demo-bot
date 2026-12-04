@@ -13,7 +13,7 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11142.9,
+      "current_price_inr": 11140.2,
       "entry_fee_inr": 3.161691716102489,
       "score": 62.63,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
@@ -22,7 +22,7 @@
       "symbol": "PARTIUSDT",
       "qty": 1222.0286763991103,
       "entry_price_inr": 2.574,
-      "current_price_inr": 2.583,
+      "current_price_inr": 2.592,
       "entry_fee_inr": 3.148650463514825,
       "score": 60,
       "entry_time": "2026-12-04T00:20:30.234078+00:00"
@@ -2486,8 +2486,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.0961,
-      "price_inr": 8.649000000000001,
+      "price_usdt": 0.0968,
+      "price_inr": 8.712,
       "candle_close_usdt": 0.096,
       "rsi": 63.14987180656507,
       "momentum_3": 0.9463722397476282,
@@ -2500,8 +2500,8 @@
     },
     {
       "symbol": "WIFUSDT",
-      "price_usdt": 0.137,
-      "price_inr": 12.330000000000002,
+      "price_usdt": 0.1372,
+      "price_inr": 12.347999999999999,
       "candle_close_usdt": 0.137,
       "rsi": 61.4961463378289,
       "momentum_3": 0.7352941176470562,
@@ -2514,8 +2514,8 @@
     },
     {
       "symbol": "FETUSDT",
-      "price_usdt": 0.1193,
-      "price_inr": 10.737,
+      "price_usdt": 0.1198,
+      "price_inr": 10.782,
       "candle_close_usdt": 0.1192,
       "rsi": 56.23849595828857,
       "momentum_3": 0.2523128679562614,
@@ -2542,8 +2542,8 @@
     },
     {
       "symbol": "MUBUSDT",
-      "price_usdt": 772.6,
-      "price_inr": 69534.0,
+      "price_usdt": 773.81,
+      "price_inr": 69642.9,
       "candle_close_usdt": 772.41,
       "rsi": 58.412344447959896,
       "momentum_3": 0.3638206364262375,
@@ -2556,8 +2556,8 @@
     },
     {
       "symbol": "INTCBUSDT",
-      "price_usdt": 62.98,
-      "price_inr": 5668.2,
+      "price_usdt": 62.99,
+      "price_inr": 5669.1,
       "candle_close_usdt": 62.89,
       "rsi": 53.13634667366577,
       "momentum_3": 0.28703556051665746,
@@ -2570,8 +2570,8 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price_usdt": 93.53,
-      "price_inr": 8417.7,
+      "price_usdt": 93.68,
+      "price_inr": 8431.2,
       "candle_close_usdt": 93.5,
       "rsi": 52.888661554845,
       "momentum_3": 0.09634942725618156,
@@ -2584,8 +2584,8 @@
     },
     {
       "symbol": "POLUSDT",
-      "price_usdt": 0.06883,
-      "price_inr": 6.1947,
+      "price_usdt": 0.06885,
+      "price_inr": 6.1964999999999995,
       "candle_close_usdt": 0.06866,
       "rsi": 52.83915741877797,
       "momentum_3": -0.30492231740961717,
@@ -2598,8 +2598,8 @@
     },
     {
       "symbol": "ZECUSDT",
-      "price_usdt": 953.53,
-      "price_inr": 85817.7,
+      "price_usdt": 959.29,
+      "price_inr": 86336.09999999999,
       "candle_close_usdt": 954.67,
       "rsi": 57.28360273197944,
       "momentum_3": 1.1420822341586367,
@@ -2612,8 +2612,8 @@
     },
     {
       "symbol": "MEMEUSDT",
-      "price_usdt": 0.000477,
-      "price_inr": 0.042929999999999996,
+      "price_usdt": 0.000468,
+      "price_inr": 0.04212,
       "candle_close_usdt": 0.000473,
       "rsi": 59.71312933792841,
       "momentum_3": -0.21097046413501852,
@@ -2632,12 +2632,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9498.5225,
-  "equity_inr": 9994.1359,
+  "market_value_inr": 9508.7496,
+  "equity_inr": 10004.363,
   "available_balance_inr": 495.6134,
-  "unrealized_pnl_inr": 25.487,
+  "unrealized_pnl_inr": 35.7142,
   "realized_pnl_inr": -31.3513,
-  "total_pnl_inr": -5.8641,
+  "total_pnl_inr": 4.363,
   "total_fees_inr": 774.7903,
   "total_trades": 245,
   "completed_trades": 121,
@@ -2655,7 +2655,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9475.5887
+    "market_value_inr": 9496.9803
   },
-  "updated_at": "2026-12-04T00:43:37.422703+00:00"
+  "updated_at": "2026-12-04T00:45:35.783019+00:00"
 }
