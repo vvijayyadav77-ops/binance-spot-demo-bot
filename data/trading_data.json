@@ -22,7 +22,7 @@
       "symbol": "CKBUSDT",
       "qty": 33202.918771127865,
       "entry_price_inr": 0.09297000000000001,
-      "current_price_inr": 0.09234,
+      "current_price_inr": 0.09207,
       "entry_fee_inr": 3.0899653234752327,
       "score": 100,
       "entry_time": "2026-12-04T04:05:32.253462+00:00"
@@ -2912,12 +2912,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9230.4247,
-  "equity_inr": 9736.4263,
+  "market_value_inr": 9221.4599,
+  "equity_inr": 9727.4615,
   "available_balance_inr": 506.0016,
-  "unrealized_pnl_inr": -43.4261,
+  "unrealized_pnl_inr": -52.3909,
   "realized_pnl_inr": -220.1478,
-  "total_pnl_inr": -263.5737,
+  "total_pnl_inr": -272.5385,
   "total_fees_inr": 862.3124,
   "total_trades": 273,
   "completed_trades": 135,
@@ -2937,5 +2937,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9248.6937
   },
-  "updated_at": "2026-12-04T04:06:27.677271+00:00"
+  "updated_at": "2026-12-04T04:06:32.919114+00:00"
 }
