@@ -3166,8 +3166,8 @@
   "top_momentum_coins": [
     {
       "symbol": "STRKUSDT",
-      "price_usdt": 0.03505,
-      "price_inr": 3.1544999999999996,
+      "price_usdt": 0.03437,
+      "price_inr": 3.0932999999999997,
       "candle_close_usdt": 0.03487,
       "rsi": 60.645751454048394,
       "momentum_3": -2.2153673583847455,
@@ -3180,8 +3180,8 @@
     },
     {
       "symbol": "ICPUSDT",
-      "price_usdt": 1.833,
-      "price_inr": 164.97,
+      "price_usdt": 1.83,
+      "price_inr": 164.70000000000002,
       "candle_close_usdt": 1.832,
       "rsi": 55.77109697142757,
       "momentum_3": 0.05461496450027692,
@@ -3194,8 +3194,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000961,
-      "price_inr": 0.08649000000000001,
+      "price_usdt": 0.000956,
+      "price_inr": 0.08604,
       "candle_close_usdt": 0.00096,
       "rsi": 71.84331309042243,
       "momentum_3": 0.9463722397476282,
@@ -3208,8 +3208,8 @@
     },
     {
       "symbol": "RWUSDUSDT",
-      "price_usdt": 0.9999,
-      "price_inr": 89.991,
+      "price_usdt": 1.0001,
+      "price_inr": 90.009,
       "candle_close_usdt": 1.0001,
       "rsi": 52.33983057299099,
       "momentum_3": 0.0,
@@ -3236,8 +3236,8 @@
     },
     {
       "symbol": "XLMUSDT",
-      "price_usdt": 0.1131,
-      "price_inr": 10.179,
+      "price_usdt": 0.1132,
+      "price_inr": 10.187999999999999,
       "candle_close_usdt": 0.1132,
       "rsi": 52.587468949294184,
       "momentum_3": -0.6145741878841093,
@@ -3250,8 +3250,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price_usdt": 0.1217,
-      "price_inr": 10.953,
+      "price_usdt": 0.1215,
+      "price_inr": 10.935,
       "candle_close_usdt": 0.1216,
       "rsi": 63.76833913206079,
       "momentum_3": -0.49099836333879043,
@@ -3264,8 +3264,8 @@
     },
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 133.83,
-      "price_inr": 12044.7,
+      "price_usdt": 133.84,
+      "price_inr": 12045.6,
       "candle_close_usdt": 133.44,
       "rsi": 57.325867051370665,
       "momentum_3": -0.35842293906809264,
@@ -3278,8 +3278,8 @@
     },
     {
       "symbol": "DASHUSDT",
-      "price_usdt": 31.99,
-      "price_inr": 2879.1,
+      "price_usdt": 32.02,
+      "price_inr": 2881.8,
       "candle_close_usdt": 32.05,
       "rsi": 52.035433857351556,
       "momentum_3": -1.1412708204811994,
@@ -3335,7 +3335,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9196.1185
+    "market_value_inr": 9174.5334
   },
-  "updated_at": "2026-12-04T13:08:24.328395+00:00"
+  "updated_at": "2026-12-04T13:09:56.088993+00:00"
 }
