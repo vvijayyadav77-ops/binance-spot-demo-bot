@@ -13,22 +13,23 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11012.4,
+      "current_price_inr": 11023.2,
       "entry_fee_inr": 3.161691716102489,
       "score": 63.75,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
-    },
-    "MEMEUSDT": {
-      "symbol": "MEMEUSDT",
-      "qty": 75164.69701009204,
-      "entry_price_inr": 0.04194,
-      "current_price_inr": 0.043109999999999996,
-      "entry_fee_inr": 3.155562955558819,
-      "score": 96.06,
-      "entry_time": "2026-12-04T00:06:28.387773+00:00"
     }
   },
   "trades": [
+    {
+      "time": "2026-12-04T00:06:42.903629+00:00",
+      "symbol": "MEMEUSDT",
+      "side": "SELL",
+      "price_inr": 0.043469999999999995,
+      "qty": 75164.69701009204,
+      "fee_inr": 3.2674093790287007,
+      "pnl_inr": 108.57901409085287,
+      "reason": "Take Profit"
+    },
     {
       "time": "2026-12-04T00:06:28.387788+00:00",
       "symbol": "MEMEUSDT",
@@ -2420,7 +2421,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 507.5044,
+  "cash_inr": 3771.6463696496717,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -2565,26 +2566,26 @@
       "candle_id": 1796342400000
     }
   ],
-  "status": "BUY: MEMEUSDT",
+  "status": "SELL: MEMEUSDT - Take Profit",
   "last_processed_candle": 1796342400000,
   "symbol": "MULTI",
   "strategy": "Top 100 Multi-Coin Live Momentum",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9544.7885,
-  "equity_inr": 10052.2929,
+  "market_value_inr": 6307.5227,
+  "equity_inr": 10079.1691,
   "available_balance_inr": 507.5044,
-  "unrealized_pnl_inr": 64.8406,
+  "unrealized_pnl_inr": -16.8622,
   "realized_pnl_inr": -12.5478,
-  "total_pnl_inr": 52.2929,
+  "total_pnl_inr": 79.1691,
   "total_fees_inr": 755.7703,
   "total_trades": 239,
   "completed_trades": 118,
   "winning_trades": 45,
   "losing_trades": 73,
   "win_rate": 38.14,
-  "open_positions": 3,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -2597,5 +2598,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9454.2756
   },
-  "updated_at": "2026-12-04T00:06:41.202398+00:00"
+  "updated_at": "2026-12-04T00:07:29.020001+00:00"
 }
