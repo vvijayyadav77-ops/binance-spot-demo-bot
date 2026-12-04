@@ -4,7 +4,7 @@
       "symbol": "XAUTUSDT",
       "qty": 0.008931285146709465,
       "entry_price_inr": 339824.7,
-      "current_price_inr": 339691.5,
+      "current_price_inr": 339559.2,
       "entry_fee_inr": 3.0381094049999997,
       "score": 70.47,
       "entry_time": "2026-12-04T22:07:06.767374+00:00",
@@ -20,7 +20,7 @@
       "symbol": "MSTRBUSDT",
       "qty": 0.5191906655260631,
       "entry_price_inr": 5841.000000000001,
-      "current_price_inr": 5833.799999999999,
+      "current_price_inr": 5821.200000000001,
       "entry_fee_inr": 3.035628305643378,
       "score": 87.61,
       "entry_time": "2026-12-04T22:11:58.783120+00:00",
@@ -3242,8 +3242,8 @@
   "top_momentum_coins": [
     {
       "symbol": "ACTUSDT",
-      "price_usdt": 0.00847,
-      "price_inr": 0.7623,
+      "price_usdt": 0.00851,
+      "price_inr": 0.7659,
       "candle_close_usdt": 0.00844,
       "rsi": 67.211,
       "momentum_3": 2.303,
@@ -3261,8 +3261,8 @@
     },
     {
       "symbol": "MSTRBUSDT",
-      "price_usdt": 64.9,
-      "price_inr": 5841.000000000001,
+      "price_usdt": 64.82,
+      "price_inr": 5833.799999999999,
       "candle_close_usdt": 64.76,
       "rsi": 53.97,
       "momentum_3": 1.045,
@@ -3280,8 +3280,8 @@
     },
     {
       "symbol": "PENGUUSDT",
-      "price_usdt": 0.003811,
-      "price_inr": 0.34299,
+      "price_usdt": 0.003797,
+      "price_inr": 0.34173,
       "candle_close_usdt": 0.003807,
       "rsi": 59.914,
       "momentum_3": 0.901,
@@ -3299,8 +3299,8 @@
     },
     {
       "symbol": "DASHUSDT",
-      "price_usdt": 31.19,
-      "price_inr": 2807.1,
+      "price_usdt": 31.12,
+      "price_inr": 2800.8,
       "candle_close_usdt": 31.16,
       "rsi": 56.036,
       "momentum_3": 0.744,
@@ -3318,8 +3318,8 @@
     },
     {
       "symbol": "OPUSDT",
-      "price_usdt": 0.0706,
-      "price_inr": 6.353999999999999,
+      "price_usdt": 0.0703,
+      "price_inr": 6.327,
       "candle_close_usdt": 0.0703,
       "rsi": 53.18,
       "momentum_3": 0.716,
@@ -3337,8 +3337,8 @@
     },
     {
       "symbol": "BIGTIMEUSDT",
-      "price_usdt": 0.00483,
-      "price_inr": 0.43470000000000003,
+      "price_usdt": 0.00481,
+      "price_inr": 0.4329,
       "candle_close_usdt": 0.0048,
       "rsi": 56.105,
       "momentum_3": 1.48,
@@ -3356,8 +3356,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 132.03,
-      "price_inr": 11882.7,
+      "price_usdt": 132.0,
+      "price_inr": 11880.0,
       "candle_close_usdt": 132.06,
       "rsi": 52.438,
       "momentum_3": 0.167,
@@ -3394,8 +3394,8 @@
     },
     {
       "symbol": "XAUTUSDT",
-      "price_usdt": 3773.64,
-      "price_inr": 339627.6,
+      "price_usdt": 3774.35,
+      "price_inr": 339691.5,
       "candle_close_usdt": 3774.01,
       "rsi": 61.827,
       "momentum_3": 0.002,
@@ -3413,8 +3413,8 @@
     },
     {
       "symbol": "PAXGUSDT",
-      "price_usdt": 3773.42,
-      "price_inr": 339607.8,
+      "price_usdt": 3775.0,
+      "price_inr": 339750.0,
       "candle_close_usdt": 3773.77,
       "rsi": 63.833,
       "momentum_3": -0.006,
@@ -3438,12 +3438,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6062.7362,
-  "equity_inr": 9584.1139,
+  "market_value_inr": 6055.0127,
+  "equity_inr": 9576.3904,
   "available_balance_inr": 3521.3777,
-  "unrealized_pnl_inr": -11.0016,
+  "unrealized_pnl_inr": -18.725,
   "realized_pnl_inr": -404.8851,
-  "total_pnl_inr": -415.8861,
+  "total_pnl_inr": -423.6096,
   "total_fees_inr": 1005.8087,
   "total_trades": 320,
   "completed_trades": 159,
@@ -3461,128 +3461,12 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6062.7362
+    "market_value_inr": 6055.0127
   },
-  "updated_at": "2026-12-04T22:12:59.497294+00:00",
+  "updated_at": "2026-12-04T22:15:22.622402+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9606.861300343446,
   "btc_price_samples": [
-    {
-      "time": 1796422050.3074994,
-      "price": 48391.48
-    },
-    {
-      "time": 1796422052.368355,
-      "price": 48384.75
-    },
-    {
-      "time": 1796422054.408074,
-      "price": 48368.57
-    },
-    {
-      "time": 1796422056.4638171,
-      "price": 48352.1
-    },
-    {
-      "time": 1796422058.5011897,
-      "price": 48377.48
-    },
-    {
-      "time": 1796422060.5208275,
-      "price": 48352.69
-    },
-    {
-      "time": 1796422062.537673,
-      "price": 48353.23
-    },
-    {
-      "time": 1796422064.5650249,
-      "price": 48356.59
-    },
-    {
-      "time": 1796422066.6230764,
-      "price": 48368.32
-    },
-    {
-      "time": 1796422068.6460452,
-      "price": 48352.64
-    },
-    {
-      "time": 1796422070.7204268,
-      "price": 48366.48
-    },
-    {
-      "time": 1796422072.7559934,
-      "price": 48366.17
-    },
-    {
-      "time": 1796422074.834784,
-      "price": 48399.1
-    },
-    {
-      "time": 1796422076.8817487,
-      "price": 48373.68
-    },
-    {
-      "time": 1796422079.0497122,
-      "price": 48367.13
-    },
-    {
-      "time": 1796422081.0669868,
-      "price": 48369.98
-    },
-    {
-      "time": 1796422083.1188047,
-      "price": 48362.3
-    },
-    {
-      "time": 1796422085.1562092,
-      "price": 48348.33
-    },
-    {
-      "time": 1796422087.215254,
-      "price": 48378.0
-    },
-    {
-      "time": 1796422173.6440194,
-      "price": 48640.57
-    },
-    {
-      "time": 1796422175.6795042,
-      "price": 48603.83
-    },
-    {
-      "time": 1796422177.736601,
-      "price": 48590.37
-    },
-    {
-      "time": 1796422179.7708027,
-      "price": 48581.11
-    },
-    {
-      "time": 1796422181.8031375,
-      "price": 48566.4
-    },
-    {
-      "time": 1796422183.8785725,
-      "price": 48536.0
-    },
-    {
-      "time": 1796422185.927029,
-      "price": 48502.51
-    },
-    {
-      "time": 1796422187.9840941,
-      "price": 48492.08
-    },
-    {
-      "time": 1796422190.018194,
-      "price": 48452.0
-    },
-    {
-      "time": 1796422192.0760555,
-      "price": 48464.17
-    },
     {
       "time": 1796422194.1299105,
       "price": 48473.66
@@ -3782,6 +3666,118 @@
     {
       "time": 1796422379.4971263,
       "price": 48445.94
+    },
+    {
+      "time": 1796422466.867667,
+      "price": 48357.48
+    },
+    {
+      "time": 1796422468.90539,
+      "price": 48359.43
+    },
+    {
+      "time": 1796422470.9478858,
+      "price": 48366.48
+    },
+    {
+      "time": 1796422472.9749286,
+      "price": 48362.2
+    },
+    {
+      "time": 1796422475.0520194,
+      "price": 48362.31
+    },
+    {
+      "time": 1796422477.1341643,
+      "price": 48367.15
+    },
+    {
+      "time": 1796422479.1651073,
+      "price": 48379.24
+    },
+    {
+      "time": 1796422481.2181907,
+      "price": 48375.41
+    },
+    {
+      "time": 1796422483.3955588,
+      "price": 48385.12
+    },
+    {
+      "time": 1796422485.4424663,
+      "price": 48373.85
+    },
+    {
+      "time": 1796422487.482463,
+      "price": 48385.89
+    },
+    {
+      "time": 1796422489.53707,
+      "price": 48400.89
+    },
+    {
+      "time": 1796422491.61335,
+      "price": 48405.55
+    },
+    {
+      "time": 1796422493.6658823,
+      "price": 48387.24
+    },
+    {
+      "time": 1796422495.6999056,
+      "price": 48372.27
+    },
+    {
+      "time": 1796422497.7744856,
+      "price": 48379.03
+    },
+    {
+      "time": 1796422499.8438385,
+      "price": 48393.77
+    },
+    {
+      "time": 1796422501.8665564,
+      "price": 48371.21
+    },
+    {
+      "time": 1796422503.9099956,
+      "price": 48391.07
+    },
+    {
+      "time": 1796422505.936134,
+      "price": 48399.71
+    },
+    {
+      "time": 1796422507.974737,
+      "price": 48366.71
+    },
+    {
+      "time": 1796422510.0199468,
+      "price": 48339.31
+    },
+    {
+      "time": 1796422512.3484251,
+      "price": 48336.65
+    },
+    {
+      "time": 1796422514.4320085,
+      "price": 48328.94
+    },
+    {
+      "time": 1796422516.4865174,
+      "price": 48321.21
+    },
+    {
+      "time": 1796422518.5514095,
+      "price": 48269.32
+    },
+    {
+      "time": 1796422520.588833,
+      "price": 48226.36
+    },
+    {
+      "time": 1796422522.622235,
+      "price": 48251.85
     }
   ],
   "trading_halted": false,
@@ -3793,7 +3789,7 @@
   "btc_protection_reason": "Waiting for a full rolling 5-minute BTC sample window",
   "session_started_at": "2026-12-04T22:03:16.392703+00:00",
   "session_end_at": "2026-12-05T03:58:16.392722+00:00",
-  "portfolio_drawdown_pct": -0.2368,
+  "portfolio_drawdown_pct": -0.3172,
   "portfolio_high_watermark_inr": 9606.8613,
-  "btc_5m_change_pct": 0.1629
+  "btc_5m_change_pct": -0.4873
 }
