@@ -4,7 +4,7 @@
       "symbol": "DOGSUSDT",
       "qty": 1357541.1700987844,
       "entry_price_inr": 0.0022932,
-      "current_price_inr": 0.0022868999999999997,
+      "current_price_inr": 0.0022860000000000003,
       "entry_fee_inr": 3.1162296409114436,
       "score": 61.54,
       "entry_time": "2026-12-04T03:25:26.003115+00:00"
@@ -13,7 +13,7 @@
       "symbol": "FILUSDT",
       "qty": 67.9968320337603,
       "entry_price_inr": 45.395999999999994,
-      "current_price_inr": 44.757000000000005,
+      "current_price_inr": 44.802,
       "entry_fee_inr": 3.089874061065647,
       "score": 45.6,
       "entry_time": "2026-12-04T03:35:29.876548+00:00"
@@ -22,7 +22,7 @@
       "symbol": "PARTIUSDT",
       "qty": 1198.9781516665103,
       "entry_price_inr": 2.556,
-      "current_price_inr": 2.565,
+      "current_price_inr": 2.574,
       "entry_fee_inr": 3.0676558114710715,
       "score": 66.75,
       "entry_time": "2026-12-04T03:51:30.219679+00:00"
@@ -2872,12 +2872,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9223.2741,
-  "equity_inr": 9685.8864,
+  "market_value_inr": 9235.9029,
+  "equity_inr": 9698.5152,
   "available_balance_inr": 462.6123,
-  "unrealized_pnl_inr": -50.4854,
+  "unrealized_pnl_inr": -37.8566,
   "realized_pnl_inr": -263.6283,
-  "total_pnl_inr": -314.1136,
+  "total_pnl_inr": -301.4848,
   "total_fees_inr": 849.9537,
   "total_trades": 269,
   "completed_trades": 133,
@@ -2897,5 +2897,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9218.6008
   },
-  "updated_at": "2026-12-04T03:54:08.548740+00:00"
+  "updated_at": "2026-12-04T03:54:29.340377+00:00"
 }
