@@ -2588,8 +2588,8 @@
   "top_momentum_coins": [
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000964,
-      "price_inr": 0.08676,
+      "price_usdt": 0.000944,
+      "price_inr": 0.08496,
       "candle_close_usdt": 0.000969,
       "rsi": 64.08245830325197,
       "momentum_3": 2.539682539682553,
@@ -2602,8 +2602,8 @@
     },
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 41.36,
-      "price_inr": 3722.4,
+      "price_usdt": 41.8,
+      "price_inr": 3761.9999999999995,
       "candle_close_usdt": 41.07,
       "rsi": 75.06422481323034,
       "momentum_3": 2.675000000000005,
@@ -2616,8 +2616,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.11602,
-      "price_inr": 10.4418,
+      "price_usdt": 0.1163,
+      "price_inr": 10.467,
       "candle_close_usdt": 0.11584,
       "rsi": 55.87508548874768,
       "momentum_3": 1.9808081697332502,
@@ -2630,8 +2630,8 @@
     },
     {
       "symbol": "TRUMPUSDT",
-      "price_usdt": 0.829,
-      "price_inr": 74.61,
+      "price_usdt": 0.826,
+      "price_inr": 74.33999999999999,
       "candle_close_usdt": 0.828,
       "rsi": 52.012211120286544,
       "momentum_3": 0.4854368932038833,
@@ -2686,8 +2686,8 @@
     },
     {
       "symbol": "XPLUSDT",
-      "price_usdt": 0.04551,
-      "price_inr": 4.0959,
+      "price_usdt": 0.04546,
+      "price_inr": 4.0914,
       "candle_close_usdt": 0.0455,
       "rsi": 44.365090896469525,
       "momentum_3": -0.13169446883232183,
@@ -2700,8 +2700,8 @@
     },
     {
       "symbol": "MONUSDT",
-      "price_usdt": 0.00852,
-      "price_inr": 0.7667999999999999,
+      "price_usdt": 0.008464,
+      "price_inr": 0.76176,
       "candle_close_usdt": 0.008516,
       "rsi": 44.70008280870292,
       "momentum_3": -0.023479690068095582,
@@ -2759,5 +2759,5 @@
     "entry_price_inr": null,
     "market_value_inr": 3155.9998
   },
-  "updated_at": "2026-12-04T02:38:14.128761+00:00"
+  "updated_at": "2026-12-04T02:39:19.574235+00:00"
 }
