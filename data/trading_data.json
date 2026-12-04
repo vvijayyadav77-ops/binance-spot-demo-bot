@@ -4,7 +4,7 @@
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.23,
+      "current_price_inr": 76.14,
       "entry_fee_inr": 3.0409259766086647,
       "score": 41.77,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -13,7 +13,7 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11710033625504446,
       "entry_price_inr": 26100.0,
-      "current_price_inr": 26093.7,
+      "current_price_inr": 26111.7,
       "entry_fee_inr": 3.0593781544110716,
       "score": 50,
       "entry_time": "2026-12-04T12:06:39.323186+00:00"
@@ -22,7 +22,7 @@
       "symbol": "CKBUSDT",
       "qty": 35480.34128874681,
       "entry_price_inr": 0.08568,
-      "current_price_inr": 0.08532,
+      "current_price_inr": 0.08523,
       "entry_fee_inr": 3.0429986402600866,
       "score": 60,
       "entry_time": "2026-12-04T12:57:17.252744+00:00"
@@ -3166,8 +3166,8 @@
   "top_momentum_coins": [
     {
       "symbol": "QNTUSDT",
-      "price_usdt": 134.38,
-      "price_inr": 12094.199999999999,
+      "price_usdt": 134.2,
+      "price_inr": 12077.999999999998,
       "candle_close_usdt": 134.52,
       "rsi": 64.8063171197191,
       "momentum_3": 0.8093525179856176,
@@ -3180,8 +3180,8 @@
     },
     {
       "symbol": "SNDKBUSDT",
-      "price_usdt": 97.56,
-      "price_inr": 8780.4,
+      "price_usdt": 97.17,
+      "price_inr": 8745.3,
       "candle_close_usdt": 97.53,
       "rsi": 62.21942016141179,
       "momentum_3": 0.7853673659191873,
@@ -3194,8 +3194,8 @@
     },
     {
       "symbol": "SNXXBUSDT",
-      "price_usdt": 2.44,
-      "price_inr": 219.6,
+      "price_usdt": 2.43,
+      "price_inr": 218.70000000000002,
       "candle_close_usdt": 2.45,
       "rsi": 63.339131114359226,
       "momentum_3": 1.6597510373443924,
@@ -3208,8 +3208,8 @@
     },
     {
       "symbol": "PUMPUSDT",
-      "price_usdt": 0.002624,
-      "price_inr": 0.23616,
+      "price_usdt": 0.002619,
+      "price_inr": 0.23570999999999998,
       "candle_close_usdt": 0.002624,
       "rsi": 58.86052830754823,
       "momentum_3": 0.5749329244921331,
@@ -3236,8 +3236,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_usdt": 118.33,
-      "price_inr": 10649.7,
+      "price_usdt": 118.45,
+      "price_inr": 10660.5,
       "candle_close_usdt": 118.45,
       "rsi": 54.404735869545554,
       "momentum_3": 0.45797642269527206,
@@ -3250,8 +3250,8 @@
     },
     {
       "symbol": "PEPEUSDT",
-      "price_usdt": 3.26e-06,
-      "price_inr": 0.00029340000000000003,
+      "price_usdt": 3.25e-06,
+      "price_inr": 0.0002925,
       "candle_close_usdt": 3.26e-06,
       "rsi": 62.04395684282322,
       "momentum_3": 0.3076923076923199,
@@ -3264,8 +3264,8 @@
     },
     {
       "symbol": "BNBUSDT",
-      "price_usdt": 506.59,
-      "price_inr": 45593.1,
+      "price_usdt": 506.46,
+      "price_inr": 45581.4,
       "candle_close_usdt": 506.9,
       "rsi": 59.45009509218312,
       "momentum_3": 0.2729862319987397,
@@ -3292,8 +3292,8 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_usdt": 136.02,
-      "price_inr": 12241.800000000001,
+      "price_usdt": 135.93,
+      "price_inr": 12233.7,
       "candle_close_usdt": 136.05,
       "rsi": 57.674200344752954,
       "momentum_3": 0.044120891241994364,
@@ -3312,12 +3312,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9145.9645,
-  "equity_inr": 9584.1351,
+  "market_value_inr": 9141.2626,
+  "equity_inr": 9579.4332,
   "available_balance_inr": 438.1706,
-  "unrealized_pnl_inr": 2.6618,
+  "unrealized_pnl_inr": -2.0402,
   "realized_pnl_inr": -418.5272,
-  "total_pnl_inr": -415.8649,
+  "total_pnl_inr": -420.5668,
   "total_fees_inr": 984.4927,
   "total_trades": 313,
   "completed_trades": 155,
@@ -3335,7 +3335,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9159.5525
+    "market_value_inr": 9145.9645
   },
-  "updated_at": "2026-12-04T13:23:27.157364+00:00"
+  "updated_at": "2026-12-04T13:25:07.513335+00:00"
 }
