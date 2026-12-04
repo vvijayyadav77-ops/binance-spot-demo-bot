@@ -1,432 +1,112 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b1220">
-<title>Binance Momentum Paper Trading</title>
-<link rel="stylesheet" href="style.css">
-</head><body><header class="topbar">
-  <div>
-    <div class="eyebrow">AUTOMATED PAPER TRADING</div>
-    <h1>₿ Momentum Algo Dashboard</h1>
-  </div>  <div class="status">
-    <span class="dot" id="statusDot"></span>
-    <span id="botStatus">Loading data...</span>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f1c">
+  <meta name="description" content="Momentum Algo Paper Trading Dashboard">
+  <title>Momentum Algo | Paper Trading Terminal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Momentum Algo home">
+        <span class="brand-mark">₿</span>
+        <span><span class="brand-kicker">AUTOMATED PAPER TRADING</span><strong>Momentum<span class="brand-accent">.</span></strong></span>
+      </a>
+      <div class="topbar-right">
+        <span class="mode-chip">SPOT · PAPER</span>
+        <span class="connection"><i class="status-dot" id="statusDot"></i><span id="botStatus">Connecting…</span></span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero panel">
+        <div class="hero-copy">
+          <div class="section-kicker">TRADING OVERVIEW <span class="live-line"></span></div>
+          <h1>Momentum Algo <span>Dashboard</span></h1>
+          <p>Multi-coin market intelligence and paper execution monitor.</p>
+          <div class="hero-tags"><span>EMA</span><span>RSI</span><span>MACD</span><span>VOLUME</span><span>5M TIMEFRAME</span></div>
+        </div>
+        <div class="hero-stats">
+          <div><span class="label">MARKET SCAN</span><strong id="scannedCoins">—</strong><small>Coins scanned</small></div>
+          <div><span class="label">OPEN TRADES</span><strong id="heroOpenCount">0 <em>/ 3</em></strong><small>Active positions</small></div>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="section-kicker">PORTFOLIO</span><h2>Account performance</h2></div><span class="subtle" id="updated">Updated —</span></div>
+        <div class="metric-grid">
+          <article class="metric-card featured"><span class="metric-label">TOTAL EQUITY</span><strong id="equity">₹—</strong><small>Cash + open positions</small><span class="metric-icon">◈</span></article>
+          <article class="metric-card"><span class="metric-label">TOTAL P&amp;L</span><strong id="totalPnl">₹—</strong><small id="pnlPct">Since start</small></article>
+          <article class="metric-card"><span class="metric-label">AVAILABLE CASH</span><strong id="cash">₹—</strong><small>Ready to deploy</small></article>
+          <article class="metric-card"><span class="metric-label">REALIZED P&amp;L</span><strong id="realized">₹—</strong><small>Closed trades</small></article>
+          <article class="metric-card"><span class="metric-label">UNREALIZED P&amp;L</span><strong id="unrealized">₹—</strong><small>Open positions</small></article>
+          <article class="metric-card"><span class="metric-label">TRADING FEES</span><strong id="fees">₹—</strong><small>Recorded fees</small></article>
+          <article class="metric-card"><span class="metric-label">WIN RATE</span><strong id="winRate">—</strong><small id="tradeCount">0 closed trades</small></article>
+          <article class="metric-card"><span class="metric-label">OPEN POSITIONS</span><strong id="openCount">0 / 3</strong><small>Maximum positions</small></article>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="section-kicker">RISK &amp; EXECUTION</span><h2>Protection monitor</h2></div><span class="subtle">Status from bot data</span></div>
+        <div class="risk-grid">
+          <article class="risk-card"><div class="risk-top"><span>BTC MARKET GUARD</span><span class="state-badge neutral" id="btcGuardBadge">UNKNOWN</span></div><strong id="btcGuard">Waiting for BTC protection data</strong><small id="btcGuardDetail">No BTC risk status received.</small></article>
+          <article class="risk-card"><div class="risk-top"><span>FORCE SQUARE-OFF</span><span class="state-badge neutral" id="squareBadge">UNKNOWN</span></div><strong id="squareStatus">Not reported</strong><small id="squareReason">Session protection status unavailable.</small></article>
+          <article class="risk-card"><div class="risk-top"><span>SESSION</span><span class="state-badge neutral" id="sessionBadge">UNKNOWN</span></div><strong id="sessionStatus">Session data unavailable</strong><small id="sessionDetail">Session end —</small></article>
+        </div>
+      </section>
+
+      <section class="section-block panel table-panel">
+        <div class="section-heading inside"><div><span class="section-kicker">LIVE EXPOSURE</span><h2>Open positions</h2></div><span class="count-chip" id="positionSide">NONE</span></div>
+        <div class="table-scroll"><table><thead><tr>
+          <th>ASSET</th><th>QUANTITY</th><th>BUY PRICE</th><th>LIVE PRICE</th><th>MARKET VALUE</th><th>PROFIT / LOSS</th><th>TARGET PRICE</th><th>ACTIVE STOP-LOSS</th><th>TRAILING SL</th><th>SCORE</th>
+        </tr></thead><tbody id="positions"><tr><td colspan="10" class="empty">Waiting for position data…</td></tr></tbody></table></div>
+        <p class="table-note">Target and stop prices are shown only when supplied by the bot. A displayed price is a trigger level, not a prediction of when it will be reached.</p>
+      </section>
+
+      <section class="section-block panel table-panel">
+        <div class="section-heading inside"><div><span class="section-kicker">MARKET INTELLIGENCE</span><h2>Top 10 momentum coins</h2></div><span class="count-chip">LIVE SCANNER</span></div>
+        <div class="table-scroll"><table><thead><tr>
+          <th>RANK</th><th>COIN</th><th>PRICE</th><th>RSI</th><th>MOMENTUM 3</th><th>MOMENTUM 6</th><th>VOLUME RATIO</th><th>SCORE</th><th>SIGNAL</th>
+        </tr></thead><tbody id="momentum"><tr><td colspan="9" class="empty">Waiting for scanner…</td></tr></tbody></table></div>
+      </section>
+
+      <section class="detail-grid section-block">
+        <article class="panel detail-panel"><div class="section-kicker">CONFIGURATION</div><h2>Strategy parameters</h2>
+          <div class="info-row"><span>Strategy</span><b id="strategy">Multi-Coin Momentum</b></div>
+          <div class="info-row"><span>Market universe</span><b>Top 100 USDT spot</b></div>
+          <div class="info-row"><span>Timeframe</span><b id="interval">5m</b></div>
+          <div class="info-row"><span>Max open positions</span><b>3</b></div>
+          <div class="info-row"><span>Stop-loss configuration</span><b id="slConfig">Bot-defined</b></div>
+          <div class="info-row"><span>Profit booking</span><b id="targetConfig">Bot-defined</b></div>
+          <div class="info-row"><span>Trading fee</span><b>0.10% each side</b></div>
+          <div class="info-row"><span>USDT / INR</span><b id="exchangeRate">₹—</b></div>
+        </article>
+        <article class="panel detail-panel"><div class="section-kicker">SYSTEM HEALTH</div><h2>Bot status</h2>
+          <div class="system-message" id="botMessage">Waiting for bot data.</div>
+          <div class="info-row"><span>Total trades</span><b id="totalTrades">0</b></div>
+          <div class="info-row"><span>Completed trades</span><b id="completedTrades">0</b></div>
+          <div class="info-row"><span>Winning trades</span><b id="winningTrades">0</b></div>
+          <div class="info-row"><span>Losing trades</span><b id="losingTrades">0</b></div>
+          <div class="info-row"><span>Data status</span><b id="dataStatus">Connecting</b></div>
+        </article>
+      </section>
+
+      <section class="section-block panel table-panel">
+        <div class="section-heading inside"><div><span class="section-kicker">EXECUTION LOG</span><h2>Recent trade history</h2></div><span class="count-chip">LATEST 50</span></div>
+        <div class="table-scroll"><table><thead><tr>
+          <th>TIME</th><th>COIN</th><th>SIDE</th><th>PRICE</th><th>QUANTITY</th><th>FEE</th><th>P&amp;L</th><th>REASON</th>
+        </tr></thead><tbody id="trades"><tr><td colspan="8" class="empty">No trades yet.</td></tr></tbody></table></div>
+      </section>
+
+      <footer class="footer"><span>₿ MOMENTUM ALGO</span><span>PAPER TRADING ONLY · NO REAL ORDERS EXECUTED</span><span>Auto refresh: 1 second</span></footer>
+    </main>
   </div>
-</header><main><section class="banner">
-  <div>
-    <span class="muted">STRATEGY</span>
-    <h2>TOP 100 USDT COINS <small>· Spot</small></h2>
-    <p>Multi-Coin Momentum · EMA + RSI + MACD + Volume</p>
-  </div>  <div class="price">
-    <span class="muted">SCANNED COINS</span>
-    <strong id="scannedCoins">0</strong>
-    <small>Top 100 Market Scanner</small>
-  </div>
-</section><section class="grid cards">  <article class="card">
-    <span>Total Equity</span>
-    <strong id="equity">₹—</strong>
-    <small>Cash + Open Positions</small>
-  </article>  <article class="card">
-    <span>Total P&amp;L</span>
-    <strong id="totalPnl">₹—</strong>
-    <small id="pnlPct">Since start</small>
-  </article>  <article class="card">
-    <span>Available Balance</span>
-    <strong id="cash">₹—</strong>
-    <small>Available Cash</small>
-  </article>  <article class="card">
-    <span>Realized P&amp;L</span>
-    <strong id="realized">₹—</strong>
-    <small>Closed Trades</small>
-  </article>  <article class="card">
-    <span>Unrealized P&amp;L</span>
-    <strong id="unrealized">₹—</strong>
-    <small>Open Trades</small>
-  </article>  <article class="card">
-    <span>Trading Fees</span>
-    <strong id="fees">₹—</strong>
-    <small>Estimated Fees</small>
-  </article>  <article class="card">
-    <span>Win Rate</span>
-    <strong id="winRate">—</strong>
-    <small id="tradeCount">0 closed trades</small>
-  </article>  <article class="card">
-    <span>Open Positions</span>
-    <strong id="openCount">0 / 3</strong>
-    <small>Maximum 3 Trades</small>
-  </article></section><section class="panel history">  <div class="panel-head">
-    <h3>Open Positions</h3>
-    <span class="pill" id="positionSide">NONE</span>
-  </div>  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Coin</th>
-          <th>Quantity</th>
-          <th>Entry Price</th>
-          <th>Current Price</th>
-          <th>Market Value</th>
-          <th>PNL</th>
-          <th>Score</th>
-        </tr>
-      </thead>  <tbody id="positions">
-    <tr><td colspan="7" class="empty">Waiting for data...</td></tr>
-  </tbody>
-</table>
-
-  </div></section><section class="panel history">  <div class="panel-head">
-    <h3>🔥 Top 10 Momentum Coins</h3>
-    <span class="pill">Live Scanner</span>
-  </div>  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Rank</th>
-          <th>Coin</th>
-          <th>Price</th>
-          <th>RSI</th>
-          <th>Momentum 3</th>
-          <th>Momentum 6</th>
-          <th>Volume Ratio</th>
-          <th>Score</th>
-          <th>Signal</th>
-        </tr>
-      </thead>  <tbody id="momentum">
-    <tr><td colspan="9" class="empty">Waiting for scanner...</td></tr>
-  </tbody>
-</table>
-
-  </div></section><section class="grid lower">  <article class="panel"><h3>Strategy Information</h3>
-
-<div class="info-row"><span>Strategy</span><b id="strategy">Multi-Coin Momentum</b></div>
-<div class="info-row"><span>Coin Scanner</span><b>Top 100 USDT</b></div>
-<div class="info-row"><span>Timeframe</span><b id="interval">5 Minutes</b></div>
-<div class="info-row"><span>Maximum Positions</span><b>3</b></div>
-<div class="info-row"><span>Stop Loss</span><b>1.5%</b></div>
-<div class="info-row"><span>Take Profit</span><b>3%</b></div>
-<div class="info-row"><span>Trading Fee</span><b>0.10% Each Side</b></div>
-<div class="info-row"><span>USDT / INR</span><b id="exchangeRate">₹90</b></div>
-<div class="info-row"><span>Last Updated</span><b id="updated">—</b></div>
-
-  </article>  <article class="panel"><h3>Bot Status</h3>
-
-<p id="botMessage" class="message">Waiting for bot data.</p>
-
-<div class="info-row"><span>Total Trades</span><b id="totalTrades">0</b></div>
-<div class="info-row"><span>Completed Trades</span><b id="completedTrades">0</b></div>
-<div class="info-row"><span>Winning Trades</span><b id="winningTrades">0</b></div>
-<div class="info-row"><span>Losing Trades</span><b id="losingTrades">0</b></div>
-<div class="info-row"><span>Data Status</span><b id="dataStatus">Waiting</b></div>
-
-  </article></section><section class="panel history">  <div class="panel-head">
-    <h3>Trade History</h3>
-    <span class="pill">Recent Trades</span>
-  </div>  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Time</th>
-          <th>Coin</th>
-          <th>Side</th>
-          <th>Price</th>
-          <th>Quantity</th>
-          <th>Fee</th>
-          <th>PNL</th>
-          <th>Reason</th>
-        </tr>
-      </thead>  <tbody id="tradeHistory">
-    <tr><td colspan="8" class="empty">No trades yet.</td></tr>
-  </tbody>
-</table>
-
-  </div></section><p class="footnote">
-  Paper Trading Only · No Real Orders Executed<br>
-  Binance Market Data · Automatic Dashboard Refresh Every 30 Seconds
-</p></main><script>
-
-const DATA_URL = "data/trading_data.json";
-
-const money = n =>
-  "₹" + Number(n || 0).toLocaleString("en-IN", {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2
-  });
-
-const number = (n, d = 4) =>
-  Number(n || 0).toLocaleString("en-IN", {
-    maximumFractionDigits: d
-  });
-
-function setText(id, value) {
-  const el = document.getElementById(id);
-  if (el) el.textContent = value;
-}
-
-function colorize(id, value) {
-  const el = document.getElementById(id);
-  if (!el) return;
-
-  el.classList.remove("positive", "negative");
-
-  if (Number(value) > 0) el.classList.add("positive");
-  if (Number(value) < 0) el.classList.add("negative");
-}
-
-function safe(value) {
-  return String(value ?? "").replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[char]);
-}
-
-function formatTime(value) {
-  if (!value) return "—";
-
-  const date = new Date(value);
-
-  if (isNaN(date.getTime())) return "—";
-
-  return date.toLocaleString("en-IN");
-}
-
-function renderPositions(data) {
-
-  const tbody = document.getElementById("positions");
-  const positions = data.positions || {};
-
-  const entries = Object.values(positions);
-
-  setText("openCount", entries.length + " / 3");
-
-  setText(
-    "positionSide",
-    entries.length ? "BUY ACTIVE" : "NONE"
-  );
-
-  if (!entries.length) {
-    tbody.innerHTML =
-      '<tr><td colspan="7" class="empty">No open positions.</td></tr>';
-    return;
-  }
-
-  tbody.innerHTML = entries.map(p => {
-
-    const qty = Number(p.qty || 0);
-    const entry = Number(p.entry_price_inr || 0);
-    const current = Number(p.current_price_inr || 0);
-    const value = qty * current;
-
-    const pnl =
-      (current - entry) * qty -
-      Number(p.entry_fee_inr || 0);
-
-    return `
-      <tr>
-        <td><b>${safe(p.symbol)}</b></td>
-        <td>${number(qty, 8)}</td>
-        <td>${money(entry)}</td>
-        <td>${money(current)}</td>
-        <td>${money(value)}</td>
-        <td class="${pnl >= 0 ? "positive" : "negative"}">${money(pnl)}</td>
-        <td>${number(p.score, 2)}</td>
-      </tr>
-    `;
-
-  }).join("");
-
-}
-
-function renderMomentum(data) {
-
-  const tbody = document.getElementById("momentum");
-
-  const coins = data.top_momentum_coins || [];
-
-  if (!coins.length) {
-    tbody.innerHTML =
-      '<tr><td colspan="9" class="empty">No scanner data available.</td></tr>';
-    return;
-  }
-
-  tbody.innerHTML = coins.map((coin, index) => {
-
-    const signal = coin.bullish
-      ? "BUY"
-      : coin.bearish
-        ? "BEARISH"
-        : "WAIT";
-
-    const signalClass = coin.bullish
-      ? "positive"
-      : coin.bearish
-        ? "negative"
-        : "";
-
-    return `
-      <tr>
-        <td>${index + 1}</td>
-        <td><b>${safe(coin.symbol)}</b></td>
-        <td>${money(coin.price_inr)}</td>
-        <td>${number(coin.rsi, 2)}</td>
-        <td class="${coin.momentum_3 >= 0 ? "positive" : "negative"}">
-          ${number(coin.momentum_3, 2)}%
-        </td>
-        <td class="${coin.momentum_6 >= 0 ? "positive" : "negative"}">
-          ${number(coin.momentum_6, 2)}%
-        </td>
-        <td>${number(coin.volume_ratio, 2)}x</td>
-        <td><b>${number(coin.score, 2)}</b></td>
-        <td class="${signalClass}">${signal}</td>
-      </tr>
-    `;
-
-  }).join("");
-
-}
-
-function renderTrades(data) {
-
-  const tbody = document.getElementById("tradeHistory");
-  const trades = data.trades || [];
-
-  if (!trades.length) {
-    tbody.innerHTML =
-      '<tr><td colspan="8" class="empty">No trades yet.</td></tr>';
-    return;
-  }
-
-  tbody.innerHTML = trades.slice(0, 50).map(t => {
-
-    return `
-      <tr>
-        <td>${formatTime(t.time)}</td>
-        <td><b>${safe(t.symbol)}</b></td>
-        <td class="${t.side === "BUY" ? "positive" : "negative"}">
-          ${safe(t.side)}
-        </td>
-        <td>${money(t.price_inr)}</td>
-        <td>${number(t.qty, 8)}</td>
-        <td>${money(t.fee_inr)}</td>
-        <td class="${Number(t.pnl_inr) >= 0 ? "positive" : "negative"}">
-          ${money(t.pnl_inr)}
-        </td>
-        <td>${safe(t.reason || "—")}</td>
-      </tr>
-    `;
-
-  }).join("");
-
-}
-
-function updateDashboard(data) {
-
-  setText("equity", money(data.equity_inr));
-  setText("totalPnl", money(data.total_pnl_inr));
-  setText("cash", money(data.available_balance_inr ?? data.cash_inr));
-  setText("realized", money(data.realized_pnl_inr));
-  setText("unrealized", money(data.unrealized_pnl_inr));
-  setText("fees", money(data.total_fees_inr));
-
-  setText("winRate", number(data.win_rate, 2) + "%");
-
-  setText(
-    "tradeCount",
-    number(data.completed_trades) + " closed trades"
-  );
-
-  setText("scannedCoins", data.scanned_coins || 0);
-
-  setText("totalTrades", data.total_trades || 0);
-  setText("completedTrades", data.completed_trades || 0);
-  setText("winningTrades", data.winning_trades || 0);
-  setText("losingTrades", data.losing_trades || 0);
-
-  setText("strategy", data.strategy || "Multi-Coin Momentum");
-  setText("interval", data.interval || "5m");
-  setText("exchangeRate", money(data.usdt_inr));
-
-  setText("updated", formatTime(data.updated_at));
-
-  setText("botMessage", data.status || "Bot running");
-
-  const initial = Number(data.initial_balance_inr || 10000);
-  const pnl = Number(data.total_pnl_inr || 0);
-
-  const percentage = initial
-    ? (pnl / initial) * 100
-    : 0;
-
-  setText(
-    "pnlPct",
-    (percentage >= 0 ? "+" : "") +
-    number(percentage, 2) +
-    "% Since Start"
-  );
-
-  colorize("totalPnl", pnl);
-  colorize("realized", data.realized_pnl_inr);
-  colorize("unrealized", data.unrealized_pnl_inr);
-
-  renderPositions(data);
-  renderMomentum(data);
-  renderTrades(data);
-
-}
-
-async function loadData() {
-
-  const status = document.getElementById("botStatus");
-  const dot = document.getElementById("statusDot");
-
-  try {
-
-    const response = await fetch(
-      DATA_URL + "?t=" + Date.now(),
-      { cache: "no-store" }
-    );
-
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-
-    const data = await response.json();
-
-    if (!data || typeof data !== "object") {
-      throw new Error("Invalid JSON data");
-    }
-
-    updateDashboard(data);
-
-    status.textContent = "Data Connected";
-    dot.style.background = "#31d0a0";
-
-    setText("dataStatus", "Connected");
-
-  } catch (error) {
-
-    console.error("Dashboard error:", error);
-
-    status.textContent = "Data Not Available";
-    dot.style.background = "#ff7185";
-
-    setText("dataStatus", "Connection Error");
-
-    setText(
-      "botMessage",
-      "Unable to load trading_data.json: " + error.message
-    );
-
-  }
-
-}
-
-loadData();
-
-setInterval(loadData, 1000);
-
-</script></body>
+  <script src="script.js"></script>
+</body>
 </html>
