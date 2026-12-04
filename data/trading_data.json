@@ -13,7 +13,7 @@
       "symbol": "INITUSDT",
       "qty": 304.00604869754204,
       "entry_price_inr": 10.3581,
-      "current_price_inr": 10.2771,
+      "current_price_inr": 10.2996,
       "entry_fee_inr": 3.152077130144155,
       "score": 36.76,
       "entry_time": "2026-12-04T02:41:13.621314+00:00"
@@ -2607,8 +2607,8 @@
   "top_momentum_coins": [
     {
       "symbol": "SOXSBUSDT",
-      "price_usdt": 41.82,
-      "price_inr": 3763.8,
+      "price_usdt": 41.87,
+      "price_inr": 3768.2999999999997,
       "candle_close_usdt": 41.91,
       "rsi": 79.46108151120288,
       "momentum_3": 3.201181974883016,
@@ -2677,8 +2677,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.000943,
-      "price_inr": 0.08487,
+      "price_usdt": 0.00094,
+      "price_inr": 0.0846,
       "candle_close_usdt": 0.000951,
       "rsi": 55.08603685148325,
       "momentum_3": -0.20986358866735833,
@@ -2691,8 +2691,8 @@
     },
     {
       "symbol": "INITUSDT",
-      "price_usdt": 0.1141,
-      "price_inr": 10.269,
+      "price_usdt": 0.11419,
+      "price_inr": 10.2771,
       "candle_close_usdt": 0.11461,
       "rsi": 48.37854559296293,
       "momentum_3": -0.813500649069665,
@@ -2733,8 +2733,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price_usdt": 0.0974,
-      "price_inr": 8.766,
+      "price_usdt": 0.0968,
+      "price_inr": 8.712,
       "candle_close_usdt": 0.097,
       "rsi": 46.38057124917145,
       "momentum_3": -0.7164790174001956,
@@ -2753,12 +2753,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6280.9305,
-  "equity_inr": 9926.7814,
+  "market_value_inr": 6287.7706,
+  "equity_inr": 9933.6215,
   "available_balance_inr": 3645.8509,
-  "unrealized_pnl_inr": -30.3056,
+  "unrealized_pnl_inr": -23.4655,
   "realized_pnl_inr": -42.9131,
-  "total_pnl_inr": -73.2186,
+  "total_pnl_inr": -66.3785,
   "total_fees_inr": 815.8063,
   "total_trades": 258,
   "completed_trades": 128,
@@ -2776,7 +2776,7 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 6278.468
+    "market_value_inr": 6280.9305
   },
-  "updated_at": "2026-12-04T02:48:15.301483+00:00"
+  "updated_at": "2026-12-04T02:49:32.919038+00:00"
 }
