@@ -13,7 +13,7 @@
       "symbol": "SOXSBUSDT",
       "qty": 0.8737406538471236,
       "entry_price_inr": 3588.2999999999997,
-      "current_price_inr": 3646.8,
+      "current_price_inr": 3653.1000000000004,
       "entry_fee_inr": 3.1383819701698035,
       "score": 99.67,
       "entry_time": "2026-12-04T02:21:05.917870+00:00"
@@ -2733,12 +2733,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 6342.3572,
-  "equity_inr": 9913.9072,
+  "market_value_inr": 6347.8618,
+  "equity_inr": 9919.4118,
   "available_balance_inr": 463.9366,
-  "unrealized_pnl_inr": 44.8163,
+  "unrealized_pnl_inr": 50.3209,
   "realized_pnl_inr": -76.8308,
-  "total_pnl_inr": -86.0928,
+  "total_pnl_inr": -80.5882,
   "total_fees_inr": 806.3139,
   "total_trades": 255,
   "completed_trades": 126,
@@ -2758,5 +2758,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9462.7869
   },
-  "updated_at": "2026-12-04T02:30:06.010486+00:00"
+  "updated_at": "2026-12-04T02:30:11.169498+00:00"
 }
