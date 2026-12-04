@@ -4,7 +4,7 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11183.4,
+      "current_price_inr": 11178.9,
       "entry_fee_inr": 3.161691716102489,
       "score": 58.13,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
@@ -22,7 +22,7 @@
       "symbol": "GOOGLBUSDT",
       "qty": 0.11965825316913979,
       "entry_price_inr": 26307.0,
-      "current_price_inr": 26275.5,
+      "current_price_inr": 26270.1,
       "entry_fee_inr": 3.151000666787348,
       "score": 45.14,
       "entry_time": "2026-12-04T01:50:56.828718+00:00"
@@ -2712,12 +2712,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9493.8221,
-  "equity_inr": 9962.6277,
+  "market_value_inr": 9491.8908,
+  "equity_inr": 9960.6964,
   "available_balance_inr": 468.8056,
-  "unrealized_pnl_inr": 21.9708,
+  "unrealized_pnl_inr": 20.0395,
   "realized_pnl_inr": -59.3432,
-  "total_pnl_inr": -37.3723,
+  "total_pnl_inr": -39.3036,
   "total_fees_inr": 800.0388,
   "total_trades": 253,
   "completed_trades": 125,
@@ -2737,5 +2737,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9495.8775
   },
-  "updated_at": "2026-12-04T02:07:34.354077+00:00"
+  "updated_at": "2026-12-04T02:08:01.638186+00:00"
 }
