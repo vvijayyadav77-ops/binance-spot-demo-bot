@@ -3473,7 +3473,7 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-04T22:59:28.037560+00:00",
+  "updated_at": "2026-12-04T22:59:31.621000+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9524.4317,
   "btc_price_samples": [
@@ -3604,6 +3604,14 @@
     {
       "time": 1796425168.037427,
       "price": 45918.92
+    },
+    {
+      "time": 1796425169.8389857,
+      "price": 45932.02
+    },
+    {
+      "time": 1796425171.6208594,
+      "price": 45941.18
     }
   ],
   "trading_halted": false,
