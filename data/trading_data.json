@@ -4,7 +4,7 @@
       "symbol": "UUSDT",
       "qty": 35.098875140432774,
       "entry_price_inr": 90.018,
-      "current_price_inr": 90.018,
+      "current_price_inr": 90.027,
       "entry_fee_inr": 3.1626932356271045,
       "score": 70.03,
       "entry_time": "2026-12-03T23:54:22.653598+00:00"
@@ -13,7 +13,7 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2855787944400491,
       "entry_price_inr": 11060.1,
-      "current_price_inr": 11016.0,
+      "current_price_inr": 10989.9,
       "entry_fee_inr": 3.161691716102489,
       "score": 63.54,
       "entry_time": "2026-12-03T23:54:22.653661+00:00"
@@ -22,7 +22,7 @@
       "symbol": "MEMEUSDT",
       "qty": 74307.21411394411,
       "entry_price_inr": 0.042929999999999996,
-      "current_price_inr": 0.04284,
+      "current_price_inr": 0.04266,
       "entry_fee_inr": 3.193201903815436,
       "score": 96.11,
       "entry_time": "2026-12-04T00:10:29.838261+00:00"
@@ -2592,12 +2592,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9488.7876,
-  "equity_inr": 10067.2321,
+  "market_value_inr": 9468.2746,
+  "equity_inr": 10046.7191,
   "available_balance_inr": 578.4445,
-  "unrealized_pnl_inr": -28.7993,
+  "unrealized_pnl_inr": -49.3123,
   "realized_pnl_inr": 96.0312,
-  "total_pnl_inr": 67.2321,
+  "total_pnl_inr": 46.7191,
   "total_fees_inr": 762.2309,
   "total_trades": 241,
   "completed_trades": 119,
@@ -2617,5 +2617,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9507.5603
   },
-  "updated_at": "2026-12-04T00:12:49.118338+00:00"
+  "updated_at": "2026-12-04T00:13:30.063881+00:00"
 }
