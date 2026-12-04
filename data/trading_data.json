@@ -3473,7 +3473,7 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-04T22:29:34.696638+00:00",
+  "updated_at": "2026-12-04T22:29:42.895761+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9606.861300343446,
   "btc_price_samples": [
@@ -3932,6 +3932,22 @@
     {
       "time": 1796423374.6964955,
       "price": 48114.28
+    },
+    {
+      "time": 1796423376.7774742,
+      "price": 48102.24
+    },
+    {
+      "time": 1796423378.7919834,
+      "price": 48102.25
+    },
+    {
+      "time": 1796423380.8696833,
+      "price": 48115.04
+    },
+    {
+      "time": 1796423382.8956218,
+      "price": 48133.88
     }
   ],
   "trading_halted": true,
@@ -3945,5 +3961,5 @@
   "session_end_at": "2026-12-05T03:58:16.392722+00:00",
   "portfolio_drawdown_pct": -0.858,
   "portfolio_high_watermark_inr": 9606.8613,
-  "btc_5m_change_pct": -0.0244
+  "btc_5m_change_pct": 0.0449
 }
