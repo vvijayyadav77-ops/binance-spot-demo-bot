@@ -4,7 +4,7 @@
       "symbol": "GRAMUSDT",
       "qty": 40.183664690900216,
       "entry_price_inr": 75.6,
-      "current_price_inr": 76.23,
+      "current_price_inr": 76.41,
       "entry_fee_inr": 3.0409259766086647,
       "score": 40,
       "entry_time": "2026-12-04T11:31:29.765488+00:00"
@@ -3312,12 +3312,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9167.5479,
-  "equity_inr": 9605.7185,
+  "market_value_inr": 9174.7809,
+  "equity_inr": 9612.9515,
   "available_balance_inr": 438.1706,
-  "unrealized_pnl_inr": 24.2451,
+  "unrealized_pnl_inr": 31.4782,
   "realized_pnl_inr": -418.5272,
-  "total_pnl_inr": -394.2815,
+  "total_pnl_inr": -387.0485,
   "total_fees_inr": 984.4927,
   "total_trades": 313,
   "completed_trades": 155,
@@ -3337,5 +3337,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9177.0222
   },
-  "updated_at": "2026-12-04T13:15:00.094885+00:00"
+  "updated_at": "2026-12-04T13:15:58.759942+00:00"
 }
