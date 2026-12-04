@@ -22,7 +22,7 @@
       "symbol": "ALGOUSDT",
       "qty": 314.3999769561301,
       "entry_price_inr": 9.756,
-      "current_price_inr": 9.657,
+      "current_price_inr": 9.648,
       "entry_fee_inr": 3.0703565317157215,
       "score": 86.56,
       "entry_time": "2026-12-04T12:47:06.854442+00:00"
@@ -3292,12 +3292,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9171.6938,
-  "equity_inr": 9642.3527,
+  "market_value_inr": 9168.8642,
+  "equity_inr": 9639.5231,
   "available_balance_inr": 470.6589,
-  "unrealized_pnl_inr": 1.0332,
+  "unrealized_pnl_inr": -1.7964,
   "realized_pnl_inr": -358.6809,
-  "total_pnl_inr": -357.6473,
+  "total_pnl_inr": -360.4769,
   "total_fees_inr": 978.4361,
   "total_trades": 311,
   "completed_trades": 154,
@@ -3317,5 +3317,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9215.1023
   },
-  "updated_at": "2026-12-04T12:50:39.906597+00:00"
+  "updated_at": "2026-12-04T12:50:42.031400+00:00"
 }
