@@ -22,7 +22,7 @@
       "symbol": "ANTBUSDT",
       "qty": 0.2827982167975548,
       "entry_price_inr": 10563.300000000001,
-      "current_price_inr": 10540.800000000001,
+      "current_price_inr": 10526.4,
       "entry_fee_inr": 2.990272676173785,
       "score": 35.04,
       "entry_time": "2026-12-04T08:26:31.066333+00:00"
@@ -3132,12 +3132,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9062.1789,
-  "equity_inr": 9483.3214,
+  "market_value_inr": 9058.1066,
+  "equity_inr": 9479.2491,
   "available_balance_inr": 421.1425,
-  "unrealized_pnl_inr": 9.1164,
+  "unrealized_pnl_inr": 5.0441,
   "realized_pnl_inr": -525.7953,
-  "total_pnl_inr": -516.6786,
+  "total_pnl_inr": -520.7509,
   "total_fees_inr": 929.5938,
   "total_trades": 295,
   "completed_trades": 146,
@@ -3157,5 +3157,5 @@
     "entry_price_inr": null,
     "market_value_inr": 9061.5939
   },
-  "updated_at": "2026-12-04T09:07:40.548219+00:00"
+  "updated_at": "2026-12-04T09:07:55.852289+00:00"
 }
