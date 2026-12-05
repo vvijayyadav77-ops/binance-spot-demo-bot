@@ -27,7 +27,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 9154.8,
-      "current_price_inr": 9104.4,
+      "current_price_inr": 9097.2,
       "qty": 0.3273692489186001,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -35,22 +35,22 @@
       "stop_loss_price_inr": 9017.478,
       "trailing_stop_inr": 9083.965499999998,
       "best_price_inr": 9222.3,
-      "unrealised_pnl_inr": -19.47991073535183
+      "unrealised_pnl_inr": -21.834612268973178
     },
     {
       "symbol": "NBISBUSDT",
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 8920.800000000001,
-      "current_price_inr": 8704.8,
+      "current_price_inr": 8687.7,
       "qty": 0.33629270917406506,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 8653.176000000001,
       "stop_loss_price_inr": 9054.612000000001,
-      "trailing_stop_inr": 8831.718,
-      "best_price_inr": 8701.2,
-      "unrealised_pnl_inr": 69.71186440678026
+      "trailing_stop_inr": 8818.0155,
+      "best_price_inr": 8687.7,
+      "unrealised_pnl_inr": 75.46822033898316
     },
     {
       "symbol": "UUSDT",
@@ -84,19 +84,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T13:13:56+00:00",
+  "updated_at": "2026-12-05T13:16:04+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 968.58,
-    "equity_inr": 10009.51,
+    "equity_inr": 10012.91,
     "realised_pnl_inr": -28.42,
-    "unrealised_pnl_inr": 46.94,
-    "total_pnl_inr": 9.51,
+    "unrealised_pnl_inr": 50.34,
+    "total_pnl_inr": 12.91,
     "total_fees_inr": 14.97
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T13:13:56+00:00"
+  "last_scan": "2026-12-05T13:16:04+00:00"
 }
