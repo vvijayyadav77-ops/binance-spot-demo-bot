@@ -16,7 +16,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 9154.8,
-      "current_price_inr": 9168.300000000001,
+      "current_price_inr": 9144.0,
       "qty": 0.3273692489186001,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -24,14 +24,14 @@
       "stop_loss_price_inr": 9017.478,
       "trailing_stop_inr": 9055.5975,
       "best_price_inr": 9193.5,
-      "unrealised_pnl_inr": 1.4180653755412949
+      "unrealised_pnl_inr": -6.529052300432323
     },
     {
       "symbol": "SNXXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 240.29999999999998,
-      "current_price_inr": 240.29999999999998,
+      "current_price_inr": 239.4,
       "qty": 12.471910112359552,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -39,22 +39,22 @@
       "stop_loss_price_inr": 236.69549999999998,
       "trailing_stop_inr": 238.46849999999998,
       "best_price_inr": 242.1,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -14.21049438202219
     },
     {
       "symbol": "NBISBUSDT",
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 8920.800000000001,
-      "current_price_inr": 8918.1,
+      "current_price_inr": 8882.1,
       "qty": 0.33629270917406506,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 8653.176000000001,
       "stop_loss_price_inr": 9054.612000000001,
-      "trailing_stop_inr": 9047.304,
-      "best_price_inr": 8913.6,
-      "unrealised_pnl_inr": -2.091101694915009
+      "trailing_stop_inr": 9015.3315,
+      "best_price_inr": 8882.1,
+      "unrealised_pnl_inr": 10.027542372881598
     }
   ],
   "strategy_stats": {
@@ -73,19 +73,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T12:13:53+00:00",
+  "updated_at": "2026-12-05T12:16:02+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 997.0,
-    "equity_inr": 9987.33,
+    "equity_inr": 9980.29,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": -3.67,
-    "total_pnl_inr": -12.67,
+    "unrealised_pnl_inr": -10.71,
+    "total_pnl_inr": -19.71,
     "total_fees_inr": 9.0
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T12:13:53+00:00"
+  "last_scan": "2026-12-05T12:16:02+00:00"
 }
