@@ -1,39 +1,28 @@
 {
-  "positions": {
-    "CKBUSDT": {
-      "symbol": "CKBUSDT",
-      "qty": 30794.287413904236,
-      "entry_price_inr": 0.09774,
-      "current_price_inr": 0.09675,
-      "entry_fee_inr": 3.012846498333333,
-      "score": 100,
-      "entry_time": "2026-12-05T06:50:11.446375+00:00",
-      "highest_price_inr": 0.09774,
-      "trailing_active": false,
-      "trailing_stop_price_inr": null,
-      "active_stop_loss_price_inr": 0.0962739,
-      "partial_profit_booked": false,
-      "partial_target_price_inr": 0.09920609999999998,
-      "initial_stop_loss_price_inr": 0.0962739
-    },
-    "TQQQBUSDT": {
-      "symbol": "TQQQBUSDT",
-      "qty": 0.6848014333481842,
-      "entry_price_inr": 4393.8,
-      "current_price_inr": 4393.8,
-      "entry_fee_inr": 3.0118924302755277,
-      "score": 82.16,
-      "entry_time": "2026-12-05T06:50:11.446439+00:00",
-      "highest_price_inr": 4393.8,
-      "trailing_active": false,
-      "trailing_stop_price_inr": null,
-      "active_stop_loss_price_inr": 4327.893,
-      "partial_profit_booked": false,
-      "partial_target_price_inr": 4459.706999999999,
-      "initial_stop_loss_price_inr": 4327.893
-    }
-  },
+  "positions": {},
   "trades": [
+    {
+      "time": "2026-12-05T06:50:15.609698+00:00",
+      "symbol": "TQQQBUSDT",
+      "side": "SELL",
+      "price_inr": 4393.8,
+      "qty": 0.6848014333481842,
+      "fee_inr": 3.0088805378452523,
+      "pnl_inr": -6.0207729681209985,
+      "reason": "Portfolio Drawdown >= 0.8% From Peak",
+      "partial": false
+    },
+    {
+      "time": "2026-12-05T06:50:15.609648+00:00",
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "price_inr": 0.09638999999999999,
+      "qty": 30794.287413904236,
+      "fee_inr": 2.968261363826229,
+      "pnl_inr": -47.55339587092995,
+      "reason": "Portfolio Drawdown >= 0.8% From Peak",
+      "partial": false
+    },
     {
       "time": "2026-12-05T06:50:11.446444+00:00",
       "symbol": "TQQQBUSDT",
@@ -3394,7 +3383,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 3489.5132,
+  "cash_inr": 9460.678,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -3589,26 +3578,26 @@
       "candle_id": 1796452800000
     }
   ],
-  "status": "BUY: TQQQBUSDT",
+  "status": "SELL: TQQQBUSDT - Portfolio Drawdown >= 0.8% From Peak",
   "last_processed_candle": 1796453100000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 5988.2278,
-  "equity_inr": 9477.741,
-  "available_balance_inr": 3489.5132,
-  "unrealized_pnl_inr": -36.5111,
-  "realized_pnl_inr": -485.7485,
-  "total_pnl_inr": -522.259,
-  "total_fees_inr": 1048.0554,
-  "total_trades": 335,
-  "completed_trades": 167,
+  "market_value_inr": 0,
+  "equity_inr": 9460.678,
+  "available_balance_inr": 9460.678,
+  "unrealized_pnl_inr": 0,
+  "realized_pnl_inr": -539.3227,
+  "total_pnl_inr": -539.322,
+  "total_fees_inr": 1054.0326,
+  "total_trades": 337,
+  "completed_trades": 169,
   "winning_trades": 63,
-  "losing_trades": 104,
-  "win_rate": 37.72,
-  "open_positions": 2,
+  "losing_trades": 106,
+  "win_rate": 37.28,
+  "open_positions": 0,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -3616,12 +3605,12 @@
   "signal": "MULTI",
   "indicators": {},
   "open_position": {
-    "side": "BUY",
+    "side": "NONE",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 5988.2278
+    "market_value_inr": 0
   },
-  "updated_at": "2026-12-05T06:50:12.149130+00:00",
+  "updated_at": "2026-12-05T06:51:12.820292+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9552.833152040137,
   "btc_price_samples": [
@@ -3772,18 +3761,158 @@
     {
       "time": 1796453412.1489732,
       "price": 44875.72
+    },
+    {
+      "time": 1796453413.8868856,
+      "price": 44881.34
+    },
+    {
+      "time": 1796453415.6096072,
+      "price": 44880.68
+    },
+    {
+      "time": 1796453417.3196971,
+      "price": 44880.69
+    },
+    {
+      "time": 1796453419.025214,
+      "price": 44858.73
+    },
+    {
+      "time": 1796453420.7378986,
+      "price": 44873.54
+    },
+    {
+      "time": 1796453422.4705186,
+      "price": 44870.37
+    },
+    {
+      "time": 1796453424.1801226,
+      "price": 44867.44
+    },
+    {
+      "time": 1796453425.8905306,
+      "price": 44871.8
+    },
+    {
+      "time": 1796453427.6017456,
+      "price": 44871.8
+    },
+    {
+      "time": 1796453429.3073785,
+      "price": 44871.93
+    },
+    {
+      "time": 1796453431.017598,
+      "price": 44869.4
+    },
+    {
+      "time": 1796453432.727966,
+      "price": 44871.91
+    },
+    {
+      "time": 1796453434.433754,
+      "price": 44869.49
+    },
+    {
+      "time": 1796453436.145268,
+      "price": 44853.27
+    },
+    {
+      "time": 1796453437.8535385,
+      "price": 44860.0
+    },
+    {
+      "time": 1796453439.5838075,
+      "price": 44880.7
+    },
+    {
+      "time": 1796453441.290859,
+      "price": 44881.78
+    },
+    {
+      "time": 1796453443.0250995,
+      "price": 44890.64
+    },
+    {
+      "time": 1796453444.735302,
+      "price": 44894.0
+    },
+    {
+      "time": 1796453447.000329,
+      "price": 44900.79
+    },
+    {
+      "time": 1796453448.7306108,
+      "price": 44902.65
+    },
+    {
+      "time": 1796453450.4634557,
+      "price": 44902.66
+    },
+    {
+      "time": 1796453452.1692307,
+      "price": 44917.38
+    },
+    {
+      "time": 1796453453.87362,
+      "price": 44928.19
+    },
+    {
+      "time": 1796453455.5829785,
+      "price": 44935.15
+    },
+    {
+      "time": 1796453457.3038116,
+      "price": 44932.98
+    },
+    {
+      "time": 1796453459.0418284,
+      "price": 44942.25
+    },
+    {
+      "time": 1796453460.7825837,
+      "price": 44942.25
+    },
+    {
+      "time": 1796453462.5396361,
+      "price": 44953.98
+    },
+    {
+      "time": 1796453464.2503932,
+      "price": 44949.79
+    },
+    {
+      "time": 1796453465.9850664,
+      "price": 44929.41
+    },
+    {
+      "time": 1796453467.6932912,
+      "price": 44935.1
+    },
+    {
+      "time": 1796453469.4007661,
+      "price": 44922.76
+    },
+    {
+      "time": 1796453471.113981,
+      "price": 44914.05
+    },
+    {
+      "time": 1796453472.8201134,
+      "price": 44905.57
     }
   ],
-  "trading_halted": false,
-  "emergency_square_off": false,
-  "square_off_completed": false,
-  "square_off_reason": null,
+  "trading_halted": true,
+  "emergency_square_off": true,
+  "square_off_completed": true,
+  "square_off_reason": "Portfolio Drawdown >= 0.8% From Peak",
   "btc_protection": "Collecting 5-minute baseline",
-  "session_status": "RUNNING",
+  "session_status": "HALTED - ALL POSITIONS CLOSED",
   "btc_protection_reason": "Waiting for full BTC price sample window",
   "session_started_at": "2026-12-05T06:47:10.756800+00:00",
   "session_end_at": "2026-12-05T12:42:10.756812+00:00",
-  "portfolio_drawdown_pct": -0.7861,
+  "portfolio_drawdown_pct": -0.9647,
   "portfolio_high_watermark_inr": 9552.8332,
   "btc_5m_change_pct": 0.0709,
   "btc_guard_trigger_price": null,
