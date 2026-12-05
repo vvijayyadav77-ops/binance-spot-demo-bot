@@ -4,7 +4,7 @@
       "symbol": "ALGOUSDT",
       "qty": 302.4250001065801,
       "entry_price_inr": 9.711,
-      "current_price_inr": 9.765,
+      "current_price_inr": 9.72,
       "entry_fee_inr": 2.939788965,
       "score": 94.43,
       "entry_time": "2026-12-05T07:31:13.620188+00:00",
@@ -20,7 +20,7 @@
       "symbol": "XPLUSDT",
       "qty": 1103.5630633723958,
       "entry_price_inr": 2.6604,
-      "current_price_inr": 2.6612999999999998,
+      "current_price_inr": 2.6604,
       "entry_fee_inr": 2.9388580318277495,
       "score": 86.36,
       "entry_time": "2026-12-05T07:31:13.620256+00:00",
@@ -36,7 +36,7 @@
       "symbol": "AAVEUSDT",
       "qty": 0.4184652132337501,
       "entry_price_inr": 7013.700000000001,
-      "current_price_inr": 6973.200000000001,
+      "current_price_inr": 6974.099999999999,
       "entry_fee_inr": 2.9379273934510044,
       "score": 84.06,
       "entry_time": "2026-12-05T07:31:13.620269+00:00",
@@ -3882,12 +3882,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 8808.1341,
-  "equity_inr": 9275.1038,
+  "market_value_inr": 8793.9084,
+  "equity_inr": 9260.8781,
   "available_balance_inr": 466.9697,
-  "unrealized_pnl_inr": -8.4403,
+  "unrealized_pnl_inr": -22.666,
   "realized_pnl_inr": -716.4566,
-  "total_pnl_inr": -724.8962,
+  "total_pnl_inr": -739.1219,
   "total_fees_inr": 1110.3949,
   "total_trades": 356,
   "completed_trades": 177,
@@ -3905,9 +3905,9 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 8808.1341
+    "market_value_inr": 8793.9084
   },
-  "updated_at": "2026-12-05T07:40:24.646568+00:00",
+  "updated_at": "2026-12-05T07:40:42.467401+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9283.5441,
   "btc_price_samples": [
@@ -3998,6 +3998,42 @@
     {
       "time": 1796456424.646415,
       "price": 44921.18
+    },
+    {
+      "time": 1796456426.6323774,
+      "price": 44910.74
+    },
+    {
+      "time": 1796456428.5984704,
+      "price": 44910.73
+    },
+    {
+      "time": 1796456430.5674522,
+      "price": 44910.73
+    },
+    {
+      "time": 1796456432.5178347,
+      "price": 44896.51
+    },
+    {
+      "time": 1796456434.502784,
+      "price": 44899.73
+    },
+    {
+      "time": 1796456436.4569323,
+      "price": 44903.25
+    },
+    {
+      "time": 1796456438.4086373,
+      "price": 44916.18
+    },
+    {
+      "time": 1796456440.5191104,
+      "price": 44921.18
+    },
+    {
+      "time": 1796456442.4672298,
+      "price": 44909.03
     }
   ],
   "trading_halted": false,
@@ -4009,7 +4045,7 @@
   "btc_protection_reason": "Watching rolling 5-minute BTC movement",
   "session_started_at": "2026-12-05T07:38:23.973848+00:00",
   "session_end_at": "2026-12-05T13:33:23.973860+00:00",
-  "portfolio_drawdown_pct": -0.0909,
+  "portfolio_drawdown_pct": -0.2442,
   "portfolio_high_watermark_inr": 9283.5441,
   "btc_5m_change_pct": 0.5987,
   "btc_guard_trigger_price": null,
