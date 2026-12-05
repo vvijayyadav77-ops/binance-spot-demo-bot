@@ -3746,7 +3746,7 @@
       "candle_id": 1796454900000
     }
   ],
-  "status": "SELL: XPLUSDT - Portfolio Drawdown >= 0.8% From Peak",
+  "status": "AUTO RECOVERY - TRADING RESUMED",
   "last_processed_candle": 1796455200000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
@@ -3778,9 +3778,9 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-05T07:27:43.762920+00:00",
+  "updated_at": "2026-12-05T07:28:14.487685+00:00",
   "entry_fee_inr": 0.0,
-  "equity_high_watermark_inr": 9374.0084,
+  "equity_high_watermark_inr": 9283.5441,
   "btc_price_samples": [
     {
       "time": 1796455389.4755464,
@@ -4277,21 +4277,93 @@
     {
       "time": 1796455663.7627666,
       "price": 45047.32
+    },
+    {
+      "time": 1796455665.4589705,
+      "price": 45043.3
+    },
+    {
+      "time": 1796455667.176444,
+      "price": 45050.62
+    },
+    {
+      "time": 1796455668.884787,
+      "price": 45058.29
+    },
+    {
+      "time": 1796455670.578945,
+      "price": 45057.98
+    },
+    {
+      "time": 1796455672.2702842,
+      "price": 45060.18
+    },
+    {
+      "time": 1796455673.9717183,
+      "price": 45045.06
+    },
+    {
+      "time": 1796455675.7167473,
+      "price": 45045.07
+    },
+    {
+      "time": 1796455677.463924,
+      "price": 45050.95
+    },
+    {
+      "time": 1796455679.1557195,
+      "price": 45050.25
+    },
+    {
+      "time": 1796455680.8631704,
+      "price": 45060.35
+    },
+    {
+      "time": 1796455682.5695949,
+      "price": 45062.24
+    },
+    {
+      "time": 1796455684.2678528,
+      "price": 45053.03
+    },
+    {
+      "time": 1796455685.9704974,
+      "price": 45050.24
+    },
+    {
+      "time": 1796455687.6672354,
+      "price": 45039.6
+    },
+    {
+      "time": 1796455689.373256,
+      "price": 45039.62
+    },
+    {
+      "time": 1796455691.0835557,
+      "price": 45026.89
+    },
+    {
+      "time": 1796455692.7819858,
+      "price": 45044.09
+    },
+    {
+      "time": 1796455694.4874504,
+      "price": 45039.61
     }
   ],
-  "trading_halted": true,
-  "emergency_square_off": true,
+  "trading_halted": false,
+  "emergency_square_off": false,
   "square_off_completed": true,
-  "square_off_reason": "Portfolio Drawdown >= 0.8% From Peak",
-  "btc_protection": "Collecting 5-minute baseline",
-  "session_status": "HALTED - ALL POSITIONS CLOSED",
-  "btc_protection_reason": "Waiting for full BTC price sample window",
+  "square_off_reason": null,
+  "btc_protection": "RECOVERED - MONITORING",
+  "session_status": "RUNNING",
+  "btc_protection_reason": "Market recovered. Trading resumed.",
   "session_started_at": "2026-12-05T07:01:09.976152+00:00",
   "session_end_at": "2026-12-05T12:56:09.976168+00:00",
-  "portfolio_drawdown_pct": -0.9651,
-  "portfolio_high_watermark_inr": 9374.0084,
-  "btc_5m_change_pct": -0.1397,
-  "btc_guard_trigger_price": 44899.85,
-  "btc_recovery_since": 1796455513.6354227,
-  "btc_recovery_seconds": 145.0
+  "portfolio_drawdown_pct": 0.0,
+  "portfolio_high_watermark_inr": 9283.5441,
+  "btc_5m_change_pct": -0.0618,
+  "btc_guard_trigger_price": null,
+  "btc_recovery_since": null,
+  "btc_recovery_seconds": 0
 }
