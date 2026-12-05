@@ -47,7 +47,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 8920.800000000001,
-      "current_price_inr": 8814.6,
+      "current_price_inr": 8783.1,
       "qty": 0.33629270917406506,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -55,7 +55,7 @@
       "stop_loss_price_inr": 9054.612000000001,
       "trailing_stop_inr": 8818.0155,
       "best_price_inr": 8687.7,
-      "unrealised_pnl_inr": 32.75000000000024
+      "unrealised_pnl_inr": 43.35381355932227
     },
     {
       "symbol": "UUSDT",
@@ -104,19 +104,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T13:48:19+00:00",
+  "updated_at": "2026-12-05T13:50:26+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 870.64,
-    "equity_inr": 9891.39,
+    "equity_inr": 9901.99,
     "realised_pnl_inr": -126.36,
-    "unrealised_pnl_inr": 26.76,
-    "total_pnl_inr": -108.61,
+    "unrealised_pnl_inr": 37.36,
+    "total_pnl_inr": -98.01,
     "total_fees_inr": 27.01
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T13:48:19+00:00"
+  "last_scan": "2026-12-05T13:50:26+00:00"
 }
