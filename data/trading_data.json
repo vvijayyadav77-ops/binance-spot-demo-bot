@@ -4,7 +4,7 @@
       "symbol": "SKHYBUSDT",
       "qty": 0.2562251448454002,
       "entry_price_inr": 11759.4,
-      "current_price_inr": 11832.3,
+      "current_price_inr": 11829.6,
       "entry_fee_inr": 3.016070038333333,
       "score": 80.36,
       "entry_time": "2026-12-05T02:12:36.545104+00:00",
@@ -36,7 +36,7 @@
       "symbol": "SOXLBUSDT",
       "qty": 0.9042236831813164,
       "entry_price_inr": 3336.3,
-      "current_price_inr": 3342.6,
+      "current_price_inr": 3328.2,
       "entry_fee_inr": 3.0197812554532795,
       "score": 98.95,
       "entry_time": "2026-12-05T02:16:36.459003+00:00",
@@ -3527,12 +3527,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9060.3899,
-  "equity_inr": 9528.2325,
+  "market_value_inr": 9046.6773,
+  "equity_inr": 9514.5199,
   "available_balance_inr": 467.8426,
-  "unrealized_pnl_inr": 3.8008,
+  "unrealized_pnl_inr": -9.9118,
   "realized_pnl_inr": -475.5688,
-  "total_pnl_inr": -471.7675,
+  "total_pnl_inr": -485.4801,
   "total_fees_inr": 1026.941,
   "total_trades": 327,
   "completed_trades": 162,
@@ -3550,9 +3550,9 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9060.3899
+    "market_value_inr": 9046.6773
   },
-  "updated_at": "2026-12-05T02:16:41.150262+00:00",
+  "updated_at": "2026-12-05T02:17:35.984118+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9539.172070832787,
   "btc_price_samples": [
@@ -3855,6 +3855,126 @@
     {
       "time": 1796437001.1501427,
       "price": 44710.68
+    },
+    {
+      "time": 1796437003.3476312,
+      "price": 44683.14
+    },
+    {
+      "time": 1796437005.0541813,
+      "price": 44669.77
+    },
+    {
+      "time": 1796437006.7581856,
+      "price": 44640.0
+    },
+    {
+      "time": 1796437008.4609113,
+      "price": 44595.1
+    },
+    {
+      "time": 1796437010.1582193,
+      "price": 44599.96
+    },
+    {
+      "time": 1796437011.8593283,
+      "price": 44608.23
+    },
+    {
+      "time": 1796437013.5638542,
+      "price": 44640.0
+    },
+    {
+      "time": 1796437015.8626676,
+      "price": 44621.63
+    },
+    {
+      "time": 1796437018.1595635,
+      "price": 44601.01
+    },
+    {
+      "time": 1796437019.8709888,
+      "price": 44583.0
+    },
+    {
+      "time": 1796437021.5720997,
+      "price": 44574.95
+    },
+    {
+      "time": 1796437023.2827983,
+      "price": 44590.28
+    },
+    {
+      "time": 1796437024.9843533,
+      "price": 44577.88
+    },
+    {
+      "time": 1796437026.6858146,
+      "price": 44600.12
+    },
+    {
+      "time": 1796437028.8860357,
+      "price": 44585.7
+    },
+    {
+      "time": 1796437031.085211,
+      "price": 44532.0
+    },
+    {
+      "time": 1796437032.784689,
+      "price": 44515.24
+    },
+    {
+      "time": 1796437034.4907997,
+      "price": 44474.44
+    },
+    {
+      "time": 1796437036.197539,
+      "price": 44454.45
+    },
+    {
+      "time": 1796437037.8957012,
+      "price": 44418.59
+    },
+    {
+      "time": 1796437039.5999846,
+      "price": 44405.58
+    },
+    {
+      "time": 1796437041.2975128,
+      "price": 44392.73
+    },
+    {
+      "time": 1796437043.0000453,
+      "price": 44378.02
+    },
+    {
+      "time": 1796437044.7022572,
+      "price": 44381.08
+    },
+    {
+      "time": 1796437046.4017525,
+      "price": 44395.17
+    },
+    {
+      "time": 1796437048.104576,
+      "price": 44389.94
+    },
+    {
+      "time": 1796437049.906759,
+      "price": 44404.28
+    },
+    {
+      "time": 1796437052.099584,
+      "price": 44391.72
+    },
+    {
+      "time": 1796437054.2889733,
+      "price": 44435.53
+    },
+    {
+      "time": 1796437055.9839675,
+      "price": 44454.95
     }
   ],
   "trading_halted": false,
@@ -3866,7 +3986,7 @@
   "btc_protection_reason": "Waiting for full BTC price sample window",
   "session_started_at": "2026-12-05T02:11:38.365708+00:00",
   "session_end_at": "2026-12-05T08:06:38.365726+00:00",
-  "portfolio_drawdown_pct": -0.1147,
+  "portfolio_drawdown_pct": -0.2584,
   "portfolio_high_watermark_inr": 9539.1721,
   "btc_5m_change_pct": 0.6439,
   "btc_guard_trigger_price": null,
