@@ -3683,7 +3683,7 @@
       "candle_id": 1796454600000
     }
   ],
-  "status": "SELL: DOTUSDT - Portfolio Drawdown >= 0.8% From Peak",
+  "status": "AUTO RECOVERY - TRADING RESUMED",
   "last_processed_candle": 1796454600000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
@@ -3715,82 +3715,10 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-05T07:19:31.718864+00:00",
+  "updated_at": "2026-12-05T07:20:10.678283+00:00",
   "entry_fee_inr": 0.0,
-  "equity_high_watermark_inr": 9460.678,
+  "equity_high_watermark_inr": 9374.0084,
   "btc_price_samples": [
-    {
-      "time": 1796454848.4772992,
-      "price": 44873.23
-    },
-    {
-      "time": 1796454850.5855024,
-      "price": 44875.51
-    },
-    {
-      "time": 1796454852.2821004,
-      "price": 44873.27
-    },
-    {
-      "time": 1796454853.9803746,
-      "price": 44857.74
-    },
-    {
-      "time": 1796454855.6928217,
-      "price": 44869.28
-    },
-    {
-      "time": 1796454857.7836564,
-      "price": 44866.11
-    },
-    {
-      "time": 1796454859.485722,
-      "price": 44860.3
-    },
-    {
-      "time": 1796454861.5920842,
-      "price": 44858.93
-    },
-    {
-      "time": 1796454863.69273,
-      "price": 44869.25
-    },
-    {
-      "time": 1796454865.4453022,
-      "price": 44868.66
-    },
-    {
-      "time": 1796454867.1515296,
-      "price": 44868.66
-    },
-    {
-      "time": 1796454868.8487782,
-      "price": 44878.09
-    },
-    {
-      "time": 1796454870.9511378,
-      "price": 44870.75
-    },
-    {
-      "time": 1796454872.648387,
-      "price": 44870.75
-    },
-    {
-      "time": 1796454874.7356002,
-      "price": 44875.42
-    },
-    {
-      "time": 1796454876.4378877,
-      "price": 44875.42
-    },
-    {
-      "time": 1796454878.134711,
-      "price": 44876.9
-    },
-    {
-      "time": 1796454879.8342545,
-      "price": 44886.14
-    },
     {
       "time": 1796454881.9381173,
       "price": 44886.14
@@ -4318,21 +4246,109 @@
     {
       "time": 1796455171.7186801,
       "price": 45062.77
+    },
+    {
+      "time": 1796455173.8059204,
+      "price": 45064.24
+    },
+    {
+      "time": 1796455175.505771,
+      "price": 45053.44
+    },
+    {
+      "time": 1796455177.1979482,
+      "price": 45050.75
+    },
+    {
+      "time": 1796455178.8892033,
+      "price": 45054.36
+    },
+    {
+      "time": 1796455180.595256,
+      "price": 45054.38
+    },
+    {
+      "time": 1796455182.2982526,
+      "price": 45052.68
+    },
+    {
+      "time": 1796455183.999698,
+      "price": 45060.6
+    },
+    {
+      "time": 1796455185.697556,
+      "price": 45060.59
+    },
+    {
+      "time": 1796455187.3979173,
+      "price": 45053.65
+    },
+    {
+      "time": 1796455189.0977561,
+      "price": 45053.64
+    },
+    {
+      "time": 1796455190.7984025,
+      "price": 45051.29
+    },
+    {
+      "time": 1796455192.5001616,
+      "price": 45040.46
+    },
+    {
+      "time": 1796455194.588358,
+      "price": 45040.45
+    },
+    {
+      "time": 1796455196.674572,
+      "price": 45048.62
+    },
+    {
+      "time": 1796455198.7643821,
+      "price": 45052.13
+    },
+    {
+      "time": 1796455200.4726546,
+      "price": 45055.79
+    },
+    {
+      "time": 1796455202.1752906,
+      "price": 45063.64
+    },
+    {
+      "time": 1796455203.8814592,
+      "price": 45086.35
+    },
+    {
+      "time": 1796455205.5831232,
+      "price": 45096.16
+    },
+    {
+      "time": 1796455207.2843888,
+      "price": 45099.98
+    },
+    {
+      "time": 1796455208.986258,
+      "price": 45099.99
+    },
+    {
+      "time": 1796455210.678066,
+      "price": 45091.0
     }
   ],
-  "trading_halted": true,
-  "emergency_square_off": true,
+  "trading_halted": false,
+  "emergency_square_off": false,
   "square_off_completed": true,
-  "square_off_reason": "Portfolio Drawdown >= 0.8% From Peak",
-  "btc_protection": "RECOVERY CHECK",
-  "session_status": "HALTED - ALL POSITIONS CLOSED",
-  "btc_protection_reason": "Recovery confirmed: 142/180 seconds",
+  "square_off_reason": null,
+  "btc_protection": "RECOVERED - MONITORING",
+  "session_status": "RUNNING",
+  "btc_protection_reason": "Market recovered. Trading resumed.",
   "session_started_at": "2026-12-05T07:01:09.976152+00:00",
   "session_end_at": "2026-12-05T12:56:09.976168+00:00",
-  "portfolio_drawdown_pct": -0.9161,
-  "portfolio_high_watermark_inr": 9460.678,
-  "btc_5m_change_pct": 0.4279,
-  "btc_guard_trigger_price": 44951.91,
-  "btc_recovery_since": 1796455029.8729289,
-  "btc_recovery_seconds": 141.8
+  "portfolio_drawdown_pct": 0.0,
+  "portfolio_high_watermark_inr": 9374.0084,
+  "btc_5m_change_pct": 0.4665,
+  "btc_guard_trigger_price": null,
+  "btc_recovery_since": null,
+  "btc_recovery_seconds": 0
 }
