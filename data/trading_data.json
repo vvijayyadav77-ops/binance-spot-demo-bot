@@ -4,7 +4,7 @@
       "symbol": "ALGOUSDT",
       "qty": 302.4250001065801,
       "entry_price_inr": 9.711,
-      "current_price_inr": 9.729000000000001,
+      "current_price_inr": 9.72,
       "entry_fee_inr": 2.939788965,
       "score": 92.58,
       "entry_time": "2026-12-05T07:31:13.620188+00:00",
@@ -20,7 +20,7 @@
       "symbol": "XPLUSDT",
       "qty": 1103.5630633723958,
       "entry_price_inr": 2.6604,
-      "current_price_inr": 2.6586,
+      "current_price_inr": 2.664,
       "entry_fee_inr": 2.9388580318277495,
       "score": 86.36,
       "entry_time": "2026-12-05T07:31:13.620256+00:00",
@@ -36,7 +36,7 @@
       "symbol": "AAVEUSDT",
       "qty": 0.4184652132337501,
       "entry_price_inr": 7013.700000000001,
-      "current_price_inr": 6965.1,
+      "current_price_inr": 6971.4,
       "entry_fee_inr": 2.9379273934510044,
       "score": 70,
       "entry_time": "2026-12-05T07:31:13.620269+00:00",
@@ -3882,12 +3882,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 8790.8776,
-  "equity_inr": 9257.8473,
+  "market_value_inr": 8796.7514,
+  "equity_inr": 9263.7211,
   "available_balance_inr": 466.9697,
-  "unrealized_pnl_inr": -25.6967,
+  "unrealized_pnl_inr": -19.823,
   "realized_pnl_inr": -716.4566,
-  "total_pnl_inr": -742.1527,
+  "total_pnl_inr": -736.2789,
   "total_fees_inr": 1110.3949,
   "total_trades": 356,
   "completed_trades": 177,
@@ -3905,32 +3905,12 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 8790.8776
+    "market_value_inr": 8796.7514
   },
-  "updated_at": "2026-12-05T07:44:28.718562+00:00",
+  "updated_at": "2026-12-05T07:45:21.687027+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9283.5441,
   "btc_price_samples": [
-    {
-      "time": 1796456383.5368602,
-      "price": 44882.56
-    },
-    {
-      "time": 1796456385.4863575,
-      "price": 44858.02
-    },
-    {
-      "time": 1796456387.4415207,
-      "price": 44862.75
-    },
-    {
-      "time": 1796456389.420376,
-      "price": 44878.07
-    },
-    {
-      "time": 1796456391.3713963,
-      "price": 44885.73
-    },
     {
       "time": 1796456393.326979,
       "price": 44869.99
@@ -4174,20 +4154,128 @@
     {
       "time": 1796456668.7183847,
       "price": 44862.99
+    },
+    {
+      "time": 1796456670.6748223,
+      "price": 44867.0
+    },
+    {
+      "time": 1796456672.6267061,
+      "price": 44881.82
+    },
+    {
+      "time": 1796456674.581676,
+      "price": 44875.72
+    },
+    {
+      "time": 1796456676.5367281,
+      "price": 44882.53
+    },
+    {
+      "time": 1796456678.4889581,
+      "price": 44884.29
+    },
+    {
+      "time": 1796456680.4498956,
+      "price": 44881.57
+    },
+    {
+      "time": 1796456682.406037,
+      "price": 44901.28
+    },
+    {
+      "time": 1796456684.3740938,
+      "price": 44897.97
+    },
+    {
+      "time": 1796456686.328685,
+      "price": 44900.8
+    },
+    {
+      "time": 1796456688.2845242,
+      "price": 44897.98
+    },
+    {
+      "time": 1796456690.2360623,
+      "price": 44897.98
+    },
+    {
+      "time": 1796456692.204801,
+      "price": 44912.77
+    },
+    {
+      "time": 1796456694.1656692,
+      "price": 44918.18
+    },
+    {
+      "time": 1796456696.1237853,
+      "price": 44919.26
+    },
+    {
+      "time": 1796456698.0789657,
+      "price": 44919.0
+    },
+    {
+      "time": 1796456700.032577,
+      "price": 44926.22
+    },
+    {
+      "time": 1796456701.9893105,
+      "price": 44919.25
+    },
+    {
+      "time": 1796456703.950581,
+      "price": 44919.87
+    },
+    {
+      "time": 1796456705.9083712,
+      "price": 44924.93
+    },
+    {
+      "time": 1796456707.8669581,
+      "price": 44926.43
+    },
+    {
+      "time": 1796456709.8164287,
+      "price": 44936.23
+    },
+    {
+      "time": 1796456711.772088,
+      "price": 44940.23
+    },
+    {
+      "time": 1796456713.7321634,
+      "price": 44936.34
+    },
+    {
+      "time": 1796456715.821684,
+      "price": 44930.45
+    },
+    {
+      "time": 1796456717.7732434,
+      "price": 44957.06
+    },
+    {
+      "time": 1796456719.7318513,
+      "price": 44953.81
+    },
+    {
+      "time": 1796456721.6868584,
+      "price": 44944.73
     }
   ],
   "trading_halted": false,
   "emergency_square_off": false,
   "square_off_completed": true,
   "square_off_reason": null,
-  "btc_protection": "Collecting 5-minute baseline",
+  "btc_protection": "Monitoring",
   "session_status": "RUNNING",
   "btc_protection_reason": "Watching rolling 5-minute BTC movement",
   "session_started_at": "2026-12-05T07:38:23.973848+00:00",
   "session_end_at": "2026-12-05T13:33:23.973860+00:00",
-  "portfolio_drawdown_pct": -0.2768,
+  "portfolio_drawdown_pct": -0.2135,
   "portfolio_high_watermark_inr": 9283.5441,
-  "btc_5m_change_pct": 0.5987,
+  "btc_5m_change_pct": 0.0524,
   "btc_guard_trigger_price": null,
   "btc_recovery_since": null,
   "btc_recovery_seconds": 0,
