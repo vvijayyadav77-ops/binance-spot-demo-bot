@@ -3610,7 +3610,7 @@
     "entry_price_inr": null,
     "market_value_inr": 0
   },
-  "updated_at": "2026-12-05T06:52:14.422410+00:00",
+  "updated_at": "2026-12-05T06:53:16.029073+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9552.833152040137,
   "btc_price_samples": [
@@ -4045,20 +4045,164 @@
     {
       "time": 1796453534.4222486,
       "price": 45046.85
+    },
+    {
+      "time": 1796453536.1880805,
+      "price": 45067.0
+    },
+    {
+      "time": 1796453537.900374,
+      "price": 45099.99
+    },
+    {
+      "time": 1796453539.6059933,
+      "price": 45105.63
+    },
+    {
+      "time": 1796453541.3163288,
+      "price": 45083.28
+    },
+    {
+      "time": 1796453543.024103,
+      "price": 45100.44
+    },
+    {
+      "time": 1796453544.7335932,
+      "price": 45081.45
+    },
+    {
+      "time": 1796453546.4404407,
+      "price": 45073.74
+    },
+    {
+      "time": 1796453548.1510909,
+      "price": 45078.34
+    },
+    {
+      "time": 1796453549.8613813,
+      "price": 45050.81
+    },
+    {
+      "time": 1796453551.5698118,
+      "price": 45037.86
+    },
+    {
+      "time": 1796453553.280357,
+      "price": 45029.76
+    },
+    {
+      "time": 1796453554.98745,
+      "price": 45033.84
+    },
+    {
+      "time": 1796453556.700062,
+      "price": 45034.1
+    },
+    {
+      "time": 1796453558.4116647,
+      "price": 45026.0
+    },
+    {
+      "time": 1796453560.121666,
+      "price": 45023.63
+    },
+    {
+      "time": 1796453561.8308413,
+      "price": 45030.46
+    },
+    {
+      "time": 1796453563.5378253,
+      "price": 45039.8
+    },
+    {
+      "time": 1796453565.2522242,
+      "price": 45037.4
+    },
+    {
+      "time": 1796453566.9644868,
+      "price": 45036.62
+    },
+    {
+      "time": 1796453568.6741807,
+      "price": 45036.33
+    },
+    {
+      "time": 1796453570.391653,
+      "price": 45024.04
+    },
+    {
+      "time": 1796453572.0994775,
+      "price": 45031.88
+    },
+    {
+      "time": 1796453573.808902,
+      "price": 45031.87
+    },
+    {
+      "time": 1796453575.5176716,
+      "price": 45042.75
+    },
+    {
+      "time": 1796453577.2262309,
+      "price": 45041.84
+    },
+    {
+      "time": 1796453578.936668,
+      "price": 45048.65
+    },
+    {
+      "time": 1796453580.6455183,
+      "price": 45045.87
+    },
+    {
+      "time": 1796453582.3579168,
+      "price": 45039.46
+    },
+    {
+      "time": 1796453584.0642886,
+      "price": 45049.7
+    },
+    {
+      "time": 1796453585.777049,
+      "price": 45034.82
+    },
+    {
+      "time": 1796453587.4878101,
+      "price": 45034.2
+    },
+    {
+      "time": 1796453589.1923494,
+      "price": 45037.26
+    },
+    {
+      "time": 1796453590.9015405,
+      "price": 45046.98
+    },
+    {
+      "time": 1796453592.6075137,
+      "price": 45039.49
+    },
+    {
+      "time": 1796453594.3198593,
+      "price": 45031.88
+    },
+    {
+      "time": 1796453596.0288775,
+      "price": 45047.37
     }
   ],
   "trading_halted": true,
   "emergency_square_off": true,
   "square_off_completed": true,
   "square_off_reason": "Portfolio Drawdown >= 0.8% From Peak",
-  "btc_protection": "Collecting 5-minute baseline",
+  "btc_protection": "Monitoring",
   "session_status": "HALTED - ALL POSITIONS CLOSED",
-  "btc_protection_reason": "Waiting for full BTC price sample window",
+  "btc_protection_reason": "Watching rolling 5-minute BTC movement",
   "session_started_at": "2026-12-05T06:47:10.756800+00:00",
   "session_end_at": "2026-12-05T12:42:10.756812+00:00",
   "portfolio_drawdown_pct": -0.9647,
   "portfolio_high_watermark_inr": 9552.8332,
-  "btc_5m_change_pct": 0.0709,
+  "btc_5m_change_pct": 0.258,
   "btc_guard_trigger_price": null,
   "btc_recovery_since": null,
   "btc_recovery_seconds": 0
