@@ -72,30 +72,30 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 3.7152,
-      "current_price_inr": 3.6620999999999997,
+      "current_price_inr": 3.7377,
       "qty": 806.686046511628,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 3.826656,
       "stop_loss_price_inr": 3.6594719999999996,
-      "trailing_stop_inr": 3.6594719999999996,
-      "best_price_inr": 3.7152,
-      "unrealised_pnl_inr": -45.789194040697794
+      "trailing_stop_inr": 3.6816345,
+      "best_price_inr": 3.7377,
+      "unrealised_pnl_inr": 15.13528561046509
     },
     {
       "symbol": "PEPEUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 0.0002529,
-      "current_price_inr": 0.0002529,
+      "current_price_inr": 0.0002547,
       "qty": 11850533.80782918,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 0.00026048700000000006,
       "stop_loss_price_inr": 0.00024910650000000003,
-      "trailing_stop_inr": 0.00024910650000000003,
-      "best_price_inr": 0.0002529,
-      "unrealised_pnl_inr": -2.997
+      "trailing_stop_inr": 0.00025087950000000003,
+      "best_price_inr": 0.0002547,
+      "unrealised_pnl_inr": 18.312629893238306
     }
   ],
   "strategy_stats": {
@@ -114,19 +114,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T14:05:23+00:00",
+  "updated_at": "2026-12-05T14:07:34+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 896.42,
-    "equity_inr": 9835.33,
+    "equity_inr": 9917.57,
     "realised_pnl_inr": -103.58,
-    "unrealised_pnl_inr": -52.08,
-    "total_pnl_inr": -164.67,
+    "unrealised_pnl_inr": 30.15,
+    "total_pnl_inr": -82.43,
     "total_fees_inr": 32.98
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T14:05:23+00:00"
+  "last_scan": "2026-12-05T14:07:34+00:00"
 }
