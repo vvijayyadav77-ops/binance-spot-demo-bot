@@ -4,11 +4,11 @@
       "symbol": "SKHYBUSDT",
       "qty": 0.2562251448454002,
       "entry_price_inr": 11759.4,
-      "current_price_inr": 11845.800000000001,
+      "current_price_inr": 11846.699999999999,
       "entry_fee_inr": 3.016070038333333,
-      "score": 80.36,
+      "score": 80.47,
       "entry_time": "2026-12-05T02:12:36.545104+00:00",
-      "highest_price_inr": 11845.800000000001,
+      "highest_price_inr": 11852.999999999998,
       "trailing_active": false,
       "trailing_stop_price_inr": null,
       "active_stop_loss_price_inr": 11583.009,
@@ -20,11 +20,11 @@
       "symbol": "SNXXBUSDT",
       "qty": 12.797782377472231,
       "entry_price_inr": 235.8,
-      "current_price_inr": 235.8,
+      "current_price_inr": 236.7,
       "entry_fee_inr": 3.0207378224303825,
-      "score": 100,
+      "score": 90,
       "entry_time": "2026-12-05T02:16:36.458931+00:00",
-      "highest_price_inr": 235.8,
+      "highest_price_inr": 237.60000000000002,
       "trailing_active": false,
       "trailing_stop_price_inr": null,
       "active_stop_loss_price_inr": 232.263,
@@ -36,11 +36,11 @@
       "symbol": "SOXLBUSDT",
       "qty": 0.9042236831813164,
       "entry_price_inr": 3336.3,
-      "current_price_inr": 3339.9,
+      "current_price_inr": 3341.7000000000003,
       "entry_fee_inr": 3.0197812554532795,
       "score": 98.95,
       "entry_time": "2026-12-05T02:16:36.459003+00:00",
-      "highest_price_inr": 3342.6,
+      "highest_price_inr": 3344.3999999999996,
       "trailing_active": false,
       "trailing_stop_price_inr": null,
       "active_stop_loss_price_inr": 3286.2555,
@@ -3330,28 +3330,28 @@
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
-      "symbol": "SNXXBUSDT",
-      "price_usdt": 2.61,
-      "price_inr": 234.89999999999998,
-      "candle_close_usdt": 2.6,
-      "rsi": 65.866,
-      "momentum_3": 2.767,
-      "momentum_6": 3.586,
-      "volume_ratio": 2.145,
-      "ema9": 2.5370944791610546,
-      "ema21": 2.5222169102101875,
+      "symbol": "TRUMPUSDT",
+      "price_usdt": 0.698,
+      "price_inr": 62.81999999999999,
+      "candle_close_usdt": 0.702,
+      "rsi": 61.671,
+      "momentum_3": 5.09,
+      "momentum_6": 4.0,
+      "volume_ratio": 1.985,
+      "ema9": 0.6820092528908177,
+      "ema21": 0.6819755554677693,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": true,
       "score": 100,
       "bullish": true,
       "weak_trend": false,
-      "candle_id": 1796436600000
+      "candle_id": 1796436900000
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_usdt": 36.98,
-      "price_inr": 3328.2,
+      "price_usdt": 37.09,
+      "price_inr": 3338.1000000000004,
       "candle_close_usdt": 36.92,
       "rsi": 64.297,
       "momentum_3": 2.243,
@@ -3368,47 +3368,66 @@
       "candle_id": 1796436600000
     },
     {
-      "symbol": "MUBUSDT",
-      "price_usdt": 721.63,
-      "price_inr": 64946.7,
-      "candle_close_usdt": 721.17,
-      "rsi": 69.667,
-      "momentum_3": 1.533,
-      "momentum_6": 1.795,
-      "volume_ratio": 5.717,
-      "ema9": 712.9433401791371,
-      "ema21": 712.2495534743427,
+      "symbol": "SNDKBUSDT",
+      "price_usdt": 101.04,
+      "price_inr": 9093.6,
+      "candle_close_usdt": 101.09,
+      "rsi": 69.428,
+      "momentum_3": 1.977,
+      "momentum_6": 1.772,
+      "volume_ratio": 2.072,
+      "ema9": 99.69229884532754,
+      "ema21": 99.27400537679088,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": true,
-      "score": 93.05,
+      "score": 95.2,
       "bullish": true,
       "weak_trend": false,
-      "candle_id": 1796436600000
+      "candle_id": 1796436900000
     },
     {
-      "symbol": "ACTUSDT",
-      "price_usdt": 0.00821,
-      "price_inr": 0.7389,
-      "candle_close_usdt": 0.00832,
-      "rsi": 66.982,
-      "momentum_3": 2.463,
-      "momentum_6": 3.354,
-      "volume_ratio": 0.853,
-      "ema9": 0.008101200640811325,
-      "ema21": 0.007874178326767765,
+      "symbol": "MEMEUSDT",
+      "price_usdt": 0.000332,
+      "price_inr": 0.02988,
+      "candle_close_usdt": 0.000333,
+      "rsi": 52.671,
+      "momentum_3": 1.524,
+      "momentum_6": 0.909,
+      "volume_ratio": 4.614,
+      "ema9": 0.0003302446843062313,
+      "ema21": 0.0003302429824267256,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": true,
+      "score": 90.35,
+      "bullish": true,
+      "weak_trend": false,
+      "candle_id": 1796436900000
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "price_usdt": 2.63,
+      "price_inr": 236.7,
+      "candle_close_usdt": 2.63,
+      "rsi": 69.642,
+      "momentum_3": 3.953,
+      "momentum_6": 3.543,
+      "volume_ratio": 1.034,
+      "ema9": 2.5556755833212046,
+      "ema21": 2.5320129782497274,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": false,
       "score": 90,
       "bullish": false,
       "weak_trend": false,
-      "candle_id": 1796436600000
+      "candle_id": 1796436900000
     },
     {
       "symbol": "KORUBUSDT",
-      "price_usdt": 7.22,
-      "price_inr": 649.8,
+      "price_usdt": 7.25,
+      "price_inr": 652.5,
       "candle_close_usdt": 7.22,
       "rsi": 66.713,
       "momentum_3": 2.557,
@@ -3423,6 +3442,44 @@
       "bullish": false,
       "weak_trend": false,
       "candle_id": 1796436600000
+    },
+    {
+      "symbol": "MMTUSDT",
+      "price_usdt": 0.0947,
+      "price_inr": 8.523,
+      "candle_close_usdt": 0.0951,
+      "rsi": 58.726,
+      "momentum_3": 3.257,
+      "momentum_6": 2.7,
+      "volume_ratio": 0.748,
+      "ema9": 0.09307374648840666,
+      "ema21": 0.09303326542659787,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": false,
+      "score": 88.1,
+      "bullish": false,
+      "weak_trend": false,
+      "candle_id": 1796436900000
+    },
+    {
+      "symbol": "MONUSDT",
+      "price_usdt": 0.00757,
+      "price_inr": 0.6813,
+      "candle_close_usdt": 0.007592,
+      "rsi": 57.561,
+      "momentum_3": 2.428,
+      "momentum_6": 2.139,
+      "volume_ratio": 0.752,
+      "ema9": 0.007463327870072338,
+      "ema21": 0.0074573710820022236,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": false,
+      "score": 86.42,
+      "bullish": false,
+      "weak_trend": false,
+      "candle_id": 1796436900000
     },
     {
       "symbol": "NVDABUSDT",
@@ -3444,95 +3501,38 @@
       "candle_id": 1796436600000
     },
     {
-      "symbol": "ASTERUSDT",
-      "price_usdt": 0.3517,
-      "price_inr": 31.653000000000002,
-      "candle_close_usdt": 0.3535,
-      "rsi": 59.27,
-      "momentum_3": 1.756,
-      "momentum_6": 2.227,
-      "volume_ratio": 1.126,
-      "ema9": 0.3475811450591645,
-      "ema21": 0.34655803147362235,
+      "symbol": "QQQBUSDT",
+      "price_usdt": 651.01,
+      "price_inr": 58590.9,
+      "candle_close_usdt": 651.19,
+      "rsi": 64.878,
+      "momentum_3": 0.526,
+      "momentum_6": 0.57,
+      "volume_ratio": 1.253,
+      "ema9": 649.0777773057168,
+      "ema21": 648.8404590931174,
       "ema21_slope_up": true,
       "macd_bullish": true,
-      "volume_confirmed": false,
-      "score": 85.46,
-      "bullish": false,
+      "volume_confirmed": true,
+      "score": 84.34,
+      "bullish": true,
       "weak_trend": false,
-      "candle_id": 1796436600000
-    },
-    {
-      "symbol": "SNDKBUSDT",
-      "price_usdt": 100.72,
-      "price_inr": 9064.8,
-      "candle_close_usdt": 100.57,
-      "rsi": 65.931,
-      "momentum_3": 1.412,
-      "momentum_6": 1.678,
-      "volume_ratio": 0.64,
-      "ema9": 99.34287355679308,
-      "ema21": 99.09244279236678,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": false,
-      "score": 82.09,
-      "bullish": false,
-      "weak_trend": false,
-      "candle_id": 1796436600000
-    },
-    {
-      "symbol": "SKHYBUSDT",
-      "price_usdt": 131.44,
-      "price_inr": 11829.6,
-      "candle_close_usdt": 131.2,
-      "rsi": 66.421,
-      "momentum_3": 1.172,
-      "momentum_6": 1.501,
-      "volume_ratio": 0.192,
-      "ema9": 130.02670223273398,
-      "ema21": 129.78987187172092,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": false,
-      "score": 80.36,
-      "bullish": false,
-      "weak_trend": false,
-      "candle_id": 1796436600000
-    },
-    {
-      "symbol": "PARTIUSDT",
-      "price_usdt": 0.0299,
-      "price_inr": 2.691,
-      "candle_close_usdt": 0.0301,
-      "rsi": 66.096,
-      "momentum_3": 1.007,
-      "momentum_6": 1.689,
-      "volume_ratio": 0.547,
-      "ema9": 0.029684931805958256,
-      "ema21": 0.028845274760083573,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": false,
-      "score": 80.1,
-      "bullish": false,
-      "weak_trend": false,
-      "candle_id": 1796436600000
+      "candle_id": 1796436900000
     }
   ],
   "status": "BUY: SOXLBUSDT",
-  "last_processed_candle": 1796436600000,
+  "last_processed_candle": 1796436900000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 9072.9256,
-  "equity_inr": 9540.7682,
+  "market_value_inr": 9086.3018,
+  "equity_inr": 9554.1444,
   "available_balance_inr": 467.8426,
-  "unrealized_pnl_inr": 16.3365,
+  "unrealized_pnl_inr": 29.7127,
   "realized_pnl_inr": -475.5688,
-  "total_pnl_inr": -459.2318,
+  "total_pnl_inr": -445.8556,
   "total_fees_inr": 1026.941,
   "total_trades": 327,
   "completed_trades": 162,
@@ -3550,108 +3550,12 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 9072.9256
+    "market_value_inr": 9086.3018
   },
-  "updated_at": "2026-12-05T02:19:35.969778+00:00",
+  "updated_at": "2026-12-05T02:20:47.099511+00:00",
   "entry_fee_inr": 0.0,
-  "equity_high_watermark_inr": 9540.768184874873,
+  "equity_high_watermark_inr": 9569.718020771525,
   "btc_price_samples": [
-    {
-      "time": 1796436876.9864483,
-      "price": 44710.41
-    },
-    {
-      "time": 1796436878.6952024,
-      "price": 44773.92
-    },
-    {
-      "time": 1796436880.3963993,
-      "price": 44772.01
-    },
-    {
-      "time": 1796436882.1086144,
-      "price": 44750.17
-    },
-    {
-      "time": 1796436883.818354,
-      "price": 44701.0
-    },
-    {
-      "time": 1796436885.523845,
-      "price": 44695.78
-    },
-    {
-      "time": 1796436887.2290468,
-      "price": 44710.13
-    },
-    {
-      "time": 1796436888.9433324,
-      "price": 44771.03
-    },
-    {
-      "time": 1796436890.6460762,
-      "price": 44769.92
-    },
-    {
-      "time": 1796436892.3440442,
-      "price": 44769.52
-    },
-    {
-      "time": 1796436894.0430012,
-      "price": 44739.4
-    },
-    {
-      "time": 1796436895.7515664,
-      "price": 44731.4
-    },
-    {
-      "time": 1796436897.45507,
-      "price": 44754.86
-    },
-    {
-      "time": 1796436899.1591523,
-      "price": 44791.88
-    },
-    {
-      "time": 1796436900.8587492,
-      "price": 44808.35
-    },
-    {
-      "time": 1796436902.5672858,
-      "price": 44776.58
-    },
-    {
-      "time": 1796436904.266699,
-      "price": 44772.78
-    },
-    {
-      "time": 1796436905.965387,
-      "price": 44800.0
-    },
-    {
-      "time": 1796436907.6670594,
-      "price": 44806.0
-    },
-    {
-      "time": 1796436909.3631806,
-      "price": 44804.01
-    },
-    {
-      "time": 1796436911.0676422,
-      "price": 44796.15
-    },
-    {
-      "time": 1796436912.7681897,
-      "price": 44796.29
-    },
-    {
-      "time": 1796436914.4689732,
-      "price": 44803.82
-    },
-    {
-      "time": 1796436916.1606667,
-      "price": 44845.0
-    },
     {
       "time": 1796436917.8534782,
       "price": 44857.64
@@ -3967,20 +3871,44 @@
     {
       "time": 1796437175.9696302,
       "price": 44514.62
+    },
+    {
+      "time": 1796437237.4429684,
+      "price": 44436.46
+    },
+    {
+      "time": 1796437239.1504972,
+      "price": 44426.77
+    },
+    {
+      "time": 1796437240.8537476,
+      "price": 44421.89
+    },
+    {
+      "time": 1796437243.1239953,
+      "price": 44434.19
+    },
+    {
+      "time": 1796437244.8240309,
+      "price": 44447.55
+    },
+    {
+      "time": 1796437247.0993633,
+      "price": 44457.74
     }
   ],
   "trading_halted": false,
   "emergency_square_off": false,
   "square_off_completed": false,
   "square_off_reason": null,
-  "btc_protection": "Collecting 5-minute baseline",
+  "btc_protection": "Monitoring",
   "session_status": "RUNNING",
-  "btc_protection_reason": "Waiting for full BTC price sample window",
+  "btc_protection_reason": "Watching rolling 5-minute BTC movement",
   "session_started_at": "2026-12-05T02:11:38.365708+00:00",
   "session_end_at": "2026-12-05T08:06:38.365726+00:00",
-  "portfolio_drawdown_pct": 0.0,
-  "portfolio_high_watermark_inr": 9540.7682,
-  "btc_5m_change_pct": -0.3861,
+  "portfolio_drawdown_pct": -0.1627,
+  "portfolio_high_watermark_inr": 9569.718,
+  "btc_5m_change_pct": -0.9202,
   "btc_guard_trigger_price": null,
   "btc_recovery_since": null,
   "btc_recovery_seconds": 0
