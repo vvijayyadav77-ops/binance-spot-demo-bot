@@ -1,6 +1,59 @@
 {
-  "positions": {},
+  "positions": {
+    "WBTCUSDT": {
+      "symbol": "WBTCUSDT",
+      "qty": 0.0007428750850566187,
+      "entry_price_inr": 4028787.0000000005,
+      "current_price_inr": 4028787.0000000005,
+      "entry_fee_inr": 2.9958813666666666,
+      "score": 85.49,
+      "entry_time": "2026-12-05T07:02:08.579961+00:00",
+      "highest_price_inr": 4028787.0000000005,
+      "trailing_active": false,
+      "trailing_stop_price_inr": null,
+      "active_stop_loss_price_inr": 3968355.1950000003,
+      "partial_profit_booked": false,
+      "partial_target_price_inr": 4089218.805,
+      "initial_stop_loss_price_inr": 3968355.1950000003
+    },
+    "MUBUSDT": {
+      "symbol": "MUBUSDT",
+      "qty": 0.04560623468233734,
+      "entry_price_inr": 65603.7,
+      "current_price_inr": 65603.7,
+      "entry_fee_inr": 2.994932670900555,
+      "score": 81.1,
+      "entry_time": "2026-12-05T07:02:08.580035+00:00",
+      "highest_price_inr": 65603.7,
+      "trailing_active": false,
+      "trailing_stop_price_inr": null,
+      "active_stop_loss_price_inr": 64619.644499999995,
+      "partial_profit_booked": false,
+      "partial_target_price_inr": 66587.75549999998,
+      "initial_stop_loss_price_inr": 64619.644499999995
+    }
+  },
   "trades": [
+    {
+      "time": "2026-12-05T07:02:08.580038+00:00",
+      "symbol": "MUBUSDT",
+      "side": "BUY",
+      "price_inr": 65603.7,
+      "qty": 0.04560623468233734,
+      "fee_inr": 2.994932670900555,
+      "pnl_inr": 0,
+      "reason": "Momentum + Trend Confirmation"
+    },
+    {
+      "time": "2026-12-05T07:02:08.579987+00:00",
+      "symbol": "WBTCUSDT",
+      "side": "BUY",
+      "price_inr": 4028787.0000000005,
+      "qty": 0.0007428750850566187,
+      "fee_inr": 2.9958813666666666,
+      "pnl_inr": 0,
+      "reason": "Momentum + Trend Confirmation"
+    },
     {
       "time": "2026-12-05T06:50:15.609698+00:00",
       "symbol": "TQQQBUSDT",
@@ -3383,221 +3436,221 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 9460.678,
+  "cash_inr": 3469.864,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
     {
+      "symbol": "WBTCUSDT",
+      "price_usdt": 44764.3,
+      "price_inr": 4028787.0000000005,
+      "candle_close_usdt": 44861.32,
+      "rsi": 56.834,
+      "momentum_3": 0.832,
+      "momentum_6": 0.445,
+      "volume_ratio": 2.844,
+      "ema9": 44705.67848416963,
+      "ema21": 44607.83294402641,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": true,
+      "score": 85.49,
+      "bullish": true,
+      "weak_trend": false,
+      "candle_id": 1796453700000
+    },
+    {
+      "symbol": "MUBUSDT",
+      "price_usdt": 728.93,
+      "price_inr": 65603.7,
+      "candle_close_usdt": 728.72,
+      "rsi": 55.846,
+      "momentum_3": 0.202,
+      "momentum_6": 0.029,
+      "volume_ratio": 2.955,
+      "ema9": 728.4039024913889,
+      "ema21": 727.7584276828001,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": true,
+      "score": 81.1,
+      "bullish": true,
+      "weak_trend": false,
+      "candle_id": 1796453700000
+    },
+    {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.001086,
-      "price_inr": 0.09774,
-      "candle_close_usdt": 0.001095,
-      "rsi": 69.641,
-      "momentum_3": 2.05,
-      "momentum_6": 5.39,
-      "volume_ratio": 3.204,
-      "ema9": 0.0010663068544677695,
-      "ema21": 0.0010424414001419604,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": true,
-      "score": 100,
-      "bullish": true,
-      "weak_trend": false,
-      "candle_id": 1796452800000
-    },
-    {
-      "symbol": "TQQQBUSDT",
-      "price_usdt": 48.82,
-      "price_inr": 4393.8,
-      "candle_close_usdt": 48.82,
-      "rsi": 56.777,
-      "momentum_3": 0.246,
-      "momentum_6": 0.308,
-      "volume_ratio": 1.345,
-      "ema9": 48.70782024976973,
-      "ema21": 48.684588786084895,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": true,
-      "score": 82.16,
-      "bullish": true,
-      "weak_trend": false,
-      "candle_id": 1796453100000
-    },
-    {
-      "symbol": "SOXSBUSDT",
-      "price_usdt": 46.73,
-      "price_inr": 4205.7,
-      "candle_close_usdt": 46.89,
-      "rsi": 52.805,
-      "momentum_3": 0.45,
-      "momentum_6": 0.558,
-      "volume_ratio": 0.485,
-      "ema9": 46.79329857164399,
-      "ema21": 46.78705584652449,
+      "price_usdt": 0.001081,
+      "price_inr": 0.09728999999999999,
+      "candle_close_usdt": 0.001097,
+      "rsi": 66.284,
+      "momentum_3": 0.183,
+      "momentum_6": 2.237,
+      "volume_ratio": 0.408,
+      "ema9": 0.0010784691094596012,
+      "ema21": 0.0010543473221283654,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": false,
-      "score": 73.92,
+      "score": 77.62,
       "bullish": false,
       "weak_trend": false,
-      "candle_id": 1796452800000
+      "candle_id": 1796453700000
     },
     {
-      "symbol": "WLFIUSDT",
-      "price_usdt": 0.0079,
-      "price_inr": 0.7110000000000001,
-      "candle_close_usdt": 0.0079,
-      "rsi": 53.339,
-      "momentum_3": 0.0,
-      "momentum_6": 1.282,
-      "volume_ratio": 0.041,
-      "ema9": 0.007878610470751326,
-      "ema21": 0.007844163921592965,
+      "symbol": "TRXUSDT",
+      "price_usdt": 0.2601,
+      "price_inr": 23.409,
+      "candle_close_usdt": 0.2602,
+      "rsi": 54.659,
+      "momentum_3": 1.009,
+      "momentum_6": 0.775,
+      "volume_ratio": 0.561,
+      "ema9": 0.25907811070714415,
+      "ema21": 0.259044048671192,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": false,
-      "score": 73.85,
+      "score": 77.37,
       "bullish": false,
       "weak_trend": false,
-      "candle_id": 1796452800000
+      "candle_id": 1796453700000
     },
     {
-      "symbol": "BMNRBUSDT",
-      "price_usdt": 11.62,
-      "price_inr": 1045.8,
-      "candle_close_usdt": 11.62,
-      "rsi": 52.764,
-      "momentum_3": 0.172,
+      "symbol": "PORTALUSDT",
+      "price_usdt": 0.00914,
+      "price_inr": 0.8226,
+      "candle_close_usdt": 0.00914,
+      "rsi": 74.097,
+      "momentum_3": 1.33,
+      "momentum_6": 1.218,
+      "volume_ratio": 1.624,
+      "ema9": 0.009038367790702304,
+      "ema21": 0.008967967500198758,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": true,
+      "score": 75.31,
+      "bullish": false,
+      "weak_trend": false,
+      "candle_id": 1796453700000
+    },
+    {
+      "symbol": "BTCUSDT",
+      "price_usdt": 44907.73,
+      "price_inr": 4041695.7,
+      "candle_close_usdt": 44961.03,
+      "rsi": 55.753,
+      "momentum_3": 0.749,
+      "momentum_6": 0.338,
+      "volume_ratio": 0.885,
+      "ema9": 44833.959250169995,
+      "ema21": 44748.666483654444,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": false,
+      "score": 74.76,
+      "bullish": false,
+      "weak_trend": false,
+      "candle_id": 1796453700000
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "price_usdt": 2.66,
+      "price_inr": 239.4,
+      "candle_close_usdt": 2.67,
+      "rsi": 56.923,
+      "momentum_3": 0.755,
       "momentum_6": 0.0,
-      "volume_ratio": 0.994,
-      "ema9": 11.608743804872596,
-      "ema21": 11.602661249846472,
+      "volume_ratio": 0.002,
+      "ema9": 2.662068829405645,
+      "ema21": 2.65650812277815,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": false,
-      "score": 70.86,
+      "score": 73.77,
       "bullish": false,
       "weak_trend": false,
-      "candle_id": 1796453100000
+      "candle_id": 1796453700000
     },
     {
-      "symbol": "USD1USDT",
-      "price_usdt": 0.99988,
-      "price_inr": 89.9892,
-      "candle_close_usdt": 0.9999,
-      "rsi": 57.491,
-      "momentum_3": 0.009,
-      "momentum_6": 0.011,
-      "volume_ratio": 0.554,
-      "ema9": 0.9998457097762384,
-      "ema21": 0.999829290731003,
+      "symbol": "JSTUSDT",
+      "price_usdt": 0.13473,
+      "price_inr": 12.125699999999998,
+      "candle_close_usdt": 0.13471,
+      "rsi": 56.249,
+      "momentum_3": 0.417,
+      "momentum_6": 0.537,
+      "volume_ratio": 0.358,
+      "ema9": 0.13437171487352126,
+      "ema21": 0.134278248742471,
       "ema21_slope_up": true,
       "macd_bullish": true,
       "volume_confirmed": false,
-      "score": 70.08,
+      "score": 73.7,
       "bullish": false,
       "weak_trend": false,
-      "candle_id": 1796452800000
-    },
-    {
-      "symbol": "MEMEUSDT",
-      "price_usdt": 0.000348,
-      "price_inr": 0.03132,
-      "candle_close_usdt": 0.000347,
-      "rsi": 58.055,
-      "momentum_3": -0.857,
-      "momentum_6": -0.573,
-      "volume_ratio": 0.335,
-      "ema9": 0.00034701980177623157,
-      "ema21": 0.0003446229879274006,
-      "ema21_slope_up": true,
-      "macd_bullish": true,
-      "volume_confirmed": false,
-      "score": 70,
-      "bullish": false,
-      "weak_trend": false,
-      "candle_id": 1796453100000
-    },
-    {
-      "symbol": "OPUSDT",
-      "price_usdt": 0.0643,
-      "price_inr": 5.787,
-      "candle_close_usdt": 0.0643,
-      "rsi": 59.038,
-      "momentum_3": 0.784,
-      "momentum_6": 0.312,
-      "volume_ratio": 2.52,
-      "ema9": 0.06400196453830895,
-      "ema21": 0.06387829353211531,
-      "ema21_slope_up": true,
-      "macd_bullish": false,
-      "volume_confirmed": true,
-      "score": 64.85,
-      "bullish": false,
-      "weak_trend": true,
-      "candle_id": 1796453100000
-    },
-    {
-      "symbol": "ZROUSDT",
-      "price_usdt": 0.719,
-      "price_inr": 64.71,
-      "candle_close_usdt": 0.715,
-      "rsi": 53.552,
-      "momentum_3": 0.421,
-      "momentum_6": 0.846,
-      "volume_ratio": 1.526,
-      "ema9": 0.7127470004101885,
-      "ema21": 0.7124609154629238,
-      "ema21_slope_up": true,
-      "macd_bullish": false,
-      "volume_confirmed": true,
-      "score": 64.65,
-      "bullish": false,
-      "weak_trend": true,
-      "candle_id": 1796452800000
+      "candle_id": 1796453700000
     },
     {
       "symbol": "HBARUSDT",
-      "price_usdt": 0.0451,
-      "price_inr": 4.059,
-      "candle_close_usdt": 0.04488,
-      "rsi": 55.862,
-      "momentum_3": -0.022,
-      "momentum_6": -0.399,
-      "volume_ratio": 1.535,
-      "ema9": 0.044852184306392304,
-      "ema21": 0.04474452128531969,
+      "price_usdt": 0.04502,
+      "price_inr": 4.0518,
+      "candle_close_usdt": 0.045,
+      "rsi": 56.501,
+      "momentum_3": 0.267,
+      "momentum_6": 0.245,
+      "volume_ratio": 0.993,
+      "ema9": 0.04497519836375708,
+      "ema21": 0.04483497302702682,
       "ema21_slope_up": true,
-      "macd_bullish": false,
-      "volume_confirmed": true,
-      "score": 60,
+      "macd_bullish": true,
+      "volume_confirmed": false,
+      "score": 72.07,
       "bullish": false,
-      "weak_trend": true,
-      "candle_id": 1796452800000
+      "weak_trend": false,
+      "candle_id": 1796453700000
+    },
+    {
+      "symbol": "ZROUSDT",
+      "price_usdt": 0.715,
+      "price_inr": 64.35,
+      "candle_close_usdt": 0.715,
+      "rsi": 52.595,
+      "momentum_3": 0.0,
+      "momentum_6": 0.421,
+      "volume_ratio": 0.262,
+      "ema9": 0.714998464174287,
+      "ema21": 0.7137121376651376,
+      "ema21_slope_up": true,
+      "macd_bullish": true,
+      "volume_confirmed": false,
+      "score": 71.26,
+      "bullish": false,
+      "weak_trend": false,
+      "candle_id": 1796453700000
     }
   ],
-  "status": "SELL: TQQQBUSDT - Portfolio Drawdown >= 0.8% From Peak",
-  "last_processed_candle": 1796453100000,
+  "status": "BUY: MUBUSDT",
+  "last_processed_candle": 1796453700000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 0,
-  "equity_inr": 9460.678,
-  "available_balance_inr": 9460.678,
-  "unrealized_pnl_inr": 0,
+  "market_value_inr": 5984.8232,
+  "equity_inr": 9454.6872,
+  "available_balance_inr": 3469.864,
+  "unrealized_pnl_inr": -5.9908,
   "realized_pnl_inr": -539.3227,
-  "total_pnl_inr": -539.322,
-  "total_fees_inr": 1054.0326,
-  "total_trades": 337,
+  "total_pnl_inr": -545.3128,
+  "total_fees_inr": 1060.0234,
+  "total_trades": 339,
   "completed_trades": 169,
   "winning_trades": 63,
   "losing_trades": 106,
   "win_rate": 37.28,
-  "open_positions": 0,
+  "open_positions": 2,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -3605,789 +3658,24 @@
   "signal": "MULTI",
   "indicators": {},
   "open_position": {
-    "side": "NONE",
+    "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 0
+    "market_value_inr": 5984.8232
   },
-  "updated_at": "2026-12-05T06:59:24.345179+00:00",
+  "updated_at": "2026-12-05T07:02:08.580136+00:00",
   "entry_fee_inr": 0.0,
-  "equity_high_watermark_inr": 9552.833152040137,
-  "btc_price_samples": [
-    {
-      "time": 1796453635.9998834,
-      "price": 45109.77
-    },
-    {
-      "time": 1796453637.7109404,
-      "price": 45105.0
-    },
-    {
-      "time": 1796453639.8853712,
-      "price": 45121.31
-    },
-    {
-      "time": 1796453641.6172788,
-      "price": 45112.29
-    },
-    {
-      "time": 1796453643.3294485,
-      "price": 45116.16
-    },
-    {
-      "time": 1796453645.0410028,
-      "price": 45118.34
-    },
-    {
-      "time": 1796453646.7469394,
-      "price": 45106.56
-    },
-    {
-      "time": 1796453648.4578617,
-      "price": 45107.22
-    },
-    {
-      "time": 1796453650.1669276,
-      "price": 45122.46
-    },
-    {
-      "time": 1796453651.878805,
-      "price": 45122.45
-    },
-    {
-      "time": 1796453653.6251254,
-      "price": 45110.7
-    },
-    {
-      "time": 1796453655.3338702,
-      "price": 45111.32
-    },
-    {
-      "time": 1796453657.4018202,
-      "price": 45114.57
-    },
-    {
-      "time": 1796453659.1379814,
-      "price": 45116.16
-    },
-    {
-      "time": 1796453660.8478918,
-      "price": 45122.45
-    },
-    {
-      "time": 1796453662.553549,
-      "price": 45122.45
-    },
-    {
-      "time": 1796453664.2625182,
-      "price": 45130.88
-    },
-    {
-      "time": 1796453665.998147,
-      "price": 45141.13
-    },
-    {
-      "time": 1796453667.7078977,
-      "price": 45141.83
-    },
-    {
-      "time": 1796453669.4199896,
-      "price": 45164.44
-    },
-    {
-      "time": 1796453671.1263614,
-      "price": 45176.36
-    },
-    {
-      "time": 1796453672.8345425,
-      "price": 45178.0
-    },
-    {
-      "time": 1796453674.5469055,
-      "price": 45177.14
-    },
-    {
-      "time": 1796453676.2555642,
-      "price": 45143.18
-    },
-    {
-      "time": 1796453677.9637294,
-      "price": 45144.4
-    },
-    {
-      "time": 1796453679.675443,
-      "price": 45140.89
-    },
-    {
-      "time": 1796453681.3824692,
-      "price": 45158.35
-    },
-    {
-      "time": 1796453683.0909374,
-      "price": 45168.23
-    },
-    {
-      "time": 1796453684.7991755,
-      "price": 45169.05
-    },
-    {
-      "time": 1796453686.5087,
-      "price": 45161.8
-    },
-    {
-      "time": 1796453688.2158759,
-      "price": 45140.71
-    },
-    {
-      "time": 1796453689.9282262,
-      "price": 45134.18
-    },
-    {
-      "time": 1796453691.6390615,
-      "price": 45131.01
-    },
-    {
-      "time": 1796453693.3510916,
-      "price": 45131.01
-    },
-    {
-      "time": 1796453695.0635355,
-      "price": 45136.71
-    },
-    {
-      "time": 1796453696.7696972,
-      "price": 45111.81
-    },
-    {
-      "time": 1796453698.4780133,
-      "price": 45109.99
-    },
-    {
-      "time": 1796453700.1898816,
-      "price": 45110.53
-    },
-    {
-      "time": 1796453701.900498,
-      "price": 45099.04
-    },
-    {
-      "time": 1796453703.6075802,
-      "price": 45099.03
-    },
-    {
-      "time": 1796453705.3299031,
-      "price": 45098.29
-    },
-    {
-      "time": 1796453707.037769,
-      "price": 45078.94
-    },
-    {
-      "time": 1796453708.7501035,
-      "price": 45066.77
-    },
-    {
-      "time": 1796453710.4628701,
-      "price": 45068.95
-    },
-    {
-      "time": 1796453712.1697884,
-      "price": 45075.78
-    },
-    {
-      "time": 1796453713.8841822,
-      "price": 45078.55
-    },
-    {
-      "time": 1796453715.5950148,
-      "price": 45085.02
-    },
-    {
-      "time": 1796453717.3056867,
-      "price": 45067.25
-    },
-    {
-      "time": 1796453719.0117111,
-      "price": 45081.15
-    },
-    {
-      "time": 1796453720.7573626,
-      "price": 45077.87
-    },
-    {
-      "time": 1796453722.468594,
-      "price": 45077.85
-    },
-    {
-      "time": 1796453724.177727,
-      "price": 45085.97
-    },
-    {
-      "time": 1796453725.8849905,
-      "price": 45093.48
-    },
-    {
-      "time": 1796453727.5944235,
-      "price": 45093.43
-    },
-    {
-      "time": 1796453729.3007212,
-      "price": 45076.27
-    },
-    {
-      "time": 1796453731.0127575,
-      "price": 45082.67
-    },
-    {
-      "time": 1796453732.720974,
-      "price": 45085.6
-    },
-    {
-      "time": 1796453734.433732,
-      "price": 45083.17
-    },
-    {
-      "time": 1796453736.1453063,
-      "price": 45071.94
-    },
-    {
-      "time": 1796453737.8512814,
-      "price": 45071.95
-    },
-    {
-      "time": 1796453739.5613174,
-      "price": 45022.0
-    },
-    {
-      "time": 1796453741.2744281,
-      "price": 45021.4
-    },
-    {
-      "time": 1796453742.9841063,
-      "price": 45027.92
-    },
-    {
-      "time": 1796453744.69513,
-      "price": 45034.1
-    },
-    {
-      "time": 1796453746.4046118,
-      "price": 45043.29
-    },
-    {
-      "time": 1796453748.1118188,
-      "price": 45047.39
-    },
-    {
-      "time": 1796453749.8222077,
-      "price": 45030.61
-    },
-    {
-      "time": 1796453751.5285263,
-      "price": 45031.53
-    },
-    {
-      "time": 1796453753.2346535,
-      "price": 45012.62
-    },
-    {
-      "time": 1796453754.9480274,
-      "price": 45007.01
-    },
-    {
-      "time": 1796453756.657019,
-      "price": 45003.24
-    },
-    {
-      "time": 1796453758.3632243,
-      "price": 44992.02
-    },
-    {
-      "time": 1796453760.0723445,
-      "price": 44989.29
-    },
-    {
-      "time": 1796453761.7778888,
-      "price": 44996.01
-    },
-    {
-      "time": 1796453763.4844208,
-      "price": 44989.39
-    },
-    {
-      "time": 1796453765.1960897,
-      "price": 44997.37
-    },
-    {
-      "time": 1796453766.9073305,
-      "price": 44996.65
-    },
-    {
-      "time": 1796453768.616548,
-      "price": 45001.86
-    },
-    {
-      "time": 1796453770.3245752,
-      "price": 45006.37
-    },
-    {
-      "time": 1796453772.0306296,
-      "price": 45008.26
-    },
-    {
-      "time": 1796453773.7403538,
-      "price": 45018.12
-    },
-    {
-      "time": 1796453775.4516506,
-      "price": 45022.63
-    },
-    {
-      "time": 1796453777.159743,
-      "price": 45017.68
-    },
-    {
-      "time": 1796453778.8663988,
-      "price": 45028.25
-    },
-    {
-      "time": 1796453780.578036,
-      "price": 45028.24
-    },
-    {
-      "time": 1796453782.3129165,
-      "price": 45028.24
-    },
-    {
-      "time": 1796453784.0238717,
-      "price": 45028.25
-    },
-    {
-      "time": 1796453785.7353833,
-      "price": 45028.25
-    },
-    {
-      "time": 1796453787.441821,
-      "price": 45021.4
-    },
-    {
-      "time": 1796453789.1500509,
-      "price": 45028.69
-    },
-    {
-      "time": 1796453790.8629305,
-      "price": 45028.68
-    },
-    {
-      "time": 1796453792.5753663,
-      "price": 45019.67
-    },
-    {
-      "time": 1796453794.285582,
-      "price": 45013.08
-    },
-    {
-      "time": 1796453795.9906135,
-      "price": 45013.07
-    },
-    {
-      "time": 1796453797.7004302,
-      "price": 45008.92
-    },
-    {
-      "time": 1796453799.4068627,
-      "price": 44996.65
-    },
-    {
-      "time": 1796453801.1200287,
-      "price": 44994.9
-    },
-    {
-      "time": 1796453802.8361855,
-      "price": 44994.74
-    },
-    {
-      "time": 1796453804.5446165,
-      "price": 44989.13
-    },
-    {
-      "time": 1796453806.251849,
-      "price": 44975.84
-    },
-    {
-      "time": 1796453807.9615252,
-      "price": 44968.01
-    },
-    {
-      "time": 1796453809.673893,
-      "price": 44980.46
-    },
-    {
-      "time": 1796453811.3860521,
-      "price": 44991.76
-    },
-    {
-      "time": 1796453813.0951438,
-      "price": 45002.03
-    },
-    {
-      "time": 1796453814.8065462,
-      "price": 45006.6
-    },
-    {
-      "time": 1796453816.5158176,
-      "price": 44995.72
-    },
-    {
-      "time": 1796453818.2284396,
-      "price": 44994.83
-    },
-    {
-      "time": 1796453819.9443579,
-      "price": 44990.55
-    },
-    {
-      "time": 1796453821.6541338,
-      "price": 44982.79
-    },
-    {
-      "time": 1796453823.3628373,
-      "price": 44983.07
-    },
-    {
-      "time": 1796453825.0699804,
-      "price": 44983.06
-    },
-    {
-      "time": 1796453826.7794266,
-      "price": 44983.07
-    },
-    {
-      "time": 1796453828.4927135,
-      "price": 44982.34
-    },
-    {
-      "time": 1796453830.2026975,
-      "price": 44979.96
-    },
-    {
-      "time": 1796453831.9119058,
-      "price": 44976.59
-    },
-    {
-      "time": 1796453833.6220891,
-      "price": 44980.54
-    },
-    {
-      "time": 1796453835.3321419,
-      "price": 44987.55
-    },
-    {
-      "time": 1796453837.0427487,
-      "price": 44986.0
-    },
-    {
-      "time": 1796453838.7559414,
-      "price": 44986.01
-    },
-    {
-      "time": 1796453840.4655685,
-      "price": 44977.73
-    },
-    {
-      "time": 1796453842.1771245,
-      "price": 44998.04
-    },
-    {
-      "time": 1796453843.916115,
-      "price": 44993.08
-    },
-    {
-      "time": 1796453845.621366,
-      "price": 44999.6
-    },
-    {
-      "time": 1796453847.3313587,
-      "price": 44993.98
-    },
-    {
-      "time": 1796453849.0419252,
-      "price": 44998.14
-    },
-    {
-      "time": 1796453850.748536,
-      "price": 44990.02
-    },
-    {
-      "time": 1796453852.4591372,
-      "price": 44973.1
-    },
-    {
-      "time": 1796453854.1721942,
-      "price": 44973.11
-    },
-    {
-      "time": 1796453855.8842773,
-      "price": 44973.1
-    },
-    {
-      "time": 1796453857.6647432,
-      "price": 44979.97
-    },
-    {
-      "time": 1796453859.6220498,
-      "price": 44979.97
-    },
-    {
-      "time": 1796453861.3547254,
-      "price": 44967.94
-    },
-    {
-      "time": 1796453863.0873127,
-      "price": 44974.2
-    },
-    {
-      "time": 1796453864.795046,
-      "price": 44982.24
-    },
-    {
-      "time": 1796453866.50151,
-      "price": 44985.94
-    },
-    {
-      "time": 1796453868.21198,
-      "price": 44980.94
-    },
-    {
-      "time": 1796453869.9466815,
-      "price": 44978.81
-    },
-    {
-      "time": 1796453871.6884696,
-      "price": 44975.93
-    },
-    {
-      "time": 1796453873.711131,
-      "price": 44975.95
-    },
-    {
-      "time": 1796453875.8946338,
-      "price": 44981.86
-    },
-    {
-      "time": 1796453877.602901,
-      "price": 44981.87
-    },
-    {
-      "time": 1796453879.6497645,
-      "price": 44980.82
-    },
-    {
-      "time": 1796453881.3818824,
-      "price": 44981.86
-    },
-    {
-      "time": 1796453883.1221738,
-      "price": 44991.17
-    },
-    {
-      "time": 1796453884.8310046,
-      "price": 44987.94
-    },
-    {
-      "time": 1796453886.5399776,
-      "price": 44998.11
-    },
-    {
-      "time": 1796453888.2904315,
-      "price": 44998.14
-    },
-    {
-      "time": 1796453889.9953067,
-      "price": 45006.68
-    },
-    {
-      "time": 1796453891.706069,
-      "price": 44993.9
-    },
-    {
-      "time": 1796453893.4155862,
-      "price": 44991.94
-    },
-    {
-      "time": 1796453895.1540236,
-      "price": 44991.94
-    },
-    {
-      "time": 1796453896.8616233,
-      "price": 44991.95
-    },
-    {
-      "time": 1796453898.5694704,
-      "price": 44984.63
-    },
-    {
-      "time": 1796453900.2815742,
-      "price": 44984.63
-    },
-    {
-      "time": 1796453901.987553,
-      "price": 44991.51
-    },
-    {
-      "time": 1796453903.7319963,
-      "price": 44994.17
-    },
-    {
-      "time": 1796453905.467636,
-      "price": 44994.17
-    },
-    {
-      "time": 1796453907.1780179,
-      "price": 45004.6
-    },
-    {
-      "time": 1796453908.8855457,
-      "price": 44948.65
-    },
-    {
-      "time": 1796453910.5930662,
-      "price": 44962.57
-    },
-    {
-      "time": 1796453912.3008718,
-      "price": 44956.48
-    },
-    {
-      "time": 1796453914.0103652,
-      "price": 44959.91
-    },
-    {
-      "time": 1796453915.7179594,
-      "price": 44965.23
-    },
-    {
-      "time": 1796453917.7475758,
-      "price": 44969.46
-    },
-    {
-      "time": 1796453919.4580588,
-      "price": 44969.46
-    },
-    {
-      "time": 1796453921.1664777,
-      "price": 44968.01
-    },
-    {
-      "time": 1796453922.8760083,
-      "price": 44928.44
-    },
-    {
-      "time": 1796453924.5874894,
-      "price": 44941.92
-    },
-    {
-      "time": 1796453926.2984965,
-      "price": 44969.12
-    },
-    {
-      "time": 1796453928.0094438,
-      "price": 44945.04
-    },
-    {
-      "time": 1796453929.7188478,
-      "price": 44954.3
-    },
-    {
-      "time": 1796453931.4259837,
-      "price": 44968.29
-    },
-    {
-      "time": 1796453933.1389437,
-      "price": 44965.09
-    },
-    {
-      "time": 1796453934.852566,
-      "price": 44967.4
-    },
-    {
-      "time": 1796453936.5716007,
-      "price": 44960.14
-    },
-    {
-      "time": 1796453938.282563,
-      "price": 44933.88
-    },
-    {
-      "time": 1796453939.9941647,
-      "price": 44935.77
-    },
-    {
-      "time": 1796453941.7007813,
-      "price": 44942.24
-    },
-    {
-      "time": 1796453943.4093792,
-      "price": 44951.09
-    },
-    {
-      "time": 1796453945.1196346,
-      "price": 44959.58
-    },
-    {
-      "time": 1796453946.8299613,
-      "price": 44963.64
-    },
-    {
-      "time": 1796453948.6358128,
-      "price": 44966.69
-    },
-    {
-      "time": 1796453950.341626,
-      "price": 44955.21
-    },
-    {
-      "time": 1796453952.049542,
-      "price": 44956.62
-    },
-    {
-      "time": 1796453953.7566826,
-      "price": 44945.8
-    },
-    {
-      "time": 1796453955.4637706,
-      "price": 44932.1
-    },
-    {
-      "time": 1796453957.5128446,
-      "price": 44942.51
-    },
-    {
-      "time": 1796453959.2200916,
-      "price": 44946.88
-    },
-    {
-      "time": 1796453960.9299421,
-      "price": 44947.08
-    },
-    {
-      "time": 1796453962.6382527,
-      "price": 44950.51
-    },
-    {
-      "time": 1796453964.3449817,
-      "price": 44953.89
-    }
-  ],
-  "trading_halted": true,
-  "emergency_square_off": true,
-  "square_off_completed": true,
-  "square_off_reason": "Portfolio Drawdown >= 0.8% From Peak",
+  "equity_high_watermark_inr": 9460.678,
+  "btc_price_samples": [],
+  "trading_halted": false,
+  "emergency_square_off": false,
+  "square_off_completed": false,
+  "square_off_reason": null,
   "btc_protection": "Monitoring",
-  "session_status": "HALTED - ALL POSITIONS CLOSED",
+  "session_status": "RUNNING",
   "btc_protection_reason": "Watching rolling 5-minute BTC movement",
-  "session_started_at": "2026-12-05T06:47:10.756800+00:00",
-  "session_end_at": "2026-12-05T12:42:10.756812+00:00",
+  "session_started_at": "2026-12-05T07:01:09.976152+00:00",
+  "session_end_at": "2026-12-05T12:56:09.976168+00:00",
   "portfolio_drawdown_pct": -0.9647,
   "portfolio_high_watermark_inr": 9552.8332,
   "btc_5m_change_pct": -0.3922,
