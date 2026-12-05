@@ -36,27 +36,22 @@
       "exit_price_inr": 3807444.6,
       "net_pnl_inr": -66.92515722178314,
       "reason": "Trailing Stop Loss"
+    },
+    {
+      "time": "2026-12-05T13:56:47+00:00",
+      "symbol": "NBISBUSDT",
+      "strategy": "bearish",
+      "side": "BUY TO COVER",
+      "entry_price_inr": 8920.800000000001,
+      "exit_price_inr": 8835.3,
+      "net_pnl_inr": 22.78177966101756,
+      "reason": "Trailing Stop Loss"
     }
   ],
-  "cash_inr": 870.6351502194416,
-  "realised_pnl_inr": -126.3648497805579,
-  "total_fees_inr": 27.007371107184337,
+  "cash_inr": 896.4169298804595,
+  "realised_pnl_inr": -103.58307011954034,
+  "total_fees_inr": 32.97861808054995,
   "positions": [
-    {
-      "symbol": "NBISBUSDT",
-      "side": "SHORT",
-      "strategy": "bearish",
-      "entry_price_inr": 8920.800000000001,
-      "current_price_inr": 8783.1,
-      "qty": 0.33629270917406506,
-      "margin_inr": 3000.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 8653.176000000001,
-      "stop_loss_price_inr": 9054.612000000001,
-      "trailing_stop_inr": 8818.0155,
-      "best_price_inr": 8687.7,
-      "unrealised_pnl_inr": 43.35381355932227
-    },
     {
       "symbol": "UUSDT",
       "side": "LONG",
@@ -77,7 +72,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 3.7152,
-      "current_price_inr": 3.6908999999999996,
+      "current_price_inr": 3.7116,
       "qty": 806.686046511628,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -85,7 +80,22 @@
       "stop_loss_price_inr": 3.6594719999999996,
       "trailing_stop_inr": 3.6594719999999996,
       "best_price_inr": 3.7152,
-      "unrealised_pnl_inr": -22.579868459302496
+      "unrealised_pnl_inr": -5.898165697674457
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 0.0002529,
+      "current_price_inr": 0.0002529,
+      "qty": 11850533.80782918,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 0.00026048700000000006,
+      "stop_loss_price_inr": 0.00024910650000000003,
+      "trailing_stop_inr": 0.00024910650000000003,
+      "best_price_inr": 0.0002529,
+      "unrealised_pnl_inr": -3.0
     }
   ],
   "strategy_stats": {
@@ -98,25 +108,25 @@
       "realised_pnl_inr": 0.0
     },
     "bearish": {
-      "trades": 1,
-      "realised_pnl_inr": -66.92515722178314
+      "trades": 2,
+      "realised_pnl_inr": -44.14337756076558
     }
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T13:54:40+00:00",
+  "updated_at": "2026-12-05T13:56:47+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 870.64,
-    "equity_inr": 9882.41,
-    "realised_pnl_inr": -126.36,
-    "unrealised_pnl_inr": 17.78,
-    "total_pnl_inr": -117.59,
-    "total_fees_inr": 27.01
+    "cash_inr": 896.42,
+    "equity_inr": 9875.52,
+    "realised_pnl_inr": -103.58,
+    "unrealised_pnl_inr": -11.9,
+    "total_pnl_inr": -124.48,
+    "total_fees_inr": 32.98
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T13:54:40+00:00"
+  "last_scan": "2026-12-05T13:56:47+00:00"
 }
