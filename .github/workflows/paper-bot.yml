@@ -1,60 +1,124 @@
-name: Binance Momentum Paper Bot
+name: Binance Paper Trading Bot
 
-'on':
+on:
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: momentum-paper-bot
+  group: binance-paper-trading
   cancel-in-progress: false
 
 jobs:
-  run-paper-bot:
+  trading:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+
+    timeout-minutes: 350
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      SESSION_HOURS: "5.7"
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
 
-      - name: Set up Python
+      # =================================
+      # CHECKOUT REPOSITORY
+      # =================================
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+
+      # =================================
+      # SETUP PYTHON
+      # =================================
+
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11"
 
-      - name: Run bot and continuously publish data
-        env:
-          USDT_INR: "90"
+
+      # =================================
+      # CREATE DATA FOLDER
+      # =================================
+
+      - name: Prepare Data Folder
         run: |
+          mkdir -p data
+
+
+      # =================================
+      # START BOT
+      # =================================
+
+      - name: Start Paper Trading Bot
+        run: |
+
           python -u bot.py &
+
           BOT_PID=$!
 
-          while kill -0 $BOT_PID 2>/dev/null; do
+          echo "Bot Started PID: $BOT_PID"
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+
+          # =================================
+          # PERIODICALLY SAVE DASHBOARD DATA
+          # =================================
+
+          while kill -0 "$BOT_PID" 2>/dev/null; do
 
             sleep 60
+
+            if ! kill -0 "$BOT_PID" 2>/dev/null; then
+              break
+            fi
 
             git add data/trading_data.json
 
             if ! git diff --cached --quiet; then
-              git config user.name "github-actions[bot]"
-              git config user.email "41898282+users.noreply.github.com"
-              git commit -m "Update live trading data"
+
+              git commit -m "Update paper trading dashboard"
+
+              git pull --rebase origin "$GITHUB_REF_NAME"
+
               git push
+
+              echo "Dashboard data published"
+
             fi
 
           done
 
-          wait $BOT_PID
 
-      - name: Final data push
-        if: always()
-        run: |
+          # =================================
+          # WAIT FOR BOT TO FINISH
+          # =================================
+
+          wait "$BOT_PID"
+
+
+          # =================================
+          # SAVE FINAL DATA
+          # =================================
+
           git add data/trading_data.json
-          git diff --cached --quiet || (
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+users.noreply.github.com"
-            git commit -m "Final trading data update"
-          )
-          git push
+
+          if ! git diff --cached --quiet; then
+
+            git commit -m "Final paper trading session update"
+
+            git pull --rebase origin "$GITHUB_REF_NAME"
+
+            git push
+
+          fi
+
+          echo "Paper Trading Session Completed"
