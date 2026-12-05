@@ -16,7 +16,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 9154.8,
-      "current_price_inr": 9166.5,
+      "current_price_inr": 9168.300000000001,
       "qty": 0.3273692489186001,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -24,7 +24,7 @@
       "stop_loss_price_inr": 9017.478,
       "trailing_stop_inr": 9055.5975,
       "best_price_inr": 9193.5,
-      "unrealised_pnl_inr": 0.829389992135511
+      "unrealised_pnl_inr": 1.4180653755412949
     },
     {
       "symbol": "SNXXBUSDT",
@@ -46,7 +46,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 8920.800000000001,
-      "current_price_inr": 8930.7,
+      "current_price_inr": 8918.1,
       "qty": 0.33629270917406506,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -54,7 +54,7 @@
       "stop_loss_price_inr": 9054.612000000001,
       "trailing_stop_inr": 9047.304,
       "best_price_inr": 8913.6,
-      "unrealised_pnl_inr": -6.332627118643945
+      "unrealised_pnl_inr": -2.091101694915009
     }
   ],
   "strategy_stats": {
@@ -73,19 +73,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T12:09:35+00:00",
+  "updated_at": "2026-12-05T12:11:42+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 997.0,
-    "equity_inr": 9982.5,
+    "equity_inr": 9987.33,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": -8.5,
-    "total_pnl_inr": -17.5,
+    "unrealised_pnl_inr": -3.67,
+    "total_pnl_inr": -12.67,
     "total_fees_inr": 9.0
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T12:09:35+00:00"
+  "last_scan": "2026-12-05T12:11:42+00:00"
 }
