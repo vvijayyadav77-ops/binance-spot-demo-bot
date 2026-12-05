@@ -97,7 +97,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 90.027,
-      "current_price_inr": 90.018,
+      "current_price_inr": 90.009,
       "qty": 33.29001299610117,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -105,7 +105,7 @@
       "stop_loss_price_inr": 88.676595,
       "trailing_stop_inr": 88.676595,
       "best_price_inr": 90.027,
-      "unrealised_pnl_inr": -3.2963105068479566
+      "unrealised_pnl_inr": -3.595621013695914
     },
     {
       "symbol": "TRXUSDT",
@@ -154,19 +154,19 @@
   },
   "session_start": "2026-12-05T11:26:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-05T16:15:51+00:00",
+  "updated_at": "2026-12-05T16:17:59+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1014.49,
-    "equity_inr": 10011.86,
+    "equity_inr": 10011.56,
     "realised_pnl_inr": 17.49,
-    "unrealised_pnl_inr": 3.37,
-    "total_pnl_inr": 11.86,
+    "unrealised_pnl_inr": 3.07,
+    "total_pnl_inr": 11.56,
     "total_fees_inr": 57.17
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-05T16:15:51+00:00"
+  "last_scan": "2026-12-05T16:17:59+00:00"
 }
