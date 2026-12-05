@@ -6,5 +6,39 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "trades": []
+  "trades": [],
+  "cash_inr": 10000.0,
+  "realised_pnl_inr": 0.0,
+  "total_fees_inr": 0.0,
+  "positions": [],
+  "strategy_stats": {
+    "momentum": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    },
+    "reversal": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    },
+    "bearish": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    }
+  },
+  "session_start": "2026-12-05T11:26:13+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-05T11:26:13+00:00",
+  "bot_status": "RUNNING",
+  "account": {
+    "cash_inr": 10000.0,
+    "equity_inr": 10000.0,
+    "realised_pnl_inr": 0.0,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": 0.0,
+    "total_fees_inr": 0.0
+  },
+  "config": {
+    "max_coins": 100,
+    "max_open_positions": 3
+  }
 }
