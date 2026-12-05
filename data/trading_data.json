@@ -1,23 +1,17 @@
 {
-  "positions": {
-    "CKBUSDT": {
-      "symbol": "CKBUSDT",
-      "qty": 30402.7188982743,
-      "entry_price_inr": 0.09909,
-      "current_price_inr": 0.09909,
-      "entry_fee_inr": 3.015621036666667,
-      "score": 100,
-      "entry_time": "2026-12-05T06:48:09.452593+00:00",
-      "highest_price_inr": 0.09909,
-      "trailing_active": false,
-      "trailing_stop_price_inr": null,
-      "active_stop_loss_price_inr": 0.09760365,
-      "partial_profit_booked": false,
-      "partial_target_price_inr": 0.10057634999999998,
-      "initial_stop_loss_price_inr": 0.09760365
-    }
-  },
+  "positions": {},
   "trades": [
+    {
+      "time": "2026-12-05T06:48:32.396658+00:00",
+      "symbol": "CKBUSDT",
+      "side": "SELL",
+      "price_inr": 0.099,
+      "qty": 30402.7188982743,
+      "fee_inr": 3.009869170929156,
+      "pnl_inr": -8.761734908440227,
+      "reason": "Trailing Stop Loss",
+      "partial": false
+    },
     {
       "time": "2026-12-05T06:48:09.452612+00:00",
       "symbol": "CKBUSDT",
@@ -3347,7 +3341,7 @@
       "reason": "Strong Momentum"
     }
   ],
-  "cash_inr": 6507.3928,
+  "cash_inr": 9514.2521,
   "initial_balance_inr": 10000.0,
   "scanned_coins": 100,
   "top_momentum_coins": [
@@ -3542,26 +3536,26 @@
       "candle_id": 1796452800000
     }
   ],
-  "status": "BUY: CKBUSDT",
+  "status": "SELL: CKBUSDT - Trailing Stop Loss",
   "last_processed_candle": 1796452800000,
   "symbol": "MULTI",
   "strategy": "Momentum + Trend Confirmation",
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 3012.6054,
-  "equity_inr": 9519.9982,
-  "available_balance_inr": 6507.3928,
-  "unrealized_pnl_inr": -3.0156,
-  "realized_pnl_inr": -476.9868,
-  "total_pnl_inr": -480.0018,
-  "total_fees_inr": 1039.0208,
-  "total_trades": 332,
-  "completed_trades": 166,
+  "market_value_inr": 0,
+  "equity_inr": 9514.2521,
+  "available_balance_inr": 9514.2521,
+  "unrealized_pnl_inr": 0,
+  "realized_pnl_inr": -485.7485,
+  "total_pnl_inr": -485.7479,
+  "total_fees_inr": 1042.0307,
+  "total_trades": 333,
+  "completed_trades": 167,
   "winning_trades": 63,
-  "losing_trades": 103,
-  "win_rate": 37.95,
-  "open_positions": 1,
+  "losing_trades": 104,
+  "win_rate": 37.72,
+  "open_positions": 0,
   "btc_qty": 0,
   "entry_price_inr": null,
   "current_price_inr": null,
@@ -3569,26 +3563,171 @@
   "signal": "MULTI",
   "indicators": {},
   "open_position": {
-    "side": "BUY",
+    "side": "NONE",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 3012.6054
+    "market_value_inr": 0
   },
-  "updated_at": "2026-12-05T06:48:09.452810+00:00",
+  "updated_at": "2026-12-05T06:49:10.024316+00:00",
   "entry_fee_inr": 0.0,
-  "equity_high_watermark_inr": 9523.0138,
-  "btc_price_samples": [],
+  "equity_high_watermark_inr": 9552.833152040137,
+  "btc_price_samples": [
+    {
+      "time": 1796453290.1564934,
+      "price": 44924.88
+    },
+    {
+      "time": 1796453291.8981788,
+      "price": 44931.11
+    },
+    {
+      "time": 1796453293.6109061,
+      "price": 44949.02
+    },
+    {
+      "time": 1796453295.3175213,
+      "price": 44931.44
+    },
+    {
+      "time": 1796453297.0246193,
+      "price": 44931.34
+    },
+    {
+      "time": 1796453298.7297869,
+      "price": 44918.89
+    },
+    {
+      "time": 1796453300.4393277,
+      "price": 44930.03
+    },
+    {
+      "time": 1796453302.1515276,
+      "price": 44914.01
+    },
+    {
+      "time": 1796453303.8594947,
+      "price": 44908.28
+    },
+    {
+      "time": 1796453305.5649214,
+      "price": 44902.01
+    },
+    {
+      "time": 1796453307.2742155,
+      "price": 44900.01
+    },
+    {
+      "time": 1796453308.983119,
+      "price": 44903.16
+    },
+    {
+      "time": 1796453310.6856844,
+      "price": 44895.56
+    },
+    {
+      "time": 1796453312.3966177,
+      "price": 44886.02
+    },
+    {
+      "time": 1796453314.1056893,
+      "price": 44900.4
+    },
+    {
+      "time": 1796453315.8153102,
+      "price": 44891.7
+    },
+    {
+      "time": 1796453317.5233867,
+      "price": 44886.98
+    },
+    {
+      "time": 1796453319.2284162,
+      "price": 44886.01
+    },
+    {
+      "time": 1796453320.9364705,
+      "price": 44876.47
+    },
+    {
+      "time": 1796453322.6466708,
+      "price": 44876.47
+    },
+    {
+      "time": 1796453324.3559408,
+      "price": 44871.77
+    },
+    {
+      "time": 1796453326.065685,
+      "price": 44869.26
+    },
+    {
+      "time": 1796453327.7708604,
+      "price": 44862.19
+    },
+    {
+      "time": 1796453329.48128,
+      "price": 44871.15
+    },
+    {
+      "time": 1796453331.1876376,
+      "price": 44858.33
+    },
+    {
+      "time": 1796453332.8981254,
+      "price": 44864.1
+    },
+    {
+      "time": 1796453334.6052537,
+      "price": 44863.11
+    },
+    {
+      "time": 1796453336.3137546,
+      "price": 44856.0
+    },
+    {
+      "time": 1796453338.0234072,
+      "price": 44863.04
+    },
+    {
+      "time": 1796453339.731943,
+      "price": 44865.52
+    },
+    {
+      "time": 1796453341.4399958,
+      "price": 44868.71
+    },
+    {
+      "time": 1796453343.1460402,
+      "price": 44861.08
+    },
+    {
+      "time": 1796453344.8771822,
+      "price": 44874.56
+    },
+    {
+      "time": 1796453346.586643,
+      "price": 44859.05
+    },
+    {
+      "time": 1796453348.2910297,
+      "price": 44856.02
+    },
+    {
+      "time": 1796453350.0241632,
+      "price": 44847.04
+    }
+  ],
   "trading_halted": false,
   "emergency_square_off": false,
   "square_off_completed": false,
   "square_off_reason": null,
-  "btc_protection": "Monitoring",
+  "btc_protection": "Collecting 5-minute baseline",
   "session_status": "RUNNING",
-  "btc_protection_reason": "Watching rolling 5-minute BTC movement",
+  "btc_protection_reason": "Waiting for full BTC price sample window",
   "session_started_at": "2026-12-05T06:47:10.756800+00:00",
   "session_end_at": "2026-12-05T12:42:10.756812+00:00",
-  "portfolio_drawdown_pct": -0.8811,
-  "portfolio_high_watermark_inr": 9607.6684,
+  "portfolio_drawdown_pct": -0.4039,
+  "portfolio_high_watermark_inr": 9552.8332,
   "btc_5m_change_pct": 0.0709,
   "btc_guard_trigger_price": null,
   "btc_recovery_since": null,
