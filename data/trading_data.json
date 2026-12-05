@@ -4,7 +4,7 @@
       "symbol": "WBTCUSDT",
       "qty": 0.0007428750850566187,
       "entry_price_inr": 4028787.0000000005,
-      "current_price_inr": 4030990.1999999997,
+      "current_price_inr": 4032401.4,
       "entry_fee_inr": 2.9958813666666666,
       "score": 85.49,
       "entry_time": "2026-12-05T07:02:08.579961+00:00",
@@ -20,7 +20,7 @@
       "symbol": "MUBUSDT",
       "qty": 0.04560623468233734,
       "entry_price_inr": 65603.7,
-      "current_price_inr": 65563.2,
+      "current_price_inr": 65566.8,
       "entry_fee_inr": 2.994932670900555,
       "score": 81.1,
       "entry_time": "2026-12-05T07:02:08.580035+00:00",
@@ -3442,8 +3442,8 @@
   "top_momentum_coins": [
     {
       "symbol": "WBTCUSDT",
-      "price_usdt": 44764.3,
-      "price_inr": 4028787.0000000005,
+      "price_usdt": 44788.78,
+      "price_inr": 4030990.1999999997,
       "candle_close_usdt": 44861.32,
       "rsi": 56.834,
       "momentum_3": 0.832,
@@ -3461,8 +3461,8 @@
     },
     {
       "symbol": "MUBUSDT",
-      "price_usdt": 728.93,
-      "price_inr": 65603.7,
+      "price_usdt": 728.71,
+      "price_inr": 65583.90000000001,
       "candle_close_usdt": 728.72,
       "rsi": 55.846,
       "momentum_3": 0.202,
@@ -3480,8 +3480,8 @@
     },
     {
       "symbol": "CKBUSDT",
-      "price_usdt": 0.001081,
-      "price_inr": 0.09728999999999999,
+      "price_usdt": 0.001079,
+      "price_inr": 0.09711,
       "candle_close_usdt": 0.001097,
       "rsi": 66.284,
       "momentum_3": 0.183,
@@ -3499,8 +3499,8 @@
     },
     {
       "symbol": "TRXUSDT",
-      "price_usdt": 0.2601,
-      "price_inr": 23.409,
+      "price_usdt": 0.2602,
+      "price_inr": 23.418,
       "candle_close_usdt": 0.2602,
       "rsi": 54.659,
       "momentum_3": 1.009,
@@ -3537,8 +3537,8 @@
     },
     {
       "symbol": "BTCUSDT",
-      "price_usdt": 44907.73,
-      "price_inr": 4041695.7,
+      "price_usdt": 44925.45,
+      "price_inr": 4043290.4999999995,
       "candle_close_usdt": 44961.03,
       "rsi": 55.753,
       "momentum_3": 0.749,
@@ -3575,8 +3575,8 @@
     },
     {
       "symbol": "JSTUSDT",
-      "price_usdt": 0.13473,
-      "price_inr": 12.125699999999998,
+      "price_usdt": 0.13472,
+      "price_inr": 12.1248,
       "candle_close_usdt": 0.13471,
       "rsi": 56.249,
       "momentum_3": 0.417,
@@ -3594,8 +3594,8 @@
     },
     {
       "symbol": "HBARUSDT",
-      "price_usdt": 0.04502,
-      "price_inr": 4.0518,
+      "price_usdt": 0.04515,
+      "price_inr": 4.0635,
       "candle_close_usdt": 0.045,
       "rsi": 56.501,
       "momentum_3": 0.267,
@@ -3613,8 +3613,8 @@
     },
     {
       "symbol": "ZROUSDT",
-      "price_usdt": 0.715,
-      "price_inr": 64.35,
+      "price_usdt": 0.714,
+      "price_inr": 64.25999999999999,
       "candle_close_usdt": 0.715,
       "rsi": 52.595,
       "momentum_3": 0.0,
@@ -3638,12 +3638,12 @@
   "interval": "5m",
   "usdt_inr": 90.0,
   "fee_rate": 0.001,
-  "market_value_inr": 5984.6129,
-  "equity_inr": 9454.4769,
+  "market_value_inr": 5985.8254,
+  "equity_inr": 9455.6894,
   "available_balance_inr": 3469.864,
-  "unrealized_pnl_inr": -6.2012,
+  "unrealized_pnl_inr": -4.9886,
   "realized_pnl_inr": -539.3227,
-  "total_pnl_inr": -545.5231,
+  "total_pnl_inr": -544.3106,
   "total_fees_inr": 1060.0234,
   "total_trades": 339,
   "completed_trades": 169,
@@ -3661,9 +3661,9 @@
     "side": "BUY",
     "qty_btc": 0,
     "entry_price_inr": null,
-    "market_value_inr": 5984.6129
+    "market_value_inr": 5985.8254
   },
-  "updated_at": "2026-12-05T07:03:08.814912+00:00",
+  "updated_at": "2026-12-05T07:04:10.849834+00:00",
   "entry_fee_inr": 0.0,
   "equity_high_watermark_inr": 9460.678,
   "btc_price_samples": [
@@ -3810,6 +3810,14 @@
     {
       "time": 1796454188.8147671,
       "price": 44921.87
+    },
+    {
+      "time": 1796454249.1476278,
+      "price": 44921.84
+    },
+    {
+      "time": 1796454250.8497024,
+      "price": 44911.39
     }
   ],
   "trading_halted": false,
@@ -3821,7 +3829,7 @@
   "btc_protection_reason": "Waiting for full BTC price sample window",
   "session_started_at": "2026-12-05T07:01:09.976152+00:00",
   "session_end_at": "2026-12-05T12:56:09.976168+00:00",
-  "portfolio_drawdown_pct": -0.0655,
+  "portfolio_drawdown_pct": -0.0527,
   "portfolio_high_watermark_inr": 9460.678,
   "btc_5m_change_pct": -0.3922,
   "btc_guard_trigger_price": null,
