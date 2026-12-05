@@ -4369,12 +4369,14 @@
   "btc_protection": "Monitoring",
   "session_status": "RUNNING",
   "btc_protection_reason": "Watching rolling 5-minute BTC movement",
-  "session_started_at": "2026-12-05T07:01:09.976152+00:00",
-  "session_end_at": "2026-12-05T12:56:09.976168+00:00",
+  "session_started_at": "2026-12-05T07:38:23.973848+00:00",
+  "session_end_at": "2026-12-05T13:33:23.973860+00:00",
   "portfolio_drawdown_pct": -0.1372,
   "portfolio_high_watermark_inr": 9283.5441,
   "btc_5m_change_pct": 0.5987,
   "btc_guard_trigger_price": null,
   "btc_recovery_since": null,
-  "btc_recovery_seconds": 0
+  "btc_recovery_seconds": 0,
+  "short_positions": {},
+  "market_mode": "NEUTRAL"
 }
