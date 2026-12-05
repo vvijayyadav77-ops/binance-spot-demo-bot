@@ -1,112 +1,392 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080f1c">
-  <meta name="description" content="Momentum Algo Paper Trading Dashboard">
-  <title>Momentum Algo | Paper Trading Terminal</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Binance 3 Strategy Trading Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="Momentum Algo home">
-        <span class="brand-mark">₿</span>
-        <span><span class="brand-kicker">AUTOMATED PAPER TRADING</span><strong>Momentum<span class="brand-accent">.</span></strong></span>
-      </a>
-      <div class="topbar-right">
-        <span class="mode-chip">SPOT · PAPER</span>
-        <span class="connection"><i class="status-dot" id="statusDot"></i><span id="botStatus">Connecting…</span></span>
-      </div>
-    </header>
 
-    <main>
-      <section class="hero panel">
-        <div class="hero-copy">
-          <div class="section-kicker">TRADING OVERVIEW <span class="live-line"></span></div>
-          <h1>Momentum Algo <span>Dashboard</span></h1>
-          <p>Multi-coin market intelligence and paper execution monitor.</p>
-          <div class="hero-tags"><span>EMA</span><span>RSI</span><span>MACD</span><span>VOLUME</span><span>5M TIMEFRAME</span></div>
+<header class="topbar">
+
+    <div>
+
+        <h1>Binance Trading Dashboard</h1>
+
+        <p>
+            Momentum + Reversal + Bearish Short
+        </p>
+
+    </div>
+
+    <div class="status-wrap">
+
+        <span id="statusDot" class="dot"></span>
+
+        <strong id="botStatus">
+            Loading...
+        </strong>
+
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- ACCOUNT SUMMARY -->
+
+    <section class="cards">
+
+        <div class="card">
+
+            <span>Total Equity</span>
+
+            <strong id="equity">₹0.00</strong>
+
         </div>
-        <div class="hero-stats">
-          <div><span class="label">MARKET SCAN</span><strong id="scannedCoins">—</strong><small>Coins scanned</small></div>
-          <div><span class="label">OPEN TRADES</span><strong id="heroOpenCount">0 <em>/ 3</em></strong><small>Active positions</small></div>
+
+
+        <div class="card">
+
+            <span>Available Balance</span>
+
+            <strong id="cash">₹0.00</strong>
+
         </div>
-      </section>
 
-      <section class="section-block">
-        <div class="section-heading"><div><span class="section-kicker">PORTFOLIO</span><h2>Account performance</h2></div><span class="subtle" id="updated">Updated —</span></div>
-        <div class="metric-grid">
-          <article class="metric-card featured"><span class="metric-label">TOTAL EQUITY</span><strong id="equity">₹—</strong><small>Cash + open positions</small><span class="metric-icon">◈</span></article>
-          <article class="metric-card"><span class="metric-label">TOTAL P&amp;L</span><strong id="totalPnl">₹—</strong><small id="pnlPct">Since start</small></article>
-          <article class="metric-card"><span class="metric-label">AVAILABLE CASH</span><strong id="cash">₹—</strong><small>Ready to deploy</small></article>
-          <article class="metric-card"><span class="metric-label">REALIZED P&amp;L</span><strong id="realized">₹—</strong><small>Closed trades</small></article>
-          <article class="metric-card"><span class="metric-label">UNREALIZED P&amp;L</span><strong id="unrealized">₹—</strong><small>Open positions</small></article>
-          <article class="metric-card"><span class="metric-label">TRADING FEES</span><strong id="fees">₹—</strong><small>Recorded fees</small></article>
-          <article class="metric-card"><span class="metric-label">WIN RATE</span><strong id="winRate">—</strong><small id="tradeCount">0 closed trades</small></article>
-          <article class="metric-card"><span class="metric-label">OPEN POSITIONS</span><strong id="openCount">0 / 3</strong><small>Maximum positions</small></article>
+
+        <div class="card">
+
+            <span>Total PNL</span>
+
+            <strong id="totalPnl">₹0.00</strong>
+
         </div>
-      </section>
 
-      <section class="section-block">
-        <div class="section-heading"><div><span class="section-kicker">RISK &amp; EXECUTION</span><h2>Protection monitor</h2></div><span class="subtle">Status from bot data</span></div>
-        <div class="risk-grid">
-          <article class="risk-card"><div class="risk-top"><span>BTC MARKET GUARD</span><span class="state-badge neutral" id="btcGuardBadge">UNKNOWN</span></div><strong id="btcGuard">Waiting for BTC protection data</strong><small id="btcGuardDetail">No BTC risk status received.</small></article>
-          <article class="risk-card"><div class="risk-top"><span>FORCE SQUARE-OFF</span><span class="state-badge neutral" id="squareBadge">UNKNOWN</span></div><strong id="squareStatus">Not reported</strong><small id="squareReason">Session protection status unavailable.</small></article>
-          <article class="risk-card"><div class="risk-top"><span>SESSION</span><span class="state-badge neutral" id="sessionBadge">UNKNOWN</span></div><strong id="sessionStatus">Session data unavailable</strong><small id="sessionDetail">Session end —</small></article>
+
+        <div class="card">
+
+            <span>Realised PNL</span>
+
+            <strong id="realisedPnl">₹0.00</strong>
+
         </div>
-      </section>
 
-      <section class="section-block panel table-panel">
-        <div class="section-heading inside"><div><span class="section-kicker">LIVE EXPOSURE</span><h2>Open positions</h2></div><span class="count-chip" id="positionSide">NONE</span></div>
-        <div class="table-scroll"><table><thead><tr>
-          <th>ASSET</th><th>QUANTITY</th><th>BUY PRICE</th><th>LIVE PRICE</th><th>MARKET VALUE</th><th>PROFIT / LOSS</th><th>TARGET PRICE</th><th>ACTIVE STOP-LOSS</th><th>TRAILING SL</th><th>SCORE</th>
-        </tr></thead><tbody id="positions"><tr><td colspan="10" class="empty">Waiting for position data…</td></tr></tbody></table></div>
-        <p class="table-note">Target and stop prices are shown only when supplied by the bot. A displayed price is a trigger level, not a prediction of when it will be reached.</p>
-      </section>
 
-      <section class="section-block panel table-panel">
-        <div class="section-heading inside"><div><span class="section-kicker">MARKET INTELLIGENCE</span><h2>Top 10 momentum coins</h2></div><span class="count-chip">LIVE SCANNER</span></div>
-        <div class="table-scroll"><table><thead><tr>
-          <th>RANK</th><th>COIN</th><th>PRICE</th><th>RSI</th><th>MOMENTUM 3</th><th>MOMENTUM 6</th><th>VOLUME RATIO</th><th>SCORE</th><th>SIGNAL</th>
-        </tr></thead><tbody id="momentum"><tr><td colspan="9" class="empty">Waiting for scanner…</td></tr></tbody></table></div>
-      </section>
+        <div class="card">
 
-      <section class="detail-grid section-block">
-        <article class="panel detail-panel"><div class="section-kicker">CONFIGURATION</div><h2>Strategy parameters</h2>
-          <div class="info-row"><span>Strategy</span><b id="strategy">Multi-Coin Momentum</b></div>
-          <div class="info-row"><span>Market universe</span><b>Top 100 USDT spot</b></div>
-          <div class="info-row"><span>Timeframe</span><b id="interval">5m</b></div>
-          <div class="info-row"><span>Max open positions</span><b>3</b></div>
-          <div class="info-row"><span>Stop-loss configuration</span><b id="slConfig">Bot-defined</b></div>
-          <div class="info-row"><span>Profit booking</span><b id="targetConfig">Bot-defined</b></div>
-          <div class="info-row"><span>Trading fee</span><b>0.10% each side</b></div>
-          <div class="info-row"><span>USDT / INR</span><b id="exchangeRate">₹—</b></div>
-        </article>
-        <article class="panel detail-panel"><div class="section-kicker">SYSTEM HEALTH</div><h2>Bot status</h2>
-          <div class="system-message" id="botMessage">Waiting for bot data.</div>
-          <div class="info-row"><span>Total trades</span><b id="totalTrades">0</b></div>
-          <div class="info-row"><span>Completed trades</span><b id="completedTrades">0</b></div>
-          <div class="info-row"><span>Winning trades</span><b id="winningTrades">0</b></div>
-          <div class="info-row"><span>Losing trades</span><b id="losingTrades">0</b></div>
-          <div class="info-row"><span>Data status</span><b id="dataStatus">Connecting</b></div>
-        </article>
-      </section>
+            <span>Unrealised PNL</span>
 
-      <section class="section-block panel table-panel">
-        <div class="section-heading inside"><div><span class="section-kicker">EXECUTION LOG</span><h2>Recent trade history</h2></div><span class="count-chip">LATEST 50</span></div>
-        <div class="table-scroll"><table><thead><tr>
-          <th>TIME</th><th>COIN</th><th>SIDE</th><th>PRICE</th><th>QUANTITY</th><th>FEE</th><th>P&amp;L</th><th>REASON</th>
-        </tr></thead><tbody id="trades"><tr><td colspan="8" class="empty">No trades yet.</td></tr></tbody></table></div>
-      </section>
+            <strong id="unrealisedPnl">₹0.00</strong>
 
-      <footer class="footer"><span>₿ MOMENTUM ALGO</span><span>PAPER TRADING ONLY · NO REAL ORDERS EXECUTED</span><span>Auto refresh: 1 second</span></footer>
-    </main>
-  </div>
-  <script src="script.js"></script>
+        </div>
+
+
+        <div class="card">
+
+            <span>Total Fees</span>
+
+            <strong id="fees">₹0.00</strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- OPEN POSITIONS -->
+
+    <section class="panel">
+
+        <div class="section-head">
+
+            <div>
+
+                <h2>Open Positions</h2>
+
+                <p>Live Paper Trading Positions</p>
+
+            </div>
+
+            <span class="pill" id="positionCount">
+                0 / 3
+            </span>
+
+        </div>
+
+
+        <div class="table-scroll">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Coin</th>
+
+                        <th>Strategy</th>
+
+                        <th>Side</th>
+
+                        <th>Buy / Entry Price</th>
+
+                        <th>Live Price</th>
+
+                        <th>Target</th>
+
+                        <th>Stop Loss</th>
+
+                        <th>Trailing SL</th>
+
+                        <th>Unrealised PNL</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="positionsBody">
+
+                    <tr>
+
+                        <td colspan="9">
+                            No Open Positions
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- THREE STRATEGIES -->
+
+    <section class="three-col">
+
+
+        <div class="panel strategy-card">
+
+            <h2>Momentum Strategy</h2>
+
+            <span class="strategy-tag bullish">
+                BULLISH MARKET
+            </span>
+
+            <p>
+                Closed Trades:
+                <strong id="momentumTrades">0</strong>
+            </p>
+
+            <p>
+                Realised PNL:
+                <strong id="momentumPnl">₹0.00</strong>
+            </p>
+
+        </div>
+
+
+
+        <div class="panel strategy-card">
+
+            <h2>Reversal Strategy</h2>
+
+            <span class="strategy-tag reversal">
+                RECOVERY MARKET
+            </span>
+
+            <p>
+                Closed Trades:
+                <strong id="reversalTrades">0</strong>
+            </p>
+
+            <p>
+                Realised PNL:
+                <strong id="reversalPnl">₹0.00</strong>
+            </p>
+
+        </div>
+
+
+
+        <div class="panel strategy-card">
+
+            <h2>Bearish / Short Strategy</h2>
+
+            <span class="strategy-tag bearish">
+                FALLING MARKET
+            </span>
+
+            <p>
+                Closed Trades:
+                <strong id="bearishTrades">0</strong>
+            </p>
+
+            <p>
+                Realised PNL:
+                <strong id="bearishPnl">₹0.00</strong>
+            </p>
+
+            <small>
+                Simulated Short Trading Only
+            </small>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- BOT INFORMATION -->
+
+    <section class="panel">
+
+        <h2>Bot Information</h2>
+
+
+        <div class="info-grid">
+
+            <p>
+
+                Last Update:
+
+                <strong id="lastUpdate">--</strong>
+
+            </p>
+
+
+            <p>
+
+                Last Scan:
+
+                <strong id="lastScan">--</strong>
+
+            </p>
+
+
+            <p>
+
+                Market Mode:
+
+                <strong id="marketMode">
+                    PAPER TRADING
+                </strong>
+
+            </p>
+
+
+            <p>
+
+                Session Status:
+
+                <strong id="sessionStatus">--</strong>
+
+            </p>
+
+        </div>
+
+
+        <p class="note">
+
+            Dashboard checks for new data every second.
+            Actual data freshness depends on GitHub Actions
+            publishing frequency.
+
+        </p>
+
+    </section>
+
+
+
+    <!-- RECENT TRADES -->
+
+    <section class="panel">
+
+        <h2>Recent Trades</h2>
+
+
+        <div class="table-scroll">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Time</th>
+
+                        <th>Coin</th>
+
+                        <th>Strategy</th>
+
+                        <th>Side</th>
+
+                        <th>Entry Price</th>
+
+                        <th>Exit Price</th>
+
+                        <th>Net PNL</th>
+
+                        <th>Reason</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody id="tradesBody">
+
+                    <tr>
+
+                        <td colspan="8">
+                            No Trades Yet
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    Binance Paper Trading System
+
+    <br>
+
+    Momentum · Reversal · Bearish Short
+
+    <br>
+
+    No Real Orders Executed
+
+</footer>
+
+
+<script src="script.js"></script>
+
 </body>
+
 </html>
