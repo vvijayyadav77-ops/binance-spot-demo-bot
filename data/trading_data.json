@@ -244,7 +244,7 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T03:06:08+00:00",
+  "updated_at": "2026-12-06T03:07:50+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 904.32,
@@ -258,5 +258,5 @@
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T03:06:08+00:00"
+  "last_scan": "2026-12-06T03:07:50+00:00"
 }
