@@ -150,7 +150,7 @@
       "stop_loss_price_inr": 2.650635,
       "trailing_stop_inr": 2.650635,
       "best_price_inr": 2.691,
-      "unrealised_pnl_inr": -3.0
+      "unrealised_pnl_inr": -2.997
     },
     {
       "symbol": "NIGHTUSDT",
@@ -165,7 +165,7 @@
       "stop_loss_price_inr": 3.8075175000000003,
       "trailing_stop_inr": 3.8075175000000003,
       "best_price_inr": 3.8655000000000004,
-      "unrealised_pnl_inr": -3.0
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -184,13 +184,13 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T00:52:57+00:00",
+  "updated_at": "2026-12-06T00:54:40+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1003.15,
     "equity_inr": 9988.15,
     "realised_pnl_inr": 6.15,
-    "unrealised_pnl_inr": -9.0,
+    "unrealised_pnl_inr": -8.99,
     "total_pnl_inr": -11.85,
     "total_fees_inr": 75.16
   },
@@ -198,5 +198,5 @@
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T00:52:57+00:00"
+  "last_scan": "2026-12-06T00:54:40+00:00"
 }
