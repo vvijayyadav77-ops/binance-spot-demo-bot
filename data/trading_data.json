@@ -177,7 +177,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 38799.0,
-      "current_price_inr": 39069.9,
+      "current_price_inr": 39142.8,
       "qty": 0.07724425887265135,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -185,7 +185,7 @@
       "stop_loss_price_inr": 38217.015,
       "trailing_stop_inr": 38627.4645,
       "best_price_inr": 39215.700000000004,
-      "unrealised_pnl_inr": 17.90754425887276
+      "unrealised_pnl_inr": 23.533019624217342
     },
     {
       "symbol": "APTUSDT",
@@ -207,7 +207,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 72839.7,
-      "current_price_inr": 73377.9,
+      "current_price_inr": 73699.2,
       "qty": 0.04118633108044102,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -215,7 +215,7 @@
       "stop_loss_price_inr": 73932.2955,
       "trailing_stop_inr": 73932.2955,
       "best_price_inr": 72839.7,
-      "unrealised_pnl_inr": -25.18864987088073
+      "unrealised_pnl_inr": -38.4350512152027
     }
   ],
   "strategy_stats": {
@@ -234,19 +234,19 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T02:35:22+00:00",
+  "updated_at": "2026-12-06T02:37:04+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 935.05,
-    "equity_inr": 9905.19,
+    "equity_inr": 9897.57,
     "realised_pnl_inr": -61.95,
-    "unrealised_pnl_inr": -23.86,
-    "total_pnl_inr": -94.81,
+    "unrealised_pnl_inr": -31.48,
+    "total_pnl_inr": -102.43,
     "total_fees_inr": 105.24
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T02:35:22+00:00"
+  "last_scan": "2026-12-06T02:37:04+00:00"
 }
