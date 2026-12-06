@@ -285,7 +285,7 @@
       "stop_loss_price_inr": 995.5395,
       "trailing_stop_inr": 995.5395,
       "best_price_inr": 1010.7,
-      "unrealised_pnl_inr": -3.0
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -304,7 +304,7 @@
   },
   "session_start": "2026-12-06T09:23:48+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T11:16:59+00:00",
+  "updated_at": "2026-12-06T11:18:44+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 807.58,
@@ -318,5 +318,5 @@
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T11:16:59+00:00"
+  "last_scan": "2026-12-06T11:18:44+00:00"
 }
