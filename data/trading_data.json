@@ -137,7 +137,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 74088.0,
-      "current_price_inr": 74268.0,
+      "current_price_inr": 75046.5,
       "qty": 0.04049238743116294,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -145,7 +145,7 @@
       "stop_loss_price_inr": 75199.31999999999,
       "trailing_stop_inr": 75192.012,
       "best_price_inr": 74080.8,
-      "unrealised_pnl_inr": -10.295918367346939
+      "unrealised_pnl_inr": -41.850765306122454
     },
     {
       "symbol": "MARSCOINUSDT",
@@ -167,7 +167,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 5.8500000000000005,
-      "current_price_inr": 5.8500000000000005,
+      "current_price_inr": 5.8374,
       "qty": 512.3076923076923,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -175,7 +175,7 @@
       "stop_loss_price_inr": 5.762250000000001,
       "trailing_stop_inr": 5.762250000000001,
       "best_price_inr": 5.8500000000000005,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -9.445621846154271
     }
   ],
   "strategy_stats": {
@@ -194,19 +194,19 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T01:15:09+00:00",
+  "updated_at": "2026-12-06T01:16:51+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 939.99,
-    "equity_inr": 9877.64,
+    "equity_inr": 9839.64,
     "realised_pnl_inr": -57.01,
-    "unrealised_pnl_inr": -56.34,
-    "total_pnl_inr": -122.36,
+    "unrealised_pnl_inr": -94.35,
+    "total_pnl_inr": -160.36,
     "total_fees_inr": 81.1
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T01:15:09+00:00"
+  "last_scan": "2026-12-06T01:16:51+00:00"
 }
