@@ -228,10 +228,56 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 9830.704931411816,
+  "cash_inr": 830.7049314118158,
   "realised_pnl_inr": -169.2950685881837,
-  "total_fees_inr": 132.2548389484752,
-  "positions": [],
+  "total_fees_inr": 141.2548389484752,
+  "positions": [
+    {
+      "symbol": "LTCUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 2957.4,
+      "current_price_inr": 2957.4,
+      "qty": 1.0133901399878271,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 3046.1220000000003,
+      "stop_loss_price_inr": 2913.039,
+      "trailing_stop_inr": 2913.039,
+      "best_price_inr": 2957.4,
+      "unrealised_pnl_inr": -3.0
+    },
+    {
+      "symbol": "HBARUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 4.4055,
+      "current_price_inr": 4.4055,
+      "qty": 680.2860061287028,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 4.5376650000000005,
+      "stop_loss_price_inr": 4.3394175,
+      "trailing_stop_inr": 4.3394175,
+      "best_price_inr": 4.4055,
+      "unrealised_pnl_inr": -3.0
+    },
+    {
+      "symbol": "TAOUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 13464.0,
+      "current_price_inr": 13464.0,
+      "qty": 0.22259358288770054,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 13867.92,
+      "stop_loss_price_inr": 13262.039999999999,
+      "trailing_stop_inr": 13262.039999999999,
+      "best_price_inr": 13464.0,
+      "unrealised_pnl_inr": -3.0
+    }
+  ],
   "strategy_stats": {
     "momentum": {
       "trades": 15,
@@ -246,21 +292,21 @@
       "realised_pnl_inr": -210.60802864651467
     }
   },
-  "session_start": "2026-12-06T00:52:15+00:00",
-  "session_status": "COMPLETED",
-  "updated_at": "2026-12-06T06:35:49+00:00",
-  "bot_status": "STOPPED",
+  "session_start": "2026-12-06T09:23:48+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-06T09:24:32+00:00",
+  "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 9830.7,
-    "equity_inr": 9830.7,
+    "cash_inr": 830.7,
+    "equity_inr": 9812.7,
     "realised_pnl_inr": -169.3,
-    "unrealised_pnl_inr": 0,
-    "total_pnl_inr": -169.3,
-    "total_fees_inr": 132.25
+    "unrealised_pnl_inr": -9.0,
+    "total_pnl_inr": -187.3,
+    "total_fees_inr": 141.25
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T06:34:48+00:00"
+  "last_scan": "2026-12-06T09:24:32+00:00"
 }
