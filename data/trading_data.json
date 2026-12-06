@@ -237,7 +237,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 2957.4,
-      "current_price_inr": 2959.2000000000003,
+      "current_price_inr": 2966.4,
       "qty": 1.0133901399878271,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -245,14 +245,14 @@
       "stop_loss_price_inr": 2913.039,
       "trailing_stop_inr": 2936.9745000000003,
       "best_price_inr": 2981.7000000000003,
-      "unrealised_pnl_inr": -1.1747218502737051
+      "unrealised_pnl_inr": 6.114390748630553
     },
     {
       "symbol": "HBARUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4.4055,
-      "current_price_inr": 4.3991999999999996,
+      "current_price_inr": 4.3965,
       "qty": 680.2860061287028,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -260,14 +260,14 @@
       "stop_loss_price_inr": 4.3394175,
       "trailing_stop_inr": 4.3872884999999995,
       "best_price_inr": 4.4540999999999995,
-      "unrealised_pnl_inr": -7.2785160367724995
+      "unrealised_pnl_inr": -9.113451481103398
     },
     {
       "symbol": "TAOUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13464.0,
-      "current_price_inr": 13545.0,
+      "current_price_inr": 13572.000000000002,
       "qty": 0.22259358288770054,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -275,7 +275,7 @@
       "stop_loss_price_inr": 13262.039999999999,
       "trailing_stop_inr": 13395.015,
       "best_price_inr": 13599.0,
-      "unrealised_pnl_inr": 15.01505013368984
+      "unrealised_pnl_inr": 21.01906684492019
     }
   ],
   "strategy_stats": {
@@ -294,19 +294,19 @@
   },
   "session_start": "2026-12-06T09:23:48+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T10:15:30+00:00",
+  "updated_at": "2026-12-06T10:17:14+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 830.7,
-    "equity_inr": 9828.27,
+    "equity_inr": 9839.72,
     "realised_pnl_inr": -169.3,
-    "unrealised_pnl_inr": 6.56,
-    "total_pnl_inr": -171.73,
+    "unrealised_pnl_inr": 18.02,
+    "total_pnl_inr": -160.28,
     "total_fees_inr": 141.25
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T10:15:30+00:00"
+  "last_scan": "2026-12-06T10:17:14+00:00"
 }
