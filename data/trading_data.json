@@ -116,18 +116,28 @@
       "exit_price_inr": 337694.39999999997,
       "net_pnl_inr": -4.927376818935799,
       "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-06T01:11:41+00:00",
+      "symbol": "NIGHTUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 3.8655000000000004,
+      "exit_price_inr": 3.7917,
+      "net_pnl_inr": -63.15840768335297,
+      "reason": "Trailing Stop Loss"
     }
   ],
-  "cash_inr": 1003.1462095006264,
-  "realised_pnl_inr": 6.146209500626381,
-  "total_fees_inr": 75.15701649106154,
+  "cash_inr": 939.9878018172731,
+  "realised_pnl_inr": -57.012198182726586,
+  "total_fees_inr": 81.09679786475188,
   "positions": [
     {
       "symbol": "ZECUSDT",
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 74088.0,
-      "current_price_inr": 74358.0,
+      "current_price_inr": 74268.0,
       "qty": 0.04049238743116294,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -135,7 +145,7 @@
       "stop_loss_price_inr": 75199.31999999999,
       "trailing_stop_inr": 75192.012,
       "best_price_inr": 74080.8,
-      "unrealised_pnl_inr": -13.94387755102041
+      "unrealised_pnl_inr": -10.295918367346939
     },
     {
       "symbol": "MARSCOINUSDT",
@@ -153,25 +163,25 @@
       "unrealised_pnl_inr": -43.05055183946492
     },
     {
-      "symbol": "NIGHTUSDT",
+      "symbol": "STRKUSDT",
       "side": "LONG",
       "strategy": "momentum",
-      "entry_price_inr": 3.8655000000000004,
-      "current_price_inr": 3.8276999999999997,
-      "qty": 775.3201396973224,
+      "entry_price_inr": 5.8500000000000005,
+      "current_price_inr": 5.8500000000000005,
+      "qty": 512.3076923076923,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 3.9814650000000005,
-      "stop_loss_price_inr": 3.8075175000000003,
-      "trailing_stop_inr": 3.8075175000000003,
-      "best_price_inr": 3.8655000000000004,
-      "unrealised_pnl_inr": -32.274794179278786
+      "target_price_inr": 6.025500000000001,
+      "stop_loss_price_inr": 5.762250000000001,
+      "trailing_stop_inr": 5.762250000000001,
+      "best_price_inr": 5.8500000000000005,
+      "unrealised_pnl_inr": -3.0
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 7,
-      "realised_pnl_inr": 83.05569866809257
+      "trades": 8,
+      "realised_pnl_inr": 19.897290984739605
     },
     "reversal": {
       "trades": 0,
@@ -184,19 +194,19 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T01:09:59+00:00",
+  "updated_at": "2026-12-06T01:11:41+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1003.15,
-    "equity_inr": 9907.88,
-    "realised_pnl_inr": 6.15,
-    "unrealised_pnl_inr": -89.27,
-    "total_pnl_inr": -92.12,
-    "total_fees_inr": 75.16
+    "cash_inr": 939.99,
+    "equity_inr": 9877.64,
+    "realised_pnl_inr": -57.01,
+    "unrealised_pnl_inr": -56.35,
+    "total_pnl_inr": -122.36,
+    "total_fees_inr": 81.1
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T01:09:59+00:00"
+  "last_scan": "2026-12-06T01:11:41+00:00"
 }
