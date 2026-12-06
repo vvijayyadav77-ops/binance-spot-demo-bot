@@ -237,7 +237,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 2957.4,
-      "current_price_inr": 2957.4,
+      "current_price_inr": 2955.6000000000004,
       "qty": 1.0133901399878271,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -245,22 +245,22 @@
       "stop_loss_price_inr": 2913.039,
       "trailing_stop_inr": 2914.8120000000004,
       "best_price_inr": 2959.2000000000003,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -4.819278149725834
     },
     {
       "symbol": "HBARUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4.4055,
-      "current_price_inr": 4.4343,
+      "current_price_inr": 4.4388000000000005,
       "qty": 680.2860061287028,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4.5376650000000005,
       "stop_loss_price_inr": 4.3394175,
-      "trailing_stop_inr": 4.3677855,
-      "best_price_inr": 4.4343,
-      "unrealised_pnl_inr": 16.575644739530393
+      "trailing_stop_inr": 4.372218,
+      "best_price_inr": 4.4388000000000005,
+      "unrealised_pnl_inr": 19.633870480082088
     },
     {
       "symbol": "TAOUSDT",
@@ -294,19 +294,19 @@
   },
   "session_start": "2026-12-06T09:23:48+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T09:35:04+00:00",
+  "updated_at": "2026-12-06T09:36:49+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 830.7,
-    "equity_inr": 9816.28,
+    "equity_inr": 9817.51,
     "realised_pnl_inr": -169.3,
-    "unrealised_pnl_inr": -5.43,
-    "total_pnl_inr": -183.72,
+    "unrealised_pnl_inr": -4.19,
+    "total_pnl_inr": -182.49,
     "total_fees_inr": 141.25
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T09:35:04+00:00"
+  "last_scan": "2026-12-06T09:36:49+00:00"
 }
