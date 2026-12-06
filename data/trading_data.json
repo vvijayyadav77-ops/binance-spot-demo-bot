@@ -227,7 +227,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 344.79,
-      "current_price_inr": 345.06,
+      "current_price_inr": 344.43,
       "qty": 8.692247454972591,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -235,7 +235,7 @@
       "stop_loss_price_inr": 339.61815,
       "trailing_stop_inr": 341.83439999999996,
       "best_price_inr": 347.03999999999996,
-      "unrealised_pnl_inr": -0.6524400939704011
+      "unrealised_pnl_inr": -6.123079874706461
     }
   ],
   "strategy_stats": {
@@ -254,19 +254,19 @@
   },
   "session_start": "2026-12-06T00:52:15+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T03:48:55+00:00",
+  "updated_at": "2026-12-06T03:50:39+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 850.49,
-    "equity_inr": 9908.24,
+    "equity_inr": 9902.77,
     "realised_pnl_inr": -146.51,
-    "unrealised_pnl_inr": 63.75,
-    "total_pnl_inr": -91.76,
+    "unrealised_pnl_inr": 58.28,
+    "total_pnl_inr": -97.23,
     "total_fees_inr": 117.26
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T03:48:55+00:00"
+  "last_scan": "2026-12-06T03:50:39+00:00"
 }
