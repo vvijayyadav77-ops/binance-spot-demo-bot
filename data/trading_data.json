@@ -276,11 +276,21 @@
       "exit_price_inr": 1046.7,
       "net_pnl_inr": 100.64602760463046,
       "reason": "Take Profit"
+    },
+    {
+      "time": "2026-12-06T13:41:28+00:00",
+      "symbol": "ENAUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 8.487,
+      "exit_price_inr": 8.298,
+      "net_pnl_inr": -72.67151007423121,
+      "reason": "Trailing Stop Loss"
     }
   ],
-  "cash_inr": 1088.2471386872471,
-  "realised_pnl_inr": 91.24713868724749,
-  "total_fees_inr": 171.53065697377593,
+  "cash_inr": 4015.575628613016,
+  "realised_pnl_inr": 18.575628613016278,
+  "total_fees_inr": 174.46091572245038,
   "positions": [
     {
       "symbol": "USD1USDT",
@@ -298,26 +308,11 @@
       "unrealised_pnl_inr": -3.9014228252386727
     },
     {
-      "symbol": "ENAUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 8.487,
-      "current_price_inr": 8.397,
-      "qty": 353.1283138918346,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 8.74161,
-      "stop_loss_price_inr": 8.359695,
-      "trailing_stop_inr": 8.359695,
-      "best_price_inr": 8.487,
-      "unrealised_pnl_inr": -34.746766702014796
-    },
-    {
       "symbol": "ALGOUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11.007,
-      "current_price_inr": 11.007,
+      "current_price_inr": 10.98,
       "qty": 272.2812755519215,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -325,13 +320,13 @@
       "stop_loss_price_inr": 10.841895,
       "trailing_stop_inr": 10.92168,
       "best_price_inr": 11.088000000000001,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -10.341242845461775
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 20,
-      "realised_pnl_inr": 301.8551673337621
+      "trades": 21,
+      "realised_pnl_inr": 229.1836572595309
     },
     "reversal": {
       "trades": 0,
@@ -344,19 +339,19 @@
   },
   "session_start": "2026-12-06T09:23:48+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-06T13:39:42+00:00",
+  "updated_at": "2026-12-06T13:41:28+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1088.25,
-    "equity_inr": 10040.6,
-    "realised_pnl_inr": 91.25,
-    "unrealised_pnl_inr": -41.65,
-    "total_pnl_inr": 40.6,
-    "total_fees_inr": 171.53
+    "cash_inr": 4015.58,
+    "equity_inr": 9998.33,
+    "realised_pnl_inr": 18.58,
+    "unrealised_pnl_inr": -14.24,
+    "total_pnl_inr": -1.67,
+    "total_fees_inr": 174.46
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-06T13:39:42+00:00"
+  "last_scan": "2026-12-06T13:41:28+00:00"
 }
