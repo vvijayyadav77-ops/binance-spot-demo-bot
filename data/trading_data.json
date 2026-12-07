@@ -466,58 +466,42 @@
       "exit_price_inr": 5575.5,
       "net_pnl_inr": -31.394272567221414,
       "reason": "Trailing Stop Loss"
-    }
-  ],
-  "cash_inr": 768.5085024748064,
-  "realised_pnl_inr": -222.49149752519227,
-  "total_fees_inr": 285.5417180998069,
-  "positions": [
+    },
     {
+      "time": "2026-12-07T11:54:54+00:00",
       "symbol": "RLUSDUSDT",
-      "side": "SHORT",
       "strategy": "bearish",
+      "side": "BUY TO COVER",
       "entry_price_inr": 90.045,
-      "current_price_inr": 90.05399999999999,
-      "qty": 33.31667499583541,
-      "margin_inr": 3000.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 87.34365,
-      "stop_loss_price_inr": 91.395675,
-      "trailing_stop_inr": 91.395675,
-      "best_price_inr": 90.045,
-      "unrealised_pnl_inr": -3.3001499250370188
+      "exit_price_inr": 90.05399999999999,
+      "net_pnl_inr": -6.300149925037019,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-07T11:54:55+00:00",
       "symbol": "DOGEUSDT",
-      "side": "SHORT",
       "strategy": "bearish",
+      "side": "BUY TO COVER",
       "entry_price_inr": 4.5099,
-      "current_price_inr": 4.4901,
-      "qty": 665.2032195835828,
-      "margin_inr": 3000.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 4.374603,
-      "stop_loss_price_inr": 4.5775485,
-      "trailing_stop_inr": 4.557451499999999,
-      "best_price_inr": 4.4901,
-      "unrealised_pnl_inr": 10.184194771502721
+      "exit_price_inr": 4.4901,
+      "net_pnl_inr": 7.184194771502722,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-07T11:54:55+00:00",
       "symbol": "XAUTUSDT",
-      "side": "SHORT",
       "strategy": "bearish",
+      "side": "BUY TO COVER",
       "entry_price_inr": 336807.0,
-      "current_price_inr": 336470.4,
-      "qty": 0.008907178294987932,
-      "margin_inr": 3000.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 326702.79,
-      "stop_loss_price_inr": 341859.105,
-      "trailing_stop_inr": 341517.456,
-      "best_price_inr": 336470.4,
-      "unrealised_pnl_inr": 0.0011543703068226385
+      "exit_price_inr": 336470.4,
+      "net_pnl_inr": -2.9988456296931774,
+      "reason": "Session End - Automatic Square Off"
     }
   ],
+  "cash_inr": 9775.393701691579,
+  "realised_pnl_inr": -224.60629830841972,
+  "total_fees_inr": 294.52584876992,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
       "trades": 32,
@@ -528,21 +512,21 @@
       "realised_pnl_inr": 0.0
     },
     "bearish": {
-      "trades": 14,
-      "realised_pnl_inr": -376.12577355576644
+      "trades": 17,
+      "realised_pnl_inr": -378.2405743389939
     }
   },
   "session_start": "2026-12-07T06:11:42+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-07T11:53:53+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-07T11:54:55+00:00",
+  "bot_status": "STOPPED",
   "account": {
-    "cash_inr": 768.51,
+    "cash_inr": 9775.39,
     "equity_inr": 9775.39,
-    "realised_pnl_inr": -222.49,
-    "unrealised_pnl_inr": 6.89,
+    "realised_pnl_inr": -224.61,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": -224.61,
-    "total_fees_inr": 285.54
+    "total_fees_inr": 294.53
   },
   "config": {
     "max_coins": 100,
