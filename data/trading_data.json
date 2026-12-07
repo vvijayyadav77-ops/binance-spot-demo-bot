@@ -442,7 +442,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 2.1438,
-      "current_price_inr": 2.1311999999999998,
+      "current_price_inr": 2.1267,
       "qty": 1399.3842709207947,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -450,7 +450,7 @@
       "stop_loss_price_inr": 2.175957,
       "trailing_stop_inr": 2.15586,
       "best_price_inr": 2.124,
-      "unrealised_pnl_inr": 14.649874055416161
+      "unrealised_pnl_inr": 20.953400503778496
     },
     {
       "symbol": "AAVEUSDT",
@@ -484,19 +484,19 @@
   },
   "session_start": "2026-12-07T06:11:42+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-07T07:40:35+00:00",
+  "updated_at": "2026-12-07T07:42:44+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 897.19,
-    "equity_inr": 9933.54,
+    "equity_inr": 9939.84,
     "realised_pnl_inr": -96.81,
-    "unrealised_pnl_inr": 39.35,
-    "total_pnl_inr": -66.46,
+    "unrealised_pnl_inr": 45.65,
+    "total_pnl_inr": -60.16,
     "total_fees_inr": 255.6
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-07T07:40:35+00:00"
+  "last_scan": "2026-12-07T07:42:44+00:00"
 }
