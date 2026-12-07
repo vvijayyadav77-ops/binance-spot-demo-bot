@@ -367,22 +367,22 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 358.92,
-      "current_price_inr": 358.74,
+      "current_price_inr": 357.3,
       "qty": 8.358408559010364,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 348.1524,
       "stop_loss_price_inr": 364.30379999999997,
-      "trailing_stop_inr": 363.84704999999997,
-      "best_price_inr": 358.47,
-      "unrealised_pnl_inr": -1.4939819458374557
+      "trailing_stop_inr": 362.6595,
+      "best_price_inr": 357.3,
+      "unrealised_pnl_inr": 10.554162487462424
     },
     {
       "symbol": "XAUTUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 339349.5,
-      "current_price_inr": 339064.2,
+      "current_price_inr": 339143.4,
       "qty": 0.008831602816565223,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -390,22 +390,22 @@
       "stop_loss_price_inr": 334259.2575,
       "trailing_stop_inr": 335981.727,
       "best_price_inr": 341098.2,
-      "unrealised_pnl_inr": -5.514136627282389
+      "unrealised_pnl_inr": -4.815373147153393
     },
     {
       "symbol": "ZECUSDT",
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 72976.5,
-      "current_price_inr": 72756.0,
+      "current_price_inr": 72289.8,
       "qty": 0.041109124170109555,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 70787.205,
       "stop_loss_price_inr": 74071.14749999999,
-      "trailing_stop_inr": 73847.34,
-      "best_price_inr": 72756.0,
-      "unrealised_pnl_inr": 6.073626441388665
+      "trailing_stop_inr": 73374.147,
+      "best_price_inr": 72289.8,
+      "unrealised_pnl_inr": 25.257865203181723
     }
   ],
   "strategy_stats": {
@@ -424,19 +424,19 @@
   },
   "session_start": "2026-12-06T22:54:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-07T01:05:12+00:00",
+  "updated_at": "2026-12-07T01:07:10+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 948.77,
-    "equity_inr": 9944.83,
+    "equity_inr": 9976.76,
     "realised_pnl_inr": -45.23,
-    "unrealised_pnl_inr": -0.93,
-    "total_pnl_inr": -55.17,
+    "unrealised_pnl_inr": 31.0,
+    "total_pnl_inr": -23.24,
     "total_fees_inr": 219.51
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-07T01:05:12+00:00"
+  "last_scan": "2026-12-07T01:07:10+00:00"
 }
