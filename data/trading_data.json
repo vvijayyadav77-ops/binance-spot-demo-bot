@@ -397,7 +397,7 @@
       "side": "SHORT",
       "strategy": "bearish",
       "entry_price_inr": 72976.5,
-      "current_price_inr": 72148.5,
+      "current_price_inr": 72737.1,
       "qty": 0.041109124170109555,
       "margin_inr": 3000.0,
       "entry_fee_inr": 3.0,
@@ -405,7 +405,7 @@
       "stop_loss_price_inr": 74071.14749999999,
       "trailing_stop_inr": 73230.7275,
       "best_price_inr": 72148.5,
-      "unrealised_pnl_inr": 31.072393167663563
+      "unrealised_pnl_inr": 6.851365850650312
     }
   ],
   "strategy_stats": {
@@ -424,19 +424,19 @@
   },
   "session_start": "2026-12-06T22:54:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-07T01:30:52+00:00",
+  "updated_at": "2026-12-07T01:32:50+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 948.77,
-    "equity_inr": 9940.44,
+    "equity_inr": 9916.22,
     "realised_pnl_inr": -45.23,
-    "unrealised_pnl_inr": -5.33,
-    "total_pnl_inr": -59.56,
+    "unrealised_pnl_inr": -29.55,
+    "total_pnl_inr": -83.78,
     "total_fees_inr": 219.51
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-07T01:30:52+00:00"
+  "last_scan": "2026-12-07T01:32:50+00:00"
 }
