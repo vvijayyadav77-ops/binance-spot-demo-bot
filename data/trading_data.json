@@ -397,7 +397,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 90.009,
-      "current_price_inr": 90.009,
+      "current_price_inr": 90.0,
       "qty": 33.296670332966706,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -405,29 +405,29 @@
       "stop_loss_price_inr": 88.658865,
       "trailing_stop_inr": 88.658865,
       "best_price_inr": 90.009,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -3.2963703629637156
     },
     {
       "symbol": "BTCUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4221495.9,
-      "current_price_inr": 4257208.8,
+      "current_price_inr": 4268433.6,
       "qty": 0.0007099379156094881,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4348140.777000001,
       "stop_loss_price_inr": 4158173.4615,
-      "trailing_stop_inr": 4193350.6679999996,
-      "best_price_inr": 4257208.8,
-      "unrealised_pnl_inr": 22.33158784458332
+      "trailing_stop_inr": 4204407.096,
+      "best_price_inr": 4268433.6,
+      "unrealised_pnl_inr": 30.29253004860144
     },
     {
       "symbol": "ETHUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 130832.1,
-      "current_price_inr": 132536.7,
+      "current_price_inr": 132539.4,
       "qty": 0.02290722231012114,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -435,7 +435,7 @@
       "stop_loss_price_inr": 128869.6185,
       "trailing_stop_inr": 130642.6185,
       "best_price_inr": 132632.1,
-      "unrealised_pnl_inr": 36.01160349868279
+      "unrealised_pnl_inr": 36.073391149419486
     }
   ],
   "strategy_stats": {
@@ -454,19 +454,19 @@
   },
   "session_start": "2026-12-06T22:54:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-07T04:34:30+00:00",
+  "updated_at": "2026-12-07T04:36:28+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 849.12,
-    "equity_inr": 9895.47,
+    "equity_inr": 9903.19,
     "realised_pnl_inr": -150.88,
-    "unrealised_pnl_inr": 55.35,
-    "total_pnl_inr": -104.53,
+    "unrealised_pnl_inr": 63.07,
+    "total_pnl_inr": -96.81,
     "total_fees_inr": 237.54
   },
   "config": {
     "max_coins": 100,
     "max_open_positions": 3
   },
-  "last_scan": "2026-12-07T04:34:30+00:00"
+  "last_scan": "2026-12-07T04:36:28+00:00"
 }
