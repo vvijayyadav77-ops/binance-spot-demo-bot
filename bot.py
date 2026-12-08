@@ -54,16 +54,9 @@ SESSION_HOURS = float(
 
 PROFIT_SHIELD_ENABLED = True
 
-# Trailing protection activates after 1% gain.
-
 TRAILING_ACTIVATION = 0.01
 
-# Distance between highest price and trailing stop.
-
 TRAILING_DISTANCE = 0.0075
-
-# Profit lock levels.
-# Values represent minimum NET profit targets.
 
 PROFIT_LOCK_LEVELS = [
     (0.010, 0.0025),
@@ -72,13 +65,14 @@ PROFIT_LOCK_LEVELS = [
     (0.025, 0.0150)
 ]
 
-# Portfolio protection.
 
-PORTFOLIO_DRAWDOWN_PCT = 0.015
-
-# BTC market protection.
+# =====================================================
+# BTC MARKET PROTECTION
+# =====================================================
 
 BTC_SYMBOL = "BTCUSDT"
+
+BTC_PROTECTION_ENABLED = True
 
 BASE_URL = os.getenv(
     "BINANCE_BASE_URL",
@@ -178,8 +172,6 @@ def load_state():
 
         state.setdefault(key, value)
 
-    # Remove old bearish statistics.
-
     state["strategy_stats"].pop(
         "bearish",
         None
@@ -194,8 +186,6 @@ def load_state():
                 "realised_pnl_inr": 0.0
             }
         )
-
-    # Prevent accidental continuation of old short positions.
 
     if any(
         p.get("side") != "LONG"
@@ -305,13 +295,11 @@ def save_state(state, status="RUNNING"):
 
         "profit_shield": True,
 
-        "btc_market_filter": True,
+        "btc_market_filter": BTC_PROTECTION_ENABLED,
 
         "short_strategy": False,
 
-        "portfolio_protection_pct": (
-            PORTFOLIO_DRAWDOWN_PCT * 100
-        )
+        "portfolio_protection": False
 
     }
 
@@ -389,8 +377,6 @@ def get_market_symbols():
         for coin in coins[:MAX_COINS]
     ]
 
-    # BTC must always be scanned.
-
     if BTC_SYMBOL not in symbols:
 
         symbols.append(BTC_SYMBOL)
@@ -421,8 +407,6 @@ def get_candles(symbol):
     )
 
     rows = request_json(url)
-
-    # Ignore incomplete candle.
 
     if len(rows) > 2:
 
@@ -625,8 +609,6 @@ def btc_market_is_bearish(m):
 
 def get_strategy_signal(m):
 
-    # MOMENTUM LONG
-
     momentum = (
 
         m["ema9"] > m["ema21"]
@@ -644,9 +626,6 @@ def get_strategy_signal(m):
     if momentum:
 
         return "momentum"
-
-
-    # REVERSAL LONG
 
     reversal = (
 
@@ -776,8 +755,6 @@ def update_position(position, price):
 
     qty = position["qty"]
 
-    # LONG ONLY
-
     gross_pnl = (
         price - entry
     ) * qty
@@ -796,8 +773,6 @@ def update_position(position, price):
         gross_pnl - exit_fee
     )
 
-    # Update highest price.
-
     position["best_price_inr"] = max(
 
         position["best_price_inr"],
@@ -812,21 +787,13 @@ def update_position(position, price):
         best_price / entry
     ) - 1
 
-    # Original stop loss.
-
     stop = position["stop_loss_price_inr"]
-
-    # =================================================
-    # PROFIT LOCK
-    # =================================================
 
     if PROFIT_SHIELD_ENABLED:
 
         if best_gain >= TRAILING_ACTIVATION:
 
             position["profit_shield_active"] = True
-
-            # Dynamic trailing stop.
 
             trailing_stop = (
                 best_price
@@ -837,8 +804,6 @@ def update_position(position, price):
                 stop,
                 trailing_stop
             )
-
-            # Fee-adjusted profit locking.
 
             for activation, net_lock in PROFIT_LOCK_LEVELS:
 
@@ -863,10 +828,6 @@ def update_position(position, price):
                     )
 
             position["trailing_stop_inr"] = stop
-
-    # =================================================
-    # EXIT CONDITIONS
-    # =================================================
 
     if price <= stop:
 
@@ -1004,9 +965,6 @@ def check_weak_positions(
         if not m or price is None:
             continue
 
-        # Exit only if BTC and individual coin
-        # both show weakness.
-
         coin_weak = (
 
             m["ema9"] < m["ema21"]
@@ -1030,65 +988,6 @@ def check_weak_positions(
                 "BTC Crash Protection - Weak Coin"
 
             )
-
-
-# =====================================================
-# PORTFOLIO PROFIT PROTECTION
-# =====================================================
-
-def check_portfolio_protection(
-    state,
-    prices
-):
-
-    equity = calculate_equity(state)
-
-    peak = state.get(
-        "peak_equity_inr",
-        INITIAL_BALANCE_INR
-    )
-
-    if equity > peak:
-
-        peak = equity
-
-        state["peak_equity_inr"] = peak
-
-    drawdown = (
-        peak - equity
-    ) / peak if peak > 0 else 0
-
-    if drawdown < PORTFOLIO_DRAWDOWN_PCT:
-
-        return False
-
-    print(
-        "PORTFOLIO PROTECTION ACTIVATED!",
-        "Drawdown:",
-        round(drawdown * 100, 2),
-        "%"
-    )
-
-    for position in list(state["positions"]):
-
-        price = prices.get(
-            position["symbol"],
-            position["current_price_inr"]
-        )
-
-        close_position(
-
-            state,
-
-            position,
-
-            price,
-
-            "Portfolio Profit Protection"
-
-        )
-
-    return True
 
 
 # =====================================================
@@ -1121,7 +1020,7 @@ def main():
     print("BTC Protection: ON")
     print("Profit Lock: ON")
     print("Dynamic Trailing: ON")
-    print("Portfolio Protection: ON")
+    print("Portfolio Protection: OFF")
     print("Live Orders: DISABLED")
 
     print("----------------------------------")
@@ -1237,22 +1136,10 @@ def main():
             )
 
             # =========================================
-            # PORTFOLIO PROTECTION
-            # =========================================
-
-            portfolio_locked = check_portfolio_protection(
-
-                state,
-
-                prices
-
-            )
-
-            # =========================================
             # NEW LONG ENTRIES
             # =========================================
 
-            if btc_metrics is not None and not btc_bearish and not portfolio_locked:
+            if btc_metrics is not None and not btc_bearish:
 
                 for symbol, m in metrics.items():
 
@@ -1288,7 +1175,7 @@ def main():
             else:
 
                 print(
-                    "NEW ENTRIES PAUSED - BTC / PORTFOLIO PROTECTION"
+                    "NEW ENTRIES PAUSED - BTC PROTECTION"
                 )
 
             state["last_scan"] = now()
