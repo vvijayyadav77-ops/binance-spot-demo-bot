@@ -579,7 +579,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 338470.2,
-      "current_price_inr": 337748.4,
+      "current_price_inr": 337881.6,
       "qty": 0.008854546131387638,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -589,14 +589,14 @@
       "best_price_inr": 339281.1,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -9.38182018623786
+      "unrealised_pnl_inr": -8.203574067082137
     },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11781.9,
-      "current_price_inr": 11776.5,
+      "current_price_inr": 11814.300000000001,
       "qty": 0.2543732335192117,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -606,7 +606,7 @@
       "best_price_inr": 11866.5,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -4.369241845542647
+      "unrealised_pnl_inr": 5.236451073256806
     },
     {
       "symbol": "UUSDT",
@@ -638,14 +638,14 @@
   },
   "session_start": "2026-12-08T13:40:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T16:54:03+00:00",
+  "updated_at": "2026-12-08T16:55:46+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1180.51,
-    "equity_inr": 10154.76,
+    "equity_inr": 10165.54,
     "realised_pnl_inr": 180.51,
-    "unrealised_pnl_inr": -16.75,
-    "total_pnl_inr": 154.76,
+    "unrealised_pnl_inr": -5.96,
+    "total_pnl_inr": 165.54,
     "total_fees_inr": 339.95,
     "peak_equity_inr": 10165.55
   },
@@ -657,6 +657,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T16:54:03+00:00",
+  "last_scan": "2026-12-08T16:55:46+00:00",
   "peak_equity_inr": 10165.553828641463
 }
