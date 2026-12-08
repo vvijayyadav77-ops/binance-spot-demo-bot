@@ -2,103 +2,127 @@
 <html lang="hi">
 
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Binance 3 Strategy Trading Dashboard</title>
+    <title>Binance Profit Shield Dashboard</title>
 
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
 <header class="topbar">
 
-    <div>
+    <div class="brand">
+        <div class="brand-icon">P</div>
 
-        <h1>Binance Trading Dashboard</h1>
-
-        <p>
-            Momentum + Reversal + Bearish Short
-        </p>
-
+        <div>
+            <h1>PROFIT SHIELD</h1>
+            <p>Binance Paper Trading Terminal</p>
+        </div>
     </div>
 
     <div class="status-wrap">
-
         <span id="statusDot" class="dot"></span>
-
-        <strong id="botStatus">
-            Loading...
-        </strong>
-
+        <strong id="botStatus">CONNECTING...</strong>
     </div>
 
 </header>
 
-
 <main>
 
-    <!-- ACCOUNT SUMMARY -->
+    <!-- ACCOUNT OVERVIEW -->
+
+    <section class="section-title">
+        <h2>Account Overview</h2>
+        <span>LIVE PAPER ACCOUNT</span>
+    </section>
 
     <section class="cards">
 
-        <div class="card">
-
+        <div class="card highlight">
             <span>Total Equity</span>
-
             <strong id="equity">₹0.00</strong>
-
+            <small>Current Account Value</small>
         </div>
 
-
         <div class="card">
-
             <span>Available Balance</span>
-
             <strong id="cash">₹0.00</strong>
-
+            <small>Available Cash</small>
         </div>
 
-
         <div class="card">
-
             <span>Total PNL</span>
-
             <strong id="totalPnl">₹0.00</strong>
-
+            <small>Overall Performance</small>
         </div>
 
-
         <div class="card">
-
             <span>Realised PNL</span>
-
             <strong id="realisedPnl">₹0.00</strong>
-
+            <small>Closed Trades</small>
         </div>
 
-
         <div class="card">
-
             <span>Unrealised PNL</span>
-
             <strong id="unrealisedPnl">₹0.00</strong>
-
+            <small>Open Trades</small>
         </div>
-
 
         <div class="card">
-
             <span>Total Fees</span>
-
             <strong id="fees">₹0.00</strong>
+            <small>Trading Charges</small>
+        </div>
+
+    </section>
+
+
+    <!-- PROFIT PROTECTION -->
+
+    <section class="panel shield-panel">
+
+        <div class="section-head">
+            <div>
+                <h2>Profit Shield Protection</h2>
+                <p>Capital and Profit Protection System</p>
+            </div>
+
+            <span id="shieldStatus" class="badge green">
+                ACTIVE
+            </span>
+        </div>
+
+        <div class="shield-grid">
+
+            <div class="shield-item">
+                <span>Peak Equity</span>
+                <strong id="peakEquity">₹0.00</strong>
+            </div>
+
+            <div class="shield-item">
+                <span>Portfolio Drawdown</span>
+                <strong id="drawdown">0.00%</strong>
+            </div>
+
+            <div class="shield-item">
+                <span>Protected Positions</span>
+                <strong id="protectedPositions">0</strong>
+            </div>
+
+            <div class="shield-item">
+                <span>BTC Market Trend</span>
+                <strong id="btcTrend">--</strong>
+            </div>
 
         </div>
+
+        <p class="note">
+            Profit Shield monitors trailing stops, profit locks
+            and portfolio drawdown.
+        </p>
 
     </section>
 
@@ -110,11 +134,8 @@
         <div class="section-head">
 
             <div>
-
                 <h2>Open Positions</h2>
-
-                <p>Live Paper Trading Positions</p>
-
+                <p>Currently Active Paper Trades</p>
             </div>
 
             <span class="pill" id="positionCount">
@@ -123,48 +144,28 @@
 
         </div>
 
-
         <div class="table-scroll">
 
             <table>
 
                 <thead>
-
                     <tr>
-
                         <th>Coin</th>
-
                         <th>Strategy</th>
-
-                        <th>Side</th>
-
-                        <th>Buy / Entry Price</th>
-
+                        <th>Buy Price</th>
                         <th>Live Price</th>
-
                         <th>Target</th>
-
                         <th>Stop Loss</th>
-
                         <th>Trailing SL</th>
-
+                        <th>Locked Profit</th>
                         <th>Unrealised PNL</th>
-
                     </tr>
-
                 </thead>
 
-
                 <tbody id="positionsBody">
-
                     <tr>
-
-                        <td colspan="9">
-                            No Open Positions
-                        </td>
-
+                        <td colspan="9">Loading Positions...</td>
                     </tr>
-
                 </tbody>
 
             </table>
@@ -174,79 +175,45 @@
     </section>
 
 
-    <!-- THREE STRATEGIES -->
+    <!-- STRATEGIES -->
 
-    <section class="three-col">
+    <section class="section-title">
+        <h2>Trading Strategies</h2>
+        <span>LONG ONLY</span>
+    </section>
 
+    <section class="two-col">
 
         <div class="panel strategy-card">
 
-            <h2>Momentum Strategy</h2>
+            <div class="strategy-header">
+                <h2>Momentum Strategy</h2>
+                <span class="strategy-tag bullish">BULLISH</span>
+            </div>
 
-            <span class="strategy-tag bullish">
-                BULLISH MARKET
-            </span>
+            <p>Closed Trades</p>
+            <strong id="momentumTrades">0</strong>
 
-            <p>
-                Closed Trades:
-                <strong id="momentumTrades">0</strong>
-            </p>
-
-            <p>
-                Realised PNL:
-                <strong id="momentumPnl">₹0.00</strong>
-            </p>
+            <p>Realised PNL</p>
+            <strong id="momentumPnl">₹0.00</strong>
 
         </div>
 
 
-
         <div class="panel strategy-card">
 
-            <h2>Reversal Strategy</h2>
+            <div class="strategy-header">
+                <h2>Reversal Strategy</h2>
+                <span class="strategy-tag reversal">RECOVERY</span>
+            </div>
 
-            <span class="strategy-tag reversal">
-                RECOVERY MARKET
-            </span>
+            <p>Closed Trades</p>
+            <strong id="reversalTrades">0</strong>
 
-            <p>
-                Closed Trades:
-                <strong id="reversalTrades">0</strong>
-            </p>
-
-            <p>
-                Realised PNL:
-                <strong id="reversalPnl">₹0.00</strong>
-            </p>
+            <p>Realised PNL</p>
+            <strong id="reversalPnl">₹0.00</strong>
 
         </div>
-
-
-
-        <div class="panel strategy-card">
-
-            <h2>Bearish / Short Strategy</h2>
-
-            <span class="strategy-tag bearish">
-                FALLING MARKET
-            </span>
-
-            <p>
-                Closed Trades:
-                <strong id="bearishTrades">0</strong>
-            </p>
-
-            <p>
-                Realised PNL:
-                <strong id="bearishPnl">₹0.00</strong>
-            </p>
-
-            <small>
-                Simulated Short Trading Only
-            </small>
-
-        </div>
-
 
     </section>
 
@@ -255,109 +222,82 @@
 
     <section class="panel">
 
-        <h2>Bot Information</h2>
-
+        <h2>System Information</h2>
 
         <div class="info-grid">
 
-            <p>
-
-                Last Update:
-
+            <div>
+                <span>Last Update</span>
                 <strong id="lastUpdate">--</strong>
+            </div>
 
-            </p>
-
-
-            <p>
-
-                Last Scan:
-
+            <div>
+                <span>Last Scan</span>
                 <strong id="lastScan">--</strong>
+            </div>
 
-            </p>
-
-
-            <p>
-
-                Market Mode:
-
-                <strong id="marketMode">
-                    PAPER TRADING
-                </strong>
-
-            </p>
-
-
-            <p>
-
-                Session Status:
-
+            <div>
+                <span>Session Status</span>
                 <strong id="sessionStatus">--</strong>
+            </div>
 
-            </p>
+            <div>
+                <span>Trading Mode</span>
+                <strong class="positive">PAPER TRADING</strong>
+            </div>
+
+            <div>
+                <span>Trading Side</span>
+                <strong>LONG ONLY</strong>
+            </div>
+
+            <div>
+                <span>Maximum Positions</span>
+                <strong id="maxPositions">3</strong>
+            </div>
 
         </div>
 
-
         <p class="note">
-
-            Dashboard checks for new data every second.
-            Actual data freshness depends on GitHub Actions
-            publishing frequency.
-
+            Dashboard refreshes every second.
+            Data updates when GitHub Actions publishes new JSON.
         </p>
 
     </section>
-
 
 
     <!-- RECENT TRADES -->
 
     <section class="panel">
 
-        <h2>Recent Trades</h2>
-
+        <div class="section-head">
+            <div>
+                <h2>Recent Trades</h2>
+                <p>Trading History</p>
+            </div>
+        </div>
 
         <div class="table-scroll">
 
             <table>
 
                 <thead>
-
                     <tr>
-
                         <th>Time</th>
-
                         <th>Coin</th>
-
                         <th>Strategy</th>
-
                         <th>Side</th>
-
                         <th>Entry Price</th>
-
                         <th>Exit Price</th>
-
                         <th>Net PNL</th>
-
-                        <th>Reason</th>
-
+                        <th>Exit Reason</th>
                     </tr>
-
                 </thead>
 
-
                 <tbody id="tradesBody">
-
                     <tr>
-
-                        <td colspan="8">
-                            No Trades Yet
-                        </td>
-
+                        <td colspan="8">No Trades Yet</td>
                     </tr>
-
                 </tbody>
 
             </table>
@@ -366,27 +306,23 @@
 
     </section>
 
-
 </main>
 
 
 <footer>
+    BINANCE PROFIT SHIELD
 
-    Binance Paper Trading System
+    <p>
+        Momentum · Reversal · Profit Protection
+    </p>
 
-    <br>
-
-    Momentum · Reversal · Bearish Short
-
-    <br>
-
-    No Real Orders Executed
-
+    <p>
+        Paper Trading Only | No Real Orders
+    </p>
 </footer>
 
 
 <script src="script.js"></script>
 
 </body>
-
 </html>
