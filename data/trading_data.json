@@ -640,29 +640,24 @@
       "net_pnl_inr": -14.065627821145528,
       "fees_inr": 5.988923295474329,
       "reason": "BTC Crash Protection - Weak Coin"
+    },
+    {
+      "time": "2026-12-08T23:57:32+00:00",
+      "symbol": "ZECUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 69060.6,
+      "exit_price_inr": 69207.3,
+      "gross_pnl_inr": 6.366291344123729,
+      "net_pnl_inr": 0.3629250527796053,
+      "fees_inr": 6.003366291344124,
+      "reason": "Profit Shield - Trailing Stop"
     }
   ],
-  "cash_inr": 1160.8104214072291,
-  "realised_pnl_inr": 160.81042140723042,
-  "total_fees_inr": 375.9476873281939,
+  "cash_inr": 4161.173346460008,
+  "realised_pnl_inr": 161.17334646001004,
+  "total_fees_inr": 378.9510536195381,
   "positions": [
-    {
-      "symbol": "ZECUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 69060.6,
-      "current_price_inr": 69444.0,
-      "qty": 0.043396669012432554,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 71132.418,
-      "stop_loss_price_inr": 68024.691,
-      "trailing_stop_inr": 69373.368,
-      "best_price_inr": 69897.6,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 13.624644616467021
-    },
     {
       "symbol": "JSTUSDT",
       "side": "LONG",
@@ -700,8 +695,8 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 44,
-      "realised_pnl_inr": 539.0509957462243
+      "trades": 45,
+      "realised_pnl_inr": 539.4139207990039
     },
     "reversal": {
       "trades": 0,
@@ -710,15 +705,15 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T23:55:37+00:00",
+  "updated_at": "2026-12-08T23:57:32+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1160.81,
-    "equity_inr": 10186.35,
-    "realised_pnl_inr": 160.81,
-    "unrealised_pnl_inr": 34.54,
-    "total_pnl_inr": 186.35,
-    "total_fees_inr": 375.95,
+    "cash_inr": 4161.17,
+    "equity_inr": 10176.08,
+    "realised_pnl_inr": 161.17,
+    "unrealised_pnl_inr": 20.91,
+    "total_pnl_inr": 176.08,
+    "total_fees_inr": 378.95,
     "peak_equity_inr": 10235.61
   },
   "config": {
@@ -729,6 +724,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T23:55:37+00:00",
+  "last_scan": "2026-12-08T23:57:32+00:00",
   "peak_equity_inr": 10235.609612177477
 }
