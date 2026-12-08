@@ -1,6 +1,6 @@
-/* =====================================
-   GLOBAL SETTINGS
-===================================== */
+/* =================================
+   GLOBAL
+================================= */
 
 * {
     box-sizing: border-box;
@@ -10,61 +10,97 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #0b1220;
-    color: #e7edf7;
+    background: #080d18;
+    color: #e5eaf3;
     padding: 20px;
 }
 
+main {
+    max-width: 1550px;
+    margin: auto;
+}
 
-/* =====================================
+
+/* =================================
    HEADER
-===================================== */
+================================= */
 
 .topbar {
+    max-width: 1550px;
+    margin: auto auto 25px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
 
-    background: #121d30;
-    border: 1px solid #263650;
+    background: linear-gradient(
+        120deg,
+        #14233b,
+        #101827
+    );
+
+    border: 1px solid #263955;
     border-radius: 16px;
 
-    padding: 20px;
-    margin-bottom: 20px;
+    padding: 22px;
 }
 
-.topbar h1 {
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 13px;
+
+    background: #16a34a;
+    color: white;
+
     font-size: 25px;
-    margin-bottom: 8px;
+    font-weight: bold;
 }
 
-.topbar p {
-    color: #9fb0c8;
-    font-size: 14px;
+.brand h1 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
 }
 
 
-/* =====================================
-   BOT STATUS
-===================================== */
+/* =================================
+   STATUS
+================================= */
 
 .status-wrap {
     display: flex;
     align-items: center;
     gap: 10px;
+
+    font-size: 13px;
 }
 
 .dot {
-    width: 11px;
-    height: 11px;
+    width: 10px;
+    height: 10px;
     border-radius: 50%;
     background: #eab308;
 }
 
 .dot.online {
     background: #22c55e;
-    box-shadow: 0 0 10px #22c55e;
+    box-shadow: 0 0 12px #22c55e;
 }
 
 .dot.offline {
@@ -72,19 +108,35 @@ body {
 }
 
 
-/* =====================================
-   MAIN
-===================================== */
+/* =================================
+   SECTION TITLE
+================================= */
 
-main {
-    max-width: 1500px;
-    margin: auto;
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 25px 0 15px;
+}
+
+.section-title h2 {
+    font-size: 19px;
+}
+
+.section-title span {
+    font-size: 11px;
+    color: #22c55e;
+
+    background: #102c20;
+    padding: 7px 12px;
+    border-radius: 20px;
 }
 
 
-/* =====================================
+/* =================================
    ACCOUNT CARDS
-===================================== */
+================================= */
 
 .cards {
     display: grid;
@@ -92,98 +144,169 @@ main {
     grid-template-columns:
         repeat(3, minmax(0, 1fr));
 
-    gap: 14px;
-    margin-bottom: 18px;
+    gap: 15px;
 }
 
 .card {
-    background: #121d30;
-    border: 1px solid #263650;
-    border-radius: 15px;
+    background: #111c2e;
+
+    border: 1px solid #253650;
+    border-radius: 14px;
 
     padding: 20px;
 
     display: flex;
     flex-direction: column;
     gap: 12px;
+
+    min-width: 0;
+}
+
+.card.highlight {
+    border-color: #16864a;
+    background: linear-gradient(
+        135deg,
+        #123325,
+        #111c2e
+    );
 }
 
 .card span {
-    color: #9fb0c8;
+    color: #94a3b8;
     font-size: 13px;
 }
 
 .card strong {
-    font-size: 24px;
-    font-weight: bold;
+    font-size: 25px;
+    overflow-wrap: anywhere;
+}
+
+.card small {
+    color: #64748b;
+    font-size: 11px;
 }
 
 
-/* =====================================
+/* =================================
    PANELS
-===================================== */
+================================= */
 
 .panel {
-    background: #121d30;
-    border: 1px solid #263650;
+    background: #111c2e;
+
+    border: 1px solid #253650;
     border-radius: 15px;
 
-    padding: 20px;
-    margin-bottom: 18px;
+    padding: 22px;
+    margin-top: 20px;
 
     min-width: 0;
 }
 
 .panel h2 {
-    font-size: 19px;
-    margin-bottom: 16px;
-}
-
-.panel p {
-    color: #aebbd0;
-    margin: 10px 0;
-}
-
-.panel p strong {
-    color: #ffffff;
+    font-size: 18px;
 }
 
 
-/* =====================================
+/* =================================
    SECTION HEADER
-===================================== */
+================================= */
 
 .section-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
 
-    gap: 12px;
-    margin-bottom: 15px;
-}
-
-.section-head h2 {
-    margin-bottom: 5px;
+    gap: 15px;
+    margin-bottom: 20px;
 }
 
 .section-head p {
-    font-size: 13px;
-    color: #91a2bb;
+    color: #8191a9;
+    font-size: 12px;
+    margin-top: 6px;
 }
 
 .pill {
-    background: #203653;
-    border-radius: 20px;
-    padding: 8px 14px;
+    background: #1e3452;
+    color: #bfdbfe;
 
-    font-size: 13px;
-    white-space: nowrap;
+    padding: 8px 14px;
+    border-radius: 20px;
+
+    font-size: 12px;
 }
 
 
-/* =====================================
+/* =================================
+   PROFIT SHIELD
+================================= */
+
+.shield-panel {
+    border-color: #176b45;
+    background: linear-gradient(
+        120deg,
+        #102c25,
+        #111c2e
+    );
+}
+
+.badge {
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.badge.green {
+    background: #14532d;
+    color: #86efac;
+}
+
+.badge.red {
+    background: #7f1d1d;
+    color: #fecaca;
+}
+
+.badge.yellow {
+    background: #713f12;
+    color: #fde68a;
+}
+
+.shield-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+.shield-item {
+    background: #142b2c;
+    border: 1px solid #24504a;
+
+    padding: 17px;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.shield-item span {
+    font-size: 12px;
+    color: #a7c4b7;
+}
+
+.shield-item strong {
+    font-size: 19px;
+}
+
+
+/* =================================
    TABLE
-===================================== */
+================================= */
 
 .table-scroll {
     width: 100%;
@@ -192,29 +315,33 @@ main {
 
 table {
     width: 100%;
+    min-width: 1000px;
+
     border-collapse: collapse;
-    min-width: 850px;
 }
 
 thead {
-    background: #19283f;
+    background: #1a2a42;
 }
 
 th {
     color: #9fb0c8;
-    font-size: 13px;
+
+    font-size: 12px;
     font-weight: 600;
 
     text-align: left;
-    padding: 14px 12px;
+    padding: 15px 12px;
+
+    white-space: nowrap;
 }
 
 td {
-    color: #e7edf7;
-    font-size: 13px;
+    font-size: 12px;
+    padding: 15px 12px;
 
-    padding: 14px 12px;
     border-bottom: 1px solid #263650;
+    white-space: nowrap;
 }
 
 tbody tr:hover {
@@ -222,9 +349,9 @@ tbody tr:hover {
 }
 
 
-/* =====================================
-   PROFIT AND LOSS
-===================================== */
+/* =================================
+   PROFIT / LOSS
+================================= */
 
 .positive {
     color: #4ade80 !important;
@@ -235,37 +362,38 @@ tbody tr:hover {
 }
 
 
-/* =====================================
-   THREE STRATEGIES
-===================================== */
+/* =================================
+   STRATEGIES
+================================= */
 
-.three-col {
+.two-col {
     display: grid;
 
     grid-template-columns:
-        repeat(3, minmax(0, 1fr));
+        repeat(2, minmax(0, 1fr));
 
-    gap: 15px;
+    gap: 16px;
 }
 
 .strategy-card {
-    min-height: 190px;
+    min-height: 200px;
 }
 
-.strategy-card h2 {
-    font-size: 18px;
+.strategy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
 .strategy-tag {
-    display: inline-block;
-
     padding: 7px 11px;
     border-radius: 20px;
 
-    font-size: 11px;
+    font-size: 10px;
     font-weight: bold;
-
-    margin-bottom: 12px;
 }
 
 .bullish {
@@ -278,73 +406,94 @@ tbody tr:hover {
     color: #fde68a;
 }
 
-.bearish {
-    background: #7f1d1d;
-    color: #fca5a5;
+.strategy-card p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 13px 0 5px;
 }
 
-.strategy-card small {
-    display: block;
-    color: #91a2bb;
-    margin-top: 12px;
+.strategy-card > strong {
+    font-size: 20px;
 }
 
 
-/* =====================================
-   BOT INFORMATION
-===================================== */
+/* =================================
+   INFORMATION
+================================= */
 
 .info-grid {
     display: grid;
 
     grid-template-columns:
-        repeat(2, minmax(0, 1fr));
+        repeat(3, minmax(0, 1fr));
 
     gap: 12px;
 }
 
-.info-grid p {
-    padding: 10px;
+.info-grid div {
     background: #19283f;
-    border-radius: 8px;
+    padding: 14px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    min-width: 0;
+}
+
+.info-grid span {
+    color: #91a2bb;
+    font-size: 12px;
+}
+
+.info-grid strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
 }
 
 .note {
-    color: #91a2bb;
-    font-size: 12px;
-    margin-top: 15px;
-    line-height: 1.6;
+    color: #8495ac;
+    font-size: 11px;
+    margin-top: 18px;
+    line-height: 1.7;
 }
 
 
-/* =====================================
+/* =================================
    FOOTER
-===================================== */
+================================= */
 
 footer {
     text-align: center;
 
-    color: #91a2bb;
+    color: #8495ac;
     font-size: 12px;
 
-    padding: 20px;
-    line-height: 1.8;
+    padding: 30px 10px;
+    line-height: 2;
 }
 
 
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
+/* =================================
+   MOBILE
+================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 950px) {
 
     .cards {
         grid-template-columns:
             repeat(2, minmax(0, 1fr));
     }
 
-    .three-col {
-        grid-template-columns: 1fr;
+    .shield-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .info-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
     }
 
 }
@@ -356,31 +505,47 @@ footer {
     }
 
     .topbar {
-        flex-direction: column;
+        padding: 15px;
         align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
     }
 
-    .topbar h1 {
-        font-size: 21px;
+    .brand h1 {
+        font-size: 18px;
     }
 
     .cards {
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
         gap: 9px;
     }
 
     .card {
         padding: 13px;
+        gap: 9px;
     }
 
     .card strong {
-        font-size: 19px;
+        font-size: 18px;
     }
 
     .panel {
-        padding: 14px;
+        padding: 15px;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .shield-grid {
+        gap: 8px;
+    }
+
+    .shield-item {
+        padding: 12px;
+    }
+
+    .shield-item strong {
+        font-size: 16px;
     }
 
     .info-grid {
