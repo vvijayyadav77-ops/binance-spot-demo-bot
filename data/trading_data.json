@@ -639,7 +639,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 69060.6,
-      "current_price_inr": 69284.7,
+      "current_price_inr": 69240.6,
       "qty": 0.043396669012432554,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -649,31 +649,31 @@
       "best_price_inr": 69284.7,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 6.7184683321600716
+      "unrealised_pnl_inr": 4.806589021815622
     },
     {
       "symbol": "JSTUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13.276800000000001,
-      "current_price_inr": 13.284899999999999,
+      "current_price_inr": 13.2885,
       "qty": 225.73210412147503,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 13.675104000000001,
       "stop_loss_price_inr": 13.077648000000002,
       "trailing_stop_inr": 13.077648000000002,
-      "best_price_inr": 13.284899999999999,
+      "best_price_inr": 13.2885,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -1.1703983866600884
+      "unrealised_pnl_inr": -0.3585754473971039
     },
     {
       "symbol": "ETHUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 129242.7,
-      "current_price_inr": 129242.7,
+      "current_price_inr": 129006.90000000001,
       "qty": 0.023188930593372004,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -683,7 +683,7 @@
       "best_price_inr": 129242.7,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -8.459481884082932
     }
   ],
   "strategy_stats": {
@@ -698,14 +698,14 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T23:09:55+00:00",
+  "updated_at": "2026-12-08T23:11:48+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1174.88,
-    "equity_inr": 10168.43,
+    "equity_inr": 10161.86,
     "realised_pnl_inr": 174.88,
-    "unrealised_pnl_inr": 2.55,
-    "total_pnl_inr": 168.43,
+    "unrealised_pnl_inr": -4.01,
+    "total_pnl_inr": 161.86,
     "total_fees_inr": 369.96,
     "peak_equity_inr": 10235.61
   },
@@ -717,6 +717,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T23:09:55+00:00",
+  "last_scan": "2026-12-08T23:11:48+00:00",
   "peak_equity_inr": 10235.609612177477
 }
