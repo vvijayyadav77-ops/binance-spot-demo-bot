@@ -507,7 +507,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 8.19,
-      "current_price_inr": 8.172,
+      "current_price_inr": 8.154,
       "qty": 365.934065934066,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -517,7 +517,7 @@
       "best_price_inr": 8.225999999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -9.577226373625976
+      "unrealised_pnl_inr": -16.1574527472526
     },
     {
       "symbol": "KAITOUSDT",
@@ -541,7 +541,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4536.0,
-      "current_price_inr": 4576.5,
+      "current_price_inr": 4541.4,
       "qty": 0.6607142857142857,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -551,7 +551,7 @@
       "best_price_inr": 4577.4,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 23.73516964285714
+      "unrealised_pnl_inr": 0.5672892857140459
     }
   ],
   "strategy_stats": {
@@ -566,14 +566,14 @@
   },
   "session_start": "2026-12-08T13:40:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T14:20:18+00:00",
+  "updated_at": "2026-12-08T14:22:00+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 775.39,
-    "equity_inr": 9777.55,
+    "equity_inr": 9747.81,
     "realised_pnl_inr": -224.61,
-    "unrealised_pnl_inr": 11.16,
-    "total_pnl_inr": -222.45,
+    "unrealised_pnl_inr": -18.59,
+    "total_pnl_inr": -252.19,
     "total_fees_inr": 303.53,
     "peak_equity_inr": 10000.0
   },
@@ -585,6 +585,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T14:20:18+00:00",
+  "last_scan": "2026-12-08T14:22:00+00:00",
   "peak_equity_inr": 10000.0
 }
