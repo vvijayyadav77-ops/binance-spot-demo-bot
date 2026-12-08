@@ -651,17 +651,17 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 69060.6,
-      "current_price_inr": 69598.8,
+      "current_price_inr": 69836.40000000001,
       "qty": 0.043396669012432554,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 71132.418,
       "stop_loss_price_inr": 68024.691,
-      "trailing_stop_inr": 68024.691,
-      "best_price_inr": 69598.8,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 20.33573117522858
+      "trailing_stop_inr": 69371.68378378378,
+      "best_price_inr": 69836.40000000001,
+      "profit_shield_active": true,
+      "locked_profit_pct": 0.25,
+      "unrealised_pnl_inr": 30.636468684025456
     },
     {
       "symbol": "JSTUSDT",
@@ -685,7 +685,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 661.5,
-      "current_price_inr": 660.6,
+      "current_price_inr": 661.5,
       "qty": 4.530612244897959,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -695,7 +695,7 @@
       "best_price_inr": 661.5,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -7.070473469387653
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -710,14 +710,14 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T23:40:25+00:00",
+  "updated_at": "2026-12-08T23:42:19+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1160.81,
-    "equity_inr": 10161.06,
+    "equity_inr": 10175.44,
     "realised_pnl_inr": 160.81,
-    "unrealised_pnl_inr": 9.25,
-    "total_pnl_inr": 161.06,
+    "unrealised_pnl_inr": 23.63,
+    "total_pnl_inr": 175.44,
     "total_fees_inr": 375.95,
     "peak_equity_inr": 10235.61
   },
@@ -729,6 +729,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T23:40:25+00:00",
+  "last_scan": "2026-12-08T23:42:19+00:00",
   "peak_equity_inr": 10235.609612177477
 }
