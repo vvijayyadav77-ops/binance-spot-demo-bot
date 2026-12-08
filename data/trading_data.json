@@ -507,24 +507,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 8.19,
-      "current_price_inr": 8.199,
+      "current_price_inr": 8.225999999999999,
       "qty": 365.934065934066,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 8.435699999999999,
       "stop_loss_price_inr": 8.06715,
       "trailing_stop_inr": 8.06715,
-      "best_price_inr": 8.199,
+      "best_price_inr": 8.225999999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 0.29311318681331144
+      "unrealised_pnl_inr": 10.163452747252597
     },
     {
       "symbol": "KAITOUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11.286000000000001,
-      "current_price_inr": 11.303999999999998,
+      "current_price_inr": 11.268,
       "qty": 265.55023923444975,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -534,24 +534,24 @@
       "best_price_inr": 11.303999999999998,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 1.778124401913114
+      "unrealised_pnl_inr": -7.772124401914057
     },
     {
       "symbol": "SOXSBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4536.0,
-      "current_price_inr": 4536.0,
+      "current_price_inr": 4549.5,
       "qty": 0.6607142857142857,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4672.08,
       "stop_loss_price_inr": 4467.96,
       "trailing_stop_inr": 4467.96,
-      "best_price_inr": 4536.0,
+      "best_price_inr": 4549.5,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": 5.9137232142857155
     }
   ],
   "strategy_stats": {
@@ -566,14 +566,14 @@
   },
   "session_start": "2026-12-08T13:40:26+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-08T13:49:40+00:00",
+  "updated_at": "2026-12-08T13:51:22+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 775.39,
-    "equity_inr": 9765.47,
+    "equity_inr": 9774.7,
     "realised_pnl_inr": -224.61,
-    "unrealised_pnl_inr": -0.93,
-    "total_pnl_inr": -234.53,
+    "unrealised_pnl_inr": 8.31,
+    "total_pnl_inr": -225.3,
     "total_fees_inr": 303.53,
     "peak_equity_inr": 10000.0
   },
@@ -585,6 +585,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-08T13:49:40+00:00",
+  "last_scan": "2026-12-08T13:51:22+00:00",
   "peak_equity_inr": 10000.0
 }
