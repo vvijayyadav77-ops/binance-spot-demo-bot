@@ -1,15 +1,15 @@
-// ==========================================
-// BINANCE THREE STRATEGY DASHBOARD
-// ==========================================
+const DATA_URL = "./data/trading_data.json";
 
-const DATA_URL = "data/trading_data.json";
+const REFRESH_INTERVAL = 1000;
+
+let lastSuccessfulUpdate = null;
 
 
-// ==========================================
-// FORMAT FUNCTIONS
-// ==========================================
+// =====================================
+// FORMATTERS
+// =====================================
 
-const money = (value) => {
+function money(value) {
 
     return "₹" + Number(value || 0).toLocaleString(
         "en-IN",
@@ -19,437 +19,485 @@ const money = (value) => {
         }
     );
 
-};
+}
 
 
-const number = (value) => {
+function number(value) {
 
-    return Number(value || 0).toLocaleString(
-        "en-IN",
-        {
-            maximumFractionDigits: 6
-        }
-    );
-
-};
-
-
-function element(id) {
-
-    return document.getElementById(id);
+    return Number(value || 0).toFixed(2);
 
 }
 
 
-function setText(id, value) {
+function setPNL(element, value) {
 
-    const node = element(id);
+    const el = document.getElementById(element);
 
-    if (node) {
+    if (!el) return;
 
-        node.textContent = value;
+    el.textContent = money(value);
 
-    }
-
-}
-
-
-// ==========================================
-// PROFIT / LOSS COLOR
-// ==========================================
-
-function setProfitColor(node, value) {
-
-    if (!node) return;
-
-    node.classList.remove(
+    el.classList.remove(
         "positive",
         "negative"
     );
 
-    if (Number(value) > 0) {
+    el.classList.add(
+        value >= 0 ? "positive" : "negative"
+    );
 
-        node.classList.add("positive");
+}
 
+
+function formatTime(value) {
+
+    if (!value) return "--";
+
+    const date = new Date(value);
+
+    if (isNaN(date.getTime())) {
+        return value;
     }
 
-    if (Number(value) < 0) {
-
-        node.classList.add("negative");
-
-    }
+    return date.toLocaleString("en-IN");
 
 }
 
 
-// ==========================================
-// SAFE TABLE CELL
-// ==========================================
+// =====================================
+// STATUS
+// =====================================
 
-function createCell(value) {
+function updateStatus(data) {
 
-    const td = document.createElement("td");
+    const status = data.bot_status || "UNKNOWN";
 
-    td.textContent = value ?? "—";
+    document.getElementById(
+        "botStatus"
+    ).textContent = status;
 
-    return td;
-
-}
-
-
-// ==========================================
-// ACCOUNT SUMMARY
-// ==========================================
-
-function updateAccount(account) {
-
-    setText(
-        "equity",
-        money(account.equity_inr)
+    const dot = document.getElementById(
+        "statusDot"
     );
 
-    setText(
-        "cash",
-        money(account.cash_inr)
-    );
+    dot.className = "dot";
 
-    setText(
-        "totalPnl",
-        money(account.total_pnl_inr)
-    );
+    if (status === "RUNNING") {
 
-    setText(
-        "realisedPnl",
-        money(account.realised_pnl_inr)
-    );
-
-    setText(
-        "unrealisedPnl",
-        money(account.unrealised_pnl_inr)
-    );
-
-    setText(
-        "fees",
-        money(account.total_fees_inr)
-    );
-
-
-    setProfitColor(
-        element("totalPnl"),
-        account.total_pnl_inr
-    );
-
-    setProfitColor(
-        element("realisedPnl"),
-        account.realised_pnl_inr
-    );
-
-    setProfitColor(
-        element("unrealisedPnl"),
-        account.unrealised_pnl_inr
-    );
-
-}
-
-
-// ==========================================
-// OPEN POSITIONS
-// ==========================================
-
-function updatePositions(positions, config) {
-
-    const body = element("positionsBody");
-
-    body.replaceChildren();
-
-
-    if (!positions || positions.length === 0) {
-
-        const tr = document.createElement("tr");
-
-        const td = createCell("No Open Positions");
-
-        td.colSpan = 9;
-
-        tr.appendChild(td);
-
-        body.appendChild(tr);
+        dot.classList.add("online");
 
     } else {
 
-        positions.forEach(position => {
-
-            const tr = document.createElement("tr");
-
-            const values = [
-
-                position.symbol,
-
-                position.strategy,
-
-                position.side,
-
-                money(position.entry_price_inr),
-
-                money(position.current_price_inr),
-
-                money(position.target_price_inr),
-
-                money(position.stop_loss_price_inr),
-
-                money(position.trailing_stop_inr),
-
-                money(position.unrealised_pnl_inr)
-
-            ];
-
-
-            values.forEach((value, index) => {
-
-                const td = createCell(value);
-
-                if (index === 8) {
-
-                    setProfitColor(
-                        td,
-                        position.unrealised_pnl_inr
-                    );
-
-                }
-
-                tr.appendChild(td);
-
-            });
-
-
-            body.appendChild(tr);
-
-        });
+        dot.classList.add("offline");
 
     }
 
+    document.getElementById(
+        "sessionStatus"
+    ).textContent = data.session_status || "--";
 
-    const maximum = config?.max_open_positions || 3;
+}
 
-    setText(
-        "positionCount",
-        positions.length + " / " + maximum
+
+// =====================================
+// ACCOUNT
+// =====================================
+
+function updateAccount(data) {
+
+    const account = data.account || {};
+
+    document.getElementById(
+        "equity"
+    ).textContent = money(
+        account.equity_inr
+    );
+
+    document.getElementById(
+        "cash"
+    ).textContent = money(
+        account.cash_inr
+    );
+
+    setPNL(
+        "totalPnl",
+        account.total_pnl_inr
+    );
+
+    setPNL(
+        "realisedPnl",
+        account.realised_pnl_inr
+    );
+
+    setPNL(
+        "unrealisedPnl",
+        account.unrealised_pnl_inr
+    );
+
+    document.getElementById(
+        "fees"
+    ).textContent = money(
+        account.total_fees_inr
     );
 
 }
 
 
-// ==========================================
-// STRATEGY PERFORMANCE
-// ==========================================
+// =====================================
+// PROFIT SHIELD
+// =====================================
 
-function updateStrategies(stats) {
+function updateShield(data) {
 
-    const strategies = [
+    const account = data.account || {};
 
-        {
-            key: "momentum",
-            trades: "momentumTrades",
-            pnl: "momentumPnl"
-        },
+    const config = data.config || {};
 
-        {
-            key: "reversal",
-            trades: "reversalTrades",
-            pnl: "reversalPnl"
-        },
+    const peak = Number(
+        account.peak_equity_inr || 0
+    );
 
-        {
-            key: "bearish",
-            trades: "bearishTrades",
-            pnl: "bearishPnl"
-        }
+    const equity = Number(
+        account.equity_inr || 0
+    );
 
-    ];
+    document.getElementById(
+        "peakEquity"
+    ).textContent = money(peak);
 
+    let drawdown = 0;
 
-    strategies.forEach(strategy => {
+    if (peak > 0) {
 
-        const data = stats?.[strategy.key] || {};
+        drawdown = (
+            (peak - equity) / peak
+        ) * 100;
 
-        const trades = Number(data.trades || 0);
+    }
 
-        const pnl = Number(
-            data.realised_pnl_inr || 0
-        );
+    document.getElementById(
+        "drawdown"
+    ).textContent = number(
+        Math.max(0, drawdown)
+    ) + "%";
 
+    const positions = data.positions || [];
 
-        setText(
-            strategy.trades,
-            trades
-        );
+    const protectedCount = positions.filter(
+        p => p.profit_shield_active === true
+    ).length;
 
-        setText(
-            strategy.pnl,
-            money(pnl)
-        );
+    document.getElementById(
+        "protectedPositions"
+    ).textContent = protectedCount;
 
+    const shield = document.getElementById(
+        "shieldStatus"
+    );
 
-        setProfitColor(
-            element(strategy.pnl),
-            pnl
-        );
+    shield.textContent = config.profit_shield
+        ? "ACTIVE"
+        : "INACTIVE";
 
-    });
+    shield.className = config.profit_shield
+        ? "badge green"
+        : "badge red";
+
+    // Python bot currently publishes BTC trend
+    // only if market fields are added to JSON.
+
+    const btc = document.getElementById(
+        "btcTrend"
+    );
+
+    const btcMode = data.market?.btc_trend;
+
+    if (btcMode) {
+
+        btc.textContent = btcMode;
+
+        btc.className =
+            btcMode === "BEARISH"
+                ? "negative"
+                : "positive";
+
+    } else {
+
+        btc.textContent = "DATA UNAVAILABLE";
+
+    }
 
 }
 
 
-// ==========================================
-// RECENT TRADES
-// ==========================================
+// =====================================
+// OPEN POSITIONS
+// =====================================
 
-function updateTrades(trades) {
+function updatePositions(data) {
 
-    const body = element("tradesBody");
+    const positions = data.positions || [];
 
-    body.replaceChildren();
+    const config = data.config || {};
 
+    const maxPositions =
+        config.max_open_positions || 3;
 
-    if (!trades || trades.length === 0) {
+    document.getElementById(
+        "positionCount"
+    ).textContent =
+        positions.length + " / " + maxPositions;
 
-        const tr = document.createElement("tr");
+    const tbody = document.getElementById(
+        "positionsBody"
+    );
 
-        const td = createCell("No Trades Yet");
+    if (positions.length === 0) {
 
-        td.colSpan = 8;
-
-        tr.appendChild(td);
-
-        body.appendChild(tr);
+        tbody.innerHTML = `
+            <tr>
+                <td colspan="9">
+                    No Open Positions
+                </td>
+            </tr>
+        `;
 
         return;
 
     }
 
+    tbody.innerHTML = positions.map(p => {
 
-    trades.slice(-30).reverse().forEach(trade => {
+        const pnl = Number(
+            p.unrealised_pnl_inr || 0
+        );
 
-        const tr = document.createElement("tr");
+        const locked = Number(
+            p.locked_profit_pct || 0
+        );
 
+        return `
 
-        const values = [
+        <tr>
 
-            trade.time,
+            <td><strong>${escapeHTML(p.symbol)}</strong></td>
 
-            trade.symbol,
+            <td>${escapeHTML(p.strategy)}</td>
 
-            trade.strategy,
+            <td>
+                <span class="strategy-tag bullish">
+                    LONG
+                </span>
+            </td>
 
-            trade.side,
+            <td>${money(p.entry_price_inr)}</td>
 
-            money(trade.entry_price_inr),
+            <td>${money(p.current_price_inr)}</td>
 
-            money(trade.exit_price_inr),
+            <td>${money(p.target_price_inr)}</td>
 
-            money(trade.net_pnl_inr),
+            <td>${money(p.stop_loss_price_inr)}</td>
 
-            trade.reason
+            <td>${money(p.trailing_stop_inr)}</td>
 
-        ];
+            <td>
+                ${locked > 0
+                    ? number(locked) + "%"
+                    : "Not Locked"}
+            </td>
 
+            <td class="${pnl >= 0 ? "positive" : "negative"}">
+                ${money(pnl)}
+            </td>
 
-        values.forEach((value, index) => {
+        </tr>
 
-            const td = createCell(value);
+        `;
 
-            if (index === 6) {
-
-                setProfitColor(
-                    td,
-                    trade.net_pnl_inr
-                );
-
-            }
-
-            tr.appendChild(td);
-
-        });
-
-
-        body.appendChild(tr);
-
-    });
+    }).join("");
 
 }
 
 
-// ==========================================
-// BOT INFORMATION
-// ==========================================
+// =====================================
+// STRATEGIES
+// =====================================
 
-function updateBotInfo(data) {
+function updateStrategies(data) {
 
-    setText(
-        "lastUpdate",
-        data.updated_at || "--"
+    const stats = data.strategy_stats || {};
+
+    const momentum = stats.momentum || {};
+
+    const reversal = stats.reversal || {};
+
+    document.getElementById(
+        "momentumTrades"
+    ).textContent = momentum.trades || 0;
+
+    document.getElementById(
+        "reversalTrades"
+    ).textContent = reversal.trades || 0;
+
+    setPNL(
+        "momentumPnl",
+        momentum.realised_pnl_inr
     );
 
-    setText(
-        "lastScan",
-        data.last_scan || "--"
+    setPNL(
+        "reversalPnl",
+        reversal.realised_pnl_inr
     );
 
-    setText(
-        "marketMode",
-        "SPOT + SIMULATED SHORT"
+}
+
+
+// =====================================
+// RECENT TRADES
+// =====================================
+
+function updateTrades(data) {
+
+    const trades = [
+        ...(data.trades || [])
+    ].reverse().slice(0, 30);
+
+    const tbody = document.getElementById(
+        "tradesBody"
     );
 
-    setText(
-        "sessionStatus",
-        data.session_status || "--"
-    );
+    if (trades.length === 0) {
 
+        tbody.innerHTML = `
+            <tr>
+                <td colspan="8">No Trades Yet</td>
+            </tr>
+        `;
 
-    const status = data.bot_status || "UNKNOWN";
-
-    setText(
-        "botStatus",
-        status
-    );
-
-
-    const dot = element("statusDot");
-
-    if (dot) {
-
-        dot.className = "dot";
-
-        if (status === "RUNNING") {
-
-            dot.classList.add("online");
-
-        } else {
-
-            dot.classList.add("offline");
-
-        }
+        return;
 
     }
 
+    tbody.innerHTML = trades.map(t => {
+
+        const pnl = Number(
+            t.net_pnl_inr || 0
+        );
+
+        return `
+
+        <tr>
+
+            <td>${formatTime(t.time)}</td>
+
+            <td><strong>${escapeHTML(t.symbol)}</strong></td>
+
+            <td>${escapeHTML(t.strategy)}</td>
+
+            <td>${escapeHTML(t.side)}</td>
+
+            <td>${money(t.entry_price_inr)}</td>
+
+            <td>${money(t.exit_price_inr)}</td>
+
+            <td class="${pnl >= 0 ? "positive" : "negative"}">
+                ${money(pnl)}
+            </td>
+
+            <td>${escapeHTML(t.reason)}</td>
+
+        </tr>
+
+        `;
+
+    }).join("");
+
 }
 
 
-// ==========================================
-// MAIN DATA REFRESH
-// ==========================================
+// =====================================
+// BOT INFORMATION
+// =====================================
 
-async function refreshDashboard() {
+function updateInformation(data) {
+
+    document.getElementById(
+        "lastUpdate"
+    ).textContent = formatTime(
+        data.updated_at
+    );
+
+    document.getElementById(
+        "lastScan"
+    ).textContent = formatTime(
+        data.last_scan
+    );
+
+    document.getElementById(
+        "maxPositions"
+    ).textContent =
+        data.config?.max_open_positions || 3;
+
+}
+
+
+// =====================================
+// SAFE HTML
+// =====================================
+
+function escapeHTML(value) {
+
+    return String(value ?? "").replace(
+        /[&<>"']/g,
+        char => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        })[char]
+    );
+
+}
+
+
+// =====================================
+// MAIN DASHBOARD
+// =====================================
+
+function renderDashboard(data) {
+
+    updateStatus(data);
+
+    updateAccount(data);
+
+    updateShield(data);
+
+    updatePositions(data);
+
+    updateStrategies(data);
+
+    updateTrades(data);
+
+    updateInformation(data);
+
+}
+
+
+// =====================================
+// FETCH DATA
+// =====================================
+
+async function loadDashboard() {
 
     try {
 
         const response = await fetch(
-            DATA_URL + "?cache=" + Date.now(),
+            DATA_URL + "?t=" + Date.now(),
             {
                 cache: "no-store"
             }
         );
-
 
         if (!response.ok) {
 
@@ -459,66 +507,41 @@ async function refreshDashboard() {
 
         }
 
-
         const data = await response.json();
 
+        renderDashboard(data);
 
-        updateAccount(
-            data.account || {}
-        );
+        lastSuccessfulUpdate = Date.now();
 
+    }
 
-        updatePositions(
-            data.positions || [],
-            data.config || {}
-        );
-
-
-        updateStrategies(
-            data.strategy_stats || {}
-        );
-
-
-        updateTrades(
-            data.trades || []
-        );
-
-
-        updateBotInfo(data);
-
-
-    } catch (error) {
+    catch (error) {
 
         console.error(
             "Dashboard Error:",
             error
         );
 
-        setText(
-            "botStatus",
-            "DATA UNAVAILABLE"
-        );
+        document.getElementById(
+            "botStatus"
+        ).textContent = "DATA CONNECTION ERROR";
 
-        const dot = element("statusDot");
-
-        if (dot) {
-
-            dot.className = "dot offline";
-
-        }
+        document.getElementById(
+            "statusDot"
+        ).className = "dot offline";
 
     }
 
 }
 
 
-// ==========================================
+// =====================================
 // AUTO REFRESH
-// ==========================================
+// =====================================
 
-refreshDashboard();
+loadDashboard();
 
 setInterval(
-    refreshDashboard,
-    1000
+    loadDashboard,
+    REFRESH_INTERVAL
 );
