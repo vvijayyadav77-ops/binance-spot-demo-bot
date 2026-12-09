@@ -836,7 +836,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 40112.1,
-      "current_price_inr": 40509.9,
+      "current_price_inr": 40557.6,
       "qty": 0.07471560950436403,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -846,24 +846,24 @@
       "best_price_inr": 40660.2,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 26.69514759137539
+      "unrealised_pnl_inr": 30.25551823015998
     },
     {
       "symbol": "HYPEUSDT",
       "side": "LONG",
       "strategy": "reversal",
       "entry_price_inr": 5331.6,
-      "current_price_inr": 5454.9,
+      "current_price_inr": 5470.2,
       "qty": 0.5621201890614449,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 5491.548000000001,
       "stop_loss_price_inr": 5251.626,
-      "trailing_stop_inr": 5413.98825,
-      "best_price_inr": 5454.9,
+      "trailing_stop_inr": 5429.1735,
+      "best_price_inr": 5470.2,
       "profit_shield_active": true,
-      "locked_profit_pct": 1.0,
-      "unrealised_pnl_inr": 66.24310989196447
+      "locked_profit_pct": 1.5,
+      "unrealised_pnl_inr": 74.83494834571205
     }
   ],
   "strategy_stats": {
@@ -878,16 +878,16 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T07:45:32+00:00",
+  "updated_at": "2026-12-09T07:47:34+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1278.75,
-    "equity_inr": 10367.76,
+    "equity_inr": 10379.91,
     "realised_pnl_inr": 278.75,
-    "unrealised_pnl_inr": 98.01,
-    "total_pnl_inr": 367.76,
+    "unrealised_pnl_inr": 110.16,
+    "total_pnl_inr": 379.91,
     "total_fees_inr": 460.11,
-    "peak_equity_inr": 10378.78
+    "peak_equity_inr": 10379.91
   },
   "config": {
     "max_coins": 100,
@@ -897,6 +897,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T07:45:32+00:00",
-  "peak_equity_inr": 10378.782084978091
+  "last_scan": "2026-12-09T07:47:34+00:00",
+  "peak_equity_inr": 10379.91095819037
 }
