@@ -870,16 +870,16 @@
       "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
-  "cash_inr": 7351.156074209459,
+  "cash_inr": 1351.156074209459,
   "realised_pnl_inr": 351.15607420946077,
-  "total_fees_inr": 484.19528057424225,
+  "total_fees_inr": 490.19528057424225,
   "positions": [
     {
       "symbol": "PAXGUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 337845.60000000003,
-      "current_price_inr": 338853.6,
+      "current_price_inr": 338681.7,
       "qty": 0.008870916181829806,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -889,7 +889,41 @@
       "best_price_inr": 338853.6,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 5.935941627772644
+      "unrealised_pnl_inr": 4.412556046608067
+    },
+    {
+      "symbol": "FETUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 7.335,
+      "current_price_inr": 7.335,
+      "qty": 408.58895705521473,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 7.5550500000000005,
+      "stop_loss_price_inr": 7.224975,
+      "trailing_stop_inr": 7.224975,
+      "best_price_inr": 7.335,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "ALGOUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 8.514000000000001,
+      "current_price_inr": 8.514000000000001,
+      "qty": 352.0084566596194,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 8.769420000000002,
+      "stop_loss_price_inr": 8.38629,
+      "trailing_stop_inr": 8.38629,
+      "best_price_inr": 8.514000000000001,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -904,15 +938,15 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T10:08:44+00:00",
+  "updated_at": "2026-12-09T10:10:47+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 7351.16,
-    "equity_inr": 10354.09,
+    "cash_inr": 1351.16,
+    "equity_inr": 10340.57,
     "realised_pnl_inr": 351.16,
-    "unrealised_pnl_inr": 5.94,
-    "total_pnl_inr": 354.09,
-    "total_fees_inr": 484.2,
+    "unrealised_pnl_inr": -1.58,
+    "total_pnl_inr": 340.57,
+    "total_fees_inr": 490.2,
     "peak_equity_inr": 10426.09
   },
   "config": {
@@ -923,6 +957,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T10:08:44+00:00",
+  "last_scan": "2026-12-09T10:10:47+00:00",
   "peak_equity_inr": 10426.09107509473
 }
