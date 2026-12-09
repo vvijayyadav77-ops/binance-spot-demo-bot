@@ -810,23 +810,57 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 7278.752837069043,
+  "cash_inr": 1278.7528370690434,
   "realised_pnl_inr": 278.75283706904537,
-  "total_fees_inr": 454.1077898463739,
+  "total_fees_inr": 460.1077898463739,
   "positions": [
     {
       "symbol": "TAOUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13365.0,
-      "current_price_inr": 13365.0,
+      "current_price_inr": 13374.0,
       "qty": 0.22424242424242424,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 13765.95,
       "stop_loss_price_inr": 13164.525,
       "trailing_stop_inr": 13164.525,
-      "best_price_inr": 13365.0,
+      "best_price_inr": 13374.0,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -0.9808363636363637
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 40112.1,
+      "current_price_inr": 40112.1,
+      "qty": 0.07471560950436403,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 41315.462999999996,
+      "stop_loss_price_inr": 39510.4185,
+      "trailing_stop_inr": 39510.4185,
+      "best_price_inr": 40112.1,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "side": "LONG",
+      "strategy": "reversal",
+      "entry_price_inr": 5331.6,
+      "current_price_inr": 5331.6,
+      "qty": 0.5621201890614449,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 5491.548000000001,
+      "stop_loss_price_inr": 5251.626,
+      "trailing_stop_inr": 5251.626,
+      "best_price_inr": 5331.6,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": -2.997
@@ -844,15 +878,15 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T05:24:20+00:00",
+  "updated_at": "2026-12-09T05:26:21+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 7278.75,
-    "equity_inr": 10272.76,
+    "cash_inr": 1278.75,
+    "equity_inr": 10262.78,
     "realised_pnl_inr": 278.75,
-    "unrealised_pnl_inr": -3.0,
-    "total_pnl_inr": 272.76,
-    "total_fees_inr": 454.11,
+    "unrealised_pnl_inr": -6.97,
+    "total_pnl_inr": 262.78,
+    "total_fees_inr": 460.11,
     "peak_equity_inr": 10378.78
   },
   "config": {
@@ -863,6 +897,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T05:24:20+00:00",
+  "last_scan": "2026-12-09T05:26:21+00:00",
   "peak_equity_inr": 10378.782084978091
 }
