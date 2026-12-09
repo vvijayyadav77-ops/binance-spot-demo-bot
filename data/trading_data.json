@@ -939,17 +939,17 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11919.6,
-      "current_price_inr": 12064.500000000002,
+      "current_price_inr": 12078.900000000001,
       "qty": 0.25143461189972816,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 12277.188,
       "stop_loss_price_inr": 11740.806,
-      "trailing_stop_inr": 11974.016250000002,
-      "best_price_inr": 12064.500000000002,
+      "trailing_stop_inr": 11988.308250000002,
+      "best_price_inr": 12078.900000000001,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 33.39944238900671
+      "unrealised_pnl_inr": 37.01648014195135
     },
     {
       "symbol": "PEPEUSDT",
@@ -998,16 +998,16 @@
   },
   "session_start": "2026-12-09T11:32:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T14:53:51+00:00",
+  "updated_at": "2026-12-09T14:55:41+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1621.19,
-    "equity_inr": 10695.18,
+    "equity_inr": 10698.79,
     "realised_pnl_inr": 621.19,
-    "unrealised_pnl_inr": 82.98,
-    "total_pnl_inr": 695.18,
+    "unrealised_pnl_inr": 86.6,
+    "total_pnl_inr": 698.79,
     "total_fees_inr": 520.48,
-    "peak_equity_inr": 10695.18
+    "peak_equity_inr": 10698.79
   },
   "config": {
     "max_coins": 100,
@@ -1017,6 +1017,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T14:53:51+00:00",
-  "peak_equity_inr": 10695.175071379888
+  "last_scan": "2026-12-09T14:55:41+00:00",
+  "peak_equity_inr": 10698.792109132834
 }
