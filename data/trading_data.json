@@ -914,7 +914,7 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T09:46:15+00:00",
+  "updated_at": "2026-12-09T09:48:17+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1378.09,
@@ -933,6 +933,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T09:46:15+00:00",
+  "last_scan": "2026-12-09T09:48:17+00:00",
   "peak_equity_inr": 10426.09107509473
 }
