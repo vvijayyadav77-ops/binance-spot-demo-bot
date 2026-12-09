@@ -844,35 +844,42 @@
       "net_pnl_inr": 11.133085148870293,
       "fees_inr": 6.0141472323812515,
       "reason": "Profit Shield - Trailing Stop"
+    },
+    {
+      "time": "2026-12-09T10:02:37+00:00",
+      "symbol": "TAOUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 13365.0,
+      "exit_price_inr": 13347.000000000002,
+      "gross_pnl_inr": -4.0363636363632285,
+      "net_pnl_inr": -10.029327272726865,
+      "fees_inr": 5.992963636363637,
+      "reason": "BTC Crash Protection - Weak Coin"
+    },
+    {
+      "time": "2026-12-09T10:02:37+00:00",
+      "symbol": "SOLUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 5436.0,
+      "exit_price_inr": 5416.2,
+      "gross_pnl_inr": -10.916225165563015,
+      "net_pnl_inr": -16.90230894039745,
+      "fees_inr": 5.986083774834437,
+      "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
-  "cash_inr": 1378.0877104225829,
-  "realised_pnl_inr": 378.0877104225851,
-  "total_fees_inr": 478.2162331630442,
+  "cash_inr": 7351.156074209459,
+  "realised_pnl_inr": 351.15607420946077,
+  "total_fees_inr": 484.19528057424225,
   "positions": [
-    {
-      "symbol": "TAOUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 13365.0,
-      "current_price_inr": 13374.0,
-      "qty": 0.22424242424242424,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 13765.95,
-      "stop_loss_price_inr": 13164.525,
-      "trailing_stop_inr": 13164.525,
-      "best_price_inr": 13472.999999999998,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -0.9808363636363637
-    },
     {
       "symbol": "PAXGUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 337845.60000000003,
-      "current_price_inr": 338371.2,
+      "current_price_inr": 338412.6,
       "qty": 0.008870916181829806,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -882,30 +889,13 @@
       "best_price_inr": 338427.9,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 1.66089099162437
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 5436.0,
-      "current_price_inr": 5411.7,
-      "qty": 0.5513245033112583,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 5599.08,
-      "stop_loss_price_inr": 5354.46,
-      "trailing_stop_inr": 5354.46,
-      "best_price_inr": 5436.0,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -16.380788245033212
+      "unrealised_pnl_inr": 2.0277796656218863
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 60,
-      "realised_pnl_inr": 670.8474753422677
+      "trades": 62,
+      "realised_pnl_inr": 643.9158391291434
     },
     "reversal": {
       "trades": 1,
@@ -914,15 +904,15 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T10:00:35+00:00",
+  "updated_at": "2026-12-09T10:02:37+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1378.09,
-    "equity_inr": 10353.39,
-    "realised_pnl_inr": 378.09,
-    "unrealised_pnl_inr": -15.7,
-    "total_pnl_inr": 353.39,
-    "total_fees_inr": 478.22,
+    "cash_inr": 7351.16,
+    "equity_inr": 10350.18,
+    "realised_pnl_inr": 351.16,
+    "unrealised_pnl_inr": 2.03,
+    "total_pnl_inr": 350.18,
+    "total_fees_inr": 484.2,
     "peak_equity_inr": 10426.09
   },
   "config": {
@@ -933,6 +923,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T10:00:35+00:00",
+  "last_scan": "2026-12-09T10:02:37+00:00",
   "peak_equity_inr": 10426.09107509473
 }
