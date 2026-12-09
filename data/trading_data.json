@@ -678,9 +678,9 @@
       "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
-  "cash_inr": 4281.1916657392085,
+  "cash_inr": 1281.1916657392085,
   "realised_pnl_inr": 281.1916657392113,
-  "total_fees_inr": 391.077198083281,
+  "total_fees_inr": 394.077198083281,
   "positions": [
     {
       "symbol": "JSTUSDT",
@@ -715,6 +715,23 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": -3.326402916554205
+    },
+    {
+      "symbol": "ENAUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 10.017,
+      "current_price_inr": 10.017,
+      "qty": 299.1913746630728,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 10.31751,
+      "stop_loss_price_inr": 9.866745,
+      "trailing_stop_inr": 9.866745,
+      "best_price_inr": 10.017,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -729,15 +746,15 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T01:15:52+00:00",
+  "updated_at": "2026-12-09T01:17:47+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 4281.19,
-    "equity_inr": 10271.91,
+    "cash_inr": 1281.19,
+    "equity_inr": 10265.92,
     "realised_pnl_inr": 281.19,
-    "unrealised_pnl_inr": -3.28,
-    "total_pnl_inr": 271.91,
-    "total_fees_inr": 391.08,
+    "unrealised_pnl_inr": -6.28,
+    "total_pnl_inr": 265.92,
+    "total_fees_inr": 394.08,
     "peak_equity_inr": 10302.87
   },
   "config": {
@@ -748,6 +765,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T01:15:52+00:00",
+  "last_scan": "2026-12-09T01:17:47+00:00",
   "peak_equity_inr": 10302.871448071346
 }
