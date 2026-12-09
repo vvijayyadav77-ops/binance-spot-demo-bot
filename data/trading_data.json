@@ -750,16 +750,16 @@
       "reason": "Take Profit"
     }
   ],
-  "cash_inr": 7380.577508088831,
+  "cash_inr": 4380.577508088831,
   "realised_pnl_inr": 380.57750808883225,
-  "total_fees_inr": 424.1947014289763,
+  "total_fees_inr": 427.1947014289763,
   "positions": [
     {
       "symbol": "USD1USDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9829,
-      "current_price_inr": 89.9811,
+      "current_price_inr": 89.9802,
       "qty": 33.30632820235845,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -769,7 +769,24 @@
       "best_price_inr": 89.9919,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -3.056891439373578
+      "unrealised_pnl_inr": -3.086837159060367
+    },
+    {
+      "symbol": "PORTALUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 1.5795,
+      "current_price_inr": 1.5795,
+      "qty": 1897.4358974358975,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 1.626885,
+      "stop_loss_price_inr": 1.5558074999999998,
+      "trailing_stop_inr": 1.5558074999999998,
+      "best_price_inr": 1.5795,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -784,15 +801,15 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T03:39:03+00:00",
+  "updated_at": "2026-12-09T03:40:57+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 7380.58,
-    "equity_inr": 10374.52,
+    "cash_inr": 4380.58,
+    "equity_inr": 10368.49,
     "realised_pnl_inr": 380.58,
-    "unrealised_pnl_inr": -3.06,
-    "total_pnl_inr": 374.52,
-    "total_fees_inr": 424.19,
+    "unrealised_pnl_inr": -6.08,
+    "total_pnl_inr": 368.49,
+    "total_fees_inr": 427.19,
     "peak_equity_inr": 10374.52
   },
   "config": {
@@ -803,6 +820,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T03:39:03+00:00",
+  "last_scan": "2026-12-09T03:40:57+00:00",
   "peak_equity_inr": 10374.520616649457
 }
