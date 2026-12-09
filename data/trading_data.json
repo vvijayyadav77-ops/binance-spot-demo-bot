@@ -956,34 +956,34 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 0.0003303,
-      "current_price_inr": 0.0003348,
+      "current_price_inr": 0.0003357,
       "qty": 9073569.482288828,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 0.000340209,
       "stop_loss_price_inr": 0.0003253455,
-      "trailing_stop_inr": 0.00033228900000000004,
-      "best_price_inr": 0.0003348,
+      "trailing_stop_inr": 0.00033318225,
+      "best_price_inr": 0.0003357,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 37.79323160762944
+      "locked_profit_pct": 0.6,
+      "unrealised_pnl_inr": 45.95127792915503
     },
     {
       "symbol": "SOLUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 5649.3,
-      "current_price_inr": 5677.2,
+      "current_price_inr": 5688.0,
       "qty": 0.5305082045563166,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 5818.779,
       "stop_loss_price_inr": 5564.5605000000005,
       "trailing_stop_inr": 5564.5605000000005,
-      "best_price_inr": 5677.2,
+      "best_price_inr": 5688.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 11.789377728213921
+      "unrealised_pnl_inr": 17.51313684881303
     }
   ],
   "strategy_stats": {
@@ -998,16 +998,16 @@
   },
   "session_start": "2026-12-09T11:32:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T14:55:41+00:00",
+  "updated_at": "2026-12-09T14:57:26+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1621.19,
-    "equity_inr": 10698.79,
+    "equity_inr": 10712.67,
     "realised_pnl_inr": 621.19,
-    "unrealised_pnl_inr": 86.6,
-    "total_pnl_inr": 698.79,
+    "unrealised_pnl_inr": 100.48,
+    "total_pnl_inr": 712.67,
     "total_fees_inr": 520.48,
-    "peak_equity_inr": 10698.79
+    "peak_equity_inr": 10712.67
   },
   "config": {
     "max_coins": 100,
@@ -1017,6 +1017,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T14:55:41+00:00",
-  "peak_equity_inr": 10698.792109132834
+  "last_scan": "2026-12-09T14:57:26+00:00",
+  "peak_equity_inr": 10712.673914574958
 }
