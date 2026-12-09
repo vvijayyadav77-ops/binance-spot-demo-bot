@@ -1047,7 +1047,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9361,
-      "current_price_inr": 89.91539999999999,
+      "current_price_inr": 89.91810000000001,
       "qty": 33.32365979845691,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1057,14 +1057,14 @@
       "best_price_inr": 89.9451,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -3.686109958070398
+      "unrealised_pnl_inr": -3.596226050495402
     },
     {
       "symbol": "UUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 90.036,
-      "current_price_inr": 90.027,
+      "current_price_inr": 90.018,
       "qty": 33.286685325869655,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1074,7 +1074,7 @@
       "best_price_inr": 90.045,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -3.2962805877649055
+      "unrealised_pnl_inr": -3.595561175529811
     },
     {
       "symbol": "ONDOUSDT",
@@ -1106,14 +1106,14 @@
   },
   "session_start": "2026-12-09T19:46:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T23:30:28+00:00",
+  "updated_at": "2026-12-09T23:32:20+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1591.39,
-    "equity_inr": 10568.53,
+    "equity_inr": 10568.32,
     "realised_pnl_inr": 591.39,
-    "unrealised_pnl_inr": -13.85,
-    "total_pnl_inr": 568.53,
+    "unrealised_pnl_inr": -14.06,
+    "total_pnl_inr": 568.32,
     "total_fees_inr": 574.48,
     "peak_equity_inr": 10770.94
   },
@@ -1125,6 +1125,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T23:30:28+00:00",
+  "last_scan": "2026-12-09T23:32:20+00:00",
   "peak_equity_inr": 10770.940912046472
 }
