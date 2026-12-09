@@ -904,35 +904,30 @@
       "net_pnl_inr": 54.136252642705905,
       "fees_inr": 6.057193446088794,
       "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-09T13:26:38+00:00",
+      "symbol": "HYPEUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 5532.3,
+      "exit_price_inr": 5777.099999999999,
+      "gross_pnl_inr": 132.61493411420165,
+      "net_pnl_inr": 126.48531918008744,
+      "fees_inr": 6.129614934114201,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 1397.8684835956592,
-  "realised_pnl_inr": 397.8684835956609,
-  "total_fees_inr": 508.251048751806,
+  "cash_inr": 1524.3538027757468,
+  "realised_pnl_inr": 524.3538027757484,
+  "total_fees_inr": 514.3806636859202,
   "positions": [
-    {
-      "symbol": "HYPEUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 5532.3,
-      "current_price_inr": 5683.5,
-      "qty": 0.541727672035139,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 5698.269,
-      "stop_loss_price_inr": 5449.3155,
-      "trailing_stop_inr": 5640.873750000001,
-      "best_price_inr": 5683.5,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.5,
-      "unrealised_pnl_inr": 78.83031478770121
-    },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11919.6,
-      "current_price_inr": 11961.0,
+      "current_price_inr": 11953.8,
       "qty": 0.25143461189972816,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -942,14 +937,14 @@
       "best_price_inr": 12002.400000000001,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 7.401983539716005
+      "unrealised_pnl_inr": 5.5934646632434575
     },
     {
       "symbol": "WLDUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 18.342000000000002,
-      "current_price_inr": 18.612000000000002,
+      "current_price_inr": 18.684,
       "qty": 163.39548577036308,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -959,13 +954,30 @@
       "best_price_inr": 18.684,
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 41.07566437683997
+      "unrealised_pnl_inr": 52.8283748773305
+    },
+    {
+      "symbol": "PEPEUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 0.0003303,
+      "current_price_inr": 0.0003303,
+      "qty": 9073569.482288828,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 0.000340209,
+      "stop_loss_price_inr": 0.0003253455,
+      "trailing_stop_inr": 0.0003253455,
+      "best_price_inr": 0.0003303,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 65,
-      "realised_pnl_inr": 690.6282485153436
+      "trades": 66,
+      "realised_pnl_inr": 817.113567695431
     },
     "reversal": {
       "trades": 1,
@@ -974,16 +986,16 @@
   },
   "session_start": "2026-12-09T11:32:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T13:24:54+00:00",
+  "updated_at": "2026-12-09T13:26:38+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1397.87,
-    "equity_inr": 10516.18,
-    "realised_pnl_inr": 397.87,
-    "unrealised_pnl_inr": 127.31,
-    "total_pnl_inr": 516.18,
-    "total_fees_inr": 508.25,
-    "peak_equity_inr": 10525.94
+    "cash_inr": 1524.35,
+    "equity_inr": 10570.78,
+    "realised_pnl_inr": 524.35,
+    "unrealised_pnl_inr": 55.42,
+    "total_pnl_inr": 570.78,
+    "total_fees_inr": 514.38,
+    "peak_equity_inr": 10570.78
   },
   "config": {
     "max_coins": 100,
@@ -993,6 +1005,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T13:24:54+00:00",
-  "peak_equity_inr": 10525.944555837641
+  "last_scan": "2026-12-09T13:26:38+00:00",
+  "peak_equity_inr": 10570.77864231632
 }
