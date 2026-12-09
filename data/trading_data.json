@@ -819,7 +819,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13365.0,
-      "current_price_inr": 13446.0,
+      "current_price_inr": 13427.999999999998,
       "qty": 0.22424242424242424,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -829,14 +829,14 @@
       "best_price_inr": 13446.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 15.148472727272727
+      "unrealised_pnl_inr": 11.116145454545048
     },
     {
       "symbol": "BNBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 40112.1,
-      "current_price_inr": 40660.2,
+      "current_price_inr": 40478.4,
       "qty": 0.07471560950436403,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -846,7 +846,7 @@
       "best_price_inr": 40660.2,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 37.91367394377247
+      "unrealised_pnl_inr": 24.343959433687314
     },
     {
       "symbol": "HYPEUSDT",
@@ -878,14 +878,14 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T07:14:50+00:00",
+  "updated_at": "2026-12-09T07:16:52+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1278.75,
-    "equity_inr": 10361.77,
+    "equity_inr": 10344.16,
     "realised_pnl_inr": 278.75,
-    "unrealised_pnl_inr": 92.01,
-    "total_pnl_inr": 361.77,
+    "unrealised_pnl_inr": 74.41,
+    "total_pnl_inr": 344.16,
     "total_fees_inr": 460.11,
     "peak_equity_inr": 10378.78
   },
@@ -897,6 +897,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T07:14:50+00:00",
+  "last_scan": "2026-12-09T07:16:52+00:00",
   "peak_equity_inr": 10378.782084978091
 }
