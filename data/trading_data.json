@@ -915,7 +915,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 5532.3,
-      "current_price_inr": 5525.1,
+      "current_price_inr": 5519.7,
       "qty": 0.541727672035139,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -925,14 +925,14 @@
       "best_price_inr": 5537.7,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -6.89353879941425
+      "unrealised_pnl_inr": -9.815942898975306
     },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11919.6,
-      "current_price_inr": 11867.400000000001,
+      "current_price_inr": 11877.3,
       "qty": 0.25143461189972816,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -942,14 +942,14 @@
       "best_price_inr": 11929.500000000002,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -16.10876185442437
+      "unrealised_pnl_inr": -13.622048399275416
     },
     {
       "symbol": "WLDUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 18.342000000000002,
-      "current_price_inr": 18.279,
+      "current_price_inr": 18.261,
       "qty": 163.39548577036308,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -959,7 +959,7 @@
       "best_price_inr": 18.342000000000002,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -13.280621687929731
+      "unrealised_pnl_inr": -16.21879931305251
     }
   ],
   "strategy_stats": {
@@ -974,14 +974,14 @@
   },
   "session_start": "2026-12-09T11:32:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T12:09:55+00:00",
+  "updated_at": "2026-12-09T12:11:38+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1397.87,
-    "equity_inr": 10352.59,
+    "equity_inr": 10349.21,
     "realised_pnl_inr": 397.87,
-    "unrealised_pnl_inr": -36.28,
-    "total_pnl_inr": 352.59,
+    "unrealised_pnl_inr": -39.66,
+    "total_pnl_inr": 349.21,
     "total_fees_inr": 508.25,
     "peak_equity_inr": 10426.09
   },
@@ -993,6 +993,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T12:09:55+00:00",
+  "last_scan": "2026-12-09T12:11:38+00:00",
   "peak_equity_inr": 10426.09107509473
 }
