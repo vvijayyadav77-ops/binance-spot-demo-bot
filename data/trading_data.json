@@ -735,7 +735,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9829,
-      "current_price_inr": 89.9757,
+      "current_price_inr": 89.9784,
       "qty": 33.30632820235845,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -745,7 +745,7 @@
       "best_price_inr": 89.9919,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -3.236565757493839
+      "unrealised_pnl_inr": -3.146728598433945
     },
     {
       "symbol": "ESPUSDT",
@@ -777,14 +777,14 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T03:10:26+00:00",
+  "updated_at": "2026-12-09T03:12:21+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 4104.32,
-    "equity_inr": 10108.31,
+    "equity_inr": 10108.4,
     "realised_pnl_inr": 104.32,
-    "unrealised_pnl_inr": 10.0,
-    "total_pnl_inr": 108.31,
+    "unrealised_pnl_inr": 10.09,
+    "total_pnl_inr": 108.4,
     "total_fees_inr": 414.91,
     "peak_equity_inr": 10302.87
   },
@@ -796,6 +796,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T03:10:26+00:00",
+  "last_scan": "2026-12-09T03:12:21+00:00",
   "peak_equity_inr": 10302.871448071346
 }
