@@ -692,24 +692,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9829,
-      "current_price_inr": 89.982,
+      "current_price_inr": 89.98830000000001,
       "qty": 33.30632820235845,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 92.682387,
       "stop_loss_price_inr": 88.6331565,
       "trailing_stop_inr": 88.6331565,
-      "best_price_inr": 89.9874,
+      "best_price_inr": 89.98830000000001,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -3.0269457196867893
+      "unrealised_pnl_inr": -2.817325681879267
     },
     {
       "symbol": "SUIUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 53.297999999999995,
-      "current_price_inr": 53.297999999999995,
+      "current_price_inr": 53.244,
       "qty": 56.23100303951368,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -719,7 +719,7 @@
       "best_price_inr": 53.37,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -6.03043768996932
     }
   ],
   "strategy_stats": {
@@ -734,14 +734,14 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T00:45:13+00:00",
+  "updated_at": "2026-12-09T00:47:07+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1305.89,
-    "equity_inr": 10293.15,
+    "equity_inr": 10290.33,
     "realised_pnl_inr": 305.89,
-    "unrealised_pnl_inr": -3.74,
-    "total_pnl_inr": 293.15,
+    "unrealised_pnl_inr": -6.57,
+    "total_pnl_inr": 290.33,
     "total_fees_inr": 388.1,
     "peak_equity_inr": 10302.87
   },
@@ -753,6 +753,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T00:45:13+00:00",
+  "last_scan": "2026-12-09T00:47:07+00:00",
   "peak_equity_inr": 10302.871448071346
 }
