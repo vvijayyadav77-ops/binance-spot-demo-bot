@@ -819,7 +819,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13365.0,
-      "current_price_inr": 13356.0,
+      "current_price_inr": 13337.999999999998,
       "qty": 0.22424242424242424,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -829,14 +829,14 @@
       "best_price_inr": 13410.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -5.013163636363636
+      "unrealised_pnl_inr": -9.045490909091317
     },
     {
       "symbol": "BNBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 40112.1,
-      "current_price_inr": 40177.8,
+      "current_price_inr": 40124.7,
       "qty": 0.07471560950436403,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -846,14 +846,14 @@
       "best_price_inr": 40217.4,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 1.9069067288926056
+      "unrealised_pnl_inr": -2.056524736924877
     },
     {
       "symbol": "HYPEUSDT",
       "side": "LONG",
       "strategy": "reversal",
       "entry_price_inr": 5331.6,
-      "current_price_inr": 5319.9,
+      "current_price_inr": 5318.1,
       "qty": 0.5621201890614449,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -863,7 +863,7 @@
       "best_price_inr": 5343.3,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -9.567229405807295
+      "unrealised_pnl_inr": -10.578033929777176
     }
   ],
   "strategy_stats": {
@@ -878,14 +878,14 @@
   },
   "session_start": "2026-12-09T05:21:16+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T05:54:51+00:00",
+  "updated_at": "2026-12-09T05:56:54+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1278.75,
-    "equity_inr": 10257.08,
+    "equity_inr": 10248.07,
     "realised_pnl_inr": 278.75,
-    "unrealised_pnl_inr": -12.67,
-    "total_pnl_inr": 257.08,
+    "unrealised_pnl_inr": -21.68,
+    "total_pnl_inr": 248.07,
     "total_fees_inr": 460.11,
     "peak_equity_inr": 10378.78
   },
@@ -897,6 +897,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T05:54:51+00:00",
+  "last_scan": "2026-12-09T05:56:54+00:00",
   "peak_equity_inr": 10378.782084978091
 }
