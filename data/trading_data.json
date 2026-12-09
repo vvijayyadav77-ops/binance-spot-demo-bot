@@ -652,18 +652,30 @@
       "net_pnl_inr": 0.3629250527796053,
       "fees_inr": 6.003366291344124,
       "reason": "Profit Shield - Trailing Stop"
+    },
+    {
+      "time": "2026-12-09T00:07:04+00:00",
+      "symbol": "NMRUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 661.5,
+      "exit_price_inr": 694.8,
+      "gross_pnl_inr": 150.86938775510183,
+      "net_pnl_inr": 144.72151836734673,
+      "fees_inr": 6.147869387755102,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 1161.1733464600084,
-  "realised_pnl_inr": 161.17334646001004,
-  "total_fees_inr": 381.9510536195381,
+  "cash_inr": 1305.8948648273545,
+  "realised_pnl_inr": 305.89486482735674,
+  "total_fees_inr": 388.0989230072932,
   "positions": [
     {
       "symbol": "JSTUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13.276800000000001,
-      "current_price_inr": 13.263300000000001,
+      "current_price_inr": 13.2993,
       "qty": 225.73210412147503,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -673,47 +685,47 @@
       "best_price_inr": 13.3209,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -6.041336022234388
-    },
-    {
-      "symbol": "NMRUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 661.5,
-      "current_price_inr": 665.1,
-      "qty": 4.530612244897959,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 681.345,
-      "stop_loss_price_inr": 651.5775,
-      "trailing_stop_inr": 664.4797297297297,
-      "best_price_inr": 668.6999999999999,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 13.296893877551124
+      "unrealised_pnl_inr": 2.076893370390247
     },
     {
       "symbol": "USD1USDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9829,
-      "current_price_inr": 89.9829,
+      "current_price_inr": 89.9838,
       "qty": 33.30632820235845,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 92.682387,
       "stop_loss_price_inr": 88.6331565,
       "trailing_stop_inr": 88.6331565,
-      "best_price_inr": 89.9829,
+      "best_price_inr": 89.9838,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.9970000000000003
+      "unrealised_pnl_inr": -2.967054280313211
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 53.297999999999995,
+      "current_price_inr": 53.297999999999995,
+      "qty": 56.23100303951368,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 54.896939999999994,
+      "stop_loss_price_inr": 52.498529999999995,
+      "trailing_stop_inr": 52.498529999999995,
+      "best_price_inr": 53.297999999999995,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 45,
-      "realised_pnl_inr": 539.4139207990039
+      "trades": 46,
+      "realised_pnl_inr": 684.1354391663506
     },
     "reversal": {
       "trades": 0,
@@ -722,16 +734,16 @@
   },
   "session_start": "2026-12-08T22:51:49+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-09T00:05:10+00:00",
+  "updated_at": "2026-12-09T00:07:04+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1161.17,
-    "equity_inr": 10156.43,
-    "realised_pnl_inr": 161.17,
-    "unrealised_pnl_inr": 4.26,
-    "total_pnl_inr": 156.43,
-    "total_fees_inr": 381.95,
-    "peak_equity_inr": 10235.61
+    "cash_inr": 1305.89,
+    "equity_inr": 10293.01,
+    "realised_pnl_inr": 305.89,
+    "unrealised_pnl_inr": -3.89,
+    "total_pnl_inr": 293.01,
+    "total_fees_inr": 388.1,
+    "peak_equity_inr": 10293.01
   },
   "config": {
     "max_coins": 100,
@@ -741,6 +753,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-09T00:05:10+00:00",
-  "peak_equity_inr": 10235.609612177477
+  "last_scan": "2026-12-09T00:07:04+00:00",
+  "peak_equity_inr": 10293.007703917432
 }
