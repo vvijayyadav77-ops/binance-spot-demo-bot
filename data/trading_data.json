@@ -1071,7 +1071,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9361,
-      "current_price_inr": 89.9388,
+      "current_price_inr": 89.94149999999999,
       "qty": 33.32365979845691,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1081,14 +1081,14 @@
       "best_price_inr": 89.9451,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.9071160924254777
+      "unrealised_pnl_inr": -2.8172321848514272
     },
     {
       "symbol": "SOXSBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4211.1,
-      "current_price_inr": 4322.7,
+      "current_price_inr": 4309.2,
       "qty": 0.7116905321649925,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1098,14 +1098,14 @@
       "best_price_inr": 4322.7,
       "profit_shield_active": true,
       "locked_profit_pct": 1.5,
-      "unrealised_pnl_inr": 76.34823872622316
+      "unrealised_pnl_inr": 66.75002436417999
     },
     {
       "symbol": "AEROUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 29.951999999999998,
-      "current_price_inr": 29.907,
+      "current_price_inr": 29.898,
       "qty": 100.06009615384616,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1115,7 +1115,7 @@
       "best_price_inr": 30.015,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -7.49520162259597
+      "unrealised_pnl_inr": -8.394841947115234
     }
   ],
   "strategy_stats": {
@@ -1130,14 +1130,14 @@
   },
   "session_start": "2026-12-09T19:46:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T01:09:37+00:00",
+  "updated_at": "2026-12-10T01:11:29+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1542.64,
-    "equity_inr": 10599.59,
+    "equity_inr": 10589.18,
     "realised_pnl_inr": 542.64,
-    "unrealised_pnl_inr": 65.95,
-    "total_pnl_inr": 599.59,
+    "unrealised_pnl_inr": 55.54,
+    "total_pnl_inr": 589.18,
     "total_fees_inr": 586.44,
     "peak_equity_inr": 10770.94
   },
@@ -1149,6 +1149,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T01:09:37+00:00",
+  "last_scan": "2026-12-10T01:11:29+00:00",
   "peak_equity_inr": 10770.940912046472
 }
