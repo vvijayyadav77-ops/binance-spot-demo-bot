@@ -1124,34 +1124,34 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 90.027,
-      "current_price_inr": 90.027,
+      "current_price_inr": 90.036,
       "qty": 33.29001299610117,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 92.72781,
       "stop_loss_price_inr": 88.676595,
       "trailing_stop_inr": 88.676595,
-      "best_price_inr": 90.027,
+      "best_price_inr": 90.036,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -2.697689493152043
     },
     {
       "symbol": "BCHUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 16785.0,
-      "current_price_inr": 16785.0,
+      "current_price_inr": 16821.0,
       "qty": 0.17855227882037533,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 17288.55,
       "stop_loss_price_inr": 16533.225,
       "trailing_stop_inr": 16533.225,
-      "best_price_inr": 16785.0,
+      "best_price_inr": 16821.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": 3.424454155495978
     }
   ],
   "strategy_stats": {
@@ -1166,14 +1166,14 @@
   },
   "session_start": "2026-12-10T01:46:00+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T02:34:14+00:00",
+  "updated_at": "2026-12-10T02:36:11+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1638.36,
-    "equity_inr": 10652.84,
+    "equity_inr": 10659.56,
     "realised_pnl_inr": 638.36,
-    "unrealised_pnl_inr": 23.48,
-    "total_pnl_inr": 652.84,
+    "unrealised_pnl_inr": 30.2,
+    "total_pnl_inr": 659.56,
     "total_fees_inr": 604.54,
     "peak_equity_inr": 10770.94
   },
@@ -1185,6 +1185,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T02:34:14+00:00",
+  "last_scan": "2026-12-10T02:36:11+00:00",
   "peak_equity_inr": 10770.940912046472
 }
