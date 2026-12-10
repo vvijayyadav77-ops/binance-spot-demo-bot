@@ -1098,23 +1098,57 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 7638.355134967716,
+  "cash_inr": 1638.3551349677164,
   "realised_pnl_inr": 638.3551349677207,
-  "total_fees_inr": 598.539824178605,
+  "total_fees_inr": 604.539824178605,
   "positions": [
     {
       "symbol": "HEIUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4.149,
-      "current_price_inr": 4.149,
+      "current_price_inr": 4.194,
       "qty": 722.3427331887202,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4.2734700000000005,
       "stop_loss_price_inr": 4.086765,
-      "trailing_stop_inr": 4.086765,
-      "best_price_inr": 4.149,
+      "trailing_stop_inr": 4.167689189189189,
+      "best_price_inr": 4.194,
+      "profit_shield_active": true,
+      "locked_profit_pct": 0.25,
+      "unrealised_pnl_inr": 29.47591757049887
+    },
+    {
+      "symbol": "UUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 90.027,
+      "current_price_inr": 90.027,
+      "qty": 33.29001299610117,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 92.72781,
+      "stop_loss_price_inr": 88.676595,
+      "trailing_stop_inr": 88.676595,
+      "best_price_inr": 90.027,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "BCHUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 16785.0,
+      "current_price_inr": 16785.0,
+      "qty": 0.17855227882037533,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 17288.55,
+      "stop_loss_price_inr": 16533.225,
+      "trailing_stop_inr": 16533.225,
+      "best_price_inr": 16785.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": -2.997
@@ -1132,15 +1166,15 @@
   },
   "session_start": "2026-12-10T01:46:00+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T02:30:17+00:00",
+  "updated_at": "2026-12-10T02:32:15+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 7638.36,
-    "equity_inr": 10632.36,
+    "cash_inr": 1638.36,
+    "equity_inr": 10652.84,
     "realised_pnl_inr": 638.36,
-    "unrealised_pnl_inr": -3.0,
-    "total_pnl_inr": 632.36,
-    "total_fees_inr": 598.54,
+    "unrealised_pnl_inr": 23.48,
+    "total_pnl_inr": 652.84,
+    "total_fees_inr": 604.54,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1151,6 +1185,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T02:30:17+00:00",
+  "last_scan": "2026-12-10T02:32:15+00:00",
   "peak_equity_inr": 10770.940912046472
 }
