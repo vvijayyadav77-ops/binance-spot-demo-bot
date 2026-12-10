@@ -1446,9 +1446,9 @@
       "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
-  "cash_inr": 4046.288248471163,
+  "cash_inr": 1046.2882484711631,
   "realised_pnl_inr": 46.288248471166156,
-  "total_fees_inr": 775.0342517196495,
+  "total_fees_inr": 778.0342517196495,
   "positions": [
     {
       "symbol": "PEPEUSDT",
@@ -1472,17 +1472,34 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 68266.8,
-      "current_price_inr": 69584.4,
+      "current_price_inr": 69696.0,
       "qty": 0.04390128144280968,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 70314.804,
       "stop_loss_price_inr": 67242.798,
-      "trailing_stop_inr": 69125.0445,
-      "best_price_inr": 69647.4,
+      "trailing_stop_inr": 69173.28,
+      "best_price_inr": 69696.0,
       "profit_shield_active": true,
       "locked_profit_pct": 1.0,
-      "unrealised_pnl_inr": 54.7894841006166
+      "unrealised_pnl_inr": 59.6839677266254
+    },
+    {
+      "symbol": "INITUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 12.9051,
+      "current_price_inr": 12.9051,
+      "qty": 232.23376804519145,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 13.292252999999999,
+      "stop_loss_price_inr": 12.711523499999998,
+      "trailing_stop_inr": 12.711523499999998,
+      "best_price_inr": 12.9051,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -1497,15 +1514,15 @@
   },
   "session_start": "2026-12-10T14:51:19+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T20:04:54+00:00",
+  "updated_at": "2026-12-10T20:06:37+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 4046.29,
-    "equity_inr": 10100.35,
+    "cash_inr": 1046.29,
+    "equity_inr": 10099.25,
     "realised_pnl_inr": 46.29,
-    "unrealised_pnl_inr": 60.06,
-    "total_pnl_inr": 100.35,
-    "total_fees_inr": 775.03,
+    "unrealised_pnl_inr": 61.96,
+    "total_pnl_inr": 99.25,
+    "total_fees_inr": 778.03,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1516,6 +1533,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T20:04:54+00:00",
+  "last_scan": "2026-12-10T20:06:37+00:00",
   "peak_equity_inr": 10770.940912046472
 }
