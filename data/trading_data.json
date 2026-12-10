@@ -1168,51 +1168,40 @@
       "net_pnl_inr": 37.403735828645736,
       "fees_inr": 6.040444180008654,
       "reason": "Profit Shield - Trailing Stop"
-    }
-  ],
-  "cash_inr": 4616.559520974466,
-  "realised_pnl_inr": 616.5595209744699,
-  "total_fees_inr": 637.5360247651984,
-  "positions": [
-    {
-      "symbol": "UUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 90.027,
-      "current_price_inr": 90.045,
-      "qty": 33.29001299610117,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 92.72781,
-      "stop_loss_price_inr": 88.676595,
-      "trailing_stop_inr": 88.676595,
-      "best_price_inr": 90.06299999999999,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.398378986304086
     },
     {
-      "symbol": "XRPUSDT",
-      "side": "LONG",
+      "time": "2026-12-10T07:28:25+00:00",
+      "symbol": "UUSDT",
       "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 90.027,
+      "exit_price_inr": 90.045,
+      "gross_pnl_inr": 0.5992202339298437,
+      "net_pnl_inr": -5.3983789863040865,
+      "fees_inr": 5.99759922023393,
+      "reason": "Session End - Automatic Square Off"
+    },
+    {
+      "time": "2026-12-10T07:28:26+00:00",
+      "symbol": "XRPUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 72.792,
-      "current_price_inr": 73.233,
-      "qty": 41.17210682492581,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 74.97576000000001,
-      "stop_loss_price_inr": 71.70012,
-      "trailing_stop_inr": 73.1198918918919,
-      "best_price_inr": 73.61999999999999,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 15.141742210682596
+      "exit_price_inr": 73.233,
+      "gross_pnl_inr": 18.156899109792388,
+      "net_pnl_inr": 12.141742210682596,
+      "fees_inr": 6.015156899109792,
+      "reason": "Session End - Automatic Square Off"
     }
   ],
+  "cash_inr": 10623.302884198845,
+  "realised_pnl_inr": 623.3028841988485,
+  "total_fees_inr": 643.5487808845421,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 87,
-      "realised_pnl_inr": 909.3192858941525
+      "trades": 89,
+      "realised_pnl_inr": 916.062649118531
     },
     "reversal": {
       "trades": 1,
@@ -1220,16 +1209,16 @@
     }
   },
   "session_start": "2026-12-10T01:46:00+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-10T07:27:24+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-10T07:28:26+00:00",
+  "bot_status": "STOPPED",
   "account": {
-    "cash_inr": 4616.56,
+    "cash_inr": 10623.3,
     "equity_inr": 10623.3,
-    "realised_pnl_inr": 616.56,
-    "unrealised_pnl_inr": 12.74,
+    "realised_pnl_inr": 623.3,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": 623.3,
-    "total_fees_inr": 637.54,
+    "total_fees_inr": 643.55,
     "peak_equity_inr": 10770.94
   },
   "config": {
