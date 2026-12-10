@@ -1275,24 +1275,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.955,
-      "current_price_inr": 89.9559,
+      "current_price_inr": 89.9586,
       "qty": 33.31665832916458,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 92.65365,
       "stop_loss_price_inr": 88.60567499999999,
       "trailing_stop_inr": 88.60567499999999,
-      "best_price_inr": 89.9568,
+      "best_price_inr": 89.9586,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.9670449924962
+      "unrealised_pnl_inr": -2.8771799699847986
     },
     {
       "symbol": "SOXSBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4592.7,
-      "current_price_inr": 4563.0,
+      "current_price_inr": 4528.8,
       "qty": 0.652557319223986,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1302,14 +1302,14 @@
       "best_price_inr": 4599.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -22.358571428571313
+      "unrealised_pnl_inr": -44.65371428571406
     },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12462.3,
-      "current_price_inr": 12467.7,
+      "current_price_inr": 12493.8,
       "qty": 0.2404853036758865,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1319,7 +1319,7 @@
       "best_price_inr": 12510.9,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -1.6996779807897138
+      "unrealised_pnl_inr": 4.570711778724634
     }
   ],
   "strategy_stats": {
@@ -1334,14 +1334,14 @@
   },
   "session_start": "2026-12-10T07:43:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T10:19:13+00:00",
+  "updated_at": "2026-12-10T10:21:20+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1366.09,
-    "equity_inr": 10330.07,
+    "equity_inr": 10314.13,
     "realised_pnl_inr": 366.09,
-    "unrealised_pnl_inr": -27.03,
-    "total_pnl_inr": 330.07,
+    "unrealised_pnl_inr": -42.96,
+    "total_pnl_inr": 314.13,
     "total_fees_inr": 688.31,
     "peak_equity_inr": 10770.94
   },
@@ -1353,6 +1353,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T10:19:13+00:00",
+  "last_scan": "2026-12-10T10:21:20+00:00",
   "peak_equity_inr": 10770.940912046472
 }
