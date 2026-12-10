@@ -1407,7 +1407,7 @@
       "side": "LONG",
       "strategy": "reversal",
       "entry_price_inr": 90.05399999999999,
-      "current_price_inr": 90.05399999999999,
+      "current_price_inr": 90.06299999999999,
       "qty": 33.280031980811515,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1417,7 +1417,7 @@
       "best_price_inr": 90.07199999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.9969999999999994
+      "unrealised_pnl_inr": -2.697779232460512
     },
     {
       "symbol": "WLDUSDT",
@@ -1441,7 +1441,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 10.719,
-      "current_price_inr": 10.746,
+      "current_price_inr": 10.737,
       "qty": 279.59697732997483,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1451,7 +1451,7 @@
       "best_price_inr": 10.754999999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 4.544569269521697
+      "unrealised_pnl_inr": 2.030712846347798
     }
   ],
   "strategy_stats": {
@@ -1466,14 +1466,14 @@
   },
   "session_start": "2026-12-10T14:51:19+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T18:23:55+00:00",
+  "updated_at": "2026-12-10T18:25:39+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1129.66,
-    "equity_inr": 10106.2,
+    "equity_inr": 10103.98,
     "realised_pnl_inr": 129.66,
-    "unrealised_pnl_inr": -14.47,
-    "total_pnl_inr": 106.2,
+    "unrealised_pnl_inr": -16.68,
+    "total_pnl_inr": 103.98,
     "total_fees_inr": 754.11,
     "peak_equity_inr": 10770.94
   },
@@ -1485,6 +1485,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T18:23:55+00:00",
+  "last_scan": "2026-12-10T18:25:39+00:00",
   "peak_equity_inr": 10770.940912046472
 }
