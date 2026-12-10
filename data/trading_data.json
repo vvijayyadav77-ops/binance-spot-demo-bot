@@ -1098,10 +1098,28 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 10638.355134967716,
+  "cash_inr": 7638.355134967716,
   "realised_pnl_inr": 638.3551349677207,
-  "total_fees_inr": 595.539824178605,
-  "positions": [],
+  "total_fees_inr": 598.539824178605,
+  "positions": [
+    {
+      "symbol": "HEIUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 4.149,
+      "current_price_inr": 4.149,
+      "qty": 722.3427331887202,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 4.2734700000000005,
+      "stop_loss_price_inr": 4.086765,
+      "trailing_stop_inr": 4.086765,
+      "best_price_inr": 4.149,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    }
+  ],
   "strategy_stats": {
     "momentum": {
       "trades": 81,
@@ -1114,15 +1132,15 @@
   },
   "session_start": "2026-12-10T01:46:00+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T02:24:24+00:00",
+  "updated_at": "2026-12-10T02:26:21+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 10638.36,
-    "equity_inr": 10638.36,
+    "cash_inr": 7638.36,
+    "equity_inr": 10632.36,
     "realised_pnl_inr": 638.36,
-    "unrealised_pnl_inr": 0,
-    "total_pnl_inr": 638.36,
-    "total_fees_inr": 595.54,
+    "unrealised_pnl_inr": -3.0,
+    "total_pnl_inr": 632.36,
+    "total_fees_inr": 598.54,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1133,6 +1151,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T02:24:24+00:00",
+  "last_scan": "2026-12-10T02:26:21+00:00",
   "peak_equity_inr": 10770.940912046472
 }
