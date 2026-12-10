@@ -1304,7 +1304,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12462.3,
-      "current_price_inr": 12505.499999999998,
+      "current_price_inr": 12507.3,
       "qty": 0.2404853036758865,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1314,24 +1314,24 @@
       "best_price_inr": 12510.9,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 7.3815761536792355
+      "unrealised_pnl_inr": 7.814016826749478
     },
     {
       "symbol": "SOXLBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 3089.7,
-      "current_price_inr": 3087.9,
+      "current_price_inr": 3096.8999999999996,
       "qty": 0.9699970870958347,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 3182.391,
       "stop_loss_price_inr": 3043.3545,
       "trailing_stop_inr": 3043.3545,
-      "best_price_inr": 3095.1,
+      "best_price_inr": 3096.8999999999996,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -4.7412487620154655
+      "unrealised_pnl_inr": 3.9799950480627433
     }
   ],
   "strategy_stats": {
@@ -1346,14 +1346,14 @@
   },
   "session_start": "2026-12-10T07:43:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T10:55:11+00:00",
+  "updated_at": "2026-12-10T10:57:17+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1309.05,
-    "equity_inr": 10299.58,
+    "equity_inr": 10308.73,
     "realised_pnl_inr": 309.05,
-    "unrealised_pnl_inr": -0.48,
-    "total_pnl_inr": 299.58,
+    "unrealised_pnl_inr": 8.68,
+    "total_pnl_inr": 308.73,
     "total_fees_inr": 694.26,
     "peak_equity_inr": 10770.94
   },
@@ -1365,6 +1365,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T10:55:11+00:00",
+  "last_scan": "2026-12-10T10:57:17+00:00",
   "peak_equity_inr": 10770.940912046472
 }
