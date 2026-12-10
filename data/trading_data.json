@@ -1208,10 +1208,10 @@
       "realised_pnl_inr": 85.48080941931106
     }
   },
-  "session_start": "2026-12-10T01:46:00+00:00",
-  "session_status": "COMPLETED",
-  "updated_at": "2026-12-10T07:28:26+00:00",
-  "bot_status": "STOPPED",
+  "session_start": "2026-12-10T07:43:24+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-10T07:43:24+00:00",
+  "bot_status": "RUNNING",
   "account": {
     "cash_inr": 10623.3,
     "equity_inr": 10623.3,
