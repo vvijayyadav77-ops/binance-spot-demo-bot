@@ -1316,7 +1316,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12462.3,
-      "current_price_inr": 12482.1,
+      "current_price_inr": 12485.699999999999,
       "qty": 0.2404853036758865,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1326,14 +1326,14 @@
       "best_price_inr": 12537.9,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 1.7598474037700318
+      "unrealised_pnl_inr": 2.624728749909641
     },
     {
       "symbol": "SOLUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 5402.7,
-      "current_price_inr": 5394.599999999999,
+      "current_price_inr": 5400.0,
       "qty": 0.5547226386806597,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1343,7 +1343,7 @@
       "best_price_inr": 5404.5,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -7.485760119940233
+      "unrealised_pnl_inr": -4.493253373313243
     }
   ],
   "strategy_stats": {
@@ -1358,14 +1358,14 @@
   },
   "session_start": "2026-12-10T07:43:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T13:00:22+00:00",
+  "updated_at": "2026-12-10T13:02:28+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1403.35,
-    "equity_inr": 10384.46,
+    "equity_inr": 10388.32,
     "realised_pnl_inr": 403.35,
-    "unrealised_pnl_inr": -9.89,
-    "total_pnl_inr": 384.46,
+    "unrealised_pnl_inr": -6.03,
+    "total_pnl_inr": 388.32,
     "total_fees_inr": 700.35,
     "peak_equity_inr": 10770.94
   },
@@ -1377,6 +1377,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T13:00:22+00:00",
+  "last_scan": "2026-12-10T13:02:28+00:00",
   "peak_equity_inr": 10770.940912046472
 }
