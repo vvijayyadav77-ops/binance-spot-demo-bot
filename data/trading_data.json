@@ -1060,18 +1060,30 @@
       "net_pnl_inr": -6.595561175529811,
       "fees_inr": 5.996400839664135,
       "reason": "BTC Crash Protection - Weak Coin"
+    },
+    {
+      "time": "2026-12-10T01:17:07+00:00",
+      "symbol": "SOXSBUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 4211.1,
+      "exit_price_inr": 4391.1,
+      "gross_pnl_inr": 128.10429578969865,
+      "net_pnl_inr": 121.97919149390896,
+      "fees_inr": 6.125104295789699,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 1542.644343456016,
-  "realised_pnl_inr": 542.6443434560199,
-  "total_fees_inr": 586.4350085714862,
+  "cash_inr": 4664.623534949926,
+  "realised_pnl_inr": 664.6235349499289,
+  "total_fees_inr": 589.5601128672758,
   "positions": [
     {
       "symbol": "USD1USDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 89.9361,
-      "current_price_inr": 89.94149999999999,
+      "current_price_inr": 89.9397,
       "qty": 33.32365979845691,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1081,31 +1093,14 @@
       "best_price_inr": 89.9451,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.8172321848514272
-    },
-    {
-      "symbol": "SOXSBUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 4211.1,
-      "current_price_inr": 4309.2,
-      "qty": 0.7116905321649925,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 4337.433000000001,
-      "stop_loss_price_inr": 4147.9335,
-      "trailing_stop_inr": 4290.27975,
-      "best_price_inr": 4322.7,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.5,
-      "unrealised_pnl_inr": 66.75002436417999
+      "unrealised_pnl_inr": -2.877154789900636
     },
     {
       "symbol": "AEROUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 29.951999999999998,
-      "current_price_inr": 29.898,
+      "current_price_inr": 29.844,
       "qty": 100.06009615384616,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1115,13 +1110,13 @@
       "best_price_inr": 30.015,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -8.394841947115234
+      "unrealised_pnl_inr": -13.792683894230468
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 78,
-      "realised_pnl_inr": 835.4041083757024
+      "trades": 79,
+      "realised_pnl_inr": 957.3832998696114
     },
     "reversal": {
       "trades": 1,
@@ -1130,15 +1125,15 @@
   },
   "session_start": "2026-12-09T19:46:56+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T01:15:15+00:00",
+  "updated_at": "2026-12-10T01:17:07+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1542.64,
-    "equity_inr": 10589.18,
-    "realised_pnl_inr": 542.64,
-    "unrealised_pnl_inr": 55.54,
-    "total_pnl_inr": 589.18,
-    "total_fees_inr": 586.44,
+    "cash_inr": 4664.62,
+    "equity_inr": 10641.95,
+    "realised_pnl_inr": 664.62,
+    "unrealised_pnl_inr": -16.67,
+    "total_pnl_inr": 641.95,
+    "total_fees_inr": 589.56,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1149,6 +1144,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T01:15:15+00:00",
+  "last_scan": "2026-12-10T01:17:07+00:00",
   "peak_equity_inr": 10770.940912046472
 }
