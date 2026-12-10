@@ -1348,18 +1348,30 @@
       "net_pnl_inr": -94.87397106246655,
       "fees_inr": 5.9080340630005335,
       "reason": "Stop Loss"
+    },
+    {
+      "time": "2026-12-10T15:20:59+00:00",
+      "symbol": "SYNUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 6.642,
+      "exit_price_inr": 6.8697,
+      "gross_pnl_inr": 102.74268292682906,
+      "net_pnl_inr": 96.64294024390223,
+      "fees_inr": 6.099742682926829,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 1208.7827521042618,
-  "realised_pnl_inr": 208.78275210426446,
-  "total_fees_inr": 730.1728848564195,
+  "cash_inr": 4305.425692348164,
+  "realised_pnl_inr": 305.4256923481667,
+  "total_fees_inr": 733.2726275393463,
   "positions": [
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12771.0,
-      "current_price_inr": 12805.2,
+      "current_price_inr": 12719.7,
       "qty": 0.2346723044397463,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1369,14 +1381,14 @@
       "best_price_inr": 12861.9,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 5.020767019027655
+      "unrealised_pnl_inr": -15.023650528541054
     },
     {
       "symbol": "UUSDT",
       "side": "LONG",
       "strategy": "reversal",
       "entry_price_inr": 90.05399999999999,
-      "current_price_inr": 90.05399999999999,
+      "current_price_inr": 90.045,
       "qty": 33.280031980811515,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1386,30 +1398,13 @@
       "best_price_inr": 90.05399999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.9969999999999994
-    },
-    {
-      "symbol": "SYNUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 6.642,
-      "current_price_inr": 6.642,
-      "qty": 451.2195121951219,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 6.84126,
-      "stop_loss_price_inr": 6.54237,
-      "trailing_stop_inr": 6.54237,
-      "best_price_inr": 6.642,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -3.2962207675390154
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 102,
-      "realised_pnl_inr": 501.54251702394686
+      "trades": 103,
+      "realised_pnl_inr": 598.1854572678491
     },
     "reversal": {
       "trades": 1,
@@ -1418,15 +1413,15 @@
   },
   "session_start": "2026-12-10T14:51:19+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T15:19:17+00:00",
+  "updated_at": "2026-12-10T15:20:59+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1208.78,
-    "equity_inr": 10198.81,
-    "realised_pnl_inr": 208.78,
-    "unrealised_pnl_inr": -0.97,
-    "total_pnl_inr": 198.81,
-    "total_fees_inr": 730.17,
+    "cash_inr": 4305.43,
+    "equity_inr": 10281.11,
+    "realised_pnl_inr": 305.43,
+    "unrealised_pnl_inr": -18.32,
+    "total_pnl_inr": 281.11,
+    "total_fees_inr": 733.27,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1437,6 +1432,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T15:19:17+00:00",
+  "last_scan": "2026-12-10T15:20:59+00:00",
   "peak_equity_inr": 10770.940912046472
 }
