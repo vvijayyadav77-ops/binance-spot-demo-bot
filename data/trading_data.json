@@ -1494,10 +1494,62 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 10061.876934320331,
+  "cash_inr": 1061.8769343203312,
   "realised_pnl_inr": 61.87693432033533,
-  "total_fees_inr": 793.0618680218008,
-  "positions": [],
+  "total_fees_inr": 802.0618680218008,
+  "positions": [
+    {
+      "symbol": "USD1USDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 89.9523,
+      "current_price_inr": 89.9523,
+      "qty": 33.31765835893024,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 92.650869,
+      "stop_loss_price_inr": 88.6030155,
+      "trailing_stop_inr": 88.6030155,
+      "best_price_inr": 89.9523,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.9970000000000003
+    },
+    {
+      "symbol": "UUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 90.06299999999999,
+      "current_price_inr": 90.06299999999999,
+      "qty": 33.276706305586096,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 92.76489,
+      "stop_loss_price_inr": 88.71205499999999,
+      "trailing_stop_inr": 88.71205499999999,
+      "best_price_inr": 90.06299999999999,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "SHELLUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 3.6342,
+      "current_price_inr": 3.6342,
+      "qty": 824.665676077266,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 3.743226,
+      "stop_loss_price_inr": 3.579687,
+      "trailing_stop_inr": 3.579687,
+      "best_price_inr": 3.6342,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    }
+  ],
   "strategy_stats": {
     "momentum": {
       "trades": 113,
@@ -1508,17 +1560,17 @@
       "realised_pnl_inr": 79.48380941931106
     }
   },
-  "session_start": "2026-12-10T14:51:19+00:00",
-  "session_status": "COMPLETED",
-  "updated_at": "2026-12-10T20:35:03+00:00",
-  "bot_status": "STOPPED",
+  "session_start": "2026-12-10T23:14:20+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-10T23:15:07+00:00",
+  "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 10061.88,
-    "equity_inr": 10061.88,
+    "cash_inr": 1061.88,
+    "equity_inr": 10043.89,
     "realised_pnl_inr": 61.88,
-    "unrealised_pnl_inr": 0,
-    "total_pnl_inr": 61.88,
-    "total_fees_inr": 793.06,
+    "unrealised_pnl_inr": -8.99,
+    "total_pnl_inr": 43.89,
+    "total_fees_inr": 802.06,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1529,6 +1581,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T20:34:01+00:00",
+  "last_scan": "2026-12-10T23:15:07+00:00",
   "peak_equity_inr": 10770.940912046472
 }
