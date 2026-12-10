@@ -1203,24 +1203,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 71693.1,
-      "current_price_inr": 72212.4,
+      "current_price_inr": 72325.8,
       "qty": 0.041803186080668846,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 73843.89300000001,
       "stop_loss_price_inr": 70617.7035,
       "trailing_stop_inr": 70617.7035,
-      "best_price_inr": 72320.4,
+      "best_price_inr": 72325.8,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 18.689686137159157
+      "unrealised_pnl_inr": 23.42542695740582
     },
     {
       "symbol": "TAOUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13761.0,
-      "current_price_inr": 13815.0,
+      "current_price_inr": 13832.999999999998,
       "qty": 0.21778940483976456,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1230,7 +1230,7 @@
       "best_price_inr": 13832.999999999998,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 8.751867233485939
+      "unrealised_pnl_inr": 12.66815631131419
     },
     {
       "symbol": "ADAUSDT",
@@ -1262,14 +1262,14 @@
   },
   "session_start": "2026-12-10T07:43:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T08:05:44+00:00",
+  "updated_at": "2026-12-10T08:07:50+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1623.3,
-    "equity_inr": 10643.32,
+    "equity_inr": 10651.97,
     "realised_pnl_inr": 623.3,
-    "unrealised_pnl_inr": 29.02,
-    "total_pnl_inr": 643.32,
+    "unrealised_pnl_inr": 37.67,
+    "total_pnl_inr": 651.97,
     "total_fees_inr": 652.55,
     "peak_equity_inr": 10770.94
   },
@@ -1281,6 +1281,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T08:05:44+00:00",
+  "last_scan": "2026-12-10T08:07:50+00:00",
   "peak_equity_inr": 10770.940912046472
 }
