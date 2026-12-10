@@ -1184,7 +1184,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 72.792,
-      "current_price_inr": 73.224,
+      "current_price_inr": 73.25999999999999,
       "qty": 41.17210682492581,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1194,7 +1194,7 @@
       "best_price_inr": 73.503,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 14.771563798219672
+      "unrealised_pnl_inr": 16.252277448070778
     },
     {
       "symbol": "AAVEUSDT",
@@ -1226,14 +1226,14 @@
   },
   "session_start": "2026-12-10T01:46:00+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T06:25:53+00:00",
+  "updated_at": "2026-12-10T06:27:52+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1579.16,
-    "equity_inr": 10592.79,
+    "equity_inr": 10594.27,
     "realised_pnl_inr": 579.16,
-    "unrealised_pnl_inr": 22.63,
-    "total_pnl_inr": 592.79,
+    "unrealised_pnl_inr": 24.11,
+    "total_pnl_inr": 594.27,
     "total_fees_inr": 634.5,
     "peak_equity_inr": 10770.94
   },
@@ -1245,6 +1245,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T06:25:53+00:00",
+  "last_scan": "2026-12-10T06:27:52+00:00",
   "peak_equity_inr": 10770.940912046472
 }
