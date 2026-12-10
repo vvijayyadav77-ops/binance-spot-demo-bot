@@ -1216,34 +1216,28 @@
       "net_pnl_inr": -28.85198473282439,
       "fees_inr": 5.9741221374045805,
       "reason": "BTC Crash Protection - Weak Coin"
-    }
-  ],
-  "cash_inr": 7572.788743154706,
-  "realised_pnl_inr": 572.7887431547096,
-  "total_fees_inr": 658.5042221847982,
-  "positions": [
+    },
     {
+      "time": "2026-12-10T08:56:32+00:00",
       "symbol": "ZECUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 71693.1,
-      "current_price_inr": 70962.3,
-      "qty": 0.041803186080668846,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 73843.89300000001,
-      "stop_loss_price_inr": 70617.7035,
-      "trailing_stop_inr": 70617.7035,
-      "best_price_inr": 72325.8,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -33.51621861936516
+      "exit_price_inr": 70984.8,
+      "gross_pnl_inr": -29.609196700937865,
+      "net_pnl_inr": -35.576587504236926,
+      "fees_inr": 5.967390803299063,
+      "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
+  "cash_inr": 10537.212155650468,
+  "realised_pnl_inr": 537.2121556504726,
+  "total_fees_inr": 661.4716129880973,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 91,
-      "realised_pnl_inr": 865.5485080743921
+      "trades": 92,
+      "realised_pnl_inr": 829.9719205701551
     },
     "reversal": {
       "trades": 1,
@@ -1252,15 +1246,15 @@
   },
   "session_start": "2026-12-10T07:43:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T08:54:25+00:00",
+  "updated_at": "2026-12-10T08:56:32+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 7572.79,
-    "equity_inr": 10536.27,
-    "realised_pnl_inr": 572.79,
-    "unrealised_pnl_inr": -33.52,
-    "total_pnl_inr": 536.27,
-    "total_fees_inr": 658.5,
+    "cash_inr": 10537.21,
+    "equity_inr": 10537.21,
+    "realised_pnl_inr": 537.21,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": 537.21,
+    "total_fees_inr": 661.47,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1271,6 +1265,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T08:54:25+00:00",
+  "last_scan": "2026-12-10T08:56:32+00:00",
   "peak_equity_inr": 10770.940912046472
 }
