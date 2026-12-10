@@ -1084,34 +1084,28 @@
       "net_pnl_inr": -20.39124519230753,
       "fees_inr": 5.982591346153846,
       "reason": "BTC Crash Protection - Weak Coin"
-    }
-  ],
-  "cash_inr": 7644.232289757618,
-  "realised_pnl_inr": 644.2322897576213,
-  "total_fees_inr": 592.5427042134297,
-  "positions": [
+    },
     {
+      "time": "2026-12-10T01:29:20+00:00",
       "symbol": "USD1USDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 89.9361,
-      "current_price_inr": 89.9397,
-      "qty": 33.32365979845691,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 92.634183,
-      "stop_loss_price_inr": 88.5870585,
-      "trailing_stop_inr": 88.5870585,
-      "best_price_inr": 89.9451,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -2.877154789900636
+      "exit_price_inr": 89.9397,
+      "gross_pnl_inr": 0.11996517527463885,
+      "net_pnl_inr": -5.8771547899006364,
+      "fees_inr": 5.9971199651752745,
+      "reason": "Session End - Automatic Square Off"
     }
   ],
+  "cash_inr": 10638.355134967716,
+  "realised_pnl_inr": 638.3551349677207,
+  "total_fees_inr": 595.539824178605,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 80,
-      "realised_pnl_inr": 936.9920546773038
+      "trades": 81,
+      "realised_pnl_inr": 931.1148998874032
     },
     "reversal": {
       "trades": 1,
@@ -1119,16 +1113,16 @@
     }
   },
   "session_start": "2026-12-09T19:46:56+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-10T01:28:19+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-10T01:29:20+00:00",
+  "bot_status": "STOPPED",
   "account": {
-    "cash_inr": 7644.23,
+    "cash_inr": 10638.36,
     "equity_inr": 10638.36,
-    "realised_pnl_inr": 644.23,
-    "unrealised_pnl_inr": -2.88,
+    "realised_pnl_inr": 638.36,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": 638.36,
-    "total_fees_inr": 592.54,
+    "total_fees_inr": 595.54,
     "peak_equity_inr": 10770.94
   },
   "config": {
