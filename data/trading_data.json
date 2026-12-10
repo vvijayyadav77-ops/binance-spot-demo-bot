@@ -1424,7 +1424,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 18.63,
-      "current_price_inr": 18.576,
+      "current_price_inr": 18.522000000000002,
       "qty": 160.8695652173913,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1434,7 +1434,7 @@
       "best_price_inr": 18.684,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -11.67526956521715
+      "unrealised_pnl_inr": -20.3535391304343
     },
     {
       "symbol": "XLMUSDT",
@@ -1466,14 +1466,14 @@
   },
   "session_start": "2026-12-10T14:51:19+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T17:15:19+00:00",
+  "updated_at": "2026-12-10T17:17:01+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1129.66,
-    "equity_inr": 10103.29,
+    "equity_inr": 10094.61,
     "realised_pnl_inr": 129.66,
-    "unrealised_pnl_inr": -17.37,
-    "total_pnl_inr": 103.29,
+    "unrealised_pnl_inr": -26.05,
+    "total_pnl_inr": 94.61,
     "total_fees_inr": 754.11,
     "peak_equity_inr": 10770.94
   },
@@ -1485,6 +1485,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T17:15:19+00:00",
+  "last_scan": "2026-12-10T17:17:01+00:00",
   "peak_equity_inr": 10770.940912046472
 }
