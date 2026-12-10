@@ -1160,24 +1160,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 72.792,
-      "current_price_inr": 72.963,
+      "current_price_inr": 72.981,
       "qty": 41.17210682492581,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 74.97576000000001,
       "stop_loss_price_inr": 71.70012,
       "trailing_stop_inr": 71.70012,
-      "best_price_inr": 72.963,
+      "best_price_inr": 72.981,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 4.036389836794934
+      "unrealised_pnl_inr": 4.776746661720778
     },
     {
       "symbol": "ZECUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 71650.8,
-      "current_price_inr": 72990.9,
+      "current_price_inr": 72684.9,
       "qty": 0.0418278651459579,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1187,7 +1187,7 @@
       "best_price_inr": 72990.9,
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 53.00046856001572
+      "unrealised_pnl_inr": 40.21394115208726
     }
   ],
   "strategy_stats": {
@@ -1202,14 +1202,14 @@
   },
   "session_start": "2026-12-10T01:46:00+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-10T03:29:26+00:00",
+  "updated_at": "2026-12-10T03:31:25+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1565.02,
-    "equity_inr": 10610.35,
+    "equity_inr": 10598.31,
     "realised_pnl_inr": 565.02,
-    "unrealised_pnl_inr": 54.34,
-    "total_pnl_inr": 610.35,
+    "unrealised_pnl_inr": 42.29,
+    "total_pnl_inr": 598.31,
     "total_fees_inr": 622.48,
     "peak_equity_inr": 10770.94
   },
@@ -1221,6 +1221,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-10T03:29:26+00:00",
+  "last_scan": "2026-12-10T03:31:25+00:00",
   "peak_equity_inr": 10770.940912046472
 }
