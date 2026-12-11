@@ -1827,24 +1827,24 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 8.883,
-      "current_price_inr": 9.054,
+      "current_price_inr": 9.117,
       "qty": 337.3860182370821,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 9.14949,
       "stop_loss_price_inr": 8.749754999999999,
-      "trailing_stop_inr": 8.986095,
-      "best_price_inr": 9.054,
+      "trailing_stop_inr": 9.0486225,
+      "best_price_inr": 9.117,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 54.63831610942289
+      "locked_profit_pct": 1.5,
+      "unrealised_pnl_inr": 75.87237993921033
     },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12598.199999999999,
-      "current_price_inr": 12605.4,
+      "current_price_inr": 12591.0,
       "qty": 0.23789112730390058,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1854,24 +1854,24 @@
       "best_price_inr": 12605.4,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -1.2858966995283312
+      "unrealised_pnl_inr": -4.708103300471237
     },
     {
       "symbol": "ANTBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 10657.8,
-      "current_price_inr": 10695.6,
+      "current_price_inr": 10704.6,
       "qty": 0.28120249957777405,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 10977.534,
       "stop_loss_price_inr": 10497.932999999999,
       "trailing_stop_inr": 10497.932999999999,
-      "best_price_inr": 10695.6,
+      "best_price_inr": 10704.6,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 7.621825029556125
+      "unrealised_pnl_inr": 10.150116703259892
     }
   ],
   "strategy_stats": {
@@ -1886,15 +1886,15 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T15:18:47+00:00",
+  "updated_at": "2026-12-11T15:20:51+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 714.66,
     "invested_inr": 8991.0,
-    "equity_inr": 9766.63,
+    "equity_inr": 9786.97,
     "realised_pnl_inr": -285.34,
-    "unrealised_pnl_inr": 60.97,
-    "total_pnl_inr": -233.37,
+    "unrealised_pnl_inr": 81.31,
+    "total_pnl_inr": -213.03,
     "total_fees_inr": 963.8,
     "peak_equity_inr": 10770.94
   },
@@ -1907,7 +1907,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T15:18:47+00:00",
+  "last_scan": "2026-12-11T15:20:51+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
@@ -1926,22 +1926,22 @@
     },
     {
       "symbol": "LTCUSDT",
-      "price_inr": 3355.2,
-      "rsi": 55.1,
+      "price_inr": 3353.4,
+      "rsi": 52.78,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_inr": 12605.4,
-      "rsi": 59.89,
+      "price_inr": 12591.0,
+      "rsi": 58.76,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SHELLUSDT",
-      "price_inr": 2.4471,
-      "rsi": 77.4,
+      "price_inr": 2.4102,
+      "rsi": 64.37,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
