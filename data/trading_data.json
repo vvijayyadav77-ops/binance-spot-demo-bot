@@ -1636,34 +1636,80 @@
       "net_pnl_inr": -5.997,
       "fees_inr": 5.997,
       "reason": "Profit Shield - Trailing Stop"
+    },
+    {
+      "time": "2026-12-11T03:35:41+00:00",
+      "symbol": "PORTALUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 1.6839000000000002,
+      "exit_price_inr": 1.7873999999999999,
+      "gross_pnl_inr": 184.20897915553127,
+      "net_pnl_inr": 178.02777017637572,
+      "fees_inr": 6.181208979155532,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 6793.082624571138,
-  "realised_pnl_inr": -206.91737542885875,
-  "total_fees_inr": 867.8288406847145,
+  "cash_inr": 971.110394747513,
+  "realised_pnl_inr": -28.889605252483022,
+  "total_fees_inr": 880.01004966387,
   "positions": [
     {
-      "symbol": "PORTALUSDT",
+      "symbol": "ALLOUSDT",
       "side": "LONG",
       "strategy": "momentum",
-      "entry_price_inr": 1.6839000000000002,
-      "current_price_inr": 1.6839000000000002,
-      "qty": 1779.7969000534472,
+      "entry_price_inr": 11.718000000000002,
+      "current_price_inr": 11.718000000000002,
+      "qty": 255.76036866359442,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 1.7344170000000003,
-      "stop_loss_price_inr": 1.6586415,
-      "trailing_stop_inr": 1.6586415,
-      "best_price_inr": 1.6839000000000002,
+      "target_price_inr": 12.069540000000002,
+      "stop_loss_price_inr": 11.542230000000002,
+      "trailing_stop_inr": 11.542230000000002,
+      "best_price_inr": 11.718000000000002,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "QQQBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 56675.700000000004,
+      "current_price_inr": 56675.700000000004,
+      "qty": 0.052879805630984704,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 58375.971000000005,
+      "stop_loss_price_inr": 55825.5645,
+      "trailing_stop_inr": 55825.5645,
+      "best_price_inr": 56675.700000000004,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "SNXXBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 1267.2,
+      "current_price_inr": 1267.2,
+      "qty": 2.365056818181818,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 1305.2160000000001,
+      "stop_loss_price_inr": 1248.192,
+      "trailing_stop_inr": 1248.192,
+      "best_price_inr": 1267.2,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.9969999999999994
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 125,
-      "realised_pnl_inr": 91.83938949082372
+      "trades": 126,
+      "realised_pnl_inr": 269.8671596671994
     },
     "reversal": {
       "trades": 2,
@@ -1672,15 +1718,15 @@
   },
   "session_start": "2026-12-10T23:14:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T03:33:54+00:00",
+  "updated_at": "2026-12-11T03:35:41+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 6793.08,
-    "equity_inr": 9787.09,
-    "realised_pnl_inr": -206.92,
-    "unrealised_pnl_inr": -3.0,
-    "total_pnl_inr": -212.91,
-    "total_fees_inr": 867.83,
+    "cash_inr": 971.11,
+    "equity_inr": 9953.12,
+    "realised_pnl_inr": -28.89,
+    "unrealised_pnl_inr": -8.99,
+    "total_pnl_inr": -46.88,
+    "total_fees_inr": 880.01,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1691,6 +1737,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-11T03:33:54+00:00",
+  "last_scan": "2026-12-11T03:35:41+00:00",
   "peak_equity_inr": 10770.940912046472
 }
