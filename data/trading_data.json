@@ -1602,9 +1602,9 @@
       "reason": "BTC Crash Protection - Weak Coin"
     }
   ],
-  "cash_inr": 3853.9567989794996,
+  "cash_inr": 853.9567989794996,
   "realised_pnl_inr": -146.04320102049692,
-  "total_fees_inr": 852.8807667852234,
+  "total_fees_inr": 855.8807667852234,
   "positions": [
     {
       "symbol": "STRKUSDT",
@@ -1639,6 +1639,23 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "NMRUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 696.6,
+      "current_price_inr": 696.6,
+      "qty": 4.3023255813953485,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 717.498,
+      "stop_loss_price_inr": 686.1510000000001,
+      "trailing_stop_inr": 686.1510000000001,
+      "best_price_inr": 696.6,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -1653,15 +1670,15 @@
   },
   "session_start": "2026-12-10T23:14:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T02:33:30+00:00",
+  "updated_at": "2026-12-11T02:35:16+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 3853.96,
-    "equity_inr": 9888.72,
+    "cash_inr": 853.96,
+    "equity_inr": 9882.73,
     "realised_pnl_inr": -146.04,
-    "unrealised_pnl_inr": 40.77,
-    "total_pnl_inr": -111.28,
-    "total_fees_inr": 852.88,
+    "unrealised_pnl_inr": 37.77,
+    "total_pnl_inr": -117.27,
+    "total_fees_inr": 855.88,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1672,6 +1689,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-11T02:33:30+00:00",
+  "last_scan": "2026-12-11T02:35:16+00:00",
   "peak_equity_inr": 10770.940912046472
 }
