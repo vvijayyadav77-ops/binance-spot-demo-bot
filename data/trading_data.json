@@ -1833,7 +1833,7 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T14:15:27+00:00",
+  "updated_at": "2026-12-11T14:17:28+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 3791.57,
@@ -1854,76 +1854,76 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T14:15:27+00:00",
+  "last_scan": "2026-12-11T14:17:28+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9838,
-      "rsi": 45.95,
-      "volume_confirmed": true,
+      "price_inr": 89.9883,
+      "rsi": 55.0,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ATUSDT",
-      "price_inr": 13.635,
-      "rsi": 60.32,
+      "price_inr": 13.806,
+      "rsi": 63.8,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "UUSDT",
+      "price_inr": 90.072,
+      "rsi": 55.56,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "LTCUSDT",
-      "price_inr": 3346.2,
-      "rsi": 51.06,
-      "volume_confirmed": true,
+      "price_inr": 3360.6,
+      "rsi": 53.69,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "STRKUSDT",
-      "price_inr": 3.7116,
-      "rsi": 66.85,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "SPCXBUSDT",
-      "price_inr": 12499.2,
-      "rsi": 56.11,
+      "price_inr": 3.7602,
+      "rsi": 74.46,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4175113.5,
-      "rsi": 29.27,
-      "volume_confirmed": true,
+      "price_inr": 4185000.0,
+      "rsi": 42.14,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 129326.4,
-      "rsi": 20.2,
-      "volume_confirmed": true,
+      "price_inr": 129600.9,
+      "rsi": 31.58,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5129.1,
-      "rsi": 33.33,
-      "volume_confirmed": true,
+      "price_inr": 5141.7,
+      "rsi": 45.54,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 64079.1,
-      "rsi": 21.39,
-      "volume_confirmed": true,
+      "price_inr": 64458.0,
+      "rsi": 35.36,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "NVDABUSDT",
-      "price_inr": 11349.9,
-      "rsi": 55.61,
+      "symbol": "XRPUSDT",
+      "price_inr": 69.282,
+      "rsi": 29.03,
       "volume_confirmed": false,
       "trend": "BEARISH"
     }
