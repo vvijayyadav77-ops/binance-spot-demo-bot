@@ -1791,7 +1791,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 13.68,
-      "current_price_inr": 13.851,
+      "current_price_inr": 13.779000000000002,
       "qty": 219.07894736842107,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1801,14 +1801,14 @@
       "best_price_inr": 13.851,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 34.42803750000025
+      "unrealised_pnl_inr": 18.670126973684646
     },
     {
       "symbol": "AEROUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 29.880000000000003,
-      "current_price_inr": 29.790000000000003,
+      "current_price_inr": 29.825999999999997,
       "qty": 100.3012048192771,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1818,7 +1818,7 @@
       "best_price_inr": 30.168,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -12.01508132530119
+      "unrealised_pnl_inr": -8.407848795181284
     },
     {
       "symbol": "SPCXBUSDT",
@@ -1850,15 +1850,15 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T14:23:32+00:00",
+  "updated_at": "2026-12-11T14:25:34+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 791.57,
     "invested_inr": 8991.0,
-    "equity_inr": 9801.98,
+    "equity_inr": 9789.83,
     "realised_pnl_inr": -208.43,
-    "unrealised_pnl_inr": 19.42,
-    "total_pnl_inr": -198.02,
+    "unrealised_pnl_inr": 7.27,
+    "total_pnl_inr": -210.17,
     "total_fees_inr": 945.86,
     "peak_equity_inr": 10770.94
   },
@@ -1871,7 +1871,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T14:23:32+00:00",
+  "last_scan": "2026-12-11T14:25:34+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
