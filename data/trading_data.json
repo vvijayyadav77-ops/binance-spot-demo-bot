@@ -1575,7 +1575,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 96.66000000000001,
-      "current_price_inr": 96.84,
+      "current_price_inr": 97.11,
       "qty": 31.00558659217877,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1585,7 +1585,7 @@
       "best_price_inr": 97.28999999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 2.578424581005357
+      "unrealised_pnl_inr": 10.941561452513614
     },
     {
       "symbol": "INJUSDT",
@@ -1634,14 +1634,14 @@
   },
   "session_start": "2026-12-10T23:14:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T02:03:21+00:00",
+  "updated_at": "2026-12-11T02:05:09+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 924.45,
-    "equity_inr": 9884.87,
+    "equity_inr": 9893.23,
     "realised_pnl_inr": -75.55,
-    "unrealised_pnl_inr": -30.58,
-    "total_pnl_inr": -115.13,
+    "unrealised_pnl_inr": -22.22,
+    "total_pnl_inr": -106.77,
     "total_fees_inr": 837.94,
     "peak_equity_inr": 10770.94
   },
@@ -1653,6 +1653,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-11T02:03:21+00:00",
+  "last_scan": "2026-12-11T02:05:09+00:00",
   "peak_equity_inr": 10770.940912046472
 }
