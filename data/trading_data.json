@@ -1778,7 +1778,7 @@
   },
   "session_start": "2026-12-11T06:48:18+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T09:25:59+00:00",
+  "updated_at": "2026-12-11T09:28:05+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 829.55,
@@ -1799,50 +1799,43 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T09:25:59+00:00",
+  "last_scan": "2026-12-11T09:28:05+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "ETHUSDT",
-      "price_inr": 130149.0,
-      "rsi": 64.6,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "price_inr": 11219.4,
-      "rsi": 59.86,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "price_inr": 39622.5,
-      "rsi": 65.77,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "NEARUSDT",
-      "price_inr": 233.55,
-      "rsi": 74.14,
+      "symbol": "BTCUSDT",
+      "price_inr": 4196777.4,
+      "rsi": 59.81,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "EDENUSDT",
-      "price_inr": 10.3554,
-      "rsi": 51.66,
+      "symbol": "ETHUSDT",
+      "price_inr": 130116.6,
+      "rsi": 63.24,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "price_inr": 11237.4,
+      "rsi": 64.77,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "price_inr": 2650.5,
+      "rsi": 62.2,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_inr": 90.072,
+      "price_inr": 90.081,
       "rsi": 50.0,
       "volume_confirmed": false,
-      "trend": "BEARISH"
+      "trend": "BULLISH"
     },
     {
       "symbol": "STRKUSDT",
@@ -1870,6 +1863,13 @@
       "price_inr": 8.739,
       "rsi": 33.33,
       "volume_confirmed": false,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "SYNUSDT",
+      "price_inr": 5.0553,
+      "rsi": 14.26,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ]
