@@ -1758,10 +1758,62 @@
       "reason": "Session End - Automatic Square Off"
     }
   ],
-  "cash_inr": 9879.883149694411,
+  "cash_inr": 879.8831496944113,
   "realised_pnl_inr": -120.11685030558347,
-  "total_fees_inr": 924.9457581272802,
-  "positions": [],
+  "total_fees_inr": 933.9457581272802,
+  "positions": [
+    {
+      "symbol": "ATUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 13.788,
+      "current_price_inr": 13.788,
+      "qty": 217.36292428198433,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 14.201640000000001,
+      "stop_loss_price_inr": 13.58118,
+      "trailing_stop_inr": 13.58118,
+      "best_price_inr": 13.788,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "JTOUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 13.68,
+      "current_price_inr": 13.68,
+      "qty": 219.07894736842107,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 14.0904,
+      "stop_loss_price_inr": 13.4748,
+      "trailing_stop_inr": 13.4748,
+      "best_price_inr": 13.68,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "AEROUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 29.880000000000003,
+      "current_price_inr": 29.880000000000003,
+      "qty": 100.3012048192771,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 30.776400000000002,
+      "stop_loss_price_inr": 29.431800000000003,
+      "trailing_stop_inr": 29.431800000000003,
+      "best_price_inr": 29.880000000000003,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
+    }
+  ],
   "strategy_stats": {
     "momentum": {
       "trades": 135,
@@ -1774,16 +1826,16 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T13:30:24+00:00",
+  "updated_at": "2026-12-11T13:32:26+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 9879.88,
-    "invested_inr": 0,
-    "equity_inr": 9879.88,
+    "cash_inr": 879.88,
+    "invested_inr": 8991.0,
+    "equity_inr": 9861.89,
     "realised_pnl_inr": -120.12,
-    "unrealised_pnl_inr": 0,
-    "total_pnl_inr": -120.12,
-    "total_fees_inr": 924.95,
+    "unrealised_pnl_inr": -8.99,
+    "total_pnl_inr": -138.11,
+    "total_fees_inr": 933.95,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1795,76 +1847,76 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T13:30:24+00:00",
+  "last_scan": "2026-12-11T13:32:26+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "ZECUSDT",
-      "price_inr": 65004.3,
-      "rsi": 54.29,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "USD1USDT",
-      "price_inr": 89.982,
+      "price_inr": 89.9829,
       "rsi": 68.0,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 2849.4,
-      "rsi": 48.94,
-      "volume_confirmed": true,
+      "price_inr": 2850.3,
+      "rsi": 50.27,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "NEARUSDT",
-      "price_inr": 236.79,
-      "rsi": 50.47,
+      "symbol": "HYPEUSDT",
+      "price_inr": 5318.1,
+      "rsi": 46.9,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ATUSDT",
-      "price_inr": 14.22,
-      "rsi": 64.81,
+      "price_inr": 13.788,
+      "rsi": 57.65,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
+      "symbol": "STRKUSDT",
+      "price_inr": 3.6756,
+      "rsi": 57.69,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "BTCUSDT",
-      "price_inr": 4209894.9,
-      "rsi": 44.87,
+      "price_inr": 4204964.7,
+      "rsi": 38.35,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 130602.6,
-      "rsi": 39.69,
-      "volume_confirmed": false,
+      "price_inr": 130526.1,
+      "rsi": 36.89,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 69.849,
-      "rsi": 37.11,
-      "volume_confirmed": false,
+      "price_inr": 69.714,
+      "rsi": 32.73,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
-      "symbol": "TRXUSDT",
-      "price_inr": 24.255,
-      "rsi": 36.36,
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.063,
+      "rsi": 50.0,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 8.6265,
-      "rsi": 47.88,
+      "price_inr": 8.5167,
+      "rsi": 46.83,
       "volume_confirmed": true,
       "trend": "BEARISH"
     }
