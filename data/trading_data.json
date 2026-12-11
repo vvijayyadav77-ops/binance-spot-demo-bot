@@ -1770,9 +1770,9 @@
       "reason": "Stop Loss"
     }
   ],
-  "cash_inr": 3813.3025380756126,
+  "cash_inr": 813.3025380756126,
   "realised_pnl_inr": -186.69746192438242,
-  "total_fees_inr": 936.8821138714055,
+  "total_fees_inr": 939.8821138714055,
   "positions": [
     {
       "symbol": "JTOUSDT",
@@ -1807,6 +1807,23 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "unrealised_pnl_inr": 18.646395180722287
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 7875.900000000001,
+      "current_price_inr": 7875.900000000001,
+      "qty": 0.38052793966403836,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 8112.177000000001,
+      "stop_loss_price_inr": 7757.7615000000005,
+      "trailing_stop_inr": 7757.7615000000005,
+      "best_price_inr": 7875.900000000001,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -1821,16 +1838,16 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T13:40:34+00:00",
+  "updated_at": "2026-12-11T13:42:41+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 3813.3,
-    "invested_inr": 5994.0,
-    "equity_inr": 9832.8,
+    "cash_inr": 813.3,
+    "invested_inr": 8991.0,
+    "equity_inr": 9826.8,
     "realised_pnl_inr": -186.7,
-    "unrealised_pnl_inr": 25.5,
-    "total_pnl_inr": -167.2,
-    "total_fees_inr": 936.88,
+    "unrealised_pnl_inr": 22.5,
+    "total_pnl_inr": -173.2,
+    "total_fees_inr": 939.88,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1842,35 +1859,28 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T13:40:34+00:00",
+  "last_scan": "2026-12-11T13:42:41+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9883,
-      "rsi": 72.41,
+      "price_inr": 89.991,
+      "rsi": 75.0,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.063,
+      "rsi": 57.14,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ATUSDT",
-      "price_inr": 13.509,
-      "rsi": 58.31,
+      "price_inr": 13.608,
+      "rsi": 58.78,
       "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price_inr": 3.6765,
-      "rsi": 63.64,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "LTCUSDT",
-      "price_inr": 3350.7,
-      "rsi": 75.0,
-      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
@@ -1881,37 +1891,44 @@
       "trend": "BULLISH"
     },
     {
+      "symbol": "STRKUSDT",
+      "price_inr": 3.6675,
+      "rsi": 58.94,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "BTCUSDT",
-      "price_inr": 4200909.3,
-      "rsi": 41.39,
-      "volume_confirmed": true,
+      "price_inr": 4207889.7,
+      "rsi": 45.87,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 130284.0,
-      "rsi": 39.79,
+      "price_inr": 130513.5,
+      "rsi": 44.53,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5154.3,
-      "rsi": 44.17,
+      "price_inr": 5156.1,
+      "rsi": 46.22,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 64620.0,
-      "rsi": 46.96,
+      "price_inr": 64744.2,
+      "rsi": 50.38,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 69.597,
-      "rsi": 28.1,
+      "price_inr": 69.633,
+      "rsi": 33.93,
       "volume_confirmed": true,
       "trend": "BEARISH"
     }
