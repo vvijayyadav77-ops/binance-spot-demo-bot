@@ -1886,7 +1886,7 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T15:12:39+00:00",
+  "updated_at": "2026-12-11T15:14:42+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 714.66,
@@ -1907,7 +1907,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T15:12:39+00:00",
+  "last_scan": "2026-12-11T15:14:42+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
