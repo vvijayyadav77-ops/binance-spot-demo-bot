@@ -1948,11 +1948,23 @@
       "net_pnl_inr": 123.0549,
       "fees_inr": 6.1262,
       "reason": "Take Profit"
+    },
+    {
+      "time": "2026-12-11T23:45:28+00:00",
+      "symbol": "BABYUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 0.5031,
+      "exit_price_inr": 0.5076,
+      "gross_pnl_inr": 26.8068,
+      "net_pnl_inr": 20.783,
+      "fees_inr": 6.0238,
+      "reason": "Profit Shield - Trailing Stop"
     }
   ],
-  "cash_inr": 1192.6468389636702,
-  "realised_pnl_inr": 192.64683896367364,
-  "total_fees_inr": 1030.3068829413635,
+  "cash_inr": 1213.4298300191267,
+  "realised_pnl_inr": 213.42983001913018,
+  "total_fees_inr": 1036.3306897392167,
   "positions": [
     {
       "symbol": "BNBUSDT",
@@ -1992,24 +2004,24 @@
       "symbol": "BABYUSDT",
       "side": "LONG",
       "strategy": "momentum",
-      "entry_price_inr": 0.5031,
-      "current_price_inr": 0.5121,
-      "qty": 5957.066189624329,
+      "entry_price_inr": 0.5076,
+      "current_price_inr": 0.5076,
+      "qty": 5904.255319148936,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 0.518193,
-      "stop_loss_price_inr": 0.4955535,
-      "trailing_stop_inr": 0.50825925,
-      "best_price_inr": 0.5121,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 50.56298211091239
+      "target_price_inr": 0.5228280000000001,
+      "stop_loss_price_inr": 0.49998600000000004,
+      "trailing_stop_inr": 0.49998600000000004,
+      "best_price_inr": 0.5076,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 150,
-      "realised_pnl_inr": 579.7414044945095
+      "trades": 151,
+      "realised_pnl_inr": 600.524395549966
     },
     "reversal": {
       "trades": 3,
@@ -2018,16 +2030,16 @@
   },
   "session_start": "2026-12-11T21:30:50+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T23:43:44+00:00",
+  "updated_at": "2026-12-11T23:45:28+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 1192.65,
+    "cash_inr": 1213.43,
     "invested_inr": 8991.0,
-    "equity_inr": 10250.69,
-    "realised_pnl_inr": 192.65,
-    "unrealised_pnl_inr": 67.04,
-    "total_pnl_inr": 250.69,
-    "total_fees_inr": 1030.31,
+    "equity_inr": 10217.91,
+    "realised_pnl_inr": 213.43,
+    "unrealised_pnl_inr": 13.48,
+    "total_pnl_inr": 217.91,
+    "total_fees_inr": 1036.33,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2039,7 +2051,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T23:43:44+00:00",
+  "last_scan": "2026-12-11T23:45:28+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
