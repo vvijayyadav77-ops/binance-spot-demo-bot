@@ -1970,7 +1970,7 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T17:01:00+00:00",
+  "updated_at": "2026-12-11T17:03:04+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1008.5,
@@ -1991,27 +1991,34 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T17:01:00+00:00",
+  "last_scan": "2026-12-11T17:03:04+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4191124.5,
-      "rsi": 56.47,
+      "price_inr": 4206906.0,
+      "rsi": 58.17,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 129337.2,
-      "rsi": 56.6,
-      "volume_confirmed": true,
+      "price_inr": 129806.1,
+      "rsi": 58.3,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "price_inr": 5117.4,
+      "rsi": 60.1,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 3039.3,
-      "rsi": 71.43,
+      "price_inr": 3048.3,
+      "rsi": 69.91,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
@@ -2023,31 +2030,17 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "BNBUSDT",
-      "price_inr": 39837.6,
-      "rsi": 60.78,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "ZECUSDT",
-      "price_inr": 63076.5,
-      "rsi": 46.1,
+      "price_inr": 63362.7,
+      "rsi": 50.19,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "USD1USDT",
       "price_inr": 89.9469,
-      "rsi": 30.36,
+      "rsi": 34.69,
       "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "XRPUSDT",
-      "price_inr": 68.859,
-      "rsi": 48.04,
-      "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
@@ -2061,6 +2054,13 @@
       "symbol": "TRXUSDT",
       "price_inr": 24.192,
       "rsi": 38.1,
+      "volume_confirmed": false,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price_inr": 8.2017,
+      "rsi": 47.05,
       "volume_confirmed": false,
       "trend": "BEARISH"
     }
