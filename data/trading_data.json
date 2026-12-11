@@ -1624,34 +1624,28 @@
       "net_pnl_inr": -63.11151506024076,
       "fees_inr": 5.939828313253012,
       "reason": "Stop Loss"
-    }
-  ],
-  "cash_inr": 6799.079624571137,
-  "realised_pnl_inr": -200.92037542885873,
-  "total_fees_inr": 861.8318406847145,
-  "positions": [
+    },
     {
+      "time": "2026-12-11T02:51:14+00:00",
       "symbol": "NMRUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 696.6,
-      "current_price_inr": 706.5,
-      "qty": 4.3023255813953485,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 717.498,
-      "stop_loss_price_inr": 686.1510000000001,
-      "trailing_stop_inr": 705.6675,
-      "best_price_inr": 711.0,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.0,
-      "unrealised_pnl_inr": 39.55343023255804
+      "exit_price_inr": 696.6,
+      "gross_pnl_inr": 0.0,
+      "net_pnl_inr": -5.997,
+      "fees_inr": 5.997,
+      "reason": "Profit Shield - Trailing Stop"
     }
   ],
+  "cash_inr": 9793.082624571138,
+  "realised_pnl_inr": -206.91737542885875,
+  "total_fees_inr": 864.8288406847145,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 124,
-      "realised_pnl_inr": 97.83638949082372
+      "trades": 125,
+      "realised_pnl_inr": 91.83938949082372
     },
     "reversal": {
       "trades": 2,
@@ -1660,15 +1654,15 @@
   },
   "session_start": "2026-12-10T23:14:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T02:49:28+00:00",
+  "updated_at": "2026-12-11T02:51:14+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 6799.08,
-    "equity_inr": 9835.63,
-    "realised_pnl_inr": -200.92,
-    "unrealised_pnl_inr": 39.55,
-    "total_pnl_inr": -164.37,
-    "total_fees_inr": 861.83,
+    "cash_inr": 9793.08,
+    "equity_inr": 9793.08,
+    "realised_pnl_inr": -206.92,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": -206.92,
+    "total_fees_inr": 864.83,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1679,6 +1673,6 @@
     "short_strategy": false,
     "portfolio_protection": false
   },
-  "last_scan": "2026-12-11T02:49:28+00:00",
+  "last_scan": "2026-12-11T02:51:14+00:00",
   "peak_equity_inr": 10770.940912046472
 }
