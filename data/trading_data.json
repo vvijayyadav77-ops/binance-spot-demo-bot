@@ -1904,7 +1904,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 30.6,
-      "current_price_inr": 30.500999999999998,
+      "current_price_inr": 30.51,
       "qty": 97.94117647058823,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1914,7 +1914,7 @@
       "best_price_inr": 30.6,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -12.683480294118013
+      "unrealised_pnl_inr": -11.802891176470574
     },
     {
       "symbol": "SYNUSDT",
@@ -1946,15 +1946,15 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T16:18:06+00:00",
+  "updated_at": "2026-12-11T16:20:08+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 903.21,
     "invested_inr": 8991.0,
-    "equity_inr": 9902.27,
+    "equity_inr": 9903.15,
     "realised_pnl_inr": -96.79,
-    "unrealised_pnl_inr": 8.06,
-    "total_pnl_inr": -97.73,
+    "unrealised_pnl_inr": 8.94,
+    "total_pnl_inr": -96.85,
     "total_fees_inr": 994.0,
     "peak_equity_inr": 10770.94
   },
@@ -1967,7 +1967,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T16:18:06+00:00",
+  "last_scan": "2026-12-11T16:20:08+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
