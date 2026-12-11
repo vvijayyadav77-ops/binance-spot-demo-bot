@@ -49,7 +49,7 @@ SESSION_HOURS = float(
 
 
 # =====================================================
-# PROFIT SHIELD SETTINGS
+# PROFIT SHIELD
 # =====================================================
 
 PROFIT_SHIELD_ENABLED = True
@@ -100,7 +100,7 @@ def request_json(url):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "PaperTradingBot/2.0"
+            "User-Agent": "PaperTradingBot/3.0"
         }
     )
 
@@ -130,6 +130,8 @@ def default_state():
         "trades": [],
 
         "peak_equity_inr": INITIAL_BALANCE_INR,
+
+        "market_watchlist": [],
 
         "strategy_stats": {
 
@@ -194,8 +196,7 @@ def load_state():
 
         raise RuntimeError(
             "Legacy SHORT position detected. "
-            "Close/reset the old paper session before starting "
-            "the LONG-only Profit Shield bot."
+            "Please check the old paper session first."
         )
 
     return state
@@ -261,6 +262,10 @@ def save_state(state, status="RUNNING"):
             state["cash_inr"], 2
         ),
 
+        "invested_inr": round(
+            invested, 2
+        ),
+
         "equity_inr": round(
             equity, 2
         ),
@@ -293,13 +298,15 @@ def save_state(state, status="RUNNING"):
 
         "max_open_positions": MAX_OPEN_POSITIONS,
 
-        "profit_shield": True,
+        "profit_shield": PROFIT_SHIELD_ENABLED,
 
         "btc_market_filter": BTC_PROTECTION_ENABLED,
 
         "short_strategy": False,
 
-        "portfolio_protection": False
+        "portfolio_protection": False,
+
+        "live_trading": False
 
     }
 
@@ -408,6 +415,7 @@ def get_candles(symbol):
 
     rows = request_json(url)
 
+    # Remove incomplete candle.
     if len(rows) > 2:
 
         rows = rows[:-1]
@@ -546,12 +554,15 @@ def calculate_indicators(rows):
         and macd_now < macd_previous
     )
 
+    # Compare last completed candle with
+    # the previous 20 completed candles.
+
     average_volume = sum(
-        volumes[-22:-2]
+        volumes[-21:-1]
     ) / 20
 
     volume_confirmed = (
-        volumes[-2] > average_volume
+        volumes[-1] > average_volume
     )
 
     return {
@@ -590,7 +601,7 @@ def btc_market_is_bearish(m):
     if not m:
         return True
 
-    bearish = (
+    return (
 
         m["ema9"] < m["ema21"]
 
@@ -600,14 +611,14 @@ def btc_market_is_bearish(m):
 
     )
 
-    return bearish
-
 
 # =====================================================
 # STRATEGY SIGNALS
 # =====================================================
 
 def get_strategy_signal(m):
+
+    # MOMENTUM STRATEGY
 
     momentum = (
 
@@ -626,6 +637,8 @@ def get_strategy_signal(m):
     if momentum:
 
         return "momentum"
+
+    # REVERSAL STRATEGY
 
     reversal = (
 
@@ -646,6 +659,60 @@ def get_strategy_signal(m):
         return "reversal"
 
     return None
+
+
+# =====================================================
+# TRENDING COINS FOR DASHBOARD
+# =====================================================
+
+def update_market_watchlist(state, symbols, metrics):
+
+    bullish = []
+
+    bearish = []
+
+    for symbol in symbols:
+
+        m = metrics.get(symbol)
+
+        if not m:
+            continue
+
+        item = {
+
+            "symbol": symbol,
+
+            "price_inr": round(
+                m["price"] * USDT_INR, 4
+            ),
+
+            "rsi": round(m["rsi"], 2),
+
+            "volume_confirmed": m["volume_confirmed"]
+
+        }
+
+        if (
+            m["ema9"] > m["ema21"]
+            and m["ema21_up"]
+        ):
+
+            item["trend"] = "BULLISH"
+
+            bullish.append(item)
+
+        elif (
+            m["ema9"] < m["ema21"]
+            and not m["ema21_up"]
+        ):
+
+            item["trend"] = "BEARISH"
+
+            bearish.append(item)
+
+    state["market_watchlist"] = (
+        bullish[:5] + bearish[:5]
+    )
 
 
 # =====================================================
@@ -763,12 +830,6 @@ def update_position(position, price):
         price * qty * FEE_RATE
     )
 
-    net_pnl = (
-        gross_pnl
-        - exit_fee
-        - position["entry_fee_inr"]
-    )
-
     position["unrealised_pnl_inr"] = (
         gross_pnl - exit_fee
     )
@@ -867,11 +928,15 @@ def close_position(
         price * qty * FEE_RATE
     )
 
+    entry_fee = position.get(
+        "entry_fee_inr", 0
+    )
+
     net_pnl = (
 
         gross_pnl
 
-        - position["entry_fee_inr"]
+        - entry_fee
 
         - exit_fee
 
@@ -893,7 +958,13 @@ def close_position(
 
     strategy = position["strategy"]
 
-    stats = state["strategy_stats"][strategy]
+    stats = state["strategy_stats"].setdefault(
+        strategy,
+        {
+            "trades": 0,
+            "realised_pnl_inr": 0.0
+        }
+    )
 
     stats["trades"] += 1
 
@@ -913,12 +984,12 @@ def close_position(
 
         "exit_price_inr": price,
 
-        "gross_pnl_inr": gross_pnl,
+        "gross_pnl_inr": round(gross_pnl, 4),
 
-        "net_pnl_inr": net_pnl,
+        "net_pnl_inr": round(net_pnl, 4),
 
-        "fees_inr": (
-            position["entry_fee_inr"] + exit_fee
+        "fees_inr": round(
+            entry_fee + exit_fee, 4
         ),
 
         "reason": reason
@@ -948,6 +1019,9 @@ def check_weak_positions(
     btc_bearish,
     prices
 ):
+
+    if not BTC_PROTECTION_ENABLED:
+        return
 
     if not btc_bearish:
         return
@@ -1017,8 +1091,8 @@ def main():
     print("Momentum: ON")
     print("Reversal: ON")
     print("Shorting: OFF")
-    print("BTC Protection: ON")
-    print("Profit Lock: ON")
+    print("BTC Protection:", "ON" if BTC_PROTECTION_ENABLED else "OFF")
+    print("Profit Shield: ON")
     print("Dynamic Trailing: ON")
     print("Portfolio Protection: OFF")
     print("Live Orders: DISABLED")
@@ -1070,22 +1144,30 @@ def main():
                 BTC_SYMBOL
             )
 
-            btc_bearish = btc_market_is_bearish(
-                btc_metrics
-            )
+            btc_bearish = False
 
-            if btc_metrics:
+            if BTC_PROTECTION_ENABLED:
 
-                print(
-                    "BTC TREND:",
-                    "BEARISH" if btc_bearish else "NOT BEARISH"
-                )
+                if btc_metrics is None:
+
+                    print(
+                        "BTC DATA UNAVAILABLE - NEW ENTRIES PAUSED"
+                    )
+
+                else:
+
+                    btc_bearish = btc_market_is_bearish(
+                        btc_metrics
+                    )
+
+                    print(
+                        "BTC TREND:",
+                        "BEARISH" if btc_bearish else "NOT BEARISH"
+                    )
 
             else:
 
-                print(
-                    "BTC DATA UNAVAILABLE - NEW ENTRIES PAUSED"
-                )
+                print("BTC MARKET FILTER: OFF")
 
             # =========================================
             # UPDATE OPEN POSITIONS
@@ -1136,10 +1218,31 @@ def main():
             )
 
             # =========================================
+            # UPDATE DASHBOARD WATCHLIST
+            # =========================================
+
+            update_market_watchlist(
+                state,
+                symbols,
+                metrics
+            )
+
+            # =========================================
             # NEW LONG ENTRIES
             # =========================================
 
-            if btc_metrics is not None and not btc_bearish:
+            can_open = (
+
+                not BTC_PROTECTION_ENABLED
+
+                or (
+                    btc_metrics is not None
+                    and not btc_bearish
+                )
+
+            )
+
+            if can_open:
 
                 for symbol, m in metrics.items():
 
