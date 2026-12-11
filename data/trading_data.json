@@ -1970,7 +1970,7 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T17:45:58+00:00",
+  "updated_at": "2026-12-11T17:48:01+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1008.5,
@@ -1991,27 +1991,34 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T17:45:58+00:00",
+  "last_scan": "2026-12-11T17:48:01+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4214693.7,
-      "rsi": 55.65,
+      "price_inr": 4223985.3,
+      "rsi": 60.05,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 129602.7,
-      "rsi": 46.62,
+      "price_inr": 130026.6,
+      "rsi": 53.1,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
+      "symbol": "SOLUSDT",
+      "price_inr": 5121.9,
+      "rsi": 52.57,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "SOXLBUSDT",
-      "price_inr": 3060.9,
-      "rsi": 51.74,
+      "price_inr": 3075.3,
+      "rsi": 50.67,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
@@ -2023,30 +2030,16 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "BNBUSDT",
-      "price_inr": 40073.4,
-      "rsi": 65.86,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "price_inr": 5100.3,
-      "rsi": 40.48,
-      "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
       "symbol": "ZECUSDT",
-      "price_inr": 62992.8,
-      "rsi": 41.61,
+      "price_inr": 63380.7,
+      "rsi": 47.18,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "XRPUSDT",
-      "price_inr": 68.886,
-      "rsi": 43.48,
+      "symbol": "SPCXBUSDT",
+      "price_inr": 12638.7,
+      "rsi": 36.79,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
@@ -2058,10 +2051,17 @@
       "trend": "BEARISH"
     },
     {
-      "symbol": "SPCXBUSDT",
-      "price_inr": 12638.7,
-      "rsi": 36.79,
+      "symbol": "MSTRBUSDT",
+      "price_inr": 5524.2,
+      "rsi": 39.66,
       "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "price_inr": 10629.9,
+      "rsi": 37.08,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     }
   ]
