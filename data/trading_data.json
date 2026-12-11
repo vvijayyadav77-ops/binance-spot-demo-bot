@@ -1772,10 +1772,10 @@
       "realised_pnl_inr": 79.48380941931106
     }
   },
-  "session_start": "2026-12-11T06:48:18+00:00",
-  "session_status": "COMPLETED",
-  "updated_at": "2026-12-11T12:31:27+00:00",
-  "bot_status": "STOPPED",
+  "session_start": "2026-12-11T13:27:20+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-11T13:27:20+00:00",
+  "bot_status": "RUNNING",
   "account": {
     "cash_inr": 9879.88,
     "invested_inr": 0,
