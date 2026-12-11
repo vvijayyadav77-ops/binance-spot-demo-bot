@@ -1816,52 +1816,47 @@
       "net_pnl_inr": -31.6457,
       "fees_inr": 5.9713,
       "reason": "BTC Crash Protection - Weak Coin"
+    },
+    {
+      "time": "2026-12-11T15:41:17+00:00",
+      "symbol": "ALGOUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 8.883,
+      "exit_price_inr": 9.288,
+      "gross_pnl_inr": 136.6413,
+      "net_pnl_inr": 130.5077,
+      "fees_inr": 6.1336,
+      "reason": "Take Profit"
     }
   ],
-  "cash_inr": 714.6557423997574,
-  "realised_pnl_inr": -285.3442576002378,
-  "total_fees_inr": 963.7953803422004,
+  "cash_inr": 845.16343844839,
+  "realised_pnl_inr": -154.8365615516052,
+  "total_fees_inr": 969.9290216795864,
   "positions": [
-    {
-      "symbol": "ALGOUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 8.883,
-      "current_price_inr": 9.117,
-      "qty": 337.3860182370821,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 9.14949,
-      "stop_loss_price_inr": 8.749754999999999,
-      "trailing_stop_inr": 9.057555000000002,
-      "best_price_inr": 9.126000000000001,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.5,
-      "unrealised_pnl_inr": 75.87237993921033
-    },
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 12598.199999999999,
-      "current_price_inr": 12688.199999999999,
+      "current_price_inr": 12708.900000000001,
       "qty": 0.23789112730390058,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 12976.145999999999,
       "stop_loss_price_inr": 12409.226999999999,
       "trailing_stop_inr": 12409.226999999999,
-      "best_price_inr": 12688.199999999999,
+      "best_price_inr": 12708.900000000001,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 18.391791255893704
+      "unrealised_pnl_inr": 23.311213244749858
     },
     {
       "symbol": "ANTBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 10657.8,
-      "current_price_inr": 10792.8,
+      "current_price_inr": 10755.0,
       "qty": 0.28120249957777405,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -1871,13 +1866,30 @@
       "best_price_inr": 10828.8,
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 34.9273751055565
+      "unrealised_pnl_inr": 24.308550076000884
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 2919.6,
+      "current_price_inr": 2919.6,
+      "qty": 1.026510480887793,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 3007.188,
+      "stop_loss_price_inr": 2875.806,
+      "trailing_stop_inr": 2875.806,
+      "best_price_inr": 2919.6,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 140,
-      "realised_pnl_inr": 13.412507319444629
+      "trades": 141,
+      "realised_pnl_inr": 143.92020336807724
     },
     "reversal": {
       "trades": 2,
@@ -1886,16 +1898,16 @@
   },
   "session_start": "2026-12-11T13:27:20+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-11T15:39:13+00:00",
+  "updated_at": "2026-12-11T15:41:17+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 714.66,
+    "cash_inr": 845.16,
     "invested_inr": 8991.0,
-    "equity_inr": 9834.85,
-    "realised_pnl_inr": -285.34,
-    "unrealised_pnl_inr": 129.19,
-    "total_pnl_inr": -165.15,
-    "total_fees_inr": 963.8,
+    "equity_inr": 9880.79,
+    "realised_pnl_inr": -154.84,
+    "unrealised_pnl_inr": 44.62,
+    "total_pnl_inr": -119.21,
+    "total_fees_inr": 969.93,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -1907,20 +1919,20 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-11T15:39:13+00:00",
+  "last_scan": "2026-12-11T15:41:17+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 2939.4,
-      "rsi": 59.13,
+      "price_inr": 2919.6,
+      "rsi": 58.81,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "PREDICTUSDT",
-      "price_inr": 76.941,
-      "rsi": 89.49,
+      "price_inr": 73.548,
+      "rsi": 74.17,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
@@ -1933,36 +1945,43 @@
     },
     {
       "symbol": "LTCUSDT",
-      "price_inr": 3386.7,
-      "rsi": 59.38,
+      "price_inr": 3399.3,
+      "rsi": 70.78,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_inr": 12688.2,
-      "rsi": 64.22,
+      "price_inr": 12708.9,
+      "rsi": 67.59,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5078.7,
-      "rsi": 34.01,
-      "volume_confirmed": false,
+      "price_inr": 5074.2,
+      "rsi": 37.22,
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price_inr": 63644.4,
+      "rsi": 44.05,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9685,
-      "rsi": 16.22,
+      "price_inr": 89.9667,
+      "rsi": 18.75,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "XRPUSDT",
-      "price_inr": 68.814,
-      "rsi": 33.33,
+      "symbol": "NVDABUSDT",
+      "price_inr": 11294.1,
+      "rsi": 50.98,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
@@ -1970,14 +1989,7 @@
       "symbol": "RLUSDUSDT",
       "price_inr": 90.054,
       "rsi": 42.86,
-      "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "ATUSDT",
-      "price_inr": 13.059,
-      "rsi": 24.63,
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ]
