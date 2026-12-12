@@ -2116,68 +2116,52 @@
       "net_pnl_inr": -57.2739,
       "fees_inr": 5.9457,
       "reason": "Stop Loss"
-    }
-  ],
-  "cash_inr": 1145.175963824886,
-  "realised_pnl_inr": 145.17596382488986,
-  "total_fees_inr": 1114.301406589873,
-  "positions": [
+    },
     {
+      "time": "2026-12-12T09:43:18+00:00",
       "symbol": "INITUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 13.371300000000002,
-      "current_price_inr": 13.5333,
-      "qty": 224.1367705458706,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 13.772439000000002,
-      "stop_loss_price_inr": 13.170730500000001,
-      "trailing_stop_inr": 13.458597750000001,
-      "best_price_inr": 13.5603,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 33.27684667160239
+      "exit_price_inr": 13.5333,
+      "gross_pnl_inr": 36.3102,
+      "net_pnl_inr": 30.2768,
+      "fees_inr": 6.0333,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-12T09:43:19+00:00",
       "symbol": "BIOUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 1.1268,
-      "current_price_inr": 1.1159999999999999,
-      "qty": 2659.7444089456867,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 1.160604,
-      "stop_loss_price_inr": 1.109898,
-      "trailing_stop_inr": 1.109898,
-      "best_price_inr": 1.1268,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -31.693514376997182
+      "exit_price_inr": 1.1159999999999999,
+      "gross_pnl_inr": -28.7252,
+      "net_pnl_inr": -34.6935,
+      "fees_inr": 5.9683,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-12T09:43:20+00:00",
       "symbol": "SOXSBUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 4365.9,
-      "current_price_inr": 4348.8,
-      "qty": 0.6864564007421151,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 4496.8769999999995,
-      "stop_loss_price_inr": 4300.411499999999,
-      "trailing_stop_inr": 4300.411499999999,
-      "best_price_inr": 4369.5,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -14.723666048237105
+      "exit_price_inr": 4348.8,
+      "gross_pnl_inr": -11.7384,
+      "net_pnl_inr": -17.7237,
+      "fees_inr": 5.9853,
+      "reason": "Session End - Automatic Square Off"
     }
   ],
+  "cash_inr": 10123.035630071254,
+  "realised_pnl_inr": 123.03563007125797,
+  "total_fees_inr": 1123.2882531026323,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 164,
-      "realised_pnl_inr": 532.2705293557257
+      "trades": 167,
+      "realised_pnl_inr": 510.13019560209375
     },
     "reversal": {
       "trades": 3,
@@ -2185,17 +2169,17 @@
     }
   },
   "session_start": "2026-12-12T03:59:58+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-12T09:42:18+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-12T09:43:20+00:00",
+  "bot_status": "STOPPED",
   "account": {
-    "cash_inr": 1145.18,
-    "invested_inr": 8991.0,
+    "cash_inr": 10123.04,
+    "invested_inr": 0,
     "equity_inr": 10123.04,
-    "realised_pnl_inr": 145.18,
-    "unrealised_pnl_inr": -13.14,
+    "realised_pnl_inr": 123.04,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": 123.04,
-    "total_fees_inr": 1114.3,
+    "total_fees_inr": 1123.29,
     "peak_equity_inr": 10770.94
   },
   "config": {
