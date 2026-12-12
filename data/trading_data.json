@@ -2090,7 +2090,7 @@
   },
   "session_start": "2026-12-12T03:59:58+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-12T04:15:58+00:00",
+  "updated_at": "2026-12-12T04:18:05+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1176.9,
@@ -2111,48 +2111,62 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-12T04:15:58+00:00",
+  "last_scan": "2026-12-12T04:18:05+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4280241.6,
-      "rsi": 71.23,
+      "price_inr": 4275895.5,
+      "rsi": 60.69,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 131436.0,
-      "rsi": 78.59,
+      "price_inr": 131356.8,
+      "rsi": 70.66,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5211.9,
-      "rsi": 76.71,
+      "price_inr": 5205.6,
+      "rsi": 69.62,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 65971.8,
-      "rsi": 69.59,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9595,
-      "rsi": 45.45,
+      "price_inr": 65731.5,
+      "rsi": 67.35,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
+      "symbol": "XRPUSDT",
+      "price_inr": 70.155,
+      "rsi": 55.79,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "USD1USDT",
+      "price_inr": 89.955,
+      "rsi": 40.0,
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "SOXLBUSDT",
+      "price_inr": 3079.8,
+      "rsi": 38.89,
+      "volume_confirmed": false,
+      "trend": "BEARISH"
+    },
+    {
       "symbol": "PREDICTUSDT",
-      "price_inr": 79.434,
-      "rsi": 31.58,
+      "price_inr": 78.039,
+      "rsi": 24.31,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
@@ -2168,20 +2182,6 @@
       "price_inr": 3.6306,
       "rsi": 34.16,
       "volume_confirmed": true,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "ANTBUSDT",
-      "price_inr": 10918.8,
-      "rsi": 51.22,
-      "volume_confirmed": true,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "BABYUSDT",
-      "price_inr": 0.4707,
-      "rsi": 43.75,
-      "volume_confirmed": false,
       "trend": "BEARISH"
     }
   ]
