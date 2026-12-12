@@ -2144,7 +2144,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 1.1268,
-      "current_price_inr": 1.1178000000000001,
+      "current_price_inr": 1.1196,
       "qty": 2659.7444089456867,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2154,7 +2154,7 @@
       "best_price_inr": 1.1268,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -26.910761980830394
+      "unrealised_pnl_inr": -22.128009584664788
     },
     {
       "symbol": "SOXSBUSDT",
@@ -2186,15 +2186,15 @@
   },
   "session_start": "2026-12-12T03:59:58+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-12T09:23:04+00:00",
+  "updated_at": "2026-12-12T09:25:15+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1145.18,
     "invested_inr": 8991.0,
-    "equity_inr": 10126.61,
+    "equity_inr": 10131.39,
     "realised_pnl_inr": 145.18,
-    "unrealised_pnl_inr": -9.57,
-    "total_pnl_inr": 126.61,
+    "unrealised_pnl_inr": -4.78,
+    "total_pnl_inr": 131.39,
     "total_fees_inr": 1114.3,
     "peak_equity_inr": 10770.94
   },
@@ -2207,7 +2207,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-12T09:23:04+00:00",
+  "last_scan": "2026-12-12T09:25:15+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
