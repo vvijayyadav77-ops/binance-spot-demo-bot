@@ -2090,7 +2090,7 @@
   },
   "session_start": "2026-12-12T03:59:58+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-12T05:11:05+00:00",
+  "updated_at": "2026-12-12T05:13:12+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1176.9,
@@ -2111,21 +2111,21 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-12T05:11:05+00:00",
+  "last_scan": "2026-12-12T05:13:12+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4287110.4,
-      "rsi": 65.28,
-      "volume_confirmed": true,
+      "price_inr": 4290579.0,
+      "rsi": 67.23,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 131477.4,
-      "rsi": 62.12,
-      "volume_confirmed": false,
+      "price_inr": 131430.6,
+      "rsi": 59.3,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
