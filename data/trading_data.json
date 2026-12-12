@@ -2079,17 +2079,17 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 4.599,
-      "current_price_inr": 4.617,
+      "current_price_inr": 4.6530000000000005,
       "qty": 651.6634050880626,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4.73697,
       "stop_loss_price_inr": 4.530015000000001,
-      "trailing_stop_inr": 4.530015000000001,
-      "best_price_inr": 4.617,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "unrealised_pnl_inr": 8.721211350293409
+      "trailing_stop_inr": 4.619716216216216,
+      "best_price_inr": 4.6530000000000005,
+      "profit_shield_active": true,
+      "locked_profit_pct": 0.25,
+      "unrealised_pnl_inr": 32.1576340508808
     },
     {
       "symbol": "HYPEUSDT",
@@ -2138,15 +2138,15 @@
   },
   "session_start": "2026-12-12T03:59:58+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-12T07:43:24+00:00",
+  "updated_at": "2026-12-12T07:45:31+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1142.32,
     "invested_inr": 8991.0,
-    "equity_inr": 10135.85,
+    "equity_inr": 10159.28,
     "realised_pnl_inr": 142.32,
-    "unrealised_pnl_inr": 2.53,
-    "total_pnl_inr": 135.85,
+    "unrealised_pnl_inr": 25.96,
+    "total_pnl_inr": 159.28,
     "total_fees_inr": 1090.29,
     "peak_equity_inr": 10770.94
   },
@@ -2159,7 +2159,7 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-12T07:43:24+00:00",
+  "last_scan": "2026-12-12T07:45:31+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
