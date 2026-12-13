@@ -2247,7 +2247,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 70.326,
-      "current_price_inr": 71.325,
+      "current_price_inr": 71.163,
       "qty": 42.61581776298951,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2257,14 +2257,14 @@
       "best_price_inr": 71.325,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 39.533628743281696
+      "unrealised_pnl_inr": 32.636770028154736
     },
     {
       "symbol": "LTCUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 3611.7000000000003,
-      "current_price_inr": 3609.0,
+      "current_price_inr": 3615.3,
       "qty": 0.829803139795664,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2274,7 +2274,7 @@
       "best_price_inr": 3637.8,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "unrealised_pnl_inr": -5.23522800897107
+      "unrealised_pnl_inr": -0.012695988038949224
     },
     {
       "symbol": "XLMUSDT",
@@ -2306,15 +2306,15 @@
   },
   "session_start": "2026-12-13T01:13:55+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-13T06:00:38+00:00",
+  "updated_at": "2026-12-13T06:02:20+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 972.91,
     "invested_inr": 8991.0,
-    "equity_inr": 10024.33,
+    "equity_inr": 10022.65,
     "realised_pnl_inr": -27.09,
-    "unrealised_pnl_inr": 60.42,
-    "total_pnl_inr": 24.33,
+    "unrealised_pnl_inr": 58.74,
+    "total_pnl_inr": 22.65,
     "total_fees_inr": 1174.16,
     "peak_equity_inr": 10770.94
   },
@@ -2327,49 +2327,49 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-13T06:00:38+00:00",
+  "last_scan": "2026-12-13T06:02:20+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4362555.6,
-      "rsi": 87.13,
+      "price_inr": 4359348.9,
+      "rsi": 80.29,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 133972.2,
-      "rsi": 82.68,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "price_inr": 5234.4,
-      "rsi": 65.05,
+      "price_inr": 133905.6,
+      "rsi": 78.84,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 65825.1,
-      "rsi": 75.8,
+      "price_inr": 65820.6,
+      "rsi": 74.07,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 71.325,
-      "rsi": 74.03,
+      "price_inr": 71.163,
+      "rsi": 65.48,
       "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "USD1USDT",
+      "price_inr": 89.937,
+      "rsi": 57.14,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "RLUSDUSDT",
       "price_inr": 90.045,
       "rsi": 100,
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
