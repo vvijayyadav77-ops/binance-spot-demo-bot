@@ -2354,7 +2354,7 @@
   },
   "session_start": "2026-12-13T10:55:44+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-13T11:00:53+00:00",
+  "updated_at": "2026-12-13T11:02:54+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1033.1,
@@ -2375,21 +2375,14 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-13T11:00:53+00:00",
+  "last_scan": "2026-12-13T11:02:54+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "USD1USDT",
-      "price_inr": 89.937,
-      "rsi": 75.68,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "EDENUSDT",
-      "price_inr": 9.1062,
-      "rsi": 64.61,
-      "volume_confirmed": false,
+      "price_inr": 9.243,
+      "rsi": 58.32,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
@@ -2414,38 +2407,45 @@
       "trend": "BULLISH"
     },
     {
+      "symbol": "EULUSDT",
+      "price_inr": 73.98,
+      "rsi": 64.42,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "BTCUSDT",
-      "price_inr": 4297201.2,
-      "rsi": 23.31,
+      "price_inr": 4292100.9,
+      "rsi": 22.0,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 132708.6,
-      "rsi": 20.15,
+      "price_inr": 132509.7,
+      "rsi": 18.89,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5181.3,
-      "rsi": 28.83,
+      "price_inr": 5174.1,
+      "rsi": 27.83,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 64844.1,
-      "rsi": 32.43,
-      "volume_confirmed": true,
+      "price_inr": 64808.1,
+      "rsi": 20.8,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "HYPEUSDT",
-      "price_inr": 5466.6,
-      "rsi": 39.39,
-      "volume_confirmed": true,
+      "price_inr": 5462.1,
+      "rsi": 39.0,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     }
   ]
