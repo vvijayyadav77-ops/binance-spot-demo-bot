@@ -2366,7 +2366,7 @@
   },
   "session_start": "2026-12-13T10:55:44+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-13T12:45:57+00:00",
+  "updated_at": "2026-12-13T12:47:58+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1001.57,
@@ -2387,20 +2387,13 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-13T12:45:57+00:00",
+  "last_scan": "2026-12-13T12:47:58+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9343,
-      "rsi": 56.25,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "HYPEUSDT",
-      "price_inr": 5507.1,
-      "rsi": 67.82,
+      "price_inr": 5499.9,
+      "rsi": 68.6,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
@@ -2426,10 +2419,17 @@
       "trend": "BULLISH"
     },
     {
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.045,
+      "rsi": 50.0,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "ETHUSDT",
-      "price_inr": 132581.7,
-      "rsi": 31.66,
-      "volume_confirmed": true,
+      "price_inr": 132620.4,
+      "rsi": 34.97,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
