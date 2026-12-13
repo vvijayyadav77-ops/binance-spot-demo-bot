@@ -2378,7 +2378,7 @@
   },
   "session_start": "2026-12-13T10:55:44+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-13T14:20:56+00:00",
+  "updated_at": "2026-12-13T14:22:57+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 1040.3,
@@ -2399,48 +2399,48 @@
     "portfolio_protection": false,
     "live_trading": false
   },
-  "last_scan": "2026-12-13T14:20:56+00:00",
+  "last_scan": "2026-12-13T14:22:57+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4311264.6,
-      "rsi": 59.28,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "price_inr": 133492.5,
-      "rsi": 70.35,
+      "price_inr": 4309524.9,
+      "rsi": 60.7,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
+      "symbol": "ETHUSDT",
+      "price_inr": 133344.9,
+      "rsi": 67.27,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "ZECUSDT",
-      "price_inr": 65844.9,
-      "rsi": 86.99,
+      "price_inr": 65708.1,
+      "rsi": 78.17,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "HYPEUSDT",
-      "price_inr": 5526.9,
-      "rsi": 60.61,
-      "volume_confirmed": true,
+      "price_inr": 5530.5,
+      "rsi": 58.4,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9397,
-      "rsi": 53.33,
-      "volume_confirmed": true,
+      "price_inr": 89.9415,
+      "rsi": 66.67,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5171.4,
-      "rsi": 46.34,
+      "price_inr": 5168.7,
+      "rsi": 48.72,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
