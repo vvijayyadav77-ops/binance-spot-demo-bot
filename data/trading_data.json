@@ -8,18 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-09T07:51:40+00:00",
-      "symbol": "HYPEUSDT",
-      "strategy": "reversal",
-      "side": "SELL",
-      "entry_price_inr": 5331.6,
-      "exit_price_inr": 5494.5,
-      "gross_pnl_inr": 91.56937879810917,
-      "net_pnl_inr": 85.48080941931106,
-      "fees_inr": 6.088569378798109,
-      "reason": "Take Profit"
-    },
-    {
       "time": "2026-12-09T08:46:49+00:00",
       "symbol": "XPLUSDT",
       "strategy": "momentum",
@@ -2406,11 +2394,23 @@
       "net_pnl_inr": -4.0591,
       "fees_inr": 5.9989,
       "reason": "10 Minutes Continuous Loss"
+    },
+    {
+      "time": "2026-12-14T11:54:17+00:00",
+      "symbol": "SOLUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 5167.8,
+      "exit_price_inr": 5152.5,
+      "gross_pnl_inr": -8.5747,
+      "net_pnl_inr": -14.3616,
+      "fees_inr": 5.7868,
+      "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 0.0,
-  "realised_pnl_inr": -1110.9122427134694,
-  "total_fees_inr": 1658.9479771567915,
+  "cash_inr": 2884.78233673772,
+  "realised_pnl_inr": -1125.273797242862,
+  "total_fees_inr": 1661.835647163536,
   "positions": [
     {
       "symbol": "EDENUSDT",
@@ -2429,24 +2429,6 @@
       "locked_profit_pct": 0.6,
       "loss_since_ts": null,
       "unrealised_pnl_inr": 50.72282864437847
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 5167.8,
-      "current_price_inr": 5152.5,
-      "qty": 0.5604405641425453,
-      "margin_inr": 2896.2447473758457,
-      "entry_fee_inr": 2.899143891267113,
-      "target_price_inr": 5322.834000000001,
-      "stop_loss_price_inr": 5090.283,
-      "trailing_stop_inr": 5090.283,
-      "best_price_inr": 5167.8,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797248627.6322098,
-      "unrealised_pnl_inr": -11.46241063812551
     },
     {
       "symbol": "BNBUSDT",
@@ -2469,8 +2451,8 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 254,
-      "realised_pnl_inr": -713.3575671205217
+      "trades": 255,
+      "realised_pnl_inr": -727.7191216499143
     },
     "reversal": {
       "trades": 4,
@@ -2479,16 +2461,16 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T11:52:11+00:00",
+  "updated_at": "2026-12-14T11:54:17+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 0.0,
-    "invested_inr": 8880.2,
+    "cash_inr": 2884.78,
+    "invested_inr": 5983.95,
     "equity_inr": 8919.89,
-    "realised_pnl_inr": -1110.91,
-    "unrealised_pnl_inr": 39.69,
+    "realised_pnl_inr": -1125.27,
+    "unrealised_pnl_inr": 51.15,
     "total_pnl_inr": -1080.11,
-    "total_fees_inr": 1658.95,
+    "total_fees_inr": 1661.84,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2502,7 +2484,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T11:52:11+00:00",
+  "last_scan": "2026-12-14T11:54:17+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
