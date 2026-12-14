@@ -8,16 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-07T02:06:25+00:00",
-      "symbol": "ZECUSDT",
-      "strategy": "bearish",
-      "side": "BUY TO COVER",
-      "entry_price_inr": 72976.5,
-      "exit_price_inr": 73096.2,
-      "net_pnl_inr": -10.925682925325155,
-      "reason": "Trailing Stop Loss"
-    },
-    {
       "time": "2026-12-07T04:37:28+00:00",
       "symbol": "RWUSDUSDT",
       "strategy": "momentum",
@@ -2382,30 +2372,24 @@
       "net_pnl_inr": -13.7334,
       "fees_inr": 5.9893,
       "reason": "10 Minutes Continuous Loss"
+    },
+    {
+      "time": "2026-12-14T07:43:58+00:00",
+      "symbol": "KITEUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 6.516000000000001,
+      "exit_price_inr": 6.489,
+      "gross_pnl_inr": -12.4185,
+      "net_pnl_inr": -18.4031,
+      "fees_inr": 5.9846,
+      "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 528.9759295153417,
-  "realised_pnl_inr": -471.0240704846542,
-  "total_fees_inr": 1431.8437488978716,
+  "cash_inr": 510.57283973633594,
+  "realised_pnl_inr": -489.4271602636602,
+  "total_fees_inr": 1437.8283303895844,
   "positions": [
-    {
-      "symbol": "KITEUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 6.516000000000001,
-      "current_price_inr": 6.489,
-      "qty": 459.9447513812154,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 6.711480000000001,
-      "stop_loss_price_inr": 6.418260000000001,
-      "trailing_stop_inr": 6.418260000000001,
-      "best_price_inr": 6.569999999999999,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797233562.6467025,
-      "unrealised_pnl_inr": -15.403089779005992
-    },
     {
       "symbol": "MIRAUSDT",
       "side": "LONG",
@@ -2441,12 +2425,30 @@
       "locked_profit_pct": 0,
       "loss_since_ts": 1797234033.6712952,
       "unrealised_pnl_inr": 1.5798198726116701
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 40338.9,
+      "current_price_inr": 40338.9,
+      "qty": 0.07429553111264808,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 41549.067,
+      "stop_loss_price_inr": 39733.8165,
+      "trailing_stop_inr": 39733.8165,
+      "best_price_inr": 40338.9,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 217,
-      "realised_pnl_inr": -83.92950495381854
+      "trades": 218,
+      "realised_pnl_inr": -102.33259473282453
     },
     "reversal": {
       "trades": 3,
@@ -2455,16 +2457,16 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T07:42:16+00:00",
+  "updated_at": "2026-12-14T07:43:58+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 528.98,
+    "cash_inr": 510.57,
     "invested_inr": 8991.0,
-    "equity_inr": 9565.83,
-    "realised_pnl_inr": -471.02,
-    "unrealised_pnl_inr": 45.85,
-    "total_pnl_inr": -434.17,
-    "total_fees_inr": 1431.84,
+    "equity_inr": 9559.83,
+    "realised_pnl_inr": -489.43,
+    "unrealised_pnl_inr": 58.26,
+    "total_pnl_inr": -440.17,
+    "total_fees_inr": 1437.83,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2478,7 +2480,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T07:42:16+00:00",
+  "last_scan": "2026-12-14T07:43:58+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
