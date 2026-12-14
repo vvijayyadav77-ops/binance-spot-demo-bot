@@ -8,18 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-09T11:04:53+00:00",
-      "symbol": "FETUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 7.335,
-      "exit_price_inr": 7.335,
-      "gross_pnl_inr": 0.0,
-      "net_pnl_inr": -5.997,
-      "fees_inr": 5.997,
-      "reason": "Session End - Automatic Square Off"
-    },
-    {
       "time": "2026-12-09T11:04:54+00:00",
       "symbol": "ALGOUSDT",
       "strategy": "momentum",
@@ -2406,11 +2394,23 @@
       "net_pnl_inr": -6.7488,
       "fees_inr": 5.991,
       "reason": "10 Minutes Continuous Loss"
+    },
+    {
+      "time": "2026-12-14T13:09:40+00:00",
+      "symbol": "UNIUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 361.17,
+      "exit_price_inr": 360.63,
+      "gross_pnl_inr": -4.4669,
+      "net_pnl_inr": -10.4407,
+      "fees_inr": 5.9738,
+      "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 0.0,
-  "realised_pnl_inr": -1022.3137513592488,
-  "total_fees_inr": 1694.68550781915,
+  "cash_inr": 2980.168388246325,
+  "realised_pnl_inr": -1032.754422174897,
+  "total_fees_inr": 1697.668659358936,
   "positions": [
     {
       "symbol": "SNDKBUSDT",
@@ -2447,30 +2447,12 @@
       "locked_profit_pct": 0,
       "loss_since_ts": 1797253529.8361688,
       "unrealised_pnl_inr": -4.46391439746071
-    },
-    {
-      "symbol": "UNIUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 361.17,
-      "current_price_inr": 360.63,
-      "qty": 8.272055957036605,
-      "margin_inr": 2987.618450002911,
-      "entry_fee_inr": 2.9906090590619727,
-      "target_price_inr": 372.0051,
-      "stop_loss_price_inr": 355.75245,
-      "trailing_stop_inr": 355.75245,
-      "best_price_inr": 361.17,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797253154.8023906,
-      "unrealised_pnl_inr": -7.450061756586047
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 260,
-      "realised_pnl_inr": -624.7590757663011
+      "trades": 261,
+      "realised_pnl_inr": -635.1997465819491
     },
     "reversal": {
       "trades": 4,
@@ -2479,16 +2461,16 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T13:07:35+00:00",
+  "updated_at": "2026-12-14T13:09:40+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 0.0,
-    "invested_inr": 8968.71,
+    "cash_inr": 2980.17,
+    "invested_inr": 5981.09,
     "equity_inr": 8951.36,
-    "realised_pnl_inr": -1022.31,
-    "unrealised_pnl_inr": -17.35,
+    "realised_pnl_inr": -1032.75,
+    "unrealised_pnl_inr": -9.9,
     "total_pnl_inr": -1048.64,
-    "total_fees_inr": 1694.69,
+    "total_fees_inr": 1697.67,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2502,7 +2484,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T13:07:35+00:00",
+  "last_scan": "2026-12-14T13:09:40+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
