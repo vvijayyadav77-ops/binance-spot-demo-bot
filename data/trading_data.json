@@ -2455,7 +2455,7 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T07:40:33+00:00",
+  "updated_at": "2026-12-14T07:42:16+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 528.98,
@@ -2478,76 +2478,76 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T07:40:33+00:00",
+  "last_scan": "2026-12-14T07:42:16+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "SOXLBUSDT",
-      "price_inr": 3086.1,
-      "rsi": 80.0,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "XPLUSDT",
-      "price_inr": 2.4408,
-      "rsi": 53.78,
+      "symbol": "BTCUSDT",
+      "price_inr": 4278405.6,
+      "rsi": 52.53,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
-      "symbol": "SUIUSDT",
-      "price_inr": 52.389,
-      "rsi": 51.96,
+      "symbol": "ETHUSDT",
+      "price_inr": 133710.3,
+      "rsi": 53.45,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "CFXUSDT",
-      "price_inr": 2.673,
-      "rsi": 48.66,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "SAPIENUSDT",
-      "price_inr": 4.4946,
-      "rsi": 67.04,
+      "symbol": "BNBUSDT",
+      "price_inr": 40338.9,
+      "rsi": 57.72,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
-      "symbol": "ETCUSDT",
-      "price_inr": 435.6,
-      "rsi": 30.0,
+      "symbol": "INITUSDT",
+      "price_inr": 11.1366,
+      "rsi": 85.47,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "NVDABUSDT",
+      "price_inr": 11575.8,
+      "rsi": 76.73,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "price_inr": 70.704,
+      "rsi": 42.72,
+      "volume_confirmed": false,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price_inr": 11.7855,
+      "rsi": 17.62,
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
-      "symbol": "LTCUSDT",
-      "price_inr": 3540.6,
-      "rsi": 32.79,
+      "symbol": "ATUSDT",
+      "price_inr": 5.292,
+      "rsi": 32.22,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "WLDUSDT",
-      "price_inr": 18.702,
-      "rsi": 48.65,
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.054,
+      "rsi": 50.0,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "EULUSDT",
-      "price_inr": 66.33,
-      "rsi": 29.03,
-      "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "SOXSBUSDT",
-      "price_inr": 4365.0,
-      "rsi": 20.28,
+      "symbol": "DOGEUSDT",
+      "price_inr": 4.3299,
+      "rsi": 44.29,
       "volume_confirmed": false,
       "trend": "BEARISH"
     }
