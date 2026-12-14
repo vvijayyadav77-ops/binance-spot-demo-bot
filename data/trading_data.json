@@ -2393,7 +2393,7 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T03:37:52+00:00",
+  "updated_at": "2026-12-14T03:39:33+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 3811.93,
@@ -2416,41 +2416,41 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T03:37:52+00:00",
+  "last_scan": "2026-12-14T03:39:33+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
-    {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9415,
-      "rsi": 64.71,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "EDENUSDT",
-      "price_inr": 12.8394,
-      "rsi": 67.37,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "TRXUSDT",
-      "price_inr": 24.894,
-      "rsi": 41.67,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "UNIUSDT",
-      "price_inr": 359.73,
-      "rsi": 47.31,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
     {
       "symbol": "ENAUSDT",
       "price_inr": 9.351,
       "rsi": 54.0,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "ETCUSDT",
+      "price_inr": 445.5,
+      "rsi": 46.67,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "XPLUSDT",
+      "price_inr": 2.4174,
+      "rsi": 63.25,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "CFXUSDT",
+      "price_inr": 2.5668,
+      "rsi": 64.43,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "RWUSDUSDT",
+      "price_inr": 90.018,
+      "rsi": 57.14,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
@@ -2483,9 +2483,9 @@
       "trend": "BEARISH"
     },
     {
-      "symbol": "XRPUSDT",
-      "price_inr": 70.488,
-      "rsi": 23.02,
+      "symbol": "PEPEUSDT",
+      "price_inr": 0.0003,
+      "rsi": 27.27,
       "volume_confirmed": false,
       "trend": "BEARISH"
     }
