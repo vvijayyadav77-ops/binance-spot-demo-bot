@@ -2435,7 +2435,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 7741.799999999999,
-      "current_price_inr": 7741.799999999999,
+      "current_price_inr": 7736.4,
       "qty": 0.38711927458730533,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2446,14 +2446,14 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797251021.5804064,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -5.085353638688536
     },
     {
       "symbol": "MUBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 68895.9,
-      "current_price_inr": 68895.9,
+      "current_price_inr": 68765.4,
       "qty": 0.04331302896673386,
       "margin_inr": 2984.0901123891995,
       "entry_fee_inr": 2.9870771895787787,
@@ -2464,7 +2464,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797251021.5804086,
-      "unrealised_pnl_inr": -2.9840901123891994
+      "unrealised_pnl_inr": -8.63078804226781
     }
   ],
   "strategy_stats": {
@@ -2479,15 +2479,15 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T12:23:41+00:00",
+  "updated_at": "2026-12-14T12:25:47+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 0.0,
     "invested_inr": 8978.09,
-    "equity_inr": 8969.11,
+    "equity_inr": 8961.38,
     "realised_pnl_inr": -1012.92,
-    "unrealised_pnl_inr": -8.98,
-    "total_pnl_inr": -1030.89,
+    "unrealised_pnl_inr": -16.71,
+    "total_pnl_inr": -1038.62,
     "total_fees_inr": 1682.7,
     "peak_equity_inr": 10770.94
   },
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T12:23:41+00:00",
+  "last_scan": "2026-12-14T12:25:47+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
