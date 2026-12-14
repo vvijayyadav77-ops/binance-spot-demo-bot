@@ -2355,18 +2355,18 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 2.5766999999999998,
-      "current_price_inr": 2.6424,
+      "current_price_inr": 2.6433,
       "qty": 1163.1156129933638,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 2.6540009999999996,
       "stop_loss_price_inr": 2.5380494999999996,
-      "trailing_stop_inr": 2.622582,
-      "best_price_inr": 2.6424,
+      "trailing_stop_inr": 2.6234752500000003,
+      "best_price_inr": 2.6433,
       "profit_shield_active": true,
       "locked_profit_pct": 1.5,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 73.34327907789044
+      "unrealised_pnl_inr": 74.38903632553293
     }
   ],
   "strategy_stats": {
@@ -2381,15 +2381,15 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T04:18:52+00:00",
+  "updated_at": "2026-12-14T04:20:35+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 6902.98,
     "invested_inr": 2997.0,
-    "equity_inr": 9973.33,
+    "equity_inr": 9974.37,
     "realised_pnl_inr": -97.02,
-    "unrealised_pnl_inr": 73.34,
-    "total_pnl_inr": -26.67,
+    "unrealised_pnl_inr": 74.39,
+    "total_pnl_inr": -25.63,
     "total_fees_inr": 1312.16,
     "peak_equity_inr": 10770.94
   },
@@ -2404,77 +2404,77 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T04:17:51+00:00",
+  "last_scan": "2026-12-14T04:20:35+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
-      "symbol": "SOLUSDT",
-      "price_inr": 5199.3,
-      "rsi": 55.1,
+      "symbol": "LTCUSDT",
+      "price_inr": 3630.6,
+      "rsi": 48.03,
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "UUSDT",
+      "price_inr": 90.063,
+      "rsi": 50.0,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9469,
-      "rsi": 68.0,
+      "symbol": "WLDUSDT",
+      "price_inr": 18.684,
+      "rsi": 50.0,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "HYPEUSDT",
-      "price_inr": 5492.7,
-      "rsi": 55.96,
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.072,
+      "rsi": 66.67,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "EDENUSDT",
-      "price_inr": 12.834,
-      "rsi": 67.78,
+      "symbol": "XPLUSDT",
+      "price_inr": 2.4363,
+      "rsi": 57.78,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "NVDABUSDT",
-      "price_inr": 11520.9,
-      "rsi": 68.67,
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "BTCUSDT",
-      "price_inr": 4258884.6,
-      "rsi": 30.14,
+      "symbol": "ETCUSDT",
+      "price_inr": 441.0,
+      "rsi": 28.57,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "ETHUSDT",
-      "price_inr": 132498.9,
-      "rsi": 37.31,
+      "symbol": "STRKUSDT",
+      "price_inr": 3.4929,
+      "rsi": 15.86,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "ZECUSDT",
-      "price_inr": 64184.4,
-      "rsi": 36.05,
+      "symbol": "SOXLBUSDT",
+      "price_inr": 3042.0,
+      "rsi": 42.03,
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "price_inr": 65.637,
+      "rsi": 27.35,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "XRPUSDT",
-      "price_inr": 70.551,
-      "rsi": 31.82,
-      "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "price_inr": 40129.2,
-      "rsi": 26.88,
-      "volume_confirmed": false,
+      "symbol": "SUIUSDT",
+      "price_inr": 51.957,
+      "rsi": 40.86,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ]
