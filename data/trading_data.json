@@ -8,18 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-08T19:22:45+00:00",
-      "symbol": "QQQBUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 58276.799999999996,
-      "exit_price_inr": 58550.399999999994,
-      "gross_pnl_inr": 14.070422535211193,
-      "net_pnl_inr": 8.059352112675981,
-      "fees_inr": 6.011070422535211,
-      "reason": "Session End - Automatic Square Off"
-    },
-    {
       "time": "2026-12-08T23:06:07+00:00",
       "symbol": "MOVRUSDT",
       "strategy": "momentum",
@@ -2406,18 +2394,30 @@
       "net_pnl_inr": -29.2321,
       "fees_inr": 5.9737,
       "reason": "10 Minutes Continuous Loss"
+    },
+    {
+      "time": "2026-12-14T10:15:48+00:00",
+      "symbol": "KAIAUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 2.448,
+      "exit_price_inr": 2.403,
+      "gross_pnl_inr": -55.0919,
+      "net_pnl_inr": -61.0338,
+      "fees_inr": 5.9419,
+      "reason": "Stop Loss"
     }
   ],
-  "cash_inr": 191.71889798996835,
-  "realised_pnl_inr": -808.2811020100298,
-  "total_fees_inr": 1557.5692173347834,
+  "cash_inr": 130.68507813702718,
+  "realised_pnl_inr": -869.3149218629709,
+  "total_fees_inr": 1563.5111254230187,
   "positions": [
     {
       "symbol": "SHELLUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 3.474,
-      "current_price_inr": 3.5046000000000004,
+      "current_price_inr": 3.4974,
       "qty": 862.6943005181347,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2428,25 +2428,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 23.375047150259224
-    },
-    {
-      "symbol": "KAIAUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 2.448,
-      "current_price_inr": 2.421,
-      "qty": 1224.264705882353,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 2.52144,
-      "stop_loss_price_inr": 2.41128,
-      "trailing_stop_inr": 2.41128,
-      "best_price_inr": 2.448,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797242970.737068,
-      "unrealised_pnl_inr": -36.01909191176487
+      "unrealised_pnl_inr": 17.16985958549192
     },
     {
       "symbol": "STRKUSDT",
@@ -2465,12 +2447,30 @@
       "locked_profit_pct": 0,
       "loss_since_ts": 1797243222.4454534,
       "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 10703.7,
+      "current_price_inr": 10703.7,
+      "qty": 0.2799966366770369,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 11024.811000000002,
+      "stop_loss_price_inr": 10543.1445,
+      "trailing_stop_inr": 10543.1445,
+      "best_price_inr": 10703.7,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 237,
-      "realised_pnl_inr": -410.72642641708217
+      "trades": 238,
+      "realised_pnl_inr": -471.76024627002323
     },
     "reversal": {
       "trades": 4,
@@ -2479,16 +2479,16 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T10:13:42+00:00",
+  "updated_at": "2026-12-14T10:15:48+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 191.72,
+    "cash_inr": 130.69,
     "invested_inr": 8991.0,
-    "equity_inr": 9167.08,
-    "realised_pnl_inr": -808.28,
-    "unrealised_pnl_inr": -15.64,
-    "total_pnl_inr": -832.92,
-    "total_fees_inr": 1557.57,
+    "equity_inr": 9132.86,
+    "realised_pnl_inr": -869.31,
+    "unrealised_pnl_inr": 11.18,
+    "total_pnl_inr": -867.14,
+    "total_fees_inr": 1563.51,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T10:13:42+00:00",
+  "last_scan": "2026-12-14T10:15:48+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
