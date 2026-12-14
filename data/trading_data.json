@@ -8,42 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-10T01:17:07+00:00",
-      "symbol": "SOXSBUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 4211.1,
-      "exit_price_inr": 4391.1,
-      "gross_pnl_inr": 128.10429578969865,
-      "net_pnl_inr": 121.97919149390896,
-      "fees_inr": 6.125104295789699,
-      "reason": "Take Profit"
-    },
-    {
-      "time": "2026-12-10T01:20:52+00:00",
-      "symbol": "AEROUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 29.951999999999998,
-      "exit_price_inr": 29.808,
-      "gross_pnl_inr": -14.408653846153681,
-      "net_pnl_inr": -20.39124519230753,
-      "fees_inr": 5.982591346153846,
-      "reason": "BTC Crash Protection - Weak Coin"
-    },
-    {
-      "time": "2026-12-10T01:29:20+00:00",
-      "symbol": "USD1USDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 89.9361,
-      "exit_price_inr": 89.9397,
-      "gross_pnl_inr": 0.11996517527463885,
-      "net_pnl_inr": -5.8771547899006364,
-      "fees_inr": 5.9971199651752745,
-      "reason": "Session End - Automatic Square Off"
-    },
-    {
       "time": "2026-12-10T02:42:05+00:00",
       "symbol": "HEIUSDT",
       "strategy": "momentum",
@@ -2406,71 +2370,52 @@
       "net_pnl_inr": -5.69,
       "fees_inr": 5.7474,
       "reason": "10 Minutes Continuous Loss"
-    }
-  ],
-  "cash_inr": 0.0,
-  "realised_pnl_inr": -1063.3292124714394,
-  "total_fees_inr": 1783.1987490806655,
-  "positions": [
+    },
     {
+      "time": "2026-12-14T14:49:19+00:00",
       "symbol": "SOLUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 5193.9,
-      "current_price_inr": 5164.2,
-      "qty": 0.5770230462658119,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 5349.717,
-      "stop_loss_price_inr": 5115.991499999999,
-      "trailing_stop_inr": 5115.991499999999,
-      "best_price_inr": 5193.9,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797259448.277413,
-      "unrealised_pnl_inr": -20.117446889620417
+      "exit_price_inr": 5164.2,
+      "gross_pnl_inr": -17.1376,
+      "net_pnl_inr": -23.1174,
+      "fees_inr": 5.9799,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-14T14:49:20+00:00",
       "symbol": "TRXUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 25.055999999999997,
-      "current_price_inr": 25.055999999999997,
-      "qty": 119.61206896551725,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 25.807679999999998,
-      "stop_loss_price_inr": 24.680159999999997,
-      "trailing_stop_inr": 24.680159999999997,
-      "best_price_inr": 25.055999999999997,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797259448.2774162,
-      "unrealised_pnl_inr": -2.997
+      "exit_price_inr": 25.055999999999997,
+      "gross_pnl_inr": 0.0,
+      "net_pnl_inr": -5.997,
+      "fees_inr": 5.997,
+      "reason": "Session End - Automatic Square Off"
     },
     {
+      "time": "2026-12-14T14:49:20+00:00",
       "symbol": "LINKUSDT",
-      "side": "LONG",
       "strategy": "momentum",
+      "side": "SELL",
       "entry_price_inr": 653.49,
-      "current_price_inr": 649.8,
-      "qty": 4.489332838667818,
-      "margin_inr": 2933.7341167410323,
-      "entry_fee_inr": 2.936670787528561,
-      "target_price_inr": 673.0947,
-      "stop_loss_price_inr": 643.68765,
-      "trailing_stop_inr": 643.68765,
-      "best_price_inr": 653.49,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797259572.689334,
-      "unrealised_pnl_inr": -19.482806653250844
+      "exit_price_inr": 649.8,
+      "gross_pnl_inr": -16.5656,
+      "net_pnl_inr": -22.4195,
+      "fees_inr": 5.8538,
+      "reason": "Session End - Automatic Square Off"
     }
   ],
+  "cash_inr": 8885.13686319816,
+  "realised_pnl_inr": -1114.8631368018393,
+  "total_fees_inr": 1792.0927799747578,
+  "positions": [],
   "strategy_stats": {
     "momentum": {
-      "trades": 275,
-      "realised_pnl_inr": -665.7745368784916
+      "trades": 278,
+      "realised_pnl_inr": -717.3084612088913
     },
     "reversal": {
       "trades": 4,
@@ -2478,17 +2423,17 @@
     }
   },
   "session_start": "2026-12-14T09:05:34+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-14T14:48:18+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-14T14:49:20+00:00",
+  "bot_status": "STOPPED",
   "account": {
-    "cash_inr": 0.0,
-    "invested_inr": 8927.73,
+    "cash_inr": 8885.14,
+    "invested_inr": 0,
     "equity_inr": 8885.14,
-    "realised_pnl_inr": -1063.33,
-    "unrealised_pnl_inr": -42.6,
+    "realised_pnl_inr": -1114.86,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": -1114.86,
-    "total_fees_inr": 1783.2,
+    "total_fees_inr": 1792.09,
     "peak_equity_inr": 10770.94
   },
   "config": {
