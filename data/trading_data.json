@@ -2384,16 +2384,16 @@
       "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 3528.9759295153417,
+  "cash_inr": 528.9759295153417,
   "realised_pnl_inr": -471.0240704846542,
-  "total_fees_inr": 1428.8437488978716,
+  "total_fees_inr": 1431.8437488978716,
   "positions": [
     {
       "symbol": "KITEUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 6.516000000000001,
-      "current_price_inr": 6.507000000000001,
+      "current_price_inr": 6.498,
       "qty": 459.9447513812154,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2404,7 +2404,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797233562.6467025,
-      "unrealised_pnl_inr": -7.132363259668664
+      "unrealised_pnl_inr": -11.267726519337328
     },
     {
       "symbol": "MIRAUSDT",
@@ -2423,6 +2423,24 @@
       "locked_profit_pct": 0,
       "loss_since_ts": null,
       "unrealised_pnl_inr": 24.540610846812097
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 10597.5,
+      "current_price_inr": 10597.5,
+      "qty": 0.28280254777070063,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 10915.425000000001,
+      "stop_loss_price_inr": 10438.5375,
+      "trailing_stop_inr": 10438.5375,
+      "best_price_inr": 10597.5,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
@@ -2437,16 +2455,16 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T07:36:08+00:00",
+  "updated_at": "2026-12-14T07:37:50+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 3528.98,
-    "invested_inr": 5994.0,
-    "equity_inr": 9540.38,
+    "cash_inr": 528.98,
+    "invested_inr": 8991.0,
+    "equity_inr": 9530.25,
     "realised_pnl_inr": -471.02,
-    "unrealised_pnl_inr": 17.41,
-    "total_pnl_inr": -459.62,
-    "total_fees_inr": 1428.84,
+    "unrealised_pnl_inr": 10.28,
+    "total_pnl_inr": -469.75,
+    "total_fees_inr": 1431.84,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2460,7 +2478,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T07:36:08+00:00",
+  "last_scan": "2026-12-14T07:37:50+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
