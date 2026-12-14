@@ -8,18 +8,6 @@
   "open_positions": [],
   "trades": [
     {
-      "time": "2026-12-09T01:12:01+00:00",
-      "symbol": "SUIUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 53.297999999999995,
-      "exit_price_inr": 52.965,
-      "gross_pnl_inr": -18.724924012157565,
-      "net_pnl_inr": -24.703199088145407,
-      "fees_inr": 5.978275075987842,
-      "reason": "BTC Crash Protection - Weak Coin"
-    },
-    {
       "time": "2026-12-09T01:46:24+00:00",
       "symbol": "ENAUSDT",
       "strategy": "momentum",
@@ -2406,30 +2394,24 @@
       "net_pnl_inr": -32.1455,
       "fees_inr": 5.9708,
       "reason": "10 Minutes Continuous Loss"
+    },
+    {
+      "time": "2026-12-14T10:38:46+00:00",
+      "symbol": "ETCUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 433.8,
+      "exit_price_inr": 432.9,
+      "gross_pnl_inr": -6.2178,
+      "net_pnl_inr": -12.2086,
+      "fees_inr": 5.9908,
+      "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 36.70861077354084,
-  "realised_pnl_inr": -963.2913892264569,
-  "total_fees_inr": 1587.4290668971291,
+  "cash_inr": 24.499986292212725,
+  "realised_pnl_inr": -975.5000137077849,
+  "total_fees_inr": 1593.4198490548056,
   "positions": [
-    {
-      "symbol": "ETCUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 433.8,
-      "current_price_inr": 432.9,
-      "qty": 6.9087136929460575,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 446.814,
-      "stop_loss_price_inr": 427.293,
-      "trailing_stop_inr": 427.293,
-      "best_price_inr": 433.8,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797244097.7633479,
-      "unrealised_pnl_inr": -9.208624481328036
-    },
     {
       "symbol": "SUIUSDT",
       "side": "LONG",
@@ -2463,14 +2445,32 @@
       "best_price_inr": 64415.700000000004,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
+      "loss_since_ts": 1797244726.6170914,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "EDENUSDT",
+      "side": "LONG",
+      "strategy": "momentum",
+      "entry_price_inr": 12.0645,
+      "current_price_inr": 12.0645,
+      "qty": 248.4147706079821,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 12.426435000000001,
+      "stop_loss_price_inr": 11.883532500000001,
+      "trailing_stop_inr": 11.883532500000001,
+      "best_price_inr": 12.0645,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
       "loss_since_ts": null,
       "unrealised_pnl_inr": -2.997
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 242,
-      "realised_pnl_inr": -565.7367136335092
+      "trades": 243,
+      "realised_pnl_inr": -577.9453381148372
     },
     "reversal": {
       "trades": 4,
@@ -2479,16 +2479,16 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T10:36:40+00:00",
+  "updated_at": "2026-12-14T10:38:46+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 36.71,
+    "cash_inr": 24.5,
     "invested_inr": 8991.0,
-    "equity_inr": 9003.2,
-    "realised_pnl_inr": -963.29,
-    "unrealised_pnl_inr": -24.51,
-    "total_pnl_inr": -996.8,
-    "total_fees_inr": 1587.43,
+    "equity_inr": 8997.2,
+    "realised_pnl_inr": -975.5,
+    "unrealised_pnl_inr": -18.3,
+    "total_pnl_inr": -1002.8,
+    "total_fees_inr": 1593.42,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T10:36:40+00:00",
+  "last_scan": "2026-12-14T10:38:46+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
