@@ -2463,7 +2463,7 @@
       "best_price_inr": 225.54,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
+      "loss_since_ts": 1797256166.8927906,
       "unrealised_pnl_inr": -2.9467433590119247
     }
   ],
@@ -2479,7 +2479,7 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T13:47:22+00:00",
+  "updated_at": "2026-12-14T13:49:26+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 0.0,
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T13:47:22+00:00",
+  "last_scan": "2026-12-14T13:49:26+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
