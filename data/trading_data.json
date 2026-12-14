@@ -9,18 +9,6 @@
   "trades": [
     {
       "time": "2026-12-08T19:22:44+00:00",
-      "symbol": "SPCXBUSDT",
-      "strategy": "momentum",
-      "side": "SELL",
-      "entry_price_inr": 11781.9,
-      "exit_price_inr": 12051.9,
-      "gross_pnl_inr": 68.68077305018716,
-      "net_pnl_inr": 62.61509227713697,
-      "fees_inr": 6.065680773050188,
-      "reason": "Session End - Automatic Square Off"
-    },
-    {
-      "time": "2026-12-08T19:22:44+00:00",
       "symbol": "UUSDT",
       "strategy": "momentum",
       "side": "SELL",
@@ -2406,11 +2394,23 @@
       "net_pnl_inr": -71.9027,
       "fees_inr": 5.931,
       "reason": "Stop Loss"
+    },
+    {
+      "time": "2026-12-14T10:05:20+00:00",
+      "symbol": "STRKUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 3.5793,
+      "exit_price_inr": 3.546,
+      "gross_pnl_inr": -27.8826,
+      "net_pnl_inr": -33.8517,
+      "fees_inr": 5.9691,
+      "reason": "10 Minutes Continuous Loss"
     }
   ],
-  "cash_inr": 3254.802646761312,
-  "realised_pnl_inr": -745.1973532386851,
-  "total_fees_inr": 1542.6263582244444,
+  "cash_inr": 6220.950954530988,
+  "realised_pnl_inr": -779.0490454690096,
+  "total_fees_inr": 1545.5954756496392,
   "positions": [
     {
       "symbol": "ZAMAUSDT",
@@ -2429,30 +2429,12 @@
       "locked_profit_pct": 0,
       "loss_since_ts": 1797242469.0076108,
       "unrealised_pnl_inr": -2.997
-    },
-    {
-      "symbol": "STRKUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 3.5793,
-      "current_price_inr": 3.546,
-      "qty": 837.3145587125974,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 3.686679,
-      "stop_loss_price_inr": 3.5256105,
-      "trailing_stop_inr": 3.5256105,
-      "best_price_inr": 3.5793,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797242090.7790105,
-      "unrealised_pnl_inr": -30.851692230324456
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 235,
-      "realised_pnl_inr": -347.6426776457374
+      "trades": 236,
+      "realised_pnl_inr": -381.4943698760619
     },
     "reversal": {
       "trades": 4,
@@ -2461,16 +2443,16 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T10:03:13+00:00",
+  "updated_at": "2026-12-14T10:05:20+00:00",
   "bot_status": "RUNNING",
   "account": {
-    "cash_inr": 3254.8,
-    "invested_inr": 5994.0,
+    "cash_inr": 6220.95,
+    "invested_inr": 2997.0,
     "equity_inr": 9214.95,
-    "realised_pnl_inr": -745.2,
-    "unrealised_pnl_inr": -33.85,
+    "realised_pnl_inr": -779.05,
+    "unrealised_pnl_inr": -3.0,
     "total_pnl_inr": -785.05,
-    "total_fees_inr": 1542.63,
+    "total_fees_inr": 1545.6,
     "peak_equity_inr": 10770.94
   },
   "config": {
@@ -2484,7 +2466,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T10:03:13+00:00",
+  "last_scan": "2026-12-14T10:05:20+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
