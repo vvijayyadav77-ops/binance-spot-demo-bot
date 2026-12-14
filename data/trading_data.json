@@ -2417,7 +2417,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 7741.799999999999,
-      "current_price_inr": 7772.4,
+      "current_price_inr": 7735.5,
       "qty": 0.38711927458730533,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -2427,15 +2427,15 @@
       "best_price_inr": 7786.799999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 8.837003952569312
+      "loss_since_ts": 1797253529.8361635,
+      "unrealised_pnl_inr": -5.4334125784698415
     },
     {
       "symbol": "MUBUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 68895.9,
-      "current_price_inr": 69151.5,
+      "current_price_inr": 68861.7,
       "qty": 0.04331302896673386,
       "margin_inr": 2984.0901123891995,
       "entry_fee_inr": 2.9870771895787787,
@@ -2445,8 +2445,8 @@
       "best_price_inr": 69192.0,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 8.07564928130433
+      "loss_since_ts": 1797253529.8361688,
+      "unrealised_pnl_inr": -4.46391439746071
     },
     {
       "symbol": "UNIUSDT",
@@ -2479,15 +2479,15 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T13:03:24+00:00",
+  "updated_at": "2026-12-14T13:05:29+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 0.0,
     "invested_inr": 8968.71,
-    "equity_inr": 8981.15,
+    "equity_inr": 8954.34,
     "realised_pnl_inr": -1022.31,
-    "unrealised_pnl_inr": 12.44,
-    "total_pnl_inr": -1018.85,
+    "unrealised_pnl_inr": -14.37,
+    "total_pnl_inr": -1045.66,
     "total_fees_inr": 1694.69,
     "peak_equity_inr": 10770.94
   },
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T13:03:24+00:00",
+  "last_scan": "2026-12-14T13:05:29+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
