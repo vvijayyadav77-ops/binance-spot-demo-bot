@@ -2463,7 +2463,7 @@
       "best_price_inr": 2.439,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
+      "loss_since_ts": 1797241085.0264432,
       "unrealised_pnl_inr": -2.997
     }
   ],
@@ -2479,7 +2479,7 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T09:35:59+00:00",
+  "updated_at": "2026-12-14T09:38:05+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 341.12,
@@ -2502,14 +2502,14 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T09:35:59+00:00",
+  "last_scan": "2026-12-14T09:38:05+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
       "price_inr": 89.9622,
-      "rsi": 55.81,
-      "volume_confirmed": true,
+      "rsi": 51.28,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
@@ -2542,37 +2542,37 @@
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4224225.6,
-      "rsi": 32.05,
+      "price_inr": 4215800.7,
+      "rsi": 32.26,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 131896.8,
-      "rsi": 15.09,
-      "volume_confirmed": true,
+      "price_inr": 131653.8,
+      "rsi": 15.42,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5156.1,
-      "rsi": 29.29,
+      "price_inr": 5149.8,
+      "rsi": 28.16,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 63842.4,
-      "rsi": 38.63,
+      "price_inr": 63743.4,
+      "rsi": 39.79,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 69.885,
-      "rsi": 25.0,
-      "volume_confirmed": true,
+      "price_inr": 69.84,
+      "rsi": 26.55,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     }
   ]
