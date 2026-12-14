@@ -49,6 +49,15 @@ SESSION_HOURS = float(
 
 
 # =====================================================
+# NEW EXIT PROTECTION
+# =====================================================
+
+CONTINUOUS_LOSS_SECONDS = 600
+
+PROFIT_WEAKNESS_EXIT_ENABLED = True
+
+
+# =====================================================
 # PROFIT SHIELD
 # =====================================================
 
@@ -100,7 +109,7 @@ def request_json(url):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "PaperTradingBot/3.0"
+            "User-Agent": "PaperTradingBot/4.0"
         }
     )
 
@@ -199,6 +208,10 @@ def load_state():
             "Please check the old paper session first."
         )
 
+    for position in state["positions"]:
+
+        position.setdefault("loss_since_ts", None)
+
     return state
 
 
@@ -258,17 +271,11 @@ def save_state(state, status="RUNNING"):
 
     state["account"] = {
 
-        "cash_inr": round(
-            state["cash_inr"], 2
-        ),
+        "cash_inr": round(state["cash_inr"], 2),
 
-        "invested_inr": round(
-            invested, 2
-        ),
+        "invested_inr": round(invested, 2),
 
-        "equity_inr": round(
-            equity, 2
-        ),
+        "equity_inr": round(equity, 2),
 
         "realised_pnl_inr": round(
             state["realised_pnl_inr"], 2
@@ -305,6 +312,10 @@ def save_state(state, status="RUNNING"):
         "short_strategy": False,
 
         "portfolio_protection": False,
+
+        "continuous_loss_exit_minutes": 10,
+
+        "profit_weakness_exit": PROFIT_WEAKNESS_EXIT_ENABLED,
 
         "live_trading": False
 
@@ -416,6 +427,7 @@ def get_candles(symbol):
     rows = request_json(url)
 
     # Remove incomplete candle.
+
     if len(rows) > 2:
 
         rows = rows[:-1]
@@ -554,9 +566,6 @@ def calculate_indicators(rows):
         and macd_now < macd_previous
     )
 
-    # Compare last completed candle with
-    # the previous 20 completed candles.
-
     average_volume = sum(
         volumes[-21:-1]
     ) / 20
@@ -618,8 +627,6 @@ def btc_market_is_bearish(m):
 
 def get_strategy_signal(m):
 
-    # MOMENTUM STRATEGY
-
     momentum = (
 
         m["ema9"] > m["ema21"]
@@ -637,8 +644,6 @@ def get_strategy_signal(m):
     if momentum:
 
         return "momentum"
-
-    # REVERSAL STRATEGY
 
     reversal = (
 
@@ -794,6 +799,8 @@ def open_position(
 
         "locked_profit_pct": 0,
 
+        "loss_since_ts": None,
+
         "unrealised_pnl_inr": (
             -price * quantity * FEE_RATE
         )
@@ -811,7 +818,7 @@ def open_position(
 
 
 # =====================================================
-# PROFIT SHIELD
+# PROFIT SHIELD + CONTINUOUS LOSS EXIT
 # =====================================================
 
 def update_position(position, price):
@@ -830,16 +837,45 @@ def update_position(position, price):
         price * qty * FEE_RATE
     )
 
+    entry_fee = position.get("entry_fee_inr", 0)
+
+    net_pnl = (
+        gross_pnl - entry_fee - exit_fee
+    )
+
     position["unrealised_pnl_inr"] = (
         gross_pnl - exit_fee
     )
 
+    # =========================================
+    # 10 MINUTES CONTINUOUS LOSS PROTECTION
+    # =========================================
+
+    if net_pnl < 0:
+
+        if not position.get("loss_since_ts"):
+
+            position["loss_since_ts"] = time.time()
+
+        loss_duration = (
+            time.time() - position["loss_since_ts"]
+        )
+
+        if loss_duration >= CONTINUOUS_LOSS_SECONDS:
+
+            return "10 Minutes Continuous Loss"
+
+    else:
+
+        position["loss_since_ts"] = None
+
+    # =========================================
+    # PROFIT SHIELD
+    # =========================================
+
     position["best_price_inr"] = max(
-
         position["best_price_inr"],
-
         price
-
     )
 
     best_price = position["best_price_inr"]
@@ -871,8 +907,7 @@ def update_position(position, price):
                 if best_gain >= activation:
 
                     gross_lock = (
-                        net_lock
-                        + 2 * FEE_RATE
+                        net_lock + 2 * FEE_RATE
                     ) / (1 - FEE_RATE)
 
                     locked_price = (
@@ -1065,6 +1100,80 @@ def check_weak_positions(
 
 
 # =====================================================
+# PROFIT BOOKING ON WEAK COIN
+# =====================================================
+
+def check_profit_weak_positions(
+    state,
+    metrics,
+    prices
+):
+
+    if not PROFIT_WEAKNESS_EXIT_ENABLED:
+        return
+
+    for position in list(state["positions"]):
+
+        m = metrics.get(
+            position["symbol"]
+        )
+
+        price = prices.get(
+            position["symbol"]
+        )
+
+        if not m or price is None:
+            continue
+
+        entry = position["entry_price_inr"]
+
+        qty = position["qty"]
+
+        gross_pnl = (
+            price - entry
+        ) * qty
+
+        entry_fee = position.get(
+            "entry_fee_inr", 0
+        )
+
+        exit_fee = (
+            price * qty * FEE_RATE
+        )
+
+        net_pnl = (
+            gross_pnl - entry_fee - exit_fee
+        )
+
+        if net_pnl <= 0:
+            continue
+
+        coin_weak = (
+
+            m["ema9"] < m["ema21"]
+
+            and not m["ema21_up"]
+
+            and m["bearish_macd"]
+
+        )
+
+        if coin_weak:
+
+            close_position(
+
+                state,
+
+                position,
+
+                price,
+
+                "Profit Booking - Coin Weakness"
+
+            )
+
+
+# =====================================================
 # MAIN TRADING LOOP
 # =====================================================
 
@@ -1094,6 +1203,8 @@ def main():
     print("BTC Protection:", "ON" if BTC_PROTECTION_ENABLED else "OFF")
     print("Profit Shield: ON")
     print("Dynamic Trailing: ON")
+    print("10 Minute Loss Exit: ON")
+    print("Weak Coin Profit Booking: ON")
     print("Portfolio Protection: OFF")
     print("Live Orders: DISABLED")
 
@@ -1212,6 +1323,20 @@ def main():
                 metrics,
 
                 btc_bearish,
+
+                prices
+
+            )
+
+            # =========================================
+            # PROFIT BOOKING ON WEAK COIN
+            # =========================================
+
+            check_profit_weak_positions(
+
+                state,
+
+                metrics,
 
                 prices
 
