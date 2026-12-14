@@ -2364,7 +2364,7 @@
   },
   "session_start": "2026-12-14T02:56:24+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T04:29:07+00:00",
+  "updated_at": "2026-12-14T04:30:49+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 9948.23,
@@ -2387,76 +2387,76 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T04:29:07+00:00",
+  "last_scan": "2026-12-14T04:30:49+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5195.7,
-      "rsi": 50.0,
+      "price_inr": 5211.0,
+      "rsi": 63.73,
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.946,
-      "rsi": 64.0,
+      "price_inr": 89.9469,
+      "rsi": 60.87,
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "price_inr": 5496.3,
+      "rsi": 55.73,
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 12.762,
-      "rsi": 59.13,
-      "volume_confirmed": true,
+      "price_inr": 12.6225,
+      "rsi": 56.01,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 11511.0,
-      "rsi": 53.23,
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ATUSDT",
-      "price_inr": 5.769,
-      "rsi": 54.39,
-      "volume_confirmed": true,
+      "price_inr": 11520.9,
+      "rsi": 56.72,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4251245.4,
-      "rsi": 25.6,
+      "price_inr": 4255338.6,
+      "rsi": 33.37,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 132217.2,
-      "rsi": 32.7,
-      "volume_confirmed": true,
+      "price_inr": 132486.3,
+      "rsi": 43.96,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 64049.4,
-      "rsi": 36.38,
+      "price_inr": 64243.8,
+      "rsi": 43.7,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 70.497,
-      "rsi": 31.82,
+      "price_inr": 70.632,
+      "rsi": 48.31,
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNBUSDT",
-      "price_inr": 40050.9,
-      "rsi": 23.73,
+      "price_inr": 40077.0,
+      "rsi": 29.8,
       "volume_confirmed": true,
       "trend": "BEARISH"
     }
