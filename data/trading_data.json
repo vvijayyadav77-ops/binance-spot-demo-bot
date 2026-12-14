@@ -2435,7 +2435,7 @@
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 18.711,
-      "current_price_inr": 18.783,
+      "current_price_inr": 18.729,
       "qty": 153.96174375735688,
       "margin_inr": 2880.7781874439042,
       "entry_fee_inr": 2.8836618492931976,
@@ -2445,15 +2445,15 @@
       "best_price_inr": 18.881999999999998,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 8.19338211753568
+      "loss_since_ts": 1797258055.068417,
+      "unrealised_pnl_inr": -0.11223811119900784
     },
     {
       "symbol": "ADAUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 11.16,
-      "current_price_inr": 11.142,
+      "current_price_inr": 11.115,
       "qty": 262.1575996198057,
       "margin_inr": 2925.6788117570313,
       "entry_fee_inr": 2.928607419176208,
@@ -2464,7 +2464,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797257674.0094044,
-      "unrealised_pnl_inr": -7.639796768120556
+      "unrealised_pnl_inr": -14.710973702665378
     }
   ],
   "strategy_stats": {
@@ -2479,15 +2479,15 @@
   },
   "session_start": "2026-12-14T09:05:34+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-14T14:18:47+00:00",
+  "updated_at": "2026-12-14T14:20:55+00:00",
   "bot_status": "RUNNING",
   "account": {
     "cash_inr": 0.0,
     "invested_inr": 8803.46,
-    "equity_inr": 8809.86,
+    "equity_inr": 8794.48,
     "realised_pnl_inr": -1187.73,
-    "unrealised_pnl_inr": 6.4,
-    "total_pnl_inr": -1190.14,
+    "unrealised_pnl_inr": -8.97,
+    "total_pnl_inr": -1205.52,
     "total_fees_inr": 1753.74,
     "peak_equity_inr": 10770.94
   },
@@ -2502,7 +2502,7 @@
     "profit_weakness_exit": true,
     "live_trading": false
   },
-  "last_scan": "2026-12-14T14:18:47+00:00",
+  "last_scan": "2026-12-14T14:20:55+00:00",
   "peak_equity_inr": 10770.940912046472,
   "market_watchlist": [
     {
