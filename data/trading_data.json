@@ -71,16 +71,16 @@
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 2831.4,
+      "price_inr": 2830.5,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "TRXUSDT",
-      "price_inr": 25.074,
+      "price_inr": 25.065,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price_inr": 11605.5,
+      "price_inr": 11654.1,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
@@ -113,21 +113,21 @@
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 4988.7,
+      "price_inr": 4973.4,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 54930.6,
+      "price_inr": 54317.7,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9694,
+      "price_inr": 89.9685,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -145,7 +145,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T15:08:57+00:00",
+  "updated_at": "2026-12-15T15:11:15+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -184,5 +184,5 @@
       "realised_pnl_inr": -11.36
     }
   },
-  "last_scan": "2026-12-15T15:08:57+00:00"
+  "last_scan": "2026-12-15T15:11:15+00:00"
 }
