@@ -6,65 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 793.9143002817968,
-  "realised_pnl_inr": -206.08569971820276,
-  "total_fees_inr": 92.83575005033214,
-  "positions": [
-    {
-      "symbol": "ONDOUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 18.171,
-      "current_price_inr": 18.494999999999997,
-      "qty": 164.9331352154532,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 18.71613,
-      "stop_loss_price_inr": 17.898435,
-      "trailing_stop_inr": 18.374152499999997,
-      "best_price_inr": 18.512999999999998,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.6,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 50.38789747399671
-    },
-    {
-      "symbol": "ICPUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 128.88,
-      "current_price_inr": 132.3,
-      "qty": 23.25418994413408,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 132.7464,
-      "stop_loss_price_inr": 126.9468,
-      "trailing_stop_inr": 131.4864,
-      "best_price_inr": 132.48,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.5,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 76.45280027932998
-    },
-    {
-      "symbol": "FRAXUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 20.502,
-      "current_price_inr": 20.952,
-      "qty": 146.18086040386305,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 21.11706,
-      "stop_loss_price_inr": 20.19447,
-      "trailing_stop_inr": 20.794860000000003,
-      "best_price_inr": 20.952,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 62.71860579455706
-    }
-  ],
+  "cash_inr": 9974.47360382968,
+  "realised_pnl_inr": -25.526396170319025,
+  "total_fees_inr": 102.02549910293263,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-15T14:07:06+00:00",
@@ -233,6 +178,42 @@
       "net_pnl_inr": 13.2364,
       "fees_inr": 6.0163,
       "reason": "Profit Shield Trailing Stop"
+    },
+    {
+      "time": "2026-12-15T19:32:02+00:00",
+      "symbol": "ONDOUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 18.171,
+      "exit_price_inr": 18.494999999999997,
+      "gross_pnl_inr": 53.4383,
+      "net_pnl_inr": 47.3879,
+      "fees_inr": 6.0504,
+      "reason": "Session End - Square Off"
+    },
+    {
+      "time": "2026-12-15T19:32:03+00:00",
+      "symbol": "ICPUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 128.88,
+      "exit_price_inr": 132.3,
+      "gross_pnl_inr": 79.5293,
+      "net_pnl_inr": 73.4528,
+      "fees_inr": 6.0765,
+      "reason": "Session End - Square Off"
+    },
+    {
+      "time": "2026-12-15T19:32:04+00:00",
+      "symbol": "FRAXUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 20.502,
+      "exit_price_inr": 20.952,
+      "gross_pnl_inr": 65.7814,
+      "net_pnl_inr": 59.7186,
+      "fees_inr": 6.0628,
+      "reason": "Session End - Square Off"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
@@ -314,23 +295,23 @@
       "realised_pnl_inr": -63.949876624338344
     },
     "donchian": {
-      "trades": 8,
-      "realised_pnl_inr": -142.1358230938644
+      "trades": 11,
+      "realised_pnl_inr": 38.42348045401935
     }
   },
   "session_start": "2026-12-15T13:49:41+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-15T19:31:01+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-15T19:32:04+00:00",
+  "bot_status": "STOPPED",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 793.91,
-    "invested_inr": 8991.0,
+    "cash_inr": 9974.47,
+    "invested_inr": 0,
     "equity_inr": 9974.47,
-    "realised_pnl_inr": -206.09,
-    "unrealised_pnl_inr": 189.56,
+    "realised_pnl_inr": -25.53,
+    "unrealised_pnl_inr": 0,
     "total_pnl_inr": -25.53,
-    "total_fees_inr": 92.84,
+    "total_fees_inr": 102.03,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -355,8 +336,8 @@
       "realised_pnl_inr": -63.95
     },
     "donchian": {
-      "trades": 8,
-      "realised_pnl_inr": -142.14
+      "trades": 11,
+      "realised_pnl_inr": 38.42
     }
   },
   "last_scan": "2026-12-15T19:31:01+00:00"
