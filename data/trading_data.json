@@ -6,45 +6,27 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 3931.5144644008633,
-  "realised_pnl_inr": -68.48553559913664,
-  "total_fees_inr": 17.93745191631718,
+  "cash_inr": 6920.15186762667,
+  "realised_pnl_inr": -79.84813237333039,
+  "total_fees_inr": 20.929080948575244,
   "positions": [
-    {
-      "symbol": "TRXUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 25.110000000000003,
-      "current_price_inr": 25.083000000000002,
-      "qty": 119.35483870967741,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 25.863300000000002,
-      "stop_loss_price_inr": 24.73335,
-      "trailing_stop_inr": 24.73335,
-      "best_price_inr": 25.110000000000003,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797343490.2692273,
-      "unrealised_pnl_inr": -6.2163580645162515
-    },
     {
       "symbol": "INITUSDT",
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 13.5198,
-      "current_price_inr": 13.5198,
+      "current_price_inr": 13.6584,
       "qty": 221.67487684729065,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 13.925394,
       "stop_loss_price_inr": 13.317003,
-      "trailing_stop_inr": 13.317003,
-      "best_price_inr": 13.5198,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797344038.5200024,
-      "unrealised_pnl_inr": -2.997
+      "trailing_stop_inr": 13.5807,
+      "best_price_inr": 13.6584,
+      "profit_shield_active": true,
+      "locked_profit_pct": 0.25,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": 27.69641379310351
     }
   ],
   "trades": [
@@ -71,76 +53,88 @@
       "net_pnl_inr": -16.3034,
       "fees_inr": 5.9867,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T14:16:17+00:00",
+      "symbol": "TRXUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 25.110000000000003,
+      "exit_price_inr": 25.065,
+      "gross_pnl_inr": -5.371,
+      "net_pnl_inr": -11.3626,
+      "fees_inr": 5.9916,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10000.0,
   "market_watchlist": [
     {
-      "symbol": "BTCUSDT",
-      "price_inr": 4100976.0,
+      "symbol": "SOLUSDT",
+      "price_inr": 5031.9,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ETHUSDT",
-      "price_inr": 125476.2,
-      "supertrend": "BULLISH",
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "price_inr": 5045.4,
-      "supertrend": "BULLISH",
-      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9712,
+      "price_inr": 89.964,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 67.833,
+      "price_inr": 67.644,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
-      "symbol": "ZECUSDT",
-      "price_inr": 56568.6,
-      "supertrend": "BEARISH",
+      "symbol": "NEARUSDT",
+      "price_inr": 208.35,
+      "supertrend": "BULLISH",
       "volume_confirmed": false,
-      "trend": "BEARISH"
+      "trend": "BULLISH"
     },
     {
-      "symbol": "EDENUSDT",
-      "price_inr": 6.5592,
-      "supertrend": "BEARISH",
-      "volume_confirmed": false,
-      "trend": "BEARISH"
+      "symbol": "DOGEUSDT",
+      "price_inr": 4.0923,
+      "supertrend": "BULLISH",
+      "volume_confirmed": true,
+      "trend": "BULLISH"
     },
     {
-      "symbol": "HYPEUSDT",
-      "price_inr": 5548.5,
-      "supertrend": "BEARISH",
-      "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "price_inr": 11166.3,
+      "symbol": "BTCUSDT",
+      "price_inr": 4073699.7,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
-      "symbol": "STRKUSDT",
-      "price_inr": 3.8538,
+      "symbol": "ETHUSDT",
+      "price_inr": 124910.1,
+      "supertrend": "BEARISH",
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price_inr": 56223.0,
+      "supertrend": "BEARISH",
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "price_inr": 38934.0,
+      "supertrend": "BEARISH",
+      "volume_confirmed": true,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price_inr": 6.5961,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -152,23 +146,23 @@
       "realised_pnl_inr": -68.48553559913664
     },
     "donchian": {
-      "trades": 0,
-      "realised_pnl_inr": 0.0
+      "trades": 1,
+      "realised_pnl_inr": -11.36259677419375
     }
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T14:13:58+00:00",
+  "updated_at": "2026-12-15T14:16:17+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 3931.51,
-    "invested_inr": 5994.0,
-    "equity_inr": 9916.3,
-    "realised_pnl_inr": -68.49,
-    "unrealised_pnl_inr": -9.21,
-    "total_pnl_inr": -83.7,
-    "total_fees_inr": 17.94,
+    "cash_inr": 6920.15,
+    "invested_inr": 2997.0,
+    "equity_inr": 9944.85,
+    "realised_pnl_inr": -79.85,
+    "unrealised_pnl_inr": 27.7,
+    "total_pnl_inr": -55.15,
+    "total_fees_inr": 20.93,
     "peak_equity_inr": 10000.0
   },
   "config": {
@@ -193,9 +187,9 @@
       "realised_pnl_inr": -68.49
     },
     "donchian": {
-      "trades": 0,
-      "realised_pnl_inr": 0.0
+      "trades": 1,
+      "realised_pnl_inr": -11.36
     }
   },
-  "last_scan": "2026-12-15T14:13:58+00:00"
+  "last_scan": "2026-12-15T14:16:17+00:00"
 }
