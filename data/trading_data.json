@@ -436,21 +436,21 @@
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9901,
+      "price_inr": 89.991,
       "supertrend": "BULLISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 56605.5,
+      "price_inr": 56614.5,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 67.86,
+      "price_inr": 67.923,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
@@ -464,42 +464,42 @@
     },
     {
       "symbol": "STRKUSDT",
-      "price_inr": 3.9726,
+      "price_inr": 3.9294,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4073845.5,
+      "price_inr": 4077900.0,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 126346.5,
+      "price_inr": 126438.3,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5006.7,
+      "price_inr": 5009.4,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNBUSDT",
-      "price_inr": 39350.7,
+      "price_inr": 39375.0,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "NEARUSDT",
-      "price_inr": 211.23,
+      "price_inr": 211.14,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -521,7 +521,7 @@
   },
   "session_start": "2026-12-15T20:47:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T22:20:26+00:00",
+  "updated_at": "2026-12-15T22:22:33+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -567,7 +567,7 @@
       "realised_pnl_inr": -66.33
     }
   },
-  "last_scan": "2026-12-15T22:20:26+00:00",
+  "last_scan": "2026-12-15T22:22:33+00:00",
   "last_entry_times": {
     "ANTBUSDT": "2026-12-15T20:48:19+00:00",
     "CFGUSDT": "2026-12-15T20:48:19+00:00",
