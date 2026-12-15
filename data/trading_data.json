@@ -151,8 +151,8 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "UUSDT",
-      "price_inr": 90.09,
+      "symbol": "ANTBUSDT",
+      "price_inr": 11753.1,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
@@ -205,7 +205,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T17:38:12+00:00",
+  "updated_at": "2026-12-15T17:40:31+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -244,5 +244,5 @@
       "realised_pnl_inr": -126.12
     }
   },
-  "last_scan": "2026-12-15T17:38:12+00:00"
+  "last_scan": "2026-12-15T17:40:31+00:00"
 }
