@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 18.171,
-      "current_price_inr": 18.512999999999998,
+      "current_price_inr": 18.494999999999997,
       "qty": 164.9331352154532,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,14 +26,14 @@
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 53.35372511144111
+      "unrealised_pnl_inr": 50.38789747399671
     },
     {
       "symbol": "ICPUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 128.88,
-      "current_price_inr": 132.48,
+      "current_price_inr": 132.3,
       "qty": 23.25418994413408,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -44,25 +44,25 @@
       "profit_shield_active": true,
       "locked_profit_pct": 1.5,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 80.63436871508368
+      "unrealised_pnl_inr": 76.45280027932998
     },
     {
       "symbol": "FRAXUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 20.502,
-      "current_price_inr": 20.691,
+      "current_price_inr": 20.952,
       "qty": 146.18086040386305,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 21.11706,
       "stop_loss_price_inr": 20.19447,
-      "trailing_stop_inr": 20.6787375,
-      "best_price_inr": 20.835,
+      "trailing_stop_inr": 20.794860000000003,
+      "best_price_inr": 20.952,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.6,
+      "locked_profit_pct": 1.0,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 24.603554433713796
+      "unrealised_pnl_inr": 62.71860579455706
     }
   ],
   "trades": [
@@ -295,14 +295,14 @@
     },
     {
       "symbol": "MSTRBUSDT",
-      "price_inr": 5202.9,
+      "price_inr": 5199.3,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "CFGUSDT",
-      "price_inr": 4.968,
+      "symbol": "RWUSDUSDT",
+      "price_inr": 90.018,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -320,16 +320,16 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T19:28:41+00:00",
+  "updated_at": "2026-12-15T19:31:01+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 793.91,
     "invested_inr": 8991.0,
-    "equity_inr": 9943.51,
+    "equity_inr": 9974.47,
     "realised_pnl_inr": -206.09,
-    "unrealised_pnl_inr": 158.59,
-    "total_pnl_inr": -56.49,
+    "unrealised_pnl_inr": 189.56,
+    "total_pnl_inr": -25.53,
     "total_fees_inr": 92.84,
     "peak_equity_inr": 10024.17
   },
@@ -359,5 +359,5 @@
       "realised_pnl_inr": -142.14
     }
   },
-  "last_scan": "2026-12-15T19:28:41+00:00"
+  "last_scan": "2026-12-15T19:31:01+00:00"
 }
