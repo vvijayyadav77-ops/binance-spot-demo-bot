@@ -160,10 +160,17 @@ main {
     gap: 12px;
 
     min-width: 0;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: #3b587c;
 }
 
 .card.highlight {
     border-color: #16864a;
+
     background: linear-gradient(
         135deg,
         #123325,
@@ -244,6 +251,7 @@ main {
 
 .shield-panel {
     border-color: #176b45;
+
     background: linear-gradient(
         120deg,
         #102c25,
@@ -311,11 +319,12 @@ main {
 .table-scroll {
     width: 100%;
     overflow-x: auto;
+    border-radius: 10px;
 }
 
 table {
     width: 100%;
-    min-width: 1000px;
+    min-width: 850px;
 
     border-collapse: collapse;
 }
@@ -342,6 +351,10 @@ td {
 
     border-bottom: 1px solid #263650;
     white-space: nowrap;
+}
+
+tbody tr {
+    transition: background 0.2s;
 }
 
 tbody tr:hover {
@@ -376,7 +389,16 @@ tbody tr:hover {
 }
 
 .strategy-card {
-    min-height: 200px;
+    min-height: 220px;
+
+    border-top: 3px solid #16a34a;
+
+    transition: 0.2s;
+}
+
+.strategy-card:hover {
+    border-color: #22c55e;
+    transform: translateY(-3px);
 }
 
 .strategy-header {
@@ -386,6 +408,10 @@ tbody tr:hover {
 
     gap: 10px;
     margin-bottom: 20px;
+}
+
+.strategy-header h2 {
+    font-size: 17px;
 }
 
 .strategy-tag {
@@ -414,6 +440,29 @@ tbody tr:hover {
 
 .strategy-card > strong {
     font-size: 20px;
+}
+
+
+/* =================================
+   MARKET WATCHLIST
+================================= */
+
+.panel h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+#bullishCoinsBody td,
+#bearishCoinsBody td {
+    padding: 13px 12px;
+}
+
+#bullishCoinsBody tr:hover {
+    background: #123325;
+}
+
+#bearishCoinsBody tr:hover {
+    background: #351c27;
 }
 
 
@@ -476,7 +525,29 @@ footer {
 
 
 /* =================================
-   MOBILE
+   SCROLLBAR
+================================= */
+
+.table-scroll::-webkit-scrollbar {
+    height: 7px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+    background: #101827;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+    background: #354966;
+    border-radius: 10px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb:hover {
+    background: #4b6383;
+}
+
+
+/* =================================
+   TABLET
 ================================= */
 
 @media (max-width: 950px) {
@@ -497,6 +568,11 @@ footer {
     }
 
 }
+
+
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 600px) {
 
@@ -554,6 +630,14 @@ footer {
 
     .section-head {
         align-items: flex-start;
+    }
+
+    .section-title h2 {
+        font-size: 16px;
+    }
+
+    .strategy-header h2 {
+        font-size: 15px;
     }
 
 }
