@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 13.5198,
-      "current_price_inr": 13.6602,
+      "current_price_inr": 13.607099999999999,
       "qty": 221.67487684729065,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,7 +26,7 @@
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 28.095029556650168
+      "unrealised_pnl_inr": 16.335864532019492
     }
   ],
   "trades": [
@@ -71,30 +71,30 @@
   "market_watchlist": [
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5041.8,
+      "price_inr": 5031.9,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 67.842,
+      "price_inr": 67.716,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "NEARUSDT",
-      "price_inr": 209.16,
+      "price_inr": 209.25,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "DOGEUSDT",
-      "price_inr": 4.1049,
+      "price_inr": 4.086,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
@@ -106,35 +106,35 @@
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4078246.5,
+      "price_inr": 4071730.5,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 125238.6,
+      "price_inr": 125073.0,
       "supertrend": "BEARISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 56621.7,
+      "price_inr": 56626.2,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9622,
+      "price_inr": 89.964,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNBUSDT",
-      "price_inr": 39022.2,
+      "price_inr": 38960.1,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -152,16 +152,16 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T14:25:28+00:00",
+  "updated_at": "2026-12-15T14:27:44+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 6920.15,
     "invested_inr": 2997.0,
-    "equity_inr": 9945.25,
+    "equity_inr": 9933.49,
     "realised_pnl_inr": -79.85,
-    "unrealised_pnl_inr": 28.1,
-    "total_pnl_inr": -54.75,
+    "unrealised_pnl_inr": 16.34,
+    "total_pnl_inr": -66.51,
     "total_fees_inr": 20.93,
     "peak_equity_inr": 10000.0
   },
@@ -191,5 +191,5 @@
       "realised_pnl_inr": -11.36
     }
   },
-  "last_scan": "2026-12-15T14:25:28+00:00"
+  "last_scan": "2026-12-15T14:27:44+00:00"
 }
