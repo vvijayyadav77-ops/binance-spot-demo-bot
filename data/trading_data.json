@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 13402.8,
-      "current_price_inr": 13357.8,
+      "current_price_inr": 13366.800000000001,
       "qty": 0.22360999194198228,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,14 +26,14 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797364460.245404,
-      "unrealised_pnl_inr": -13.049387187751812
+      "unrealised_pnl_inr": -11.038909750201045
     },
     {
       "symbol": "GOOGLBUSDT",
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 23858.1,
-      "current_price_inr": 23791.500000000004,
+      "current_price_inr": 23778.0,
       "qty": 0.12561771473839076,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -44,14 +44,14 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797364460.2454138,
-      "unrealised_pnl_inr": -11.35477366177461
+      "unrealised_pnl_inr": -13.048916971594373
     },
     {
       "symbol": "MANTRAUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 0.11699999999999999,
-      "current_price_inr": 0.11699999999999999,
+      "current_price_inr": 0.1161,
       "qty": 25615.384615384617,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -62,7 +62,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797364693.0598423,
-      "unrealised_pnl_inr": -2.997
+      "unrealised_pnl_inr": -26.02779230769226
     }
   ],
   "trades": [
@@ -275,65 +275,65 @@
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4092206.4,
+      "price_inr": 4092692.4,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 126711.9,
+      "price_inr": 126734.4,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5058.0,
+      "price_inr": 5054.4,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 56752.2,
-      "supertrend": "BULLISH",
-      "volume_confirmed": true,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9955,
+      "price_inr": 56969.1,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "EDENUSDT",
-      "price_inr": 5.1849,
-      "supertrend": "BEARISH",
+      "symbol": "USD1USDT",
+      "price_inr": 90.0,
+      "supertrend": "BULLISH",
       "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price_inr": 5.2317,
+      "supertrend": "BEARISH",
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 10809.9,
+      "price_inr": 10823.4,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 2830.5,
+      "price_inr": 2836.8,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "MSTRBUSDT",
-      "price_inr": 5164.2,
+      "price_inr": 5169.6,
       "supertrend": "BEARISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
@@ -356,16 +356,16 @@
   },
   "session_start": "2026-12-15T19:53:23+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T20:00:14+00:00",
+  "updated_at": "2026-12-15T20:02:11+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 974.47,
     "invested_inr": 8991.0,
-    "equity_inr": 9938.07,
+    "equity_inr": 9915.36,
     "realised_pnl_inr": -25.53,
-    "unrealised_pnl_inr": -27.4,
-    "total_pnl_inr": -61.93,
+    "unrealised_pnl_inr": -50.12,
+    "total_pnl_inr": -84.64,
     "total_fees_inr": 111.03,
     "peak_equity_inr": 10024.17
   },
@@ -395,5 +395,5 @@
       "realised_pnl_inr": 38.42
     }
   },
-  "last_scan": "2026-12-15T20:00:14+00:00"
+  "last_scan": "2026-12-15T20:02:11+00:00"
 }
