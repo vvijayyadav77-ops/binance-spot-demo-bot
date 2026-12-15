@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 502.2,
-      "current_price_inr": 503.01000000000005,
+      "current_price_inr": 502.55999999999995,
       "qty": 5.967741935483871,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,14 +26,14 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797359465.3672366,
-      "unrealised_pnl_inr": 1.8320370967745458
+      "unrealised_pnl_inr": -0.8507612903228385
     },
     {
       "symbol": "ERAUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 4.203,
-      "current_price_inr": 4.275,
+      "current_price_inr": 4.266,
       "qty": 713.0620985010706,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -44,14 +44,14 @@
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 48.292130620985056
+      "unrealised_pnl_inr": 41.88098929336169
     },
     {
       "symbol": "ONDOUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 18.171,
-      "current_price_inr": 18.252000000000002,
+      "current_price_inr": 18.234,
       "qty": 164.9331352154532,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -62,7 +62,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 10.349224368499764
+      "unrealised_pnl_inr": 7.383396731055372
     }
   ],
   "trades": [
@@ -296,16 +296,16 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T18:33:26+00:00",
+  "updated_at": "2026-12-15T18:35:45+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 785.07,
     "invested_inr": 8991.0,
-    "equity_inr": 9836.54,
+    "equity_inr": 9824.48,
     "realised_pnl_inr": -214.93,
-    "unrealised_pnl_inr": 60.47,
-    "total_pnl_inr": -163.46,
+    "unrealised_pnl_inr": 48.41,
+    "total_pnl_inr": -175.52,
     "total_fees_inr": 80.82,
     "peak_equity_inr": 10024.17
   },
@@ -335,5 +335,5 @@
       "realised_pnl_inr": -155.37
     }
   },
-  "last_scan": "2026-12-15T18:33:26+00:00"
+  "last_scan": "2026-12-15T18:35:45+00:00"
 }
