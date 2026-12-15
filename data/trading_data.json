@@ -472,14 +472,14 @@
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9883,
+      "price_inr": 89.9928,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 5.1813,
+      "price_inr": 5.2272,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
@@ -500,42 +500,42 @@
     },
     {
       "symbol": "UUSDT",
-      "price_inr": 90.072,
+      "price_inr": 90.081,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 3987830.7,
+      "price_inr": 3990302.1,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 124416.0,
+      "price_inr": 124461.0,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 4944.6,
+      "price_inr": 4942.8,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 56169.0,
+      "price_inr": 56107.8,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 66.969,
+      "price_inr": 67.005,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
@@ -557,7 +557,7 @@
   },
   "session_start": "2026-12-15T20:47:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T23:33:30+00:00",
+  "updated_at": "2026-12-15T23:35:35+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -603,7 +603,7 @@
       "realised_pnl_inr": -121.55
     }
   },
-  "last_scan": "2026-12-15T23:33:30+00:00",
+  "last_scan": "2026-12-15T23:35:35+00:00",
   "last_entry_times": {
     "ANTBUSDT": "2026-12-15T20:48:19+00:00",
     "CFGUSDT": "2026-12-15T20:48:19+00:00",
