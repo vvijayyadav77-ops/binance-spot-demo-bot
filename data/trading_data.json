@@ -6,46 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 842.9258592713927,
-  "realised_pnl_inr": -157.07414072860644,
-  "total_fees_inr": 146.91183769696838,
+  "cash_inr": 776.88697199529,
+  "realised_pnl_inr": -223.11302800470918,
+  "total_fees_inr": 158.851738710706,
   "positions": [
-    {
-      "symbol": "LTCUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 3667.5,
-      "current_price_inr": 3634.2000000000003,
-      "qty": 0.8171779141104294,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 3777.525,
-      "stop_loss_price_inr": 3612.4874999999997,
-      "trailing_stop_inr": 3612.4874999999997,
-      "best_price_inr": 3669.3,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797366219.8144708,
-      "unrealised_pnl_inr": -30.181812515337196
-    },
-    {
-      "symbol": "QNTUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 10533.6,
-      "current_price_inr": 10439.1,
-      "qty": 0.2845181134654819,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 10849.608,
-      "stop_loss_price_inr": 10375.596,
-      "trailing_stop_inr": 10375.596,
-      "best_price_inr": 10533.6,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797366219.814475,
-      "unrealised_pnl_inr": -29.85707476076555
-    },
     {
       "symbol": "RLUSDUSDT",
       "side": "LONG",
@@ -62,6 +26,42 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": 1797366802.6738732,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "SPCXBUSDT",
+      "side": "LONG",
+      "strategy": "donchian",
+      "entry_price_inr": 13410.9,
+      "current_price_inr": 13410.9,
+      "qty": 0.2234749345681498,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 13813.227,
+      "stop_loss_price_inr": 13209.736499999999,
+      "trailing_stop_inr": 13209.736499999999,
+      "best_price_inr": 13410.9,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -2.997
+    },
+    {
+      "symbol": "MIRAUSDT",
+      "side": "LONG",
+      "strategy": "donchian",
+      "entry_price_inr": 2.5821,
+      "current_price_inr": 2.5821,
+      "qty": 1160.683164865807,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 2.6595630000000003,
+      "stop_loss_price_inr": 2.5433685,
+      "trailing_stop_inr": 2.5433685,
+      "best_price_inr": 2.5821,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0,
+      "loss_since_ts": null,
       "unrealised_pnl_inr": -2.997
     }
   ],
@@ -341,6 +341,30 @@
       "net_pnl_inr": -51.707,
       "fees_inr": 5.9512,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T20:35:19+00:00",
+      "symbol": "LTCUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 3667.5,
+      "exit_price_inr": 3634.2000000000003,
+      "gross_pnl_inr": -27.212,
+      "net_pnl_inr": -33.1818,
+      "fees_inr": 5.9698,
+      "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T20:35:19+00:00",
+      "symbol": "QNTUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 10533.6,
+      "exit_price_inr": 10439.1,
+      "gross_pnl_inr": -26.887,
+      "net_pnl_inr": -32.8571,
+      "fees_inr": 5.9701,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
@@ -422,23 +446,23 @@
       "realised_pnl_inr": -75.36813521575976
     },
     "donchian": {
-      "trades": 16,
-      "realised_pnl_inr": -81.70600551284667
+      "trades": 18,
+      "realised_pnl_inr": -147.74489278894941
     }
   },
   "session_start": "2026-12-15T19:53:23+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T20:33:22+00:00",
+  "updated_at": "2026-12-15T20:35:19+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 842.93,
+    "cash_inr": 776.89,
     "invested_inr": 8991.0,
-    "equity_inr": 9770.89,
-    "realised_pnl_inr": -157.07,
-    "unrealised_pnl_inr": -63.04,
-    "total_pnl_inr": -229.11,
-    "total_fees_inr": 146.91,
+    "equity_inr": 9758.9,
+    "realised_pnl_inr": -223.11,
+    "unrealised_pnl_inr": -8.99,
+    "total_pnl_inr": -241.1,
+    "total_fees_inr": 158.85,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -463,9 +487,9 @@
       "realised_pnl_inr": -75.37
     },
     "donchian": {
-      "trades": 16,
-      "realised_pnl_inr": -81.71
+      "trades": 18,
+      "realised_pnl_inr": -147.74
     }
   },
-  "last_scan": "2026-12-15T20:33:22+00:00"
+  "last_scan": "2026-12-15T20:35:19+00:00"
 }
