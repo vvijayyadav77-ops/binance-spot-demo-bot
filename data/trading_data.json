@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 502.2,
-      "current_price_inr": 504.18,
+      "current_price_inr": 503.01000000000005,
       "qty": 5.967741935483871,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -25,33 +25,33 @@
       "best_price_inr": 506.07,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 8.807312903225915
+      "loss_since_ts": 1797359465.3672366,
+      "unrealised_pnl_inr": 1.8320370967745458
     },
     {
       "symbol": "ERAUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 4.203,
-      "current_price_inr": 4.248,
+      "current_price_inr": 4.275,
       "qty": 713.0620985010706,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4.329090000000001,
       "stop_loss_price_inr": 4.1399550000000005,
-      "trailing_stop_inr": 4.221932432432433,
-      "best_price_inr": 4.248,
+      "trailing_stop_inr": 4.242937500000001,
+      "best_price_inr": 4.275,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
+      "locked_profit_pct": 0.6,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 29.05870663811558
+      "unrealised_pnl_inr": 48.292130620985056
     },
     {
       "symbol": "ONDOUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 18.171,
-      "current_price_inr": 18.288,
+      "current_price_inr": 18.252000000000002,
       "qty": 164.9331352154532,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -62,7 +62,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 16.280879643387962
+      "unrealised_pnl_inr": 10.349224368499764
     }
   ],
   "trades": [
@@ -278,9 +278,9 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_inr": 13264.2,
+      "price_inr": 13294.8,
       "supertrend": "BEARISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ],
@@ -296,16 +296,16 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T18:28:46+00:00",
+  "updated_at": "2026-12-15T18:31:05+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 785.07,
     "invested_inr": 8991.0,
-    "equity_inr": 9830.21,
+    "equity_inr": 9836.54,
     "realised_pnl_inr": -214.93,
-    "unrealised_pnl_inr": 54.15,
-    "total_pnl_inr": -169.79,
+    "unrealised_pnl_inr": 60.47,
+    "total_pnl_inr": -163.46,
     "total_fees_inr": 80.82,
     "peak_equity_inr": 10024.17
   },
@@ -335,5 +335,5 @@
       "realised_pnl_inr": -155.37
     }
   },
-  "last_scan": "2026-12-15T18:28:46+00:00"
+  "last_scan": "2026-12-15T18:31:05+00:00"
 }
