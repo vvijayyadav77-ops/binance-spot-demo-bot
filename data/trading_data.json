@@ -61,7 +61,7 @@
       "best_price_inr": 20.502,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
+      "loss_since_ts": 1797361404.2458375,
       "unrealised_pnl_inr": -2.997
     }
   ],
@@ -239,42 +239,42 @@
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4082045.4,
+      "price_inr": 4082404.5,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 126234.9,
+      "price_inr": 126291.6,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5022.9,
+      "price_inr": 5026.5,
       "supertrend": "BULLISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 55370.7,
+      "price_inr": 55368.0,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9946,
+      "price_inr": 89.991,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 5.562,
+      "price_inr": 5.5332,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -283,26 +283,26 @@
       "symbol": "RLUSDUSDT",
       "price_inr": 90.09,
       "supertrend": "BEARISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 10846.8,
+      "price_inr": 10834.2,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOXLBUSDT",
-      "price_inr": 2823.3,
+      "price_inr": 2815.2,
       "supertrend": "BEARISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "MSTRBUSDT",
-      "price_inr": 5148.9,
+      "price_inr": 5154.3,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
@@ -320,7 +320,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T19:01:02+00:00",
+  "updated_at": "2026-12-15T19:03:24+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -359,5 +359,5 @@
       "realised_pnl_inr": -142.14
     }
   },
-  "last_scan": "2026-12-15T19:01:02+00:00"
+  "last_scan": "2026-12-15T19:03:24+00:00"
 }
