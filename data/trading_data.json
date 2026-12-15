@@ -6,46 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 921.1949296428952,
-  "realised_pnl_inr": -78.8050703571036,
-  "total_fees_inr": 128.98117610574866,
+  "cash_inr": 6894.632828737042,
+  "realised_pnl_inr": -105.36717126295768,
+  "total_fees_inr": 134.9605934221592,
   "positions": [
-    {
-      "symbol": "ENAUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 9.225,
-      "current_price_inr": 9.171000000000001,
-      "qty": 324.8780487804878,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 9.50175,
-      "stop_loss_price_inr": 9.086625,
-      "trailing_stop_inr": 9.086625,
-      "best_price_inr": 9.225,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797365282.9446886,
-      "unrealised_pnl_inr": -20.522871219511707
-    },
-    {
-      "symbol": "LTCUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 3644.1000000000004,
-      "current_price_inr": 3647.7000000000003,
-      "qty": 0.8224252901951098,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 3753.4230000000007,
-      "stop_loss_price_inr": 3589.4385,
-      "trailing_stop_inr": 3589.4385,
-      "best_price_inr": 3647.7000000000003,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797365282.9446936,
-      "unrealised_pnl_inr": -0.039229686342381775
-    },
     {
       "symbol": "MANTRAUSDT",
       "side": "LONG",
@@ -305,6 +269,30 @@
       "net_pnl_inr": -29.0278,
       "fees_inr": 5.9739,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T20:19:46+00:00",
+      "symbol": "ENAUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 9.225,
+      "exit_price_inr": 9.171000000000001,
+      "gross_pnl_inr": -17.5434,
+      "net_pnl_inr": -23.5229,
+      "fees_inr": 5.9795,
+      "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T20:19:46+00:00",
+      "symbol": "LTCUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 3644.1000000000004,
+      "exit_price_inr": 3647.7000000000003,
+      "gross_pnl_inr": 2.9607,
+      "net_pnl_inr": -3.0392,
+      "fees_inr": 6.0,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
@@ -386,23 +374,23 @@
       "realised_pnl_inr": -75.36813521575976
     },
     "donchian": {
-      "trades": 13,
-      "realised_pnl_inr": -3.4369351413438167
+      "trades": 15,
+      "realised_pnl_inr": -29.999036047197905
     }
   },
   "session_start": "2026-12-15T19:53:23+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T20:17:49+00:00",
+  "updated_at": "2026-12-15T20:19:46+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 921.19,
-    "invested_inr": 8991.0,
+    "cash_inr": 6894.63,
+    "invested_inr": 2997.0,
     "equity_inr": 9888.64,
-    "realised_pnl_inr": -78.81,
-    "unrealised_pnl_inr": -23.56,
+    "realised_pnl_inr": -105.37,
+    "unrealised_pnl_inr": -3.0,
     "total_pnl_inr": -111.36,
-    "total_fees_inr": 128.98,
+    "total_fees_inr": 134.96,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -427,9 +415,9 @@
       "realised_pnl_inr": -75.37
     },
     "donchian": {
-      "trades": 13,
-      "realised_pnl_inr": -3.44
+      "trades": 15,
+      "realised_pnl_inr": -30.0
     }
   },
-  "last_scan": "2026-12-15T20:17:49+00:00"
+  "last_scan": "2026-12-15T20:19:46+00:00"
 }
