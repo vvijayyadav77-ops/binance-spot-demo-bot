@@ -6,16 +6,16 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 882.5288574770029,
-  "realised_pnl_inr": -117.47114252299609,
-  "total_fees_inr": 188.97250135883584,
+  "cash_inr": 866.5573888484632,
+  "realised_pnl_inr": -133.4426111515357,
+  "total_fees_inr": 194.9595169057542,
   "positions": [
     {
       "symbol": "SPCXBUSDT",
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 13410.9,
-      "current_price_inr": 13448.7,
+      "current_price_inr": 13444.199999999999,
       "qty": 0.2234749345681498,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,32 +26,14 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0,
       "loss_since_ts": null,
-      "unrealised_pnl_inr": 5.44190517414963
-    },
-    {
-      "symbol": "SOXSBUSDT",
-      "side": "LONG",
-      "strategy": "supertrend",
-      "entry_price_inr": 4862.7,
-      "current_price_inr": 4837.5,
-      "qty": 0.6163242642976124,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 5008.581,
-      "stop_loss_price_inr": 4789.7595,
-      "trailing_stop_inr": 4789.7595,
-      "best_price_inr": 4889.7,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "loss_since_ts": 1797369456.9661813,
-      "unrealised_pnl_inr": -18.512840088839422
+      "unrealised_pnl_inr": 4.437273605798106
     },
     {
       "symbol": "INITUSDT",
       "side": "LONG",
       "strategy": "momentum",
       "entry_price_inr": 14.128200000000001,
-      "current_price_inr": 14.0346,
+      "current_price_inr": 14.0823,
       "qty": 212.12893362211744,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -62,7 +44,25 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "loss_since_ts": 1797369582.2131147,
-      "unrealised_pnl_inr": -22.832412918843612
+      "unrealised_pnl_inr": -12.723981335202229
+    },
+    {
+      "symbol": "BANKUSDT",
+      "side": "LONG",
+      "strategy": "donchian",
+      "entry_price_inr": 1.0710000000000002,
+      "current_price_inr": 1.0710000000000002,
+      "qty": 2798.319327731092,
+      "margin_inr": 2997.0,
+      "entry_fee_inr": 3.0,
+      "target_price_inr": 1.1031300000000002,
+      "stop_loss_price_inr": 1.0549350000000002,
+      "trailing_stop_inr": 1.0549350000000002,
+      "best_price_inr": 1.0710000000000002,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0.0,
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -3.0
     }
   ],
   "trades": [
@@ -425,62 +425,74 @@
       "net_pnl_inr": -4.845,
       "fees_inr": 5.9982,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T21:28:09+00:00",
+      "symbol": "SOXSBUSDT",
+      "strategy": "supertrend",
+      "side": "SELL",
+      "entry_price_inr": 4862.7,
+      "exit_price_inr": 4846.5,
+      "gross_pnl_inr": -9.9845,
+      "net_pnl_inr": -15.9715,
+      "fees_inr": 5.987,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4077873.0,
+      "price_inr": 4075727.4,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 126627.3,
+      "price_inr": 126585.9,
+      "supertrend": "BULLISH",
+      "volume_confirmed": true,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "price_inr": 56904.3,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.991,
+      "price_inr": 89.9856,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ZECUSDT",
-      "price_inr": 57316.5,
-      "supertrend": "BULLISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 68.211,
+      "price_inr": 68.058,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5035.5,
+      "price_inr": 5022.9,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 5.0319,
+      "price_inr": 5.0814,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "DOGEUSDT",
-      "price_inr": 4.0536,
+      "price_inr": 4.0437,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
@@ -494,7 +506,7 @@
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 10779.3,
+      "price_inr": 10752.3,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -502,8 +514,8 @@
   ],
   "strategy_stats": {
     "supertrend": {
-      "trades": 8,
-      "realised_pnl_inr": 61.45832944855141
+      "trades": 9,
+      "realised_pnl_inr": 45.48686082001182
     },
     "donchian": {
       "trades": 21,
@@ -516,17 +528,17 @@
   },
   "session_start": "2026-12-15T20:47:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T21:26:04+00:00",
+  "updated_at": "2026-12-15T21:28:09+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 882.53,
+    "cash_inr": 866.56,
     "invested_inr": 8991.0,
-    "equity_inr": 9837.63,
-    "realised_pnl_inr": -117.47,
-    "unrealised_pnl_inr": -35.9,
-    "total_pnl_inr": -162.37,
-    "total_fees_inr": 188.97,
+    "equity_inr": 9846.27,
+    "realised_pnl_inr": -133.44,
+    "unrealised_pnl_inr": -11.29,
+    "total_pnl_inr": -153.73,
+    "total_fees_inr": 194.96,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -550,8 +562,8 @@
   },
   "strategy_summary": {
     "supertrend": {
-      "trades": 8,
-      "realised_pnl_inr": 61.46
+      "trades": 9,
+      "realised_pnl_inr": 45.49
     },
     "donchian": {
       "trades": 21,
@@ -562,12 +574,13 @@
       "realised_pnl_inr": -6.3
     }
   },
-  "last_scan": "2026-12-15T21:26:04+00:00",
+  "last_scan": "2026-12-15T21:28:09+00:00",
   "last_entry_times": {
     "ANTBUSDT": "2026-12-15T20:48:19+00:00",
     "CFGUSDT": "2026-12-15T20:48:19+00:00",
     "RLUSDUSDT": "2026-12-15T20:52:30+00:00",
     "SOXSBUSDT": "2026-12-15T21:05:03+00:00",
-    "INITUSDT": "2026-12-15T21:11:17+00:00"
+    "INITUSDT": "2026-12-15T21:11:17+00:00",
+    "BANKUSDT": "2026-12-15T21:28:09+00:00"
   }
 }
