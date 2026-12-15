@@ -152,7 +152,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T14:41:29+00:00",
+  "updated_at": "2026-12-15T14:43:45+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -191,5 +191,5 @@
       "realised_pnl_inr": -11.36
     }
   },
-  "last_scan": "2026-12-15T14:41:29+00:00"
+  "last_scan": "2026-12-15T14:43:45+00:00"
 }
