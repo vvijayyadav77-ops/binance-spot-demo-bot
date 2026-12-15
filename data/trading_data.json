@@ -6,29 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 6920.15186762667,
-  "realised_pnl_inr": -79.84813237333039,
-  "total_fees_inr": 20.929080948575244,
-  "positions": [
-    {
-      "symbol": "INITUSDT",
-      "side": "LONG",
-      "strategy": "supertrend",
-      "entry_price_inr": 13.5198,
-      "current_price_inr": 13.8627,
-      "qty": 221.67487684729065,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 13.925394,
-      "stop_loss_price_inr": 13.317003,
-      "trailing_stop_inr": 13.779274500000001,
-      "best_price_inr": 13.8834,
-      "profit_shield_active": true,
-      "locked_profit_pct": 1.5,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 72.93930295566508
-    }
-  ],
+  "cash_inr": 10024.172818365585,
+  "realised_pnl_inr": 24.172818365585556,
+  "total_fees_inr": 24.036209027392978,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-15T14:07:06+00:00",
@@ -65,9 +46,21 @@
       "net_pnl_inr": -11.3626,
       "fees_inr": 5.9916,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T14:46:05+00:00",
+      "symbol": "INITUSDT",
+      "strategy": "supertrend",
+      "side": "SELL",
+      "entry_price_inr": 13.5198,
+      "exit_price_inr": 14.016599999999999,
+      "gross_pnl_inr": 110.1281,
+      "net_pnl_inr": 104.021,
+      "fees_inr": 6.1071,
+      "reason": "Take Profit"
     }
   ],
-  "peak_equity_inr": 10000.0,
+  "peak_equity_inr": 10024.172818365585,
   "market_watchlist": [
     {
       "symbol": "NEARUSDT",
@@ -101,7 +94,7 @@
       "symbol": "UUSDT",
       "price_inr": 90.081,
       "supertrend": "BULLISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
@@ -142,8 +135,8 @@
   ],
   "strategy_stats": {
     "supertrend": {
-      "trades": 2,
-      "realised_pnl_inr": -68.48553559913664
+      "trades": 3,
+      "realised_pnl_inr": 35.5354151397793
     },
     "donchian": {
       "trades": 1,
@@ -152,18 +145,18 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T14:43:45+00:00",
+  "updated_at": "2026-12-15T14:46:05+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 6920.15,
-    "invested_inr": 2997.0,
-    "equity_inr": 9990.09,
-    "realised_pnl_inr": -79.85,
-    "unrealised_pnl_inr": 72.94,
-    "total_pnl_inr": -9.91,
-    "total_fees_inr": 20.93,
-    "peak_equity_inr": 10000.0
+    "cash_inr": 10024.17,
+    "invested_inr": 0,
+    "equity_inr": 10024.17,
+    "realised_pnl_inr": 24.17,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": 24.17,
+    "total_fees_inr": 24.04,
+    "peak_equity_inr": 10024.17
   },
   "config": {
     "strategy": "SuperTrend + Donchian",
@@ -183,13 +176,13 @@
   },
   "strategy_summary": {
     "supertrend": {
-      "trades": 2,
-      "realised_pnl_inr": -68.49
+      "trades": 3,
+      "realised_pnl_inr": 35.54
     },
     "donchian": {
       "trades": 1,
       "realised_pnl_inr": -11.36
     }
   },
-  "last_scan": "2026-12-15T14:43:45+00:00"
+  "last_scan": "2026-12-15T14:46:05+00:00"
 }
