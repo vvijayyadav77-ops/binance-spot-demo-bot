@@ -124,14 +124,14 @@
   "market_watchlist": [
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9793,
+      "price_inr": 89.9784,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "NEARUSDT",
-      "price_inr": 204.21,
+      "price_inr": 204.48,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
@@ -140,7 +140,7 @@
       "symbol": "RLUSDUSDT",
       "price_inr": 90.09,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
@@ -159,35 +159,35 @@
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4050461.7,
+      "price_inr": 4042763.1,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 125052.3,
+      "price_inr": 124899.3,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 4995.9,
+      "price_inr": 4991.4,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 54567.0,
+      "price_inr": 54562.5,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 67.131,
+      "price_inr": 67.059,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -205,7 +205,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T17:29:02+00:00",
+  "updated_at": "2026-12-15T17:31:19+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -244,5 +244,5 @@
       "realised_pnl_inr": -126.12
     }
   },
-  "last_scan": "2026-12-15T17:29:02+00:00"
+  "last_scan": "2026-12-15T17:31:19+00:00"
 }
