@@ -641,3 +641,114 @@ footer {
     }
 
 }
+/* =================================
+   MOBILE RESPONSIVE FINAL FIX
+================================= */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+main,
+.topbar,
+.panel {
+    width: 100%;
+    max-width: 1550px;
+    min-width: 0;
+}
+
+.panel,
+.cards,
+.two-col,
+.shield-grid,
+.info-grid {
+    min-width: 0;
+}
+
+.table-scroll {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    .topbar {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .card {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .shield-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        width: 100%;
+        padding: 12px;
+        margin-top: 14px;
+    }
+
+    .section-head {
+        flex-wrap: wrap;
+    }
+
+    .section-title {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        min-width: 550px;
+    }
+
+    .strategy-card {
+        width: 100%;
+    }
+
+    footer {
+        font-size: 10px;
+    }
+}
