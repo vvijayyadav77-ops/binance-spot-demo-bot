@@ -6,29 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 6845.089239869707,
-  "realised_pnl_inr": -154.91076013029215,
-  "total_fees_inr": 50.86895819806777,
-  "positions": [
-    {
-      "symbol": "ZAMAUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 2.9367,
-      "current_price_inr": 2.9394,
-      "qty": 1020.5332516089488,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 3.024801,
-      "stop_loss_price_inr": 2.8926495,
-      "trailing_stop_inr": 2.8926495,
-      "best_price_inr": 2.9394,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0,
-      "loss_since_ts": 1797353953.7722545,
-      "unrealised_pnl_inr": -0.24431566043525965
-    }
-  ],
+  "cash_inr": 9814.318080813624,
+  "realised_pnl_inr": -185.68191918637572,
+  "total_fees_inr": 53.84115924005368,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-15T14:07:06+00:00",
@@ -125,6 +106,18 @@
       "net_pnl_inr": -12.4265,
       "fees_inr": 5.9906,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-15T17:10:41+00:00",
+      "symbol": "ZAMAUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 2.9367,
+      "exit_price_inr": 2.9124,
+      "gross_pnl_inr": -24.799,
+      "net_pnl_inr": -30.7712,
+      "fees_inr": 5.9722,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
@@ -206,23 +199,23 @@
       "realised_pnl_inr": -59.562555656596636
     },
     "donchian": {
-      "trades": 3,
-      "realised_pnl_inr": -95.34820447369549
+      "trades": 4,
+      "realised_pnl_inr": -126.11936352977906
     }
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T17:08:19+00:00",
+  "updated_at": "2026-12-15T17:10:41+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 6845.09,
-    "invested_inr": 2997.0,
-    "equity_inr": 9841.84,
-    "realised_pnl_inr": -154.91,
-    "unrealised_pnl_inr": -0.24,
-    "total_pnl_inr": -158.16,
-    "total_fees_inr": 50.87,
+    "cash_inr": 9814.32,
+    "invested_inr": 0,
+    "equity_inr": 9814.32,
+    "realised_pnl_inr": -185.68,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": -185.68,
+    "total_fees_inr": 53.84,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -247,9 +240,9 @@
       "realised_pnl_inr": -59.56
     },
     "donchian": {
-      "trades": 3,
-      "realised_pnl_inr": -95.35
+      "trades": 4,
+      "realised_pnl_inr": -126.12
     }
   },
-  "last_scan": "2026-12-15T17:08:19+00:00"
+  "last_scan": "2026-12-15T17:10:41+00:00"
 }
