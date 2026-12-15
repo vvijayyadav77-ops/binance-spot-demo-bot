@@ -15,14 +15,14 @@
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4127820.3,
+      "price_inr": 4128289.2,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 125899.2,
+      "price_inr": 125802.9,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
@@ -35,52 +35,52 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "ZECUSDT",
-      "price_inr": 56642.4,
+      "symbol": "USD1USDT",
+      "price_inr": 89.9712,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
-      "symbol": "USD1USDT",
-      "price_inr": 89.9685,
+      "symbol": "XRPUSDT",
+      "price_inr": 67.932,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
+      "symbol": "ZECUSDT",
+      "price_inr": 56349.0,
+      "supertrend": "BEARISH",
+      "volume_confirmed": false,
+      "trend": "BEARISH"
+    },
+    {
       "symbol": "EDENUSDT",
-      "price_inr": 6.8904,
+      "price_inr": 6.7914,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 11151.0,
+      "price_inr": 11160.9,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "price_inr": 2840.4,
+      "symbol": "STRKUSDT",
+      "price_inr": 3.9726,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
-      "symbol": "ENAUSDT",
-      "price_inr": 9.207,
+      "symbol": "RLUSDUSDT",
+      "price_inr": 90.072,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "MIRAUSDT",
-      "price_inr": 2.8449,
-      "supertrend": "BEARISH",
-      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ],
@@ -96,7 +96,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T13:50:59+00:00",
+  "updated_at": "2026-12-15T13:53:15+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -135,5 +135,5 @@
       "realised_pnl_inr": 0.0
     }
   },
-  "last_scan": "2026-12-15T13:50:59+00:00"
+  "last_scan": "2026-12-15T13:53:15+00:00"
 }
