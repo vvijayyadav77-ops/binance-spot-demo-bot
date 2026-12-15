@@ -1,5 +1,4 @@
 const DATA_URL = "./data/trading_data.json";
-
 const REFRESH_INTERVAL = 1000;
 
 let lastSuccessfulUpdate = null;
@@ -35,15 +34,14 @@ function setPNL(element, value) {
 
     if (!el) return;
 
-    el.textContent = money(value);
+    const pnl = Number(value || 0);
 
-    el.classList.remove(
-        "positive",
-        "negative"
-    );
+    el.textContent = money(pnl);
+
+    el.classList.remove("positive", "negative");
 
     el.classList.add(
-        value >= 0 ? "positive" : "negative"
+        pnl >= 0 ? "positive" : "negative"
     );
 
 }
@@ -64,6 +62,13 @@ function formatTime(value) {
 }
 
 
+function getElement(id) {
+
+    return document.getElementById(id);
+
+}
+
+
 // =====================================
 // STATUS
 // =====================================
@@ -72,29 +77,18 @@ function updateStatus(data) {
 
     const status = data.bot_status || "UNKNOWN";
 
-    document.getElementById(
-        "botStatus"
-    ).textContent = status;
+    getElement("botStatus").textContent = status;
 
-    const dot = document.getElementById(
-        "statusDot"
-    );
+    const dot = getElement("statusDot");
 
     dot.className = "dot";
 
-    if (status === "RUNNING") {
+    dot.classList.add(
+        status === "RUNNING" ? "online" : "offline"
+    );
 
-        dot.classList.add("online");
-
-    } else {
-
-        dot.classList.add("offline");
-
-    }
-
-    document.getElementById(
-        "sessionStatus"
-    ).textContent = data.session_status || "--";
+    getElement("sessionStatus").textContent =
+        data.session_status || "--";
 
 }
 
@@ -107,17 +101,11 @@ function updateAccount(data) {
 
     const account = data.account || {};
 
-    document.getElementById(
-        "equity"
-    ).textContent = money(
-        account.equity_inr
-    );
+    getElement("equity").textContent =
+        money(account.equity_inr);
 
-    document.getElementById(
-        "cash"
-    ).textContent = money(
-        account.cash_inr
-    );
+    getElement("cash").textContent =
+        money(account.cash_inr);
 
     setPNL(
         "totalPnl",
@@ -134,11 +122,8 @@ function updateAccount(data) {
         account.unrealised_pnl_inr
     );
 
-    document.getElementById(
-        "fees"
-    ).textContent = money(
-        account.total_fees_inr
-    );
+    getElement("fees").textContent =
+        money(account.total_fees_inr);
 
 }
 
@@ -150,7 +135,6 @@ function updateAccount(data) {
 function updateShield(data) {
 
     const account = data.account || {};
-
     const config = data.config || {};
 
     const peak = Number(
@@ -161,9 +145,8 @@ function updateShield(data) {
         account.equity_inr || 0
     );
 
-    document.getElementById(
-        "peakEquity"
-    ).textContent = money(peak);
+    getElement("peakEquity").textContent =
+        money(peak);
 
     let drawdown = 0;
 
@@ -175,11 +158,8 @@ function updateShield(data) {
 
     }
 
-    document.getElementById(
-        "drawdown"
-    ).textContent = number(
-        Math.max(0, drawdown)
-    ) + "%";
+    getElement("drawdown").textContent =
+        number(Math.max(0, drawdown)) + "%";
 
     const positions = data.positions || [];
 
@@ -187,43 +167,41 @@ function updateShield(data) {
         p => p.profit_shield_active === true
     ).length;
 
-    document.getElementById(
-        "protectedPositions"
-    ).textContent = protectedCount;
+    getElement("protectedPositions").textContent =
+        protectedCount;
 
-    const shield = document.getElementById(
-        "shieldStatus"
-    );
+    const shield = getElement("shieldStatus");
 
-    shield.textContent = config.profit_shield
-        ? "ACTIVE"
-        : "INACTIVE";
+    const shieldActive =
+        config.profit_shield === true;
 
-    shield.className = config.profit_shield
-        ? "badge green"
-        : "badge red";
+    shield.textContent =
+        shieldActive ? "ACTIVE" : "INACTIVE";
 
-    // Python bot currently publishes BTC trend
-    // only if market fields are added to JSON.
+    shield.className =
+        shieldActive ? "badge green" : "badge red";
 
-    const btc = document.getElementById(
-        "btcTrend"
-    );
 
-    const btcMode = data.market?.btc_trend;
+    // BTC TREND
 
-    if (btcMode) {
+    const btc = getElement("btcTrend");
 
-        btc.textContent = btcMode;
+    const btcMode =
+        data.market?.btc_trend ||
+        data.btc_trend ||
+        "DATA UNAVAILABLE";
 
-        btc.className =
-            btcMode === "BEARISH"
-                ? "negative"
-                : "positive";
+    btc.textContent = btcMode;
 
-    } else {
+    btc.className = "";
 
-        btc.textContent = "DATA UNAVAILABLE";
+    if (btcMode === "BEARISH") {
+
+        btc.classList.add("negative");
+
+    } else if (btcMode === "BULLISH") {
+
+        btc.classList.add("positive");
 
     }
 
@@ -243,22 +221,16 @@ function updatePositions(data) {
     const maxPositions =
         config.max_open_positions || 3;
 
-    document.getElementById(
-        "positionCount"
-    ).textContent =
+    getElement("positionCount").textContent =
         positions.length + " / " + maxPositions;
 
-    const tbody = document.getElementById(
-        "positionsBody"
-    );
+    const tbody = getElement("positionsBody");
 
-    if (positions.length === 0) {
+    if (!positions.length) {
 
         tbody.innerHTML = `
             <tr>
-                <td colspan="9">
-                    No Open Positions
-                </td>
+                <td colspan="9">No Open Positions</td>
             </tr>
         `;
 
@@ -280,14 +252,12 @@ function updatePositions(data) {
 
         <tr>
 
-            <td><strong>${escapeHTML(p.symbol)}</strong></td>
-
-            <td>${escapeHTML(p.strategy)}</td>
+            <td>
+                <strong>${escapeHTML(p.symbol)}</strong>
+            </td>
 
             <td>
-                <span class="strategy-tag bullish">
-                    LONG
-                </span>
+                ${escapeHTML(p.strategy)}
             </td>
 
             <td>${money(p.entry_price_inr)}</td>
@@ -327,27 +297,146 @@ function updateStrategies(data) {
 
     const stats = data.strategy_stats || {};
 
-    const momentum = stats.momentum || {};
+    // SUPERTREND
 
-    const reversal = stats.reversal || {};
+    const supertrend = stats.supertrend || {};
 
-    document.getElementById(
-        "momentumTrades"
-    ).textContent = momentum.trades || 0;
-
-    document.getElementById(
-        "reversalTrades"
-    ).textContent = reversal.trades || 0;
+    getElement("supertrendTrades").textContent =
+        supertrend.trades || 0;
 
     setPNL(
-        "momentumPnl",
-        momentum.realised_pnl_inr
+        "supertrendPnl",
+        supertrend.realised_pnl_inr
     );
 
+
+    // DONCHIAN
+
+    const donchian = stats.donchian || {};
+
+    getElement("donchianTrades").textContent =
+        donchian.trades || 0;
+
     setPNL(
-        "reversalPnl",
-        reversal.realised_pnl_inr
+        "donchianPnl",
+        donchian.realised_pnl_inr
     );
+
+}
+
+
+// =====================================
+// MARKET WATCHLIST
+// =====================================
+
+function updateWatchlist(data) {
+
+    const watchlist =
+        data.market_watchlist ||
+        data.watchlist ||
+        [];
+
+    const bullishBody =
+        getElement("bullishCoinsBody");
+
+    const bearishBody =
+        getElement("bearishCoinsBody");
+
+
+    const bullish = watchlist.filter(coin => {
+
+        const trend = String(
+            coin.trend || coin.supertrend || ""
+        ).toUpperCase();
+
+        return trend.includes("BULL");
+
+    }).slice(0, 5);
+
+
+    const bearish = watchlist.filter(coin => {
+
+        const trend = String(
+            coin.trend || coin.supertrend || ""
+        ).toUpperCase();
+
+        return trend.includes("BEAR");
+
+    }).slice(0, 5);
+
+
+    // BULLISH COINS
+
+    if (!bullish.length) {
+
+        bullishBody.innerHTML = `
+            <tr>
+                <td colspan="3">No Bullish Coins</td>
+            </tr>
+        `;
+
+    } else {
+
+        bullishBody.innerHTML = bullish.map(coin => {
+
+            return `
+
+            <tr>
+
+                <td>
+                    <strong>${escapeHTML(coin.symbol)}</strong>
+                </td>
+
+                <td>${money(coin.price_inr || coin.price)}</td>
+
+                <td class="positive">
+                    BULLISH
+                </td>
+
+            </tr>
+
+            `;
+
+        }).join("");
+
+    }
+
+
+    // BEARISH COINS
+
+    if (!bearish.length) {
+
+        bearishBody.innerHTML = `
+            <tr>
+                <td colspan="3">No Bearish Coins</td>
+            </tr>
+        `;
+
+    } else {
+
+        bearishBody.innerHTML = bearish.map(coin => {
+
+            return `
+
+            <tr>
+
+                <td>
+                    <strong>${escapeHTML(coin.symbol)}</strong>
+                </td>
+
+                <td>${money(coin.price_inr || coin.price)}</td>
+
+                <td class="negative">
+                    BEARISH
+                </td>
+
+            </tr>
+
+            `;
+
+        }).join("");
+
+    }
 
 }
 
@@ -362,11 +451,9 @@ function updateTrades(data) {
         ...(data.trades || [])
     ].reverse().slice(0, 30);
 
-    const tbody = document.getElementById(
-        "tradesBody"
-    );
+    const tbody = getElement("tradesBody");
 
-    if (trades.length === 0) {
+    if (!trades.length) {
 
         tbody.innerHTML = `
             <tr>
@@ -390,7 +477,9 @@ function updateTrades(data) {
 
             <td>${formatTime(t.time)}</td>
 
-            <td><strong>${escapeHTML(t.symbol)}</strong></td>
+            <td>
+                <strong>${escapeHTML(t.symbol)}</strong>
+            </td>
 
             <td>${escapeHTML(t.strategy)}</td>
 
@@ -421,21 +510,13 @@ function updateTrades(data) {
 
 function updateInformation(data) {
 
-    document.getElementById(
-        "lastUpdate"
-    ).textContent = formatTime(
-        data.updated_at
-    );
+    getElement("lastUpdate").textContent =
+        formatTime(data.updated_at);
 
-    document.getElementById(
-        "lastScan"
-    ).textContent = formatTime(
-        data.last_scan
-    );
+    getElement("lastScan").textContent =
+        formatTime(data.last_scan);
 
-    document.getElementById(
-        "maxPositions"
-    ).textContent =
+    getElement("maxPositions").textContent =
         data.config?.max_open_positions || 3;
 
 }
@@ -449,13 +530,17 @@ function escapeHTML(value) {
 
     return String(value ?? "").replace(
         /[&<>"']/g,
+
         char => ({
+
             "&": "&amp;",
             "<": "&lt;",
             ">": "&gt;",
             '"': "&quot;",
             "'": "&#039;"
+
         })[char]
+
     );
 
 }
@@ -477,6 +562,8 @@ function renderDashboard(data) {
 
     updateStrategies(data);
 
+    updateWatchlist(data);
+
     updateTrades(data);
 
     updateInformation(data);
@@ -493,10 +580,13 @@ async function loadDashboard() {
     try {
 
         const response = await fetch(
+
             DATA_URL + "?t=" + Date.now(),
+
             {
                 cache: "no-store"
             }
+
         );
 
         if (!response.ok) {
@@ -522,13 +612,11 @@ async function loadDashboard() {
             error
         );
 
-        document.getElementById(
-            "botStatus"
-        ).textContent = "DATA CONNECTION ERROR";
+        getElement("botStatus").textContent =
+            "DATA CONNECTION ERROR";
 
-        document.getElementById(
-            "statusDot"
-        ).className = "dot offline";
+        getElement("statusDot").className =
+            "dot offline";
 
     }
 
