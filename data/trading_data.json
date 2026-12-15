@@ -215,49 +215,49 @@
   "market_watchlist": [
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4091916.6,
+      "price_inr": 4084163.1,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ETHUSDT",
-      "price_inr": 126559.8,
+      "price_inr": 126381.6,
       "supertrend": "BULLISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 5036.4,
+      "price_inr": 5030.1,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 55710.9,
+      "price_inr": 55700.1,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9928,
+      "price_inr": 89.9874,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "EDENUSDT",
-      "price_inr": 5.6205,
+      "price_inr": 5.6358,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "NVDABUSDT",
-      "price_inr": 10881.0,
+      "price_inr": 10904.4,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
@@ -271,16 +271,16 @@
     },
     {
       "symbol": "SPCXBUSDT",
-      "price_inr": 13294.8,
+      "price_inr": 13291.2,
       "supertrend": "BEARISH",
-      "volume_confirmed": true,
+      "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ARKUSDT",
-      "price_inr": 14.256,
+      "price_inr": 13.932,
       "supertrend": "BEARISH",
-      "volume_confirmed": false,
+      "volume_confirmed": true,
       "trend": "BEARISH"
     }
   ],
@@ -296,7 +296,7 @@
   },
   "session_start": "2026-12-15T13:49:41+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T18:35:45+00:00",
+  "updated_at": "2026-12-15T18:38:03+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -335,5 +335,5 @@
       "realised_pnl_inr": -155.37
     }
   },
-  "last_scan": "2026-12-15T18:35:45+00:00"
+  "last_scan": "2026-12-15T18:38:03+00:00"
 }
