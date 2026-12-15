@@ -5,5 +5,63 @@
   "realized_pnl": 0.0,
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
-  "open_positions": []
+  "open_positions": [],
+  "cash_inr": 10000.0,
+  "realised_pnl_inr": 0.0,
+  "total_fees_inr": 0.0,
+  "positions": [],
+  "trades": [],
+  "peak_equity_inr": 10000.0,
+  "market_watchlist": [],
+  "strategy_stats": {
+    "supertrend": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    },
+    "donchian": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    }
+  },
+  "session_start": "2026-12-15T13:49:41+00:00",
+  "session_status": "RUNNING",
+  "updated_at": "2026-12-15T13:49:41+00:00",
+  "bot_status": "RUNNING",
+  "account": {
+    "initial_balance_inr": 10000.0,
+    "cash_inr": 10000.0,
+    "invested_inr": 0,
+    "equity_inr": 10000.0,
+    "realised_pnl_inr": 0.0,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": 0.0,
+    "total_fees_inr": 0.0,
+    "peak_equity_inr": 10000.0
+  },
+  "config": {
+    "strategy": "SuperTrend + Donchian",
+    "supertrend": true,
+    "supertrend_period": 10,
+    "supertrend_multiplier": 3.0,
+    "donchian": true,
+    "donchian_period": 20,
+    "max_coins": 100,
+    "max_open_positions": 3,
+    "profit_shield": true,
+    "btc_market_filter": true,
+    "short_strategy": false,
+    "portfolio_protection": false,
+    "live_trading": false,
+    "timeframe": "5m"
+  },
+  "strategy_summary": {
+    "supertrend": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    },
+    "donchian": {
+      "trades": 0,
+      "realised_pnl_inr": 0.0
+    }
+  }
 }
