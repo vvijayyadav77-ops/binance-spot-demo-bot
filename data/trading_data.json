@@ -61,7 +61,7 @@
       "best_price_inr": 90.126,
       "profit_shield_active": false,
       "locked_profit_pct": 0,
-      "loss_since_ts": null,
+      "loss_since_ts": 1797366802.6738732,
       "unrealised_pnl_inr": -2.997
     }
   ],
@@ -428,7 +428,7 @@
   },
   "session_start": "2026-12-15T19:53:23+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-15T20:31:26+00:00",
+  "updated_at": "2026-12-15T20:33:22+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
@@ -467,5 +467,5 @@
       "realised_pnl_inr": -81.71
     }
   },
-  "last_scan": "2026-12-15T20:31:26+00:00"
+  "last_scan": "2026-12-15T20:33:22+00:00"
 }
