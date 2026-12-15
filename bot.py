@@ -31,13 +31,9 @@ POSITION_FRACTION = float(
     os.getenv("POSITION_FRACTION", "0.30")
 )
 
-STOP_LOSS_PCT = float(
-    os.getenv("STOP_LOSS_PCT", "0.015")
-)
+STOP_LOSS_PCT = 0.015
 
-TAKE_PROFIT_PCT = float(
-    os.getenv("TAKE_PROFIT_PCT", "0.03")
-)
+TAKE_PROFIT_PCT = 0.03
 
 CHECK_INTERVAL = int(
     os.getenv("CHECK_INTERVAL", "60")
@@ -47,14 +43,27 @@ SESSION_HOURS = float(
     os.getenv("SESSION_HOURS", "5.7")
 )
 
+BASE_URL = os.getenv(
+    "BINANCE_BASE_URL",
+    "https://data-api.binance.vision"
+)
+
+BTC_SYMBOL = "BTCUSDT"
+
 
 # =====================================================
-# NEW EXIT PROTECTION
+# STRATEGY CONFIGURATION
 # =====================================================
 
-CONTINUOUS_LOSS_SECONDS = 600
+SUPERTREND_ENABLED = True
 
-PROFIT_WEAKNESS_EXIT_ENABLED = True
+SUPERTREND_PERIOD = 10
+
+SUPERTREND_MULTIPLIER = 3.0
+
+DONCHIAN_ENABLED = True
+
+DONCHIAN_PERIOD = 20
 
 
 # =====================================================
@@ -68,25 +77,27 @@ TRAILING_ACTIVATION = 0.01
 TRAILING_DISTANCE = 0.0075
 
 PROFIT_LOCK_LEVELS = [
+
     (0.010, 0.0025),
+
     (0.015, 0.0060),
+
     (0.020, 0.0100),
+
     (0.025, 0.0150)
+
 ]
 
 
 # =====================================================
-# BTC MARKET PROTECTION
+# MARKET PROTECTION
 # =====================================================
-
-BTC_SYMBOL = "BTCUSDT"
 
 BTC_PROTECTION_ENABLED = True
 
-BASE_URL = os.getenv(
-    "BINANCE_BASE_URL",
-    "https://data-api.binance.vision"
-)
+PROFIT_WEAKNESS_EXIT_ENABLED = True
+
+CONTINUOUS_LOSS_SECONDS = 600
 
 
 # =====================================================
@@ -95,9 +106,9 @@ BASE_URL = os.getenv(
 
 def now():
 
-    return datetime.now(timezone.utc).isoformat(
-        timespec="seconds"
-    )
+    return datetime.now(
+        timezone.utc
+    ).isoformat(timespec="seconds")
 
 
 # =====================================================
@@ -107,13 +118,19 @@ def now():
 def request_json(url):
 
     req = urllib.request.Request(
+
         url,
+
         headers={
-            "User-Agent": "PaperTradingBot/4.0"
+            "User-Agent": "PaperTradingBot/5.0"
         }
+
     )
 
-    with urllib.request.urlopen(req, timeout=20) as response:
+    with urllib.request.urlopen(
+        req,
+        timeout=20
+    ) as response:
 
         return json.loads(
             response.read().decode()
@@ -144,12 +161,12 @@ def default_state():
 
         "strategy_stats": {
 
-            "momentum": {
+            "supertrend": {
                 "trades": 0,
                 "realised_pnl_inr": 0.0
             },
 
-            "reversal": {
+            "donchian": {
                 "trades": 0,
                 "realised_pnl_inr": 0.0
             }
@@ -183,21 +200,6 @@ def load_state():
 
         state.setdefault(key, value)
 
-    state["strategy_stats"].pop(
-        "bearish",
-        None
-    )
-
-    for strategy in ("momentum", "reversal"):
-
-        state["strategy_stats"].setdefault(
-            strategy,
-            {
-                "trades": 0,
-                "realised_pnl_inr": 0.0
-            }
-        )
-
     if any(
         p.get("side") != "LONG"
         for p in state["positions"]
@@ -205,30 +207,67 @@ def load_state():
 
         raise RuntimeError(
             "Legacy SHORT position detected. "
-            "Please check the old paper session first."
+            "Check old paper positions first."
+        )
+
+    for strategy in (
+        "supertrend",
+        "donchian"
+    ):
+
+        state["strategy_stats"].setdefault(
+
+            strategy,
+
+            {
+                "trades": 0,
+                "realised_pnl_inr": 0.0
+            }
+
         )
 
     for position in state["positions"]:
 
         position.setdefault("loss_since_ts", None)
 
+        position.setdefault(
+            "best_price_inr",
+            position.get("entry_price_inr", 0)
+        )
+
+        position.setdefault(
+            "profit_shield_active",
+            False
+        )
+
+        position.setdefault(
+            "locked_profit_pct",
+            0
+        )
+
     return state
 
 
 # =====================================================
-# ACCOUNT EQUITY
+# EQUITY
 # =====================================================
 
 def calculate_equity(state):
 
     invested = sum(
+
         p.get("margin_inr", 0)
+
         for p in state["positions"]
+
     )
 
     unrealised = sum(
+
         p.get("unrealised_pnl_inr", 0)
+
         for p in state["positions"]
+
     )
 
     return (
@@ -239,19 +278,25 @@ def calculate_equity(state):
 
 
 # =====================================================
-# SAVE STATE
+# SAVE DASHBOARD
 # =====================================================
 
 def save_state(state, status="RUNNING"):
 
     unrealised = sum(
+
         p.get("unrealised_pnl_inr", 0)
+
         for p in state["positions"]
+
     )
 
     invested = sum(
+
         p.get("margin_inr", 0)
+
         for p in state["positions"]
+
     )
 
     equity = (
@@ -261,8 +306,14 @@ def save_state(state, status="RUNNING"):
     )
 
     state["peak_equity_inr"] = max(
-        state.get("peak_equity_inr", INITIAL_BALANCE_INR),
+
+        state.get(
+            "peak_equity_inr",
+            INITIAL_BALANCE_INR
+        ),
+
         equity
+
     )
 
     state["updated_at"] = now()
@@ -271,11 +322,19 @@ def save_state(state, status="RUNNING"):
 
     state["account"] = {
 
-        "cash_inr": round(state["cash_inr"], 2),
+        "initial_balance_inr": INITIAL_BALANCE_INR,
 
-        "invested_inr": round(invested, 2),
+        "cash_inr": round(
+            state["cash_inr"], 2
+        ),
 
-        "equity_inr": round(equity, 2),
+        "invested_inr": round(
+            invested, 2
+        ),
+
+        "equity_inr": round(
+            equity, 2
+        ),
 
         "realised_pnl_inr": round(
             state["realised_pnl_inr"], 2
@@ -301,6 +360,18 @@ def save_state(state, status="RUNNING"):
 
     state["config"] = {
 
+        "strategy": "SuperTrend + Donchian",
+
+        "supertrend": SUPERTREND_ENABLED,
+
+        "supertrend_period": SUPERTREND_PERIOD,
+
+        "supertrend_multiplier": SUPERTREND_MULTIPLIER,
+
+        "donchian": DONCHIAN_ENABLED,
+
+        "donchian_period": DONCHIAN_PERIOD,
+
         "max_coins": MAX_COINS,
 
         "max_open_positions": MAX_OPEN_POSITIONS,
@@ -313,11 +384,28 @@ def save_state(state, status="RUNNING"):
 
         "portfolio_protection": False,
 
-        "continuous_loss_exit_minutes": 10,
+        "live_trading": False,
 
-        "profit_weakness_exit": PROFIT_WEAKNESS_EXIT_ENABLED,
+        "timeframe": INTERVAL
 
-        "live_trading": False
+    }
+
+    state["strategy_summary"] = {
+
+        strategy: {
+
+            "trades": state["strategy_stats"][strategy]["trades"],
+
+            "realised_pnl_inr": round(
+
+                state["strategy_stats"][strategy]["realised_pnl_inr"],
+                2
+
+            )
+
+        }
+
+        for strategy in ("supertrend", "donchian")
 
     }
 
@@ -384,15 +472,21 @@ def get_market_symbols():
         coins.append(item)
 
     coins.sort(
+
         key=lambda x: float(
             x.get("quoteVolume", 0)
         ),
+
         reverse=True
+
     )
 
     symbols = [
+
         coin["symbol"]
+
         for coin in coins[:MAX_COINS]
+
     ]
 
     if BTC_SYMBOL not in symbols:
@@ -414,7 +508,7 @@ def get_candles(symbol):
 
         "interval": INTERVAL,
 
-        "limit": 60
+        "limit": 100
 
     })
 
@@ -426,13 +520,272 @@ def get_candles(symbol):
 
     rows = request_json(url)
 
-    # Remove incomplete candle.
+    # Incomplete candle removed.
 
     if len(rows) > 2:
 
         rows = rows[:-1]
 
     return rows
+
+
+# =====================================================
+# ATR
+# =====================================================
+
+def calculate_atr(rows, period=10):
+
+    if len(rows) < period + 2:
+
+        return None
+
+    true_ranges = []
+
+    for i in range(1, len(rows)):
+
+        high = float(rows[i][2])
+
+        low = float(rows[i][3])
+
+        previous_close = float(
+            rows[i - 1][4]
+        )
+
+        tr = max(
+
+            high - low,
+
+            abs(high - previous_close),
+
+            abs(low - previous_close)
+
+        )
+
+        true_ranges.append(tr)
+
+    atr = sum(
+        true_ranges[:period]
+    ) / period
+
+    for tr in true_ranges[period:]:
+
+        atr = (
+            atr * (period - 1) + tr
+        ) / period
+
+    return atr
+
+
+# =====================================================
+# SUPERTREND
+# =====================================================
+
+def calculate_supertrend(
+    rows,
+    period=10,
+    multiplier=3.0
+):
+
+    if len(rows) < period + 5:
+
+        return None
+
+    atr = calculate_atr(
+        rows,
+        period
+    )
+
+    if atr is None:
+
+        return None
+
+    closes = [
+        float(row[4])
+        for row in rows
+    ]
+
+    upper_bands = []
+
+    lower_bands = []
+
+    trends = []
+
+    final_upper = None
+
+    final_lower = None
+
+    trend = True
+
+    for i in range(len(rows)):
+
+        high = float(rows[i][2])
+
+        low = float(rows[i][3])
+
+        close = float(rows[i][4])
+
+        if i < period:
+
+            upper_bands.append(None)
+
+            lower_bands.append(None)
+
+            trends.append(True)
+
+            continue
+
+        local_atr = calculate_atr(
+            rows[:i + 1],
+            period
+        )
+
+        if local_atr is None:
+            continue
+
+        midpoint = (high + low) / 2
+
+        basic_upper = (
+            midpoint + multiplier * local_atr
+        )
+
+        basic_lower = (
+            midpoint - multiplier * local_atr
+        )
+
+        if final_upper is None:
+
+            final_upper = basic_upper
+
+            final_lower = basic_lower
+
+        else:
+
+            previous_close = closes[i - 1]
+
+            if (
+                basic_upper < final_upper
+                or previous_close > final_upper
+            ):
+
+                final_upper = basic_upper
+
+            if (
+                basic_lower > final_lower
+                or previous_close < final_lower
+            ):
+
+                final_lower = basic_lower
+
+        previous_trend = trend
+
+        if trend:
+
+            if close < final_lower:
+
+                trend = False
+
+        else:
+
+            if close > final_upper:
+
+                trend = True
+
+        upper_bands.append(final_upper)
+
+        lower_bands.append(final_lower)
+
+        trends.append(trend)
+
+    return {
+
+        "bullish": trend,
+
+        "previous_bullish": (
+            trends[-2]
+            if len(trends) >= 2
+            else trend
+        ),
+
+        "upper": final_upper,
+
+        "lower": final_lower,
+
+        "atr": atr
+
+    }
+
+
+# =====================================================
+# DONCHIAN CHANNEL
+# =====================================================
+
+def calculate_donchian(rows, period=20):
+
+    if len(rows) < period + 2:
+
+        return None
+
+    highs = [
+
+        float(row[2])
+
+        for row in rows
+
+    ]
+
+    lows = [
+
+        float(row[3])
+
+        for row in rows
+
+    ]
+
+    current_high = max(
+        highs[-period - 1:-1]
+    )
+
+    current_low = min(
+        lows[-period - 1:-1]
+    )
+
+    previous_high = max(
+        highs[-period - 2:-2]
+    )
+
+    previous_low = min(
+        lows[-period - 2:-2]
+    )
+
+    close = float(rows[-1][4])
+
+    previous_close = float(rows[-2][4])
+
+    breakout = (
+
+        close > current_high
+
+        and previous_close <= previous_high
+
+    )
+
+    breakdown = (
+
+        close < current_low
+
+    )
+
+    return {
+
+        "upper": current_high,
+
+        "lower": current_low,
+
+        "breakout": breakout,
+
+        "breakdown": breakdown
+
+    }
 
 
 # =====================================================
@@ -451,72 +804,40 @@ def calculate_ema(values, period):
     for value in values[1:]:
 
         result = (
+
             value * multiplier
+
             + result * (1 - multiplier)
+
         )
 
     return result
 
 
 # =====================================================
-# RSI
-# =====================================================
-
-def calculate_rsi(closes):
-
-    if len(closes) < 15:
-        return 50
-
-    changes = [
-
-        closes[i] - closes[i - 1]
-
-        for i in range(
-            len(closes) - 14,
-            len(closes)
-        )
-
-    ]
-
-    gains = [
-        max(change, 0)
-        for change in changes
-    ]
-
-    losses = [
-        max(-change, 0)
-        for change in changes
-    ]
-
-    avg_gain = sum(gains) / 14
-
-    avg_loss = sum(losses) / 14
-
-    if avg_loss == 0:
-        return 100
-
-    rs = avg_gain / avg_loss
-
-    return 100 - (100 / (1 + rs))
-
-
-# =====================================================
-# INDICATORS
+# MARKET INDICATORS
 # =====================================================
 
 def calculate_indicators(rows):
 
     if len(rows) < 40:
+
         return None
 
     closes = [
+
         float(row[4])
+
         for row in rows
+
     ]
 
     volumes = [
+
         float(row[5])
+
         for row in rows
+
     ]
 
     price = closes[-1]
@@ -538,34 +859,6 @@ def calculate_indicators(rows):
         21
     ) if len(closes) >= 41 else ema21
 
-    rsi = calculate_rsi(closes)
-
-    previous_rsi = calculate_rsi(
-        closes[:-1]
-    )
-
-    macd_now = (
-        calculate_ema(closes[-26:], 12)
-        -
-        calculate_ema(closes[-26:], 26)
-    )
-
-    macd_previous = (
-        calculate_ema(closes[-27:-1], 12)
-        -
-        calculate_ema(closes[-27:-1], 26)
-    )
-
-    bullish_macd = (
-        macd_now > 0
-        and macd_now > macd_previous
-    )
-
-    bearish_macd = (
-        macd_now < 0
-        and macd_now < macd_previous
-    )
-
     average_volume = sum(
         volumes[-21:-1]
     ) / 20
@@ -573,6 +866,28 @@ def calculate_indicators(rows):
     volume_confirmed = (
         volumes[-1] > average_volume
     )
+
+    supertrend = calculate_supertrend(
+
+        rows,
+
+        SUPERTREND_PERIOD,
+
+        SUPERTREND_MULTIPLIER
+
+    )
+
+    donchian = calculate_donchian(
+
+        rows,
+
+        DONCHIAN_PERIOD
+
+    )
+
+    if not supertrend or not donchian:
+
+        return None
 
     return {
 
@@ -588,26 +903,23 @@ def calculate_indicators(rows):
             ema21 > previous_ema21
         ),
 
-        "rsi": rsi,
+        "volume_confirmed": volume_confirmed,
 
-        "previous_rsi": previous_rsi,
+        "supertrend": supertrend,
 
-        "bullish_macd": bullish_macd,
-
-        "bearish_macd": bearish_macd,
-
-        "volume_confirmed": volume_confirmed
+        "donchian": donchian
 
     }
 
 
 # =====================================================
-# BTC MARKET PROTECTION
+# BTC MARKET FILTER
 # =====================================================
 
 def btc_market_is_bearish(m):
 
     if not m:
+
         return True
 
     return (
@@ -616,7 +928,7 @@ def btc_market_is_bearish(m):
 
         and not m["ema21_up"]
 
-        and m["bearish_macd"]
+        and not m["supertrend"]["bullish"]
 
     )
 
@@ -625,52 +937,56 @@ def btc_market_is_bearish(m):
 # STRATEGY SIGNALS
 # =====================================================
 
-def get_strategy_signal(m):
+def get_strategy_signals(m):
 
-    momentum = (
+    signals = []
 
-        m["ema9"] > m["ema21"]
+    if SUPERTREND_ENABLED:
 
-        and m["ema21_up"]
+        supertrend = m["supertrend"]
 
-        and 52 <= m["rsi"] <= 70
+        supertrend_signal = (
 
-        and m["bullish_macd"]
+            supertrend["bullish"]
 
-        and m["volume_confirmed"]
+            and not supertrend["previous_bullish"]
 
-    )
+            and m["volume_confirmed"]
 
-    if momentum:
+        )
 
-        return "momentum"
+        if supertrend_signal:
 
-    reversal = (
+            signals.append("supertrend")
 
-        m["previous_rsi"] < 35
+    if DONCHIAN_ENABLED:
 
-        and m["rsi"] >= 35
+        donchian = m["donchian"]
 
-        and m["price"] > m["previous_price"]
+        donchian_signal = (
 
-        and m["bullish_macd"]
+            donchian["breakout"]
 
-        and m["volume_confirmed"]
+            and m["volume_confirmed"]
 
-    )
+        )
 
-    if reversal:
+        if donchian_signal:
 
-        return "reversal"
+            signals.append("donchian")
 
-    return None
+    return signals
 
 
 # =====================================================
-# TRENDING COINS FOR DASHBOARD
+# WATCHLIST
 # =====================================================
 
-def update_market_watchlist(state, symbols, metrics):
+def update_market_watchlist(
+    state,
+    symbols,
+    metrics
+):
 
     bullish = []
 
@@ -688,28 +1004,29 @@ def update_market_watchlist(state, symbols, metrics):
             "symbol": symbol,
 
             "price_inr": round(
-                m["price"] * USDT_INR, 4
+                m["price"] * USDT_INR,
+                4
             ),
 
-            "rsi": round(m["rsi"], 2),
+            "supertrend": (
+                "BULLISH"
+                if m["supertrend"]["bullish"]
+                else "BEARISH"
+            ),
 
-            "volume_confirmed": m["volume_confirmed"]
+            "volume_confirmed": (
+                m["volume_confirmed"]
+            )
 
         }
 
-        if (
-            m["ema9"] > m["ema21"]
-            and m["ema21_up"]
-        ):
+        if m["supertrend"]["bullish"]:
 
             item["trend"] = "BULLISH"
 
             bullish.append(item)
 
-        elif (
-            m["ema9"] < m["ema21"]
-            and not m["ema21_up"]
-        ):
+        else:
 
             item["trend"] = "BEARISH"
 
@@ -721,7 +1038,7 @@ def update_market_watchlist(state, symbols, metrics):
 
 
 # =====================================================
-# OPEN LONG POSITION
+# OPEN POSITION
 # =====================================================
 
 def open_position(
@@ -732,12 +1049,17 @@ def open_position(
 ):
 
     if len(state["positions"]) >= MAX_OPEN_POSITIONS:
+
         return
 
     if any(
+
         p["symbol"] == symbol
+
         for p in state["positions"]
+
     ):
+
         return
 
     budget = min(
@@ -749,6 +1071,7 @@ def open_position(
     )
 
     if budget < 100:
+
         return
 
     entry_fee = budget * FEE_RATE
@@ -810,24 +1133,29 @@ def open_position(
     state["positions"].append(position)
 
     print(
+
         "LONG ENTRY:",
-        strategy,
+
+        strategy.upper(),
+
         symbol,
+
         round(price, 4)
+
     )
 
 
 # =====================================================
-# PROFIT SHIELD + CONTINUOUS LOSS EXIT
+# UPDATE POSITION
 # =====================================================
 
 def update_position(position, price):
 
     entry = position["entry_price_inr"]
 
-    position["current_price_inr"] = price
-
     qty = position["qty"]
+
+    position["current_price_inr"] = price
 
     gross_pnl = (
         price - entry
@@ -837,7 +1165,9 @@ def update_position(position, price):
         price * qty * FEE_RATE
     )
 
-    entry_fee = position.get("entry_fee_inr", 0)
+    entry_fee = position.get(
+        "entry_fee_inr", 0
+    )
 
     net_pnl = (
         gross_pnl - entry_fee - exit_fee
@@ -847,9 +1177,7 @@ def update_position(position, price):
         gross_pnl - exit_fee
     )
 
-    # =========================================
-    # 10 MINUTES CONTINUOUS LOSS PROTECTION
-    # =========================================
+    # CONTINUOUS LOSS TIMER
 
     if net_pnl < 0:
 
@@ -857,25 +1185,27 @@ def update_position(position, price):
 
             position["loss_since_ts"] = time.time()
 
-        loss_duration = (
-            time.time() - position["loss_since_ts"]
-        )
+        if (
 
-        if loss_duration >= CONTINUOUS_LOSS_SECONDS:
+            time.time()
+            - position["loss_since_ts"]
 
-            return "10 Minutes Continuous Loss"
+        ) >= CONTINUOUS_LOSS_SECONDS:
+
+            return "Continuous Loss Exit"
 
     else:
 
         position["loss_since_ts"] = None
 
-    # =========================================
-    # PROFIT SHIELD
-    # =========================================
+    # BEST PRICE
 
     position["best_price_inr"] = max(
+
         position["best_price_inr"],
+
         price
+
     )
 
     best_price = position["best_price_inr"]
@@ -886,6 +1216,8 @@ def update_position(position, price):
 
     stop = position["stop_loss_price_inr"]
 
+    # PROFIT SHIELD
+
     if PROFIT_SHIELD_ENABLED:
 
         if best_gain >= TRAILING_ACTIVATION:
@@ -893,8 +1225,11 @@ def update_position(position, price):
             position["profit_shield_active"] = True
 
             trailing_stop = (
+
                 best_price
+
                 * (1 - TRAILING_DISTANCE)
+
             )
 
             stop = max(
@@ -907,11 +1242,15 @@ def update_position(position, price):
                 if best_gain >= activation:
 
                     gross_lock = (
+
                         net_lock + 2 * FEE_RATE
+
                     ) / (1 - FEE_RATE)
 
                     locked_price = (
+
                         entry * (1 + gross_lock)
+
                     )
 
                     stop = max(
@@ -925,17 +1264,51 @@ def update_position(position, price):
 
             position["trailing_stop_inr"] = stop
 
+    # STOP LOSS
+
     if price <= stop:
 
-        if position.get("profit_shield_active"):
+        if position["profit_shield_active"]:
 
-            return "Profit Shield - Trailing Stop"
+            return "Profit Shield Trailing Stop"
 
         return "Stop Loss"
+
+    # TAKE PROFIT
 
     if price >= position["target_price_inr"]:
 
         return "Take Profit"
+
+    return None
+
+
+# =====================================================
+# STRATEGY EXIT
+# =====================================================
+
+def check_strategy_exit(
+    position,
+    m
+):
+
+    if not m:
+
+        return None
+
+    strategy = position["strategy"]
+
+    if strategy == "supertrend":
+
+        if not m["supertrend"]["bullish"]:
+
+            return "SuperTrend Bearish Exit"
+
+    elif strategy == "donchian":
+
+        if m["donchian"]["breakdown"]:
+
+            return "Donchian Channel Breakdown"
 
     return None
 
@@ -968,13 +1341,9 @@ def close_position(
     )
 
     net_pnl = (
-
         gross_pnl
-
         - entry_fee
-
         - exit_fee
-
     )
 
     state["cash_inr"] += (
@@ -994,11 +1363,14 @@ def close_position(
     strategy = position["strategy"]
 
     stats = state["strategy_stats"].setdefault(
+
         strategy,
+
         {
             "trades": 0,
             "realised_pnl_inr": 0.0
         }
+
     )
 
     stats["trades"] += 1
@@ -1019,12 +1391,17 @@ def close_position(
 
         "exit_price_inr": price,
 
-        "gross_pnl_inr": round(gross_pnl, 4),
+        "gross_pnl_inr": round(
+            gross_pnl, 4
+        ),
 
-        "net_pnl_inr": round(net_pnl, 4),
+        "net_pnl_inr": round(
+            net_pnl, 4
+        ),
 
         "fees_inr": round(
-            entry_fee + exit_fee, 4
+            entry_fee + exit_fee,
+            4
         ),
 
         "reason": reason
@@ -1036,16 +1413,24 @@ def close_position(
     state["positions"].remove(position)
 
     print(
+
         "POSITION CLOSED:",
+
         position["symbol"],
+
+        strategy.upper(),
+
         reason,
+
         "NET PNL:",
+
         round(net_pnl, 2)
+
     )
 
 
 # =====================================================
-# WEAK MARKET EXIT
+# BTC WEAKNESS PROTECTION
 # =====================================================
 
 def check_weak_positions(
@@ -1056,9 +1441,11 @@ def check_weak_positions(
 ):
 
     if not BTC_PROTECTION_ENABLED:
+
         return
 
     if not btc_bearish:
+
         return
 
     for position in list(state["positions"]):
@@ -1072,6 +1459,7 @@ def check_weak_positions(
         )
 
         if not m or price is None:
+
             continue
 
         coin_weak = (
@@ -1080,7 +1468,7 @@ def check_weak_positions(
 
             and not m["ema21_up"]
 
-            and m["bearish_macd"]
+            and not m["supertrend"]["bullish"]
 
         )
 
@@ -1094,13 +1482,13 @@ def check_weak_positions(
 
                 price,
 
-                "BTC Crash Protection - Weak Coin"
+                "BTC Crash Protection"
 
             )
 
 
 # =====================================================
-# PROFIT BOOKING ON WEAK COIN
+# PROFIT BOOKING
 # =====================================================
 
 def check_profit_weak_positions(
@@ -1110,6 +1498,7 @@ def check_profit_weak_positions(
 ):
 
     if not PROFIT_WEAKNESS_EXIT_ENABLED:
+
         return
 
     for position in list(state["positions"]):
@@ -1123,6 +1512,7 @@ def check_profit_weak_positions(
         )
 
         if not m or price is None:
+
             continue
 
         entry = position["entry_price_inr"]
@@ -1133,12 +1523,12 @@ def check_profit_weak_positions(
             price - entry
         ) * qty
 
-        entry_fee = position.get(
-            "entry_fee_inr", 0
-        )
-
         exit_fee = (
             price * qty * FEE_RATE
+        )
+
+        entry_fee = position.get(
+            "entry_fee_inr", 0
         )
 
         net_pnl = (
@@ -1146,6 +1536,7 @@ def check_profit_weak_positions(
         )
 
         if net_pnl <= 0:
+
             continue
 
         coin_weak = (
@@ -1154,7 +1545,7 @@ def check_profit_weak_positions(
 
             and not m["ema21_up"]
 
-            and m["bearish_macd"]
+            and not m["supertrend"]["bullish"]
 
         )
 
@@ -1168,13 +1559,13 @@ def check_profit_weak_positions(
 
                 price,
 
-                "Profit Booking - Coin Weakness"
+                "Profit Booking - Weak Trend"
 
             )
 
 
 # =====================================================
-# MAIN TRADING LOOP
+# MAIN BOT
 # =====================================================
 
 def main():
@@ -1193,22 +1584,39 @@ def main():
 
     save_state(state)
 
-    print("----------------------------------")
-    print("PROFIT SHIELD PAPER BOT STARTED")
-    print("----------------------------------")
+    print("------------------------------------")
 
-    print("Momentum: ON")
-    print("Reversal: ON")
+    print("SUPER TREND + DONCHIAN PAPER BOT")
+
+    print("------------------------------------")
+
+    print("SuperTrend: ON")
+
+    print("SuperTrend Period: 10")
+
+    print("SuperTrend Multiplier: 3")
+
+    print("Donchian: ON")
+
+    print("Donchian Period: 20")
+
+    print("Momentum: OFF")
+
+    print("Reversal: OFF")
+
     print("Shorting: OFF")
-    print("BTC Protection:", "ON" if BTC_PROTECTION_ENABLED else "OFF")
-    print("Profit Shield: ON")
-    print("Dynamic Trailing: ON")
-    print("10 Minute Loss Exit: ON")
-    print("Weak Coin Profit Booking: ON")
-    print("Portfolio Protection: OFF")
-    print("Live Orders: DISABLED")
 
-    print("----------------------------------")
+    print("LONG Only: ON")
+
+    print("Profit Shield: ON")
+
+    print("BTC Protection: ON")
+
+    print("Portfolio Protection: OFF")
+
+    print("Live Trading: DISABLED")
+
+    print("------------------------------------")
 
     while datetime.now(timezone.utc) < deadline:
 
@@ -1222,6 +1630,8 @@ def main():
 
             metrics = {}
 
+            # SCAN COINS
+
             for symbol in symbols:
 
                 try:
@@ -1231,6 +1641,7 @@ def main():
                     m = calculate_indicators(rows)
 
                     if not m:
+
                         continue
 
                     metrics[symbol] = m
@@ -1242,56 +1653,60 @@ def main():
                 except Exception as error:
 
                     print(
+
                         "COIN ERROR:",
+
                         symbol,
+
                         str(error)[:150]
+
                     )
 
-            # =========================================
             # BTC TREND
-            # =========================================
 
             btc_metrics = metrics.get(
                 BTC_SYMBOL
             )
 
-            btc_bearish = False
+            btc_bearish = True
 
-            if BTC_PROTECTION_ENABLED:
+            if btc_metrics is not None:
 
-                if btc_metrics is None:
+                btc_bearish = btc_market_is_bearish(
+                    btc_metrics
+                )
 
-                    print(
-                        "BTC DATA UNAVAILABLE - NEW ENTRIES PAUSED"
-                    )
+                print(
 
-                else:
+                    "BTC TREND:",
 
-                    btc_bearish = btc_market_is_bearish(
-                        btc_metrics
-                    )
+                    "BEARISH"
+                    if btc_bearish
+                    else "NOT BEARISH"
 
-                    print(
-                        "BTC TREND:",
-                        "BEARISH" if btc_bearish else "NOT BEARISH"
-                    )
+                )
 
             else:
 
-                print("BTC MARKET FILTER: OFF")
+                print(
+                    "BTC DATA UNAVAILABLE"
+                )
 
-            # =========================================
             # UPDATE OPEN POSITIONS
-            # =========================================
 
             for position in list(state["positions"]):
 
-                price = prices.get(
-                    position["symbol"]
-                )
+                symbol = position["symbol"]
+
+                price = prices.get(symbol)
+
+                m = metrics.get(symbol)
 
                 if price is None:
+
                     continue
+
+                # General protection
 
                 reason = update_position(
                     position,
@@ -1312,9 +1727,30 @@ def main():
 
                     )
 
-            # =========================================
-            # BTC CRASH PROTECTION
-            # =========================================
+                    continue
+
+                # Strategy-specific exit
+
+                reason = check_strategy_exit(
+                    position,
+                    m
+                )
+
+                if reason:
+
+                    close_position(
+
+                        state,
+
+                        position,
+
+                        price,
+
+                        reason
+
+                    )
+
+            # BTC PROTECTION
 
             check_weak_positions(
 
@@ -1328,9 +1764,7 @@ def main():
 
             )
 
-            # =========================================
-            # PROFIT BOOKING ON WEAK COIN
-            # =========================================
+            # PROFIT BOOKING
 
             check_profit_weak_positions(
 
@@ -1342,27 +1776,30 @@ def main():
 
             )
 
-            # =========================================
-            # UPDATE DASHBOARD WATCHLIST
-            # =========================================
+            # WATCHLIST
 
             update_market_watchlist(
+
                 state,
+
                 symbols,
+
                 metrics
+
             )
 
-            # =========================================
-            # NEW LONG ENTRIES
-            # =========================================
+            # NEW ENTRIES
 
             can_open = (
 
                 not BTC_PROTECTION_ENABLED
 
                 or (
+
                     btc_metrics is not None
+
                     and not btc_bearish
+
                 )
 
             )
@@ -1372,21 +1809,33 @@ def main():
                 for symbol, m in metrics.items():
 
                     if symbol == BTC_SYMBOL:
+
                         continue
 
                     if len(state["positions"]) >= MAX_OPEN_POSITIONS:
+
                         break
 
                     if any(
+
                         p["symbol"] == symbol
+
                         for p in state["positions"]
+
                     ):
+
                         continue
 
-                    strategy = get_strategy_signal(m)
+                    signals = get_strategy_signals(m)
 
-                    if strategy is None:
+                    if not signals:
+
                         continue
+
+                    # One coin, one position.
+                    # SuperTrend gets priority.
+
+                    strategy = signals[0]
 
                     open_position(
 
@@ -1403,8 +1852,10 @@ def main():
             else:
 
                 print(
-                    "NEW ENTRIES PAUSED - BTC PROTECTION"
+                    "NEW ENTRIES PAUSED - BTC FILTER"
                 )
+
+            # DASHBOARD UPDATE
 
             state["last_scan"] = now()
 
@@ -1415,14 +1866,40 @@ def main():
                 "RUNNING"
             )
 
-            print(
-                "Scan complete.",
-                "Open positions:",
-                len(state["positions"]),
+            print("------------------------------------")
 
+            print(
+                "Open Positions:",
+                len(state["positions"])
+            )
+
+            print(
                 "Equity:",
                 round(calculate_equity(state), 2)
             )
+
+            print(
+                "Realised PNL:",
+                round(state["realised_pnl_inr"], 2)
+            )
+
+            print(
+                "SuperTrend PNL:",
+                round(
+                    state["strategy_stats"]["supertrend"]["realised_pnl_inr"],
+                    2
+                )
+            )
+
+            print(
+                "Donchian PNL:",
+                round(
+                    state["strategy_stats"]["donchian"]["realised_pnl_inr"],
+                    2
+                )
+            )
+
+            print("------------------------------------")
 
         except Exception as error:
 
@@ -1438,9 +1915,7 @@ def main():
 
         time.sleep(CHECK_INTERVAL)
 
-    # =============================================
-    # SESSION END AUTOMATIC SQUARE OFF
-    # =============================================
+    # SESSION END
 
     print(
         "SESSION END - AUTOMATIC SQUARE OFF"
@@ -1458,7 +1933,9 @@ def main():
 
             if m:
 
-                price = m["price"] * USDT_INR
+                price = (
+                    m["price"] * USDT_INR
+                )
 
             else:
 
@@ -1476,7 +1953,7 @@ def main():
 
             price,
 
-            "Session End - Automatic Square Off"
+            "Session End - Square Off"
 
         )
 
@@ -1487,10 +1964,13 @@ def main():
         "STOPPED"
     )
 
-    print("----------------------------------")
-    print("PROFIT SHIELD SESSION COMPLETED")
+    print("------------------------------------")
+
+    print("PAPER TRADING SESSION COMPLETED")
+
     print("ALL POSITIONS CLOSED")
-    print("----------------------------------")
+
+    print("------------------------------------")
 
 
 # =====================================================
