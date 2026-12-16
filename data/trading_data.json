@@ -80,23 +80,23 @@
       "entry_timestamp": 1797423186.4544146,
       "entry_price_usdt": 52.81,
       "entry_price_inr": 4752.9,
-      "current_price_usdt": 53.36,
-      "current_price_inr": 4802.4,
+      "current_price_usdt": 53.42,
+      "current_price_inr": 4807.8,
       "quantity": 0.6305623934860821,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4966.7805,
       "stop_loss_price_inr": 4681.6065,
-      "trailing_stop_inr": 4766.382,
-      "best_price_usdt": 53.36,
+      "trailing_stop_inr": 4771.7415,
+      "best_price_usdt": 53.42,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 25.18462564
+      "unrealised_pnl_inr": 28.58625753
     }
   ],
-  "peak_equity_inr": 10193.57775935,
+  "peak_equity_inr": 10196.98279628,
   "market_watchlist": [
     {
       "symbol": "AMDBUSDT",
@@ -168,19 +168,19 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-16T12:37:25.703412+00:00",
+  "last_scan": "2026-12-16T12:39:50.450794+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T12:38:24.504582+00:00",
+  "updated_at": "2026-12-16T12:40:38.304018+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7165.36492088,
-    "equity_inr": 10193.57775935,
-    "total_pnl_inr": 193.57775935,
+    "equity_inr": 10196.98279628,
+    "total_pnl_inr": 196.98279628,
     "realised_pnl_inr": 165.36492088,
-    "unrealised_pnl_inr": 25.18462564,
+    "unrealised_pnl_inr": 28.58625753,
     "total_fees_inr": 33.18054547,
-    "peak_equity_inr": 10193.57775935
+    "peak_equity_inr": 10196.98279628
   },
   "config": {
     "initial_balance_inr": 10000.0,
