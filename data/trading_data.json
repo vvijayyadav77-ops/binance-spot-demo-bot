@@ -6,65 +6,10 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 611.4036267230022,
-  "realised_pnl_inr": -388.5963732769986,
-  "total_fees_inr": 296.7551587855085,
-  "positions": [
-    {
-      "symbol": "LTCUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 3715.2000000000003,
-      "current_price_inr": 3749.3999999999996,
-      "qty": 0.8066860465116279,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 3826.6560000000004,
-      "stop_loss_price_inr": 3659.472,
-      "trailing_stop_inr": 3659.472,
-      "best_price_inr": 3749.3999999999996,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 24.564074127906462
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 69.48,
-      "current_price_inr": 69.93,
-      "qty": 43.134715025906736,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 71.5644,
-      "stop_loss_price_inr": 68.43780000000001,
-      "trailing_stop_inr": 68.43780000000001,
-      "best_price_inr": 70.02,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 16.394211139896495
-    },
-    {
-      "symbol": "INJUSDT",
-      "side": "LONG",
-      "strategy": "donchian",
-      "entry_price_inr": 428.31000000000006,
-      "current_price_inr": 430.65000000000003,
-      "qty": 6.997268333683546,
-      "margin_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 441.1593000000001,
-      "stop_loss_price_inr": 421.8853500000001,
-      "trailing_stop_inr": 421.8853500000001,
-      "best_price_inr": 431.55,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "loss_since_ts": null,
-      "unrealised_pnl_inr": 13.360234292918504
-    }
-  ],
+  "cash_inr": 9644.628570929559,
+  "realised_pnl_inr": -355.37142907044057,
+  "total_fees_inr": 305.7974259969265,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-15T14:07:06+00:00",
@@ -641,6 +586,42 @@
       "net_pnl_inr": -5.997,
       "fees_inr": 5.997,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-16T02:29:35+00:00",
+      "symbol": "LTCUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 3715.2,
+      "exit_price_inr": 3742.2,
+      "gross_pnl_inr": 21.7805,
+      "net_pnl_inr": 15.7617,
+      "fees_inr": 6.0188,
+      "reason": "Session End - Square Off"
+    },
+    {
+      "time": "2026-12-16T02:29:36+00:00",
+      "symbol": "TRUMPUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 69.48,
+      "exit_price_inr": 69.93,
+      "gross_pnl_inr": 19.4106,
+      "net_pnl_inr": 13.3942,
+      "fees_inr": 6.0164,
+      "reason": "Session End - Square Off"
+    },
+    {
+      "time": "2026-12-16T02:29:36+00:00",
+      "symbol": "INJUSDT",
+      "strategy": "donchian",
+      "side": "SELL",
+      "entry_price_inr": 428.31,
+      "exit_price_inr": 429.75,
+      "gross_pnl_inr": 10.0761,
+      "net_pnl_inr": 4.069,
+      "fees_inr": 6.0071,
+      "reason": "Session End - Square Off"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
@@ -722,27 +703,27 @@
       "realised_pnl_inr": 20.54724035092049
     },
     "donchian": {
-      "trades": 25,
-      "realised_pnl_inr": -252.1291424891767
+      "trades": 26,
+      "realised_pnl_inr": -248.06015215507293
     },
     "momentum": {
-      "trades": 10,
-      "realised_pnl_inr": -157.01447113874235
+      "trades": 12,
+      "realised_pnl_inr": -127.85851726628809
     }
   },
   "session_start": "2026-12-15T20:47:13+00:00",
-  "session_status": "RUNNING",
-  "updated_at": "2026-12-16T02:28:34+00:00",
-  "bot_status": "RUNNING",
+  "session_status": "COMPLETED",
+  "updated_at": "2026-12-16T02:29:36+00:00",
+  "bot_status": "STOPPED",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 611.4,
-    "invested_inr": 8991.0,
-    "equity_inr": 9656.72,
-    "realised_pnl_inr": -388.6,
-    "unrealised_pnl_inr": 54.32,
-    "total_pnl_inr": -343.28,
-    "total_fees_inr": 296.76,
+    "cash_inr": 9644.63,
+    "invested_inr": 0,
+    "equity_inr": 9644.63,
+    "realised_pnl_inr": -355.37,
+    "unrealised_pnl_inr": 0,
+    "total_pnl_inr": -355.37,
+    "total_fees_inr": 305.8,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -770,12 +751,12 @@
       "realised_pnl_inr": 20.55
     },
     "donchian": {
-      "trades": 25,
-      "realised_pnl_inr": -252.13
+      "trades": 26,
+      "realised_pnl_inr": -248.06
     },
     "momentum": {
-      "trades": 10,
-      "realised_pnl_inr": -157.01
+      "trades": 12,
+      "realised_pnl_inr": -127.86
     }
   },
   "last_scan": "2026-12-16T02:28:34+00:00",
