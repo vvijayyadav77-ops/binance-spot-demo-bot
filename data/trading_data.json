@@ -68,20 +68,20 @@
       "entry_timestamp": 1797421282.8991416,
       "entry_price_usdt": 150.73,
       "entry_price_inr": 13565.7,
-      "current_price_usdt": 150.81,
-      "current_price_inr": 13572.9,
+      "current_price_usdt": 150.88,
+      "current_price_inr": 13579.2,
       "quantity": 0.22092483248192132,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 14176.1565,
       "stop_loss_price_inr": 13362.2145,
       "trailing_stop_inr": 0,
-      "best_price_usdt": 150.81,
+      "best_price_usdt": 150.88,
       "loss_since_ts": 1797421284.5453482,
-      "loss_duration_seconds": 1376,
+      "loss_duration_seconds": 1474,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -4.40793186
+      "unrealised_pnl_inr": -3.01749725
     }
   ],
   "peak_equity_inr": 10169.97148626,
@@ -106,8 +106,8 @@
     },
     {
       "symbol": "CFXUSDT",
-      "price": 2.88,
-      "price_inr": 2.88,
+      "price": 2.8926,
+      "price_inr": 2.8926,
       "trend": "BULLISH"
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7733.7,
-      "price_inr": 7733.7,
+      "price": 7731.9,
+      "price_inr": 7731.9,
       "trend": "BEARISH"
     },
     {
@@ -130,8 +130,8 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 28.53,
-      "price_inr": 28.53,
+      "price": 28.44,
+      "price_inr": 28.44,
       "trend": "BEARISH"
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price": 8.82,
-      "price_inr": 8.82,
+      "price": 8.802,
+      "price_inr": 8.802,
       "trend": "BEARISH"
     }
   ],
@@ -156,17 +156,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-16T12:03:22.092401+00:00",
+  "last_scan": "2026-12-16T12:05:48.856996+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T12:04:21.204557+00:00",
+  "updated_at": "2026-12-16T12:05:59.267568+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7169.97148626,
-    "equity_inr": 10168.56214505,
-    "total_pnl_inr": 168.56214505,
+    "equity_inr": 10169.9539715,
+    "total_pnl_inr": 169.9539715,
     "realised_pnl_inr": 169.97148626,
-    "unrealised_pnl_inr": -4.40793186,
+    "unrealised_pnl_inr": -3.01749725,
     "total_fees_inr": 27.18215364,
     "peak_equity_inr": 10169.97148626
   },
