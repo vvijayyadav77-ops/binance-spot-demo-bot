@@ -1,6 +1,6 @@
 name: Binance Paper Trading Bot
 
-on:
+'on':
   workflow_dispatch:
 
 permissions:
