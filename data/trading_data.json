@@ -19,8 +19,8 @@
       "entry_timestamp": 1797411458.5253217,
       "entry_price_usdt": 14.36,
       "entry_price_inr": 1292.4,
-      "current_price_usdt": 14.42,
-      "current_price_inr": 1297.8,
+      "current_price_usdt": 14.4,
+      "current_price_inr": 1296.0,
       "quantity": 2.318941504178273,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -32,7 +32,7 @@
       "loss_duration_seconds": 0,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": 6.51276184
+      "unrealised_pnl_inr": 2.34284123
     }
   ],
   "peak_equity_inr": 10015.78342618,
@@ -51,8 +51,8 @@
     },
     {
       "symbol": "EDENUSDT",
-      "price": 6.0426,
-      "price_inr": 6.0426,
+      "price": 6.0561,
+      "price_inr": 6.0561,
       "trend": "BULLISH"
     },
     {
@@ -107,17 +107,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "SIDEWAYS",
-  "last_scan": "2026-12-16T10:16:13.288695+00:00",
+  "last_scan": "2026-12-16T10:18:38.401910+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T10:17:12.020654+00:00",
+  "updated_at": "2026-12-16T10:19:01.725543+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7000.0,
-    "equity_inr": 10009.52228412,
-    "total_pnl_inr": 9.52228412,
+    "equity_inr": 10005.34818942,
+    "total_pnl_inr": 5.34818942,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": 6.51276184,
+    "unrealised_pnl_inr": 2.34284123,
     "total_fees_inr": 3.0,
     "peak_equity_inr": 10015.78342618
   },
