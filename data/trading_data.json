@@ -6,47 +6,42 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "trades": [],
-  "cash_inr": 7000.0,
-  "realised_pnl_inr": 0.0,
-  "total_fees_inr": 3.0,
-  "positions": [
+  "trades": [
     {
+      "time": "2026-12-16T10:52:47.863896+00:00",
       "symbol": "SNXXBUSDT",
       "strategy": "MOMENTUM",
       "side": "LONG",
-      "entry_time": "2026-12-16T08:57:38.525318+00:00",
-      "entry_timestamp": 1797411458.5253217,
-      "entry_price_usdt": 14.36,
       "entry_price_inr": 1292.4,
-      "current_price_usdt": 14.28,
-      "current_price_inr": 1285.2,
-      "quantity": 2.318941504178273,
-      "invested_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 1350.558,
-      "stop_loss_price_inr": 1273.014,
-      "trailing_stop_inr": 0,
-      "best_price_usdt": 14.45,
-      "loss_since_ts": 1797416525.6806293,
-      "loss_duration_seconds": 1754,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -22.67668245
+      "exit_price_inr": 1280.7,
+      "gross_pnl_inr": -27.1316156,
+      "net_pnl_inr": -33.10148398,
+      "fees_inr": 5.96986838,
+      "reason": "30-Minute Continuous Loss Square Off"
     }
   ],
+  "cash_inr": 9966.898516016714,
+  "realised_pnl_inr": -33.1014839832867,
+  "total_fees_inr": 5.969868384401115,
+  "positions": [],
   "peak_equity_inr": 10015.78342618,
   "market_watchlist": [
     {
       "symbol": "ARKUSDT",
-      "price": 12.258,
-      "price_inr": 12.258,
+      "price": 12.375,
+      "price_inr": 12.375,
       "trend": "BULLISH"
     },
     {
       "symbol": "AVAXUSDT",
-      "price": 506.43,
-      "price_inr": 506.43,
+      "price": 506.61,
+      "price_inr": 506.61,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "BFUSDUSDT",
+      "price": 89.964,
+      "price_inr": 89.964,
       "trend": "BULLISH"
     },
     {
@@ -56,21 +51,15 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "ENAUSDT",
-      "price": 8.793,
-      "price_inr": 8.793,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "FETUSDT",
-      "price": 7.353,
-      "price_inr": 7.353,
+      "symbol": "EDENUSDT",
+      "price": 6.0255,
+      "price_inr": 6.0255,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7702.2,
-      "price_inr": 7702.2,
+      "price": 7718.4,
+      "price_inr": 7718.4,
       "trend": "BEARISH"
     },
     {
@@ -80,15 +69,9 @@
       "trend": "BEARISH"
     },
     {
-      "symbol": "AEROUSDT",
-      "price": 28.512,
-      "price_inr": 28.512,
-      "trend": "BEARISH"
-    },
-    {
       "symbol": "ALGOUSDT",
-      "price": 8.703,
-      "price_inr": 8.703,
+      "price": 8.721,
+      "price_inr": 8.721,
       "trend": "BEARISH"
     },
     {
@@ -96,29 +79,35 @@
       "price": 38295.0,
       "price_inr": 38295.0,
       "trend": "BEARISH"
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "price": 12023.1,
+      "price_inr": 12023.1,
+      "trend": "BEARISH"
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 0,
-      "realised_pnl_inr": 0
+      "trades": 1,
+      "realised_pnl_inr": -33.1014839832867
     }
   },
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T10:50:21.145804+00:00",
+  "last_scan": "2026-12-16T10:52:46.213885+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T10:51:20.112426+00:00",
+  "updated_at": "2026-12-16T10:53:40.917349+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 7000.0,
-    "equity_inr": 9980.30362117,
-    "total_pnl_inr": -19.69637883,
-    "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": -22.67668245,
-    "total_fees_inr": 3.0,
+    "cash_inr": 9966.89851602,
+    "equity_inr": 9966.89851602,
+    "total_pnl_inr": -33.10148398,
+    "realised_pnl_inr": -33.10148398,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 5.96986838,
     "peak_equity_inr": 10015.78342618
   },
   "config": {
