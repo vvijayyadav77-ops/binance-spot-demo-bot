@@ -78,7 +78,7 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 150.78,
       "loss_since_ts": 1797421284.5453482,
-      "loss_duration_seconds": 640,
+      "loss_duration_seconds": 743,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -11.16147144
@@ -88,20 +88,20 @@
   "market_watchlist": [
     {
       "symbol": "ANTBUSDT",
-      "price": 12104.1,
-      "price_inr": 12104.1,
+      "price": 12092.4,
+      "price_inr": 12092.4,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARKUSDT",
-      "price": 14.58,
-      "price_inr": 14.58,
+      "price": 14.337,
+      "price_inr": 14.337,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price": 3954088.8,
-      "price_inr": 3954088.8,
+      "price": 3954086.1,
+      "price_inr": 3954086.1,
       "trend": "BULLISH"
     },
     {
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-16T11:51:06.294336+00:00",
+  "last_scan": "2026-12-16T11:53:31.208790+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T11:52:04.656158+00:00",
+  "updated_at": "2026-12-16T11:53:47.786897+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
