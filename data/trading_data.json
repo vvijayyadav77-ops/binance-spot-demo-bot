@@ -88,8 +88,8 @@
   "market_watchlist": [
     {
       "symbol": "AMDBUSDT",
-      "price": 39816.0,
-      "price_inr": 39816.0,
+      "price": 39826.8,
+      "price_inr": 39826.8,
       "trend": "BULLISH"
     },
     {
@@ -100,50 +100,50 @@
     },
     {
       "symbol": "FFUSDT",
-      "price": 3.9249,
-      "price_inr": 3.9249,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "LSKUSDT",
-      "price": 11.16,
-      "price_inr": 11.16,
+      "price": 3.9483,
+      "price_inr": 3.9483,
       "trend": "BULLISH"
     },
     {
       "symbol": "RLUSDUSDT",
-      "price": 90.099,
-      "price_inr": 90.099,
+      "price": 90.108,
+      "price_inr": 90.108,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "SNDKBUSDT",
+      "price": 8053.2,
+      "price_inr": 8053.2,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7572.6,
-      "price_inr": 7572.6,
+      "price": 7559.1,
+      "price_inr": 7559.1,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 10.62,
-      "price_inr": 10.62,
+      "price": 10.602,
+      "price_inr": 10.602,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.298,
-      "price_inr": 8.298,
+      "price": 8.271,
+      "price_inr": 8.271,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 11738.7,
-      "price_inr": 11738.7,
+      "price": 11825.1,
+      "price_inr": 11825.1,
       "trend": "BEARISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 8.793,
-      "price_inr": 8.793,
+      "price": 8.784,
+      "price_inr": 8.784,
       "trend": "BEARISH"
     }
   ],
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:39:35.627860+00:00",
+  "last_scan": "2026-12-16T15:42:01.602077+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:40:35.290211+00:00",
+  "updated_at": "2026-12-16T15:42:13.615920+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
