@@ -54,36 +54,24 @@
       "net_pnl_inr": 131.03781137,
       "fees_inr": 6.13417198,
       "reason": "Take Profit 1:3"
-    }
-  ],
-  "cash_inr": 7169.971486258575,
-  "realised_pnl_inr": 169.97148625857267,
-  "total_fees_inr": 27.182153639898473,
-  "positions": [
+    },
     {
+      "time": "2026-12-16T12:11:26.181899+00:00",
       "symbol": "SPCXBUSDT",
       "strategy": "MOMENTUM",
       "side": "LONG",
-      "entry_time": "2026-12-16T11:41:22.899137+00:00",
-      "entry_timestamp": 1797421282.8991416,
-      "entry_price_usdt": 150.73,
       "entry_price_inr": 13565.7,
-      "current_price_usdt": 150.8,
-      "current_price_inr": 13572.0,
-      "quantity": 0.22092483248192132,
-      "invested_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 14176.1565,
-      "stop_loss_price_inr": 13362.2145,
-      "trailing_stop_inr": 0,
-      "best_price_usdt": 150.88,
-      "loss_since_ts": 1797421284.5453482,
-      "loss_duration_seconds": 1780,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -4.60656538
+      "exit_price_inr": 13572.0,
+      "gross_pnl_inr": 1.39182644,
+      "net_pnl_inr": -4.60656538,
+      "fees_inr": 5.99839183,
+      "reason": "30-Minute Continuous Loss Square Off"
     }
   ],
+  "cash_inr": 10165.364920876767,
+  "realised_pnl_inr": 165.36492087676456,
+  "total_fees_inr": 30.18054546634311,
+  "positions": [],
   "peak_equity_inr": 10169.97148626,
   "market_watchlist": [
     {
@@ -149,8 +137,8 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 4,
-      "realised_pnl_inr": 169.97148625857267
+      "trades": 5,
+      "realised_pnl_inr": 165.36492087676456
     }
   },
   "session_status": "RUNNING",
@@ -158,16 +146,16 @@
   "btc_trend": "BULLISH",
   "last_scan": "2026-12-16T12:10:42.016633+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T12:11:05.102494+00:00",
+  "updated_at": "2026-12-16T12:11:41.196933+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 7169.97148626,
-    "equity_inr": 10168.3633127,
-    "total_pnl_inr": 168.3633127,
-    "realised_pnl_inr": 169.97148626,
-    "unrealised_pnl_inr": -4.60656538,
-    "total_fees_inr": 27.18215364,
+    "cash_inr": 10165.36492088,
+    "equity_inr": 10165.36492088,
+    "total_pnl_inr": 165.36492088,
+    "realised_pnl_inr": 165.36492088,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 30.18054547,
     "peak_equity_inr": 10169.97148626
   },
   "config": {
