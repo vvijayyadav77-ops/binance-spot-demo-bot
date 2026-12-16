@@ -80,8 +80,8 @@
       "entry_timestamp": 1797423186.4544146,
       "entry_price_usdt": 52.81,
       "entry_price_inr": 4752.9,
-      "current_price_usdt": 53.7,
-      "current_price_inr": 4833.0,
+      "current_price_usdt": 53.67,
+      "current_price_inr": 4830.3,
       "quantity": 0.6305623934860821,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -93,21 +93,21 @@
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 44.46053967
+      "unrealised_pnl_inr": 42.75972373
     }
   ],
   "peak_equity_inr": 10217.41301783,
   "market_watchlist": [
     {
       "symbol": "AMDBUSDT",
-      "price": 40137.3,
-      "price_inr": 40137.3,
+      "price": 40090.5,
+      "price_inr": 40090.5,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 8.964,
-      "price_inr": 8.964,
+      "price": 8.955,
+      "price_inr": 8.955,
       "trend": "BULLISH"
     },
     {
@@ -130,8 +130,8 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7700.4,
-      "price_inr": 7700.4,
+      "price": 7712.1,
+      "price_inr": 7712.1,
       "trend": "BEARISH"
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.334,
-      "price_inr": 8.334,
+      "price": 8.352,
+      "price_inr": 8.352,
       "trend": "BEARISH"
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "symbol": "ASTERUSDT",
-      "price": 35.1,
-      "price_inr": 35.1,
+      "price": 35.082,
+      "price_inr": 35.082,
       "trend": "BEARISH"
     }
   ],
@@ -168,17 +168,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T13:28:23.710922+00:00",
+  "last_scan": "2026-12-16T13:30:50.962095+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T13:29:22.656553+00:00",
+  "updated_at": "2026-12-16T13:31:36.179367+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7165.36492088,
-    "equity_inr": 10212.8729686,
-    "total_pnl_inr": 212.8729686,
+    "equity_inr": 10211.17045013,
+    "total_pnl_inr": 211.17045013,
     "realised_pnl_inr": 165.36492088,
-    "unrealised_pnl_inr": 44.46053967,
+    "unrealised_pnl_inr": 42.75972373,
     "total_fees_inr": 33.18054547,
     "peak_equity_inr": 10217.41301783
   },
