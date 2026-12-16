@@ -39,14 +39,20 @@
   "market_watchlist": [
     {
       "symbol": "AVAXUSDT",
-      "price": 506.97,
-      "price_inr": 506.97,
+      "price": 506.16,
+      "price_inr": 506.16,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "BFUSDUSDT",
+      "price": 89.964,
+      "price_inr": 89.964,
       "trend": "BULLISH"
     },
     {
       "symbol": "CKBUSDT",
-      "price": 0.11376,
-      "price_inr": 0.11376,
+      "price": 0.11358,
+      "price_inr": 0.11358,
       "trend": "BULLISH"
     },
     {
@@ -62,21 +68,15 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "FFUSDT",
-      "price": 3.4875,
-      "price_inr": 3.4875,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "AAVEUSDT",
-      "price": 7731.9,
-      "price_inr": 7731.9,
+      "price": 7733.7,
+      "price_inr": 7733.7,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 10.854,
-      "price_inr": 10.854,
+      "price": 10.845,
+      "price_inr": 10.845,
       "trend": "BEARISH"
     },
     {
@@ -87,8 +87,8 @@
     },
     {
       "symbol": "AMDBUSDT",
-      "price": 38462.4,
-      "price_inr": 38462.4,
+      "price": 38421.9,
+      "price_inr": 38421.9,
       "trend": "BEARISH"
     },
     {
@@ -107,9 +107,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "SIDEWAYS",
-  "last_scan": "2026-12-16T10:18:38.401910+00:00",
+  "last_scan": "2026-12-16T10:21:04.867087+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T10:19:37.749557+00:00",
+  "updated_at": "2026-12-16T10:21:04.867250+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
