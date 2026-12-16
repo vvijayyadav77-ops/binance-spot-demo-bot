@@ -6,63 +6,63 @@
   "unrealized_pnl": 0.0,
   "total_fees": 0.0,
   "open_positions": [],
-  "cash_inr": 650.9361241710649,
-  "realised_pnl_inr": -349.06387582893416,
-  "total_fees_inr": 260.77671283700806,
+  "cash_inr": 633.2441357560056,
+  "realised_pnl_inr": -366.7558642439946,
+  "total_fees_inr": 278.7680121479039,
   "positions": [
     {
-      "symbol": "RLUSDUSDT",
+      "symbol": "NEARUSDT",
       "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 90.117,
-      "current_price_inr": 90.117,
-      "qty": 33.25676620393488,
+      "strategy": "donchian",
+      "entry_price_inr": 211.86,
+      "current_price_inr": 211.86,
+      "qty": 14.146134239592183,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 92.82051000000001,
-      "stop_loss_price_inr": 88.76524500000001,
-      "trailing_stop_inr": 88.76524500000001,
-      "best_price_inr": 90.126,
+      "target_price_inr": 218.21580000000003,
+      "stop_loss_price_inr": 208.68210000000002,
+      "trailing_stop_inr": 208.68210000000002,
+      "best_price_inr": 211.86,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "loss_since_ts": 1797384491.5013616,
-      "unrealised_pnl_inr": -2.9969999999999994
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -3.0
     },
     {
-      "symbol": "UUSDT",
+      "symbol": "SUIUSDT",
       "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 90.099,
-      "current_price_inr": 90.08999999999999,
-      "qty": 33.2634102487264,
+      "strategy": "supertrend",
+      "entry_price_inr": 47.988,
+      "current_price_inr": 47.988,
+      "qty": 62.45311327831958,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 92.80197000000001,
-      "stop_loss_price_inr": 88.747515,
-      "trailing_stop_inr": 88.747515,
-      "best_price_inr": 90.099,
+      "target_price_inr": 49.427640000000004,
+      "stop_loss_price_inr": 47.26818,
+      "trailing_stop_inr": 47.26818,
+      "best_price_inr": 47.988,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "loss_since_ts": 1797384491.5013673,
-      "unrealised_pnl_inr": -3.296071321546783
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -3.0
     },
     {
-      "symbol": "TAOUSDT",
+      "symbol": "ADAUSDT",
       "side": "LONG",
-      "strategy": "momentum",
-      "entry_price_inr": 13077.000000000002,
-      "current_price_inr": 13086.0,
-      "qty": 0.2291810048176187,
+      "strategy": "supertrend",
+      "entry_price_inr": 10.835999999999999,
+      "current_price_inr": 10.835999999999999,
+      "qty": 276.57807308970104,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
-      "target_price_inr": 13469.310000000003,
-      "stop_loss_price_inr": 12880.845000000001,
-      "trailing_stop_inr": 12880.845000000001,
-      "best_price_inr": 13095.0,
+      "target_price_inr": 11.161079999999998,
+      "stop_loss_price_inr": 10.673459999999999,
+      "trailing_stop_inr": 10.673459999999999,
+      "best_price_inr": 10.835999999999999,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "loss_since_ts": 1797384491.5013697,
-      "unrealised_pnl_inr": -0.9364335856852075
+      "loss_since_ts": null,
+      "unrealised_pnl_inr": -3.0
     }
   ],
   "trades": [
@@ -569,76 +569,112 @@
       "net_pnl_inr": -1.6852,
       "fees_inr": 6.0013,
       "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-16T01:38:37+00:00",
+      "symbol": "RLUSDUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 90.117,
+      "exit_price_inr": 90.126,
+      "gross_pnl_inr": 0.2993,
+      "net_pnl_inr": -5.698,
+      "fees_inr": 5.9973,
+      "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-16T01:38:37+00:00",
+      "symbol": "UUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 90.099,
+      "exit_price_inr": 90.099,
+      "gross_pnl_inr": 0.0,
+      "net_pnl_inr": -5.997,
+      "fees_inr": 5.997,
+      "reason": "Continuous Loss Exit"
+    },
+    {
+      "time": "2026-12-16T01:38:37+00:00",
+      "symbol": "TAOUSDT",
+      "strategy": "momentum",
+      "side": "SELL",
+      "entry_price_inr": 13077.0,
+      "exit_price_inr": 13077.0,
+      "gross_pnl_inr": 0.0,
+      "net_pnl_inr": -5.997,
+      "fees_inr": 5.997,
+      "reason": "Continuous Loss Exit"
     }
   ],
   "peak_equity_inr": 10024.172818365585,
   "market_watchlist": [
     {
       "symbol": "ETHUSDT",
-      "price_inr": 125074.8,
+      "price_inr": 124953.3,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9928,
+      "price_inr": 89.991,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "NEARUSDT",
-      "price_inr": 211.95,
+      "price_inr": 211.86,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "RLUSDUSDT",
-      "price_inr": 90.117,
+      "price_inr": 90.126,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "DOGEUSDT",
-      "price_inr": 3.996,
+      "price_inr": 3.9951,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "BTCUSDT",
-      "price_inr": 4019780.7,
+      "price_inr": 4016459.7,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 4960.8,
+      "price_inr": 4959.9,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 55813.5,
+      "price_inr": 55825.2,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 66.78,
+      "price_inr": 66.771,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNBUSDT",
-      "price_inr": 38792.7,
+      "price_inr": 38776.5,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
@@ -654,23 +690,23 @@
       "realised_pnl_inr": -237.22898998280422
     },
     "momentum": {
-      "trades": 7,
-      "realised_pnl_inr": -139.3224827236819
+      "trades": 10,
+      "realised_pnl_inr": -157.01447113874235
     }
   },
   "session_start": "2026-12-15T20:47:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-16T01:36:33+00:00",
+  "updated_at": "2026-12-16T01:38:37+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
-    "cash_inr": 650.94,
+    "cash_inr": 633.24,
     "invested_inr": 8991.0,
-    "equity_inr": 9634.71,
-    "realised_pnl_inr": -349.06,
-    "unrealised_pnl_inr": -7.23,
-    "total_pnl_inr": -365.29,
-    "total_fees_inr": 260.78,
+    "equity_inr": 9615.24,
+    "realised_pnl_inr": -366.76,
+    "unrealised_pnl_inr": -9.0,
+    "total_pnl_inr": -384.76,
+    "total_fees_inr": 278.77,
     "peak_equity_inr": 10024.17
   },
   "config": {
@@ -702,11 +738,11 @@
       "realised_pnl_inr": -237.23
     },
     "momentum": {
-      "trades": 7,
-      "realised_pnl_inr": -139.32
+      "trades": 10,
+      "realised_pnl_inr": -157.01
     }
   },
-  "last_scan": "2026-12-16T01:36:33+00:00",
+  "last_scan": "2026-12-16T01:38:37+00:00",
   "last_entry_times": {
     "ANTBUSDT": "2026-12-15T20:48:19+00:00",
     "CFGUSDT": "2026-12-15T20:48:19+00:00",
@@ -721,6 +757,9 @@
     "UUSDT": "2026-12-16T01:26:06+00:00",
     "LTCUSDT": "2026-12-16T00:36:06+00:00",
     "TAOUSDT": "2026-12-16T01:26:06+00:00",
-    "XAUTUSDT": "2026-12-16T00:48:36+00:00"
+    "XAUTUSDT": "2026-12-16T00:48:36+00:00",
+    "NEARUSDT": "2026-12-16T01:38:37+00:00",
+    "SUIUSDT": "2026-12-16T01:38:37+00:00",
+    "ADAUSDT": "2026-12-16T01:38:37+00:00"
   }
 }
