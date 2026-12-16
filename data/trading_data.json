@@ -88,7 +88,7 @@
       "target_price_inr": 4966.7805,
       "stop_loss_price_inr": 4681.6065,
       "trailing_stop_inr": 0,
-      "best_price_usdt": 53.01,
+      "best_price_usdt": 53.02,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": false,
@@ -96,12 +96,12 @@
       "unrealised_pnl_inr": 4.77483431
     }
   ],
-  "peak_equity_inr": 10173.71504396,
+  "peak_equity_inr": 10174.28255011,
   "market_watchlist": [
     {
       "symbol": "AMDBUSDT",
-      "price": 38785.5,
-      "price_inr": 38785.5,
+      "price": 38852.1,
+      "price_inr": 38852.1,
       "trend": "BULLISH"
     },
     {
@@ -168,9 +168,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-16T12:27:43.347194+00:00",
+  "last_scan": "2026-12-16T12:30:09.846331+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T12:28:42.101003+00:00",
+  "updated_at": "2026-12-16T12:30:27.977492+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
@@ -180,7 +180,7 @@
     "realised_pnl_inr": 165.36492088,
     "unrealised_pnl_inr": 4.77483431,
     "total_fees_inr": 33.18054547,
-    "peak_equity_inr": 10173.71504396
+    "peak_equity_inr": 10174.28255011
   },
   "config": {
     "initial_balance_inr": 10000.0,
