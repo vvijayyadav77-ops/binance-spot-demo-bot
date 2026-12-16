@@ -87,9 +87,9 @@
   "peak_equity_inr": 10248.05835015,
   "market_watchlist": [
     {
-      "symbol": "AMDBUSDT",
-      "price": 39695.4,
-      "price_inr": 39695.4,
+      "symbol": "BEAMXUSDT",
+      "price": 0.31446,
+      "price_inr": 0.31446,
       "trend": "BULLISH"
     },
     {
@@ -100,50 +100,50 @@
     },
     {
       "symbol": "FFUSDT",
-      "price": 3.9645,
-      "price_inr": 3.9645,
+      "price": 4.0257,
+      "price_inr": 4.0257,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "LSKUSDT",
+      "price": 11.187,
+      "price_inr": 11.187,
       "trend": "BULLISH"
     },
     {
       "symbol": "MUBUSDT",
-      "price": 71077.5,
-      "price_inr": 71077.5,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "RAREUSDT",
-      "price": 0.8352,
-      "price_inr": 0.8352,
+      "price": 70917.3,
+      "price_inr": 70917.3,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7583.4,
-      "price_inr": 7583.4,
+      "price": 7574.4,
+      "price_inr": 7574.4,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 10.647,
-      "price_inr": 10.647,
+      "price": 10.611,
+      "price_inr": 10.611,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.316,
-      "price_inr": 8.316,
+      "price": 8.307,
+      "price_inr": 8.307,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "AMDBUSDT",
+      "price": 39628.8,
+      "price_inr": 39628.8,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 11680.2,
-      "price_inr": 11680.2,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "ARBUSDT",
-      "price": 8.838,
-      "price_inr": 8.838,
+      "price": 11653.2,
+      "price_inr": 11653.2,
       "trend": "BEARISH"
     }
   ],
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:54:07.946543+00:00",
+  "last_scan": "2026-12-16T15:56:32.383384+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:55:07.404206+00:00",
+  "updated_at": "2026-12-16T15:56:32.383457+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
