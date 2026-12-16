@@ -88,14 +88,8 @@
   "market_watchlist": [
     {
       "symbol": "ATUSDT",
-      "price": 4.608,
-      "price_inr": 4.608,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "BANKUSDT",
-      "price": 1.053,
-      "price_inr": 1.053,
+      "price": 4.581,
+      "price_inr": 4.581,
       "trend": "BULLISH"
     },
     {
@@ -114,6 +108,12 @@
       "symbol": "DRAMBUSDT",
       "price": 3643.2,
       "price_inr": 3643.2,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "FFUSDT",
+      "price": 3.7791,
+      "price_inr": 3.7791,
       "trend": "BULLISH"
     },
     {
@@ -136,8 +136,8 @@
     },
     {
       "symbol": "AMDBUSDT",
-      "price": 39280.5,
-      "price_inr": 39280.5,
+      "price": 39817.8,
+      "price_inr": 39817.8,
       "trend": "BEARISH"
     },
     {
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:08:03.245897+00:00",
+  "last_scan": "2026-12-16T15:10:29.128138+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:09:02.361645+00:00",
+  "updated_at": "2026-12-16T15:10:37.136103+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
