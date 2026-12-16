@@ -93,57 +93,57 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "CFGUSDT",
-      "price": 4.59,
-      "price_inr": 4.59,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "DRAMBUSDT",
-      "price": 3649.5,
-      "price_inr": 3649.5,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ENAUSDT",
-      "price": 9.0,
-      "price_inr": 9.0,
+      "price": 3653.1,
+      "price_inr": 3653.1,
       "trend": "BULLISH"
     },
     {
       "symbol": "FFUSDT",
-      "price": 3.807,
-      "price_inr": 3.807,
+      "price": 3.8466,
+      "price_inr": 3.8466,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "LSKUSDT",
+      "price": 11.097,
+      "price_inr": 11.097,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "MUBUSDT",
+      "price": 71307.0,
+      "price_inr": 71307.0,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7600.5,
-      "price_inr": 7600.5,
+      "price": 7584.3,
+      "price_inr": 7584.3,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 10.692,
-      "price_inr": 10.692,
+      "price": 10.683,
+      "price_inr": 10.683,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.334,
-      "price_inr": 8.334,
+      "price": 8.352,
+      "price_inr": 8.352,
       "trend": "BEARISH"
     },
     {
       "symbol": "AMDBUSDT",
-      "price": 39825.0,
-      "price_inr": 39825.0,
+      "price": 39772.8,
+      "price_inr": 39772.8,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 11797.2,
-      "price_inr": 11797.2,
+      "price": 11856.6,
+      "price_inr": 11856.6,
       "trend": "BEARISH"
     }
   ],
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:25:03.488872+00:00",
+  "last_scan": "2026-12-16T15:27:28.309330+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:26:02.724888+00:00",
+  "updated_at": "2026-12-16T15:27:55.338081+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
