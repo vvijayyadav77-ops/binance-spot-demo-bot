@@ -15,7 +15,7 @@
       "side": "LONG",
       "strategy": "donchian",
       "entry_price_inr": 211.86,
-      "current_price_inr": 211.41000000000003,
+      "current_price_inr": 211.23,
       "qty": 14.146134239592183,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -26,25 +26,25 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "loss_since_ts": 1797385242.6709862,
-      "unrealised_pnl_inr": -9.356394647408505
+      "unrealised_pnl_inr": -11.90015250637247
     },
     {
       "symbol": "SUIUSDT",
       "side": "LONG",
       "strategy": "supertrend",
       "entry_price_inr": 47.988,
-      "current_price_inr": 47.934,
+      "current_price_inr": 47.997,
       "qty": 62.45311327831958,
       "margin_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 49.427640000000004,
       "stop_loss_price_inr": 47.26818,
       "trailing_stop_inr": 47.26818,
-      "best_price_inr": 47.988,
+      "best_price_inr": 47.997,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "loss_since_ts": 1797385242.6709914,
-      "unrealised_pnl_inr": -6.366095648912355
+      "unrealised_pnl_inr": -2.4354840585146076
     },
     {
       "symbol": "ADAUSDT",
@@ -611,21 +611,21 @@
   "market_watchlist": [
     {
       "symbol": "ETHUSDT",
-      "price_inr": 124709.4,
+      "price_inr": 124707.6,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
     },
     {
       "symbol": "USD1USDT",
-      "price_inr": 89.9982,
+      "price_inr": 89.9955,
       "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
       "symbol": "NEARUSDT",
-      "price_inr": 211.41,
+      "price_inr": 211.23,
       "supertrend": "BULLISH",
       "volume_confirmed": false,
       "trend": "BULLISH"
@@ -634,47 +634,47 @@
       "symbol": "RLUSDUSDT",
       "price_inr": 90.126,
       "supertrend": "BULLISH",
-      "volume_confirmed": false,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "price_inr": 3.9834,
-      "supertrend": "BULLISH",
       "volume_confirmed": true,
       "trend": "BULLISH"
     },
     {
+      "symbol": "DOGEUSDT",
+      "price_inr": 3.9798,
+      "supertrend": "BULLISH",
+      "volume_confirmed": false,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "BTCUSDT",
-      "price_inr": 4004434.8,
+      "price_inr": 4003079.4,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "SOLUSDT",
-      "price_inr": 4947.3,
+      "price_inr": 4945.5,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "ZECUSDT",
-      "price_inr": 55682.1,
+      "price_inr": 55671.3,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "XRPUSDT",
-      "price_inr": 66.69,
+      "price_inr": 66.717,
       "supertrend": "BEARISH",
       "volume_confirmed": false,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNBUSDT",
-      "price_inr": 38678.4,
+      "price_inr": 38677.5,
       "supertrend": "BEARISH",
       "volume_confirmed": true,
       "trend": "BEARISH"
@@ -696,16 +696,16 @@
   },
   "session_start": "2026-12-15T20:47:13+00:00",
   "session_status": "RUNNING",
-  "updated_at": "2026-12-16T01:44:50+00:00",
+  "updated_at": "2026-12-16T01:46:56+00:00",
   "bot_status": "RUNNING",
   "account": {
     "initial_balance_inr": 10000.0,
     "cash_inr": 633.24,
     "invested_inr": 8991.0,
-    "equity_inr": 9600.55,
+    "equity_inr": 9601.94,
     "realised_pnl_inr": -366.76,
-    "unrealised_pnl_inr": -23.69,
-    "total_pnl_inr": -399.45,
+    "unrealised_pnl_inr": -22.31,
+    "total_pnl_inr": -398.06,
     "total_fees_inr": 278.77,
     "peak_equity_inr": 10024.17
   },
@@ -742,7 +742,7 @@
       "realised_pnl_inr": -157.01
     }
   },
-  "last_scan": "2026-12-16T01:44:50+00:00",
+  "last_scan": "2026-12-16T01:46:56+00:00",
   "last_entry_times": {
     "ANTBUSDT": "2026-12-15T20:48:19+00:00",
     "CFGUSDT": "2026-12-15T20:48:19+00:00",
