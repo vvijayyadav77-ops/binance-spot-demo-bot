@@ -44,23 +44,23 @@
       "entry_timestamp": 1797420554.8840837,
       "entry_price_usdt": 0.139,
       "entry_price_inr": 12.51,
-      "current_price_usdt": 0.1406,
-      "current_price_inr": 12.654,
+      "current_price_usdt": 0.143,
+      "current_price_inr": 12.87,
       "quantity": 239.56834532374097,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 13.07295,
       "stop_loss_price_inr": 12.32235,
-      "trailing_stop_inr": 12.5680275,
-      "best_price_usdt": 0.1407,
+      "trailing_stop_inr": 12.809205,
+      "best_price_usdt": 0.1434,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 28.46634388
+      "locked_profit_pct": 1.5,
+      "unrealised_pnl_inr": 80.16135971
     }
   ],
-  "peak_equity_inr": 10015.78342618,
+  "peak_equity_inr": 10035.56366697,
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
@@ -132,19 +132,19 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "SIDEWAYS",
-  "last_scan": "2026-12-16T11:31:41.063809+00:00",
+  "last_scan": "2026-12-16T11:34:07.201438+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T11:32:40.960637+00:00",
+  "updated_at": "2026-12-16T11:34:27.056576+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 6943.69460222,
-    "equity_inr": 9975.19244395,
-    "total_pnl_inr": -24.80755605,
+    "equity_inr": 10026.93920654,
+    "total_pnl_inr": 26.93920654,
     "realised_pnl_inr": -56.30539778,
-    "unrealised_pnl_inr": 28.46634388,
+    "unrealised_pnl_inr": 80.16135971,
     "total_fees_inr": 14.94964425,
-    "peak_equity_inr": 10015.78342618
+    "peak_equity_inr": 10035.56366697
   },
   "config": {
     "initial_balance_inr": 10000.0,
