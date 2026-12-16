@@ -80,23 +80,23 @@
       "entry_timestamp": 1797423186.4544146,
       "entry_price_usdt": 52.81,
       "entry_price_inr": 4752.9,
-      "current_price_usdt": 52.95,
-      "current_price_inr": 4765.5,
+      "current_price_usdt": 52.96,
+      "current_price_inr": 4766.4,
       "quantity": 0.6305623934860821,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 4966.7805,
       "stop_loss_price_inr": 4681.6065,
       "trailing_stop_inr": 0,
-      "best_price_usdt": 52.95,
+      "best_price_usdt": 52.96,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": 1.94014107
+      "unrealised_pnl_inr": 2.50707972
     }
   ],
-  "peak_equity_inr": 10170.31000703,
+  "peak_equity_inr": 10170.87751319,
   "market_watchlist": [
     {
       "symbol": "ANTBUSDT",
@@ -142,8 +142,8 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 28.431,
-      "price_inr": 28.431,
+      "price": 28.449,
+      "price_inr": 28.449,
       "trend": "BEARISH"
     },
     {
@@ -168,19 +168,19 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-16T12:13:06.454363+00:00",
+  "last_scan": "2026-12-16T12:15:34.839560+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T12:14:05.941150+00:00",
+  "updated_at": "2026-12-16T12:16:11.215402+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7165.36492088,
-    "equity_inr": 10170.31000703,
-    "total_pnl_inr": 170.31000703,
+    "equity_inr": 10170.87751319,
+    "total_pnl_inr": 170.87751319,
     "realised_pnl_inr": 165.36492088,
-    "unrealised_pnl_inr": 1.94014107,
+    "unrealised_pnl_inr": 2.50707972,
     "total_fees_inr": 33.18054547,
-    "peak_equity_inr": 10170.31000703
+    "peak_equity_inr": 10170.87751319
   },
   "config": {
     "initial_balance_inr": 10000.0,
