@@ -31,7 +31,6 @@ jobs:
         with:
           fetch-depth: 0
 
-
       # =================================
       # SETUP PYTHON
       # =================================
@@ -41,21 +40,20 @@ jobs:
         with:
           python-version: "3.11"
 
-
       # =================================
-      # CREATE DATA FOLDER
+      # PREPARE DATA
       # =================================
 
       - name: Prepare Data Folder
         run: |
           mkdir -p data
 
-
       # =================================
       # START BOT
       # =================================
 
       - name: Start Paper Trading Bot
+        shell: bash
         run: |
 
           python -u bot.py &
@@ -65,12 +63,38 @@ jobs:
           echo "Bot Started PID: $BOT_PID"
 
           git config user.name "github-actions[bot]"
-
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          # =================================
+          # DASHBOARD PUBLISH FUNCTION
+          # =================================
+
+          publish_data() {
+
+            echo "Publishing dashboard data..."
+
+            git add data/trading_data.json
+
+            if ! git diff --cached --quiet; then
+
+              git commit -m "Update paper trading dashboard" || return 1
+
+              git -c rebase.autoStash=true pull --rebase origin "$GITHUB_REF_NAME" || return 1
+
+              git push origin "HEAD:$GITHUB_REF_NAME" || return 1
+
+              echo "Dashboard data published successfully"
+
+            else
+
+              echo "No dashboard changes"
+
+            fi
+
+          }
 
           # =================================
-          # PERIODICALLY SAVE DASHBOARD DATA
+          # PERIODIC DASHBOARD UPDATE
           # =================================
 
           while kill -0 "$BOT_PID" 2>/dev/null; do
@@ -81,44 +105,157 @@ jobs:
               break
             fi
 
+            publish_data || {
+              echo "WARNING: Dashboard publishing failed. Will retry next cycle."
+            }
+
+          done
+
+          # =================================
+          # WAIT FOR BOT
+          # =================================
+
+          wait "$BOT_PID"
+          BOT_EXIT_CODE=$?
+
+          echo "Bot Exit Code: $BOT_EXIT_CODE"
+
+          # =================================
+          # FINAL DASHBOARD UPDATE
+          # =================================
+
+          publish_data
+name: Binance Paper Trading Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-paper-trading
+  cancel-in-progress: false
+
+jobs:
+  trading:
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 350
+
+    env:
+      PYTHONUNBUFFERED: "1"
+      SESSION_HOURS: "5.7"
+
+    steps:
+
+      # =================================
+      # CHECKOUT REPOSITORY
+      # =================================
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # =================================
+      # SETUP PYTHON
+      # =================================
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # =================================
+      # PREPARE DATA
+      # =================================
+
+      - name: Prepare Data Folder
+        run: |
+          mkdir -p data
+
+      # =================================
+      # START BOT
+      # =================================
+
+      - name: Start Paper Trading Bot
+        shell: bash
+        run: |
+
+          python -u bot.py &
+
+          BOT_PID=$!
+
+          echo "Bot Started PID: $BOT_PID"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # =================================
+          # DASHBOARD PUBLISH FUNCTION
+          # =================================
+
+          publish_data() {
+
+            echo "Publishing dashboard data..."
+
             git add data/trading_data.json
 
             if ! git diff --cached --quiet; then
 
-              git commit -m "Update paper trading dashboard"
+              git commit -m "Update paper trading dashboard" || return 1
 
-              git pull --rebase origin "$GITHUB_REF_NAME"
+              git -c rebase.autoStash=true pull --rebase origin "$GITHUB_REF_NAME" || return 1
 
-              git push
+              git push origin "HEAD:$GITHUB_REF_NAME" || return 1
 
-              echo "Dashboard data published"
+              echo "Dashboard data published successfully"
+
+            else
+
+              echo "No dashboard changes"
 
             fi
 
-          done
-
+          }
 
           # =================================
-          # WAIT FOR BOT TO FINISH
+          # PERIODIC DASHBOARD UPDATE
+          # =================================
+
+          while kill -0 "$BOT_PID" 2>/dev/null; do
+
+            sleep 60
+
+            if ! kill -0 "$BOT_PID" 2>/dev/null; then
+              break
+            fi
+
+            publish_data || {
+              echo "WARNING: Dashboard publishing failed. Will retry next cycle."
+            }
+
+          done
+
+          # =================================
+          # WAIT FOR BOT
           # =================================
 
           wait "$BOT_PID"
+          BOT_EXIT_CODE=$?
 
+          echo "Bot Exit Code: $BOT_EXIT_CODE"
 
           # =================================
-          # SAVE FINAL DATA
+          # FINAL DASHBOARD UPDATE
           # =================================
 
-          git add data/trading_data.json
-
-          if ! git diff --cached --quiet; then
-
-            git commit -m "Final paper trading session update"
-
-            git pull --rebase origin "$GITHUB_REF_NAME"
-
-            git push
-
-          fi
+          publish_data
 
           echo "Paper Trading Session Completed"
+
+          exit "$BOT_EXIT_CODE"
+          echo "Paper Trading Session Completed"
+
+          exit "$BOT_EXIT_CODE"
