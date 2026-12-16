@@ -125,9 +125,7 @@ jobs:
           # =================================
 
           publish_data
-name: Binance Paper Trading Bot
 
-on:
   workflow_dispatch:
 
 permissions:
