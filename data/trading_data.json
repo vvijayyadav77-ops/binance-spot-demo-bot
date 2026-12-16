@@ -106,14 +106,14 @@
     },
     {
       "symbol": "CFGUSDT",
-      "price": 4.59,
-      "price_inr": 4.59,
+      "price": 4.581,
+      "price_inr": 4.581,
       "trend": "BULLISH"
     },
     {
-      "symbol": "CFXUSDT",
-      "price": 2.9907,
-      "price_inr": 2.9907,
+      "symbol": "DRAMBUSDT",
+      "price": 3643.2,
+      "price_inr": 3643.2,
       "trend": "BULLISH"
     },
     {
@@ -130,8 +130,8 @@
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.307,
-      "price_inr": 8.307,
+      "price": 8.316,
+      "price_inr": 8.316,
       "trend": "BEARISH"
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 11952.0,
-      "price_inr": 11952.0,
+      "price": 11960.1,
+      "price_inr": 11960.1,
       "trend": "BEARISH"
     }
   ],
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:05:38.175556+00:00",
+  "last_scan": "2026-12-16T15:08:03.245897+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:06:37.297325+00:00",
+  "updated_at": "2026-12-16T15:08:34.281062+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
