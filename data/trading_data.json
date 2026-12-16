@@ -88,20 +88,20 @@
   "market_watchlist": [
     {
       "symbol": "ATUSDT",
-      "price": 4.617,
-      "price_inr": 4.617,
+      "price": 4.608,
+      "price_inr": 4.608,
       "trend": "BULLISH"
     },
     {
       "symbol": "BANKUSDT",
-      "price": 1.062,
-      "price_inr": 1.062,
+      "price": 1.053,
+      "price_inr": 1.053,
       "trend": "BULLISH"
     },
     {
       "symbol": "BCHUSDT",
-      "price": 16083.0,
-      "price_inr": 16083.0,
+      "price": 16056.0,
+      "price_inr": 16056.0,
       "trend": "BULLISH"
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 7604.1,
-      "price_inr": 7604.1,
+      "price": 7593.3,
+      "price_inr": 7593.3,
       "trend": "BEARISH"
     },
     {
@@ -136,8 +136,8 @@
     },
     {
       "symbol": "AMDBUSDT",
-      "price": 38977.2,
-      "price_inr": 38977.2,
+      "price": 39280.5,
+      "price_inr": 39280.5,
       "trend": "BEARISH"
     },
     {
@@ -156,9 +156,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-16T15:03:11.771099+00:00",
+  "last_scan": "2026-12-16T15:05:38.175556+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-16T15:04:11.534334+00:00",
+  "updated_at": "2026-12-16T15:06:30.232720+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
