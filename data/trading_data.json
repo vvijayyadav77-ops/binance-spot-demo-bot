@@ -102,7 +102,7 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.3924,
       "loss_since_ts": 1797466329.1079528,
-      "loss_duration_seconds": 442,
+      "loss_duration_seconds": 519,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -8.29830899
@@ -112,8 +112,8 @@
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 7801.2,
-      "price_inr": 7801.2,
+      "price": 7784.1,
+      "price_inr": 7784.1,
       "trend": "BULLISH"
     },
     {
@@ -123,27 +123,27 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "APTUSDT",
-      "price": 28.791,
-      "price_inr": 28.791,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "ARBUSDT",
-      "price": 9.063,
-      "price_inr": 9.063,
+      "price": 9.054,
+      "price_inr": 9.054,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARKUSDT",
-      "price": 13.275,
-      "price_inr": 13.275,
+      "price": 13.311,
+      "price_inr": 13.311,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "price": 511.2,
+      "price_inr": 511.2,
       "trend": "BULLISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.667,
-      "price_inr": 8.667,
+      "price": 8.676,
+      "price_inr": 8.676,
       "trend": "BEARISH"
     },
     {
@@ -153,21 +153,21 @@
       "trend": "BEARISH"
     },
     {
+      "symbol": "APTUSDT",
+      "price": 28.719,
+      "price_inr": 28.719,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "ASTERUSDT",
+      "price": 35.1,
+      "price_inr": 35.1,
+      "trend": "BEARISH"
+    },
+    {
       "symbol": "BANKUSDT",
-      "price": 0.99,
-      "price_inr": 0.99,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "BARDUSDT",
-      "price": 7.083,
-      "price_inr": 7.083,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "BEAMXUSDT",
-      "price": 0.3123,
-      "price_inr": 0.3123,
+      "price": 0.981,
+      "price_inr": 0.981,
       "trend": "BEARISH"
     }
   ],
@@ -180,9 +180,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T00:18:32.145633+00:00",
+  "last_scan": "2026-12-17T00:20:42.398086+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T00:19:31.823435+00:00",
+  "updated_at": "2026-12-17T00:20:48.478474+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
