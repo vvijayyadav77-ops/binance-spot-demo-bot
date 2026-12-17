@@ -399,4 +399,113 @@ footer {
         align-items: flex-start;
     }
 
+/* =====================================
+   BIGGER & CLEARER DASHBOARD TEXT
+===================================== */
+
+body {
+    font-size: 16px !important;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 30px !important;
+}
+
+h2 {
+    font-size: 23px !important;
+}
+
+h3 {
+    font-size: 19px !important;
+}
+
+p, label, span {
+    font-size: 16px;
+}
+
+.card, .stat-card {
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    font-size: 16px !important;
+}
+
+th {
+    font-size: 15px !important;
+    font-weight: 700;
+    padding: 14px 12px !important;
+}
+
+td {
+    font-size: 15px !important;
+    padding: 14px 12px !important;
+}
+
+/* =====================================
+   PROFIT GREEN
+===================================== */
+
+.positive,
+.profit {
+    color: #00e676 !important;
+    font-weight: 800 !important;
+}
+
+/* =====================================
+   LOSS RED
+===================================== */
+
+.negative,
+.loss {
+    color: #ff4444 !important;
+    font-weight: 800 !important;
+}
+
+/* =====================================
+   PNL CARDS
+===================================== */
+
+#totalPnl,
+#realisedPnl,
+#unrealisedPnl,
+#momentumPnl {
+    font-size: 24px !important;
+    font-weight: 800 !important;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 16px !important;
+        padding: 10px !important;
+    }
+
+    h1 {
+        font-size: 25px !important;
+    }
+
+    h2 {
+        font-size: 21px !important;
+    }
+
+    th, td {
+        font-size: 14px !important;
+        padding: 12px 10px !important;
+        white-space: nowrap;
+    }
+
+    #totalPnl,
+    #realisedPnl,
+    #unrealisedPnl,
+    #momentumPnl {
+        font-size: 21px !important;
+    }
+}
 }
