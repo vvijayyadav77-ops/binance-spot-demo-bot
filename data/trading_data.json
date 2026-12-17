@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 05:13:41",
-  "last_scan": "2026-12-18 05:12:42",
+  "last_update": "2026-12-18 05:15:48",
+  "last_scan": "2026-12-18 05:14:59",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -34,7 +34,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4109568.12608
+        "volume_24h": 4108443.90017
       },
       {
         "symbol": "MSTRBUSDT",
@@ -47,7 +47,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12679192.63583
+        "volume_24h": 12707380.05344
       },
       {
         "symbol": "LINKUSDT",
@@ -60,7 +60,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14544254.53964
+        "volume_24h": 14598195.80502
       },
       {
         "symbol": "UNIUSDT",
@@ -73,7 +73,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14929425.91964
+        "volume_24h": 14937172.14679
       },
       {
         "symbol": "QNTUSDT",
@@ -86,7 +86,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4505048.02903
+        "volume_24h": 4508148.26726
       }
     ]
   },
@@ -127,7 +127,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4109568.12608
+          "volume_24h": 4108443.90017
         },
         {
           "symbol": "MSTRBUSDT",
@@ -140,7 +140,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12679192.63583
+          "volume_24h": 12707380.05344
         },
         {
           "symbol": "LINKUSDT",
@@ -153,7 +153,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14544254.53964
+          "volume_24h": 14598195.80502
         },
         {
           "symbol": "UNIUSDT",
@@ -166,7 +166,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14929425.91964
+          "volume_24h": 14937172.14679
         },
         {
           "symbol": "QNTUSDT",
@@ -179,13 +179,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4505048.02903
+          "volume_24h": 4508148.26726
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:13:41",
+    "last_update": "2026-12-18 05:15:48",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
