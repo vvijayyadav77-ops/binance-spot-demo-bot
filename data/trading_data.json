@@ -148,14 +148,14 @@
     },
     {
       "symbol": "APTUSDT",
-      "price": 29.97,
-      "price_inr": 29.97,
+      "price": 30.078,
+      "price_inr": 30.078,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 9.18,
-      "price_inr": 9.18,
+      "price": 9.153,
+      "price_inr": 9.153,
       "trend": "BULLISH"
     },
     {
@@ -172,14 +172,14 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 29.961,
-      "price_inr": 29.961,
+      "price": 29.952,
+      "price_inr": 29.952,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.73,
-      "price_inr": 8.73,
+      "price": 8.757,
+      "price_inr": 8.757,
       "trend": "BEARISH"
     },
     {
@@ -204,9 +204,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-17T09:03:15.571922+00:00",
+  "last_scan": "2026-12-17T09:05:40.603440+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T09:04:15.347599+00:00",
+  "updated_at": "2026-12-17T09:05:49.611201+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
