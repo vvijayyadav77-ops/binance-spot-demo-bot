@@ -164,8 +164,8 @@
       "entry_timestamp": 1797504615.679385,
       "entry_price_usdt": 160.7,
       "entry_price_inr": 14463.0,
-      "current_price_usdt": 162.5,
-      "current_price_inr": 14625.0,
+      "current_price_usdt": 162.6,
+      "current_price_inr": 14634.0,
       "quantity": 0.6332024554874677,
       "invested_inr": 9158.00711372,
       "entry_fee_inr": 9.16717429,
@@ -177,8 +177,8 @@
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
       "locked_profit_pct": 0.6,
-      "unrealised_pnl_inr": 84.15103759,
-      "holding_duration_seconds": 1390
+      "unrealised_pnl_inr": 89.84416086,
+      "holding_duration_seconds": 1431
     }
   ],
   "peak_equity_inr": 10447.48291842,
@@ -255,15 +255,15 @@
   "btc_trend": "BULLISH",
   "last_scan": "2026-12-17T11:13:06.903029+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T11:13:26.619415+00:00",
+  "updated_at": "2026-12-17T11:14:06.730072+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 1018.57492089,
-    "equity_inr": 10279.16083239,
-    "total_pnl_inr": 279.16083239,
+    "equity_inr": 10284.85965449,
+    "total_pnl_inr": 284.85965449,
     "realised_pnl_inr": 185.74920889,
-    "unrealised_pnl_inr": 84.15103759,
+    "unrealised_pnl_inr": 89.84416086,
     "total_fees_inr": 106.49039959,
     "peak_equity_inr": 10447.48291842
   },
