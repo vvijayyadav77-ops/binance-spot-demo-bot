@@ -142,7 +142,7 @@
       "profit_shield_active": true,
       "locked_profit_pct": 0.25,
       "unrealised_pnl_inr": 32.49339669,
-      "holding_duration_seconds": 50
+      "holding_duration_seconds": 59
     }
   ],
   "peak_equity_inr": 10264.63293353,
@@ -219,7 +219,7 @@
   "btc_trend": "SIDEWAYS",
   "last_scan": "2026-12-17T09:00:53.168081+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T09:01:44.070642+00:00",
+  "updated_at": "2026-12-17T09:01:52.912007+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
