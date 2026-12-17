@@ -23,7 +23,6 @@ from zoneinfo import ZoneInfo
 # =========================================================
 
 BASE_URL = "https://data-api.binance.vision"
-
 P2P_BASE_URL = "https://www.binance.com"
 
 DATA_FILE = Path("data/trading_data.json")
@@ -81,7 +80,7 @@ P2P_ASSET = "USDT"
 
 P2P_TRADE_TYPE = "SELL"
 
-P2P_AD_LIMIT = 10
+P2P_AD_LIMIT = 20
 
 
 # =========================================================
@@ -194,13 +193,14 @@ def p2p_get(path, params=None):
         headers={
             "User-Agent": "Mozilla/5.0",
             "Accept": "application/json",
-            "Origin": "https://www.binance.com"
+            "Origin": "https://www.binance.com",
+            "Referer": "https://www.binance.com/en/trade"
         }
     )
 
     with urllib.request.urlopen(
         req,
-        timeout=12
+        timeout=15
     ) as response:
 
         return json.loads(
@@ -218,41 +218,88 @@ def money(value):
 
 # =========================================================
 # BINANCE P2P PRICE EXTRACTION
+# UPDATED FLEXIBLE RESPONSE PARSER
 # =========================================================
 
 def extract_p2p_prices(data):
 
     prices = []
 
+    def add_price(value):
+
+        try:
+
+            if value is None:
+                return
+
+            price = float(value)
+
+            if 50 < price < 200:
+
+                prices.append(price)
+
+        except (
+            TypeError,
+            ValueError,
+            OverflowError
+        ):
+
+            pass
+
     def walk(obj):
 
         if isinstance(obj, dict):
+
+            # FORMAT 1:
+            # {"adv": {"price": "..." }}
 
             adv = obj.get("adv")
 
             if isinstance(adv, dict):
 
-                try:
+                add_price(
+                    adv.get("price")
+                )
 
-                    price = float(
-                        adv.get("price", 0)
-                    )
+                add_price(
+                    adv.get("advPrice")
+                )
 
-                    if 50 < price < 200:
+            # FORMAT 2:
+            # {"price": "..."}
 
-                        prices.append(price)
+            # Only accept direct price when this
+            # dictionary resembles an advertisement.
 
-                except (
-                    TypeError,
-                    ValueError
-                ):
+            ad_keys = {
+                "adNo",
+                "advNo",
+                "advertiser",
+                "merchant",
+                "tradeMethods",
+                "asset",
+                "fiat",
+                "tradeType",
+                "adv"
+            }
 
-                    pass
+            if ad_keys.intersection(obj.keys()):
 
-            for key, value in obj.items():
+                add_price(
+                    obj.get("price")
+                )
 
-                if key == "adv":
-                    continue
+                add_price(
+                    obj.get("advPrice")
+                )
+
+                add_price(
+                    obj.get("unitPrice")
+                )
+
+            # Search nested response structures.
+
+            for value in obj.values():
 
                 if isinstance(
                     value,
@@ -269,7 +316,11 @@ def extract_p2p_prices(data):
 
     walk(data)
 
-    return prices
+    # Remove duplicate values.
+
+    return sorted(
+        set(prices)
+    )
 
 
 # =========================================================
@@ -284,41 +335,90 @@ def get_p2p_prices():
             "fiat": P2P_FIAT,
             "asset": P2P_ASSET,
             "tradeType": P2P_TRADE_TYPE,
-            "limit": P2P_AD_LIMIT
+            "limit": P2P_AD_LIMIT,
+            "order": "price"
         }
     )
 
     if not isinstance(data, dict):
 
         raise RuntimeError(
-            "Invalid Binance P2P response."
+            "Invalid Binance P2P response type: "
+            + type(data).__name__
         )
 
     if data.get("success") is False:
 
         raise RuntimeError(
-            "Binance P2P API unsuccessful."
+            "Binance P2P API unsuccessful: "
+            + str(
+                data.get(
+                    "message",
+                    data.get("msg", "Unknown error")
+                )
+            )
         )
 
+    if data.get("code") not in (
+        None,
+        "000000",
+        0,
+        "0"
+    ):
+
+        raise RuntimeError(
+            "Binance P2P API error code: "
+            + str(data.get("code"))
+            + " | "
+            + str(
+                data.get(
+                    "message",
+                    data.get("msg", "")
+                )
+            )
+        )
+
+    response_data = data.get(
+        "data",
+        data
+    )
+
     prices = extract_p2p_prices(
-        data.get("data", data)
+        response_data
     )
 
     if not prices:
 
+        response_keys = list(
+            data.keys()
+        )
+
+        data_type = type(
+            response_data
+        ).__name__
+
         raise RuntimeError(
-            "No valid USDT/INR P2P advertisements."
+            "No readable INR advertisements. "
+            f"Response keys={response_keys}, "
+            f"data type={data_type}"
         )
 
     prices.sort()
 
-    rate = statistics.median(prices)
+    rate = statistics.median(
+        prices
+    )
 
     if not 50 < rate < 200:
 
         raise RuntimeError(
-            "Invalid USDT/INR conversion rate."
+            "Invalid USDT/INR conversion rate: "
+            + str(rate)
         )
+
+    print(
+        f"P2P advertisements found: {len(prices)}"
+    )
 
     return rate
 
@@ -371,7 +471,7 @@ def refresh_usdt_inr_rate(force=False):
 
         USDT_INR_UPDATED_AT = now_iso()
 
-        USDT_INR_UPDATED_EPOCH = current_time
+        USDT_INR_UPDATED_EPOCH = time.time()
 
         print(
             f"BINANCE P2P LIVE USDT/INR: ₹{rate:.4f}"
@@ -566,10 +666,9 @@ def load_state():
                     )
                 )
 
-                # Do not restore stale rate as fresh.
-
                 if (
                     saved_rate > 0
+                    and saved_epoch > 0
                     and time.time() - saved_epoch
                     <= FX_MAX_AGE_SECONDS
                 ):
