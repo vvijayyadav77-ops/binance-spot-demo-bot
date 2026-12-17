@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 04:32:08",
-  "last_scan": "2026-12-18 04:31:09",
+  "last_update": "2026-12-18 04:34:03",
+  "last_scan": "2026-12-18 04:33:25",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -33,7 +33,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2509772.061156
+        "volume_24h": 2509554.269308
       },
       {
         "symbol": "XLMUSDT",
@@ -46,7 +46,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 7845600.7025
+        "volume_24h": 7918866.1666
       }
     ],
     "bearish": [
@@ -61,7 +61,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12505825.99115
+        "volume_24h": 12500275.57741
       },
       {
         "symbol": "FETUSDT",
@@ -74,7 +74,33 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 6582999.44202
+        "volume_24h": 6611363.37606
+      },
+      {
+        "symbol": "ETHUSDT",
+        "price_usdt": 1474.13,
+        "ema9": 1477.8248194162786,
+        "ema21": 1482.2372082424529,
+        "rsi": 14.702581369247653,
+        "macd": -4.048398823049638,
+        "signal": -3.003151833145549,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 653713350.846197
+      },
+      {
+        "symbol": "BNBUSDT",
+        "price_usdt": 443.0,
+        "ema9": 443.6962089147365,
+        "ema21": 444.4296557834915,
+        "rsi": 16.000000000000227,
+        "macd": -0.6835316980705102,
+        "signal": -0.5139995361558259,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 60967823.77572
       },
       {
         "symbol": "WBETHUSDT",
@@ -87,33 +113,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4422051.447822
-      },
-      {
-        "symbol": "QNTUSDT",
-        "price_usdt": 117.76,
-        "ema9": 118.43009769277639,
-        "ema21": 119.0065784781185,
-        "rsi": 18.691588785046946,
-        "macd": -0.46148928287044555,
-        "signal": -0.22006043171508144,
-        "volume_confirmed": true,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 4324866.79209
-      },
-      {
-        "symbol": "UNIUSDT",
-        "price_usdt": 4.07,
-        "ema9": 4.086333680127355,
-        "ema21": 4.100182661409965,
-        "rsi": 18.749999999999787,
-        "macd": -0.013282662326707495,
-        "signal": -0.01040619444517797,
-        "volume_confirmed": true,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 14266885.82425
+        "volume_24h": 4439779.755235
       }
     ]
   },
@@ -153,7 +153,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2509772.061156
+          "volume_24h": 2509554.269308
         },
         {
           "symbol": "XLMUSDT",
@@ -166,7 +166,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 7845600.7025
+          "volume_24h": 7918866.1666
         }
       ],
       "bearish": [
@@ -181,7 +181,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12505825.99115
+          "volume_24h": 12500275.57741
         },
         {
           "symbol": "FETUSDT",
@@ -194,7 +194,33 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 6582999.44202
+          "volume_24h": 6611363.37606
+        },
+        {
+          "symbol": "ETHUSDT",
+          "price_usdt": 1474.13,
+          "ema9": 1477.8248194162786,
+          "ema21": 1482.2372082424529,
+          "rsi": 14.702581369247653,
+          "macd": -4.048398823049638,
+          "signal": -3.003151833145549,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 653713350.846197
+        },
+        {
+          "symbol": "BNBUSDT",
+          "price_usdt": 443.0,
+          "ema9": 443.6962089147365,
+          "ema21": 444.4296557834915,
+          "rsi": 16.000000000000227,
+          "macd": -0.6835316980705102,
+          "signal": -0.5139995361558259,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 60967823.77572
         },
         {
           "symbol": "WBETHUSDT",
@@ -207,39 +233,13 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4422051.447822
-        },
-        {
-          "symbol": "QNTUSDT",
-          "price_usdt": 117.76,
-          "ema9": 118.43009769277639,
-          "ema21": 119.0065784781185,
-          "rsi": 18.691588785046946,
-          "macd": -0.46148928287044555,
-          "signal": -0.22006043171508144,
-          "volume_confirmed": true,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 4324866.79209
-        },
-        {
-          "symbol": "UNIUSDT",
-          "price_usdt": 4.07,
-          "ema9": 4.086333680127355,
-          "ema21": 4.100182661409965,
-          "rsi": 18.749999999999787,
-          "macd": -0.013282662326707495,
-          "signal": -0.01040619444517797,
-          "volume_confirmed": true,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 14266885.82425
+          "volume_24h": 4439779.755235
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 04:32:08",
+    "last_update": "2026-12-18 04:34:03",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
