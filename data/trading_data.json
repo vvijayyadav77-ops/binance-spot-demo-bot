@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 04:27:30",
-  "last_scan": "2026-12-18 04:26:30",
+  "last_update": "2026-12-18 04:28:57",
+  "last_scan": "2026-12-18 04:28:48",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -46,7 +46,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2510354.222977
+        "volume_24h": 2509972.162368
       },
       {
         "symbol": "XLMUSDT",
@@ -59,7 +59,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 7790436.0323
+        "volume_24h": 7828130.2927
       }
     ],
     "bearish": [
@@ -74,7 +74,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4312737.62641
+        "volume_24h": 4322408.91629
       },
       {
         "symbol": "FETUSDT",
@@ -87,7 +87,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 6551859.37338
+        "volume_24h": 6562151.5957
       },
       {
         "symbol": "AAVEUSDT",
@@ -100,7 +100,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 11750022.18146
+        "volume_24h": 11751408.93045
       },
       {
         "symbol": "MSTRBUSDT",
@@ -113,7 +113,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12519318.02369
+        "volume_24h": 12512239.2446
       },
       {
         "symbol": "币安人生USDT",
@@ -126,7 +126,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4211092.86159
+        "volume_24h": 4211755.55092
       }
     ]
   },
@@ -179,7 +179,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2510354.222977
+          "volume_24h": 2509972.162368
         },
         {
           "symbol": "XLMUSDT",
@@ -192,7 +192,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 7790436.0323
+          "volume_24h": 7828130.2927
         }
       ],
       "bearish": [
@@ -207,7 +207,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4312737.62641
+          "volume_24h": 4322408.91629
         },
         {
           "symbol": "FETUSDT",
@@ -220,7 +220,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 6551859.37338
+          "volume_24h": 6562151.5957
         },
         {
           "symbol": "AAVEUSDT",
@@ -233,7 +233,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 11750022.18146
+          "volume_24h": 11751408.93045
         },
         {
           "symbol": "MSTRBUSDT",
@@ -246,7 +246,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12519318.02369
+          "volume_24h": 12512239.2446
         },
         {
           "symbol": "币安人生USDT",
@@ -259,13 +259,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4211092.86159
+          "volume_24h": 4211755.55092
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 04:27:30",
+    "last_update": "2026-12-18 04:28:57",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
