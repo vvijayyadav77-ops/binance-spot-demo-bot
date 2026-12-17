@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 05:22:51",
-  "last_scan": "2026-12-18 05:21:52",
+  "last_update": "2026-12-18 05:24:56",
+  "last_scan": "2026-12-18 05:24:10",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -33,7 +33,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 22506763.4086
+        "volume_24h": 22513534.4814
       }
     ],
     "bearish": [
@@ -48,7 +48,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 23476696.66033
+        "volume_24h": 22929644.56974
       },
       {
         "symbol": "INJUSDT",
@@ -61,7 +61,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4446786.53069
+        "volume_24h": 4475082.78966
       },
       {
         "symbol": "TRUMPUSDT",
@@ -74,7 +74,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 13835134.007622
+        "volume_24h": 13849112.462681
       },
       {
         "symbol": "ETHUSDT",
@@ -87,7 +87,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 694488063.087736
+        "volume_24h": 695935931.185644
       },
       {
         "symbol": "LTCUSDT",
@@ -100,7 +100,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 20775086.80692
+        "volume_24h": 20775322.97843
       }
     ]
   },
@@ -140,7 +140,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 22506763.4086
+          "volume_24h": 22513534.4814
         }
       ],
       "bearish": [
@@ -155,7 +155,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 23476696.66033
+          "volume_24h": 22929644.56974
         },
         {
           "symbol": "INJUSDT",
@@ -168,7 +168,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4446786.53069
+          "volume_24h": 4475082.78966
         },
         {
           "symbol": "TRUMPUSDT",
@@ -181,7 +181,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 13835134.007622
+          "volume_24h": 13849112.462681
         },
         {
           "symbol": "ETHUSDT",
@@ -194,7 +194,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 694488063.087736
+          "volume_24h": 695935931.185644
         },
         {
           "symbol": "LTCUSDT",
@@ -207,13 +207,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 20775086.80692
+          "volume_24h": 20775322.97843
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:22:51",
+    "last_update": "2026-12-18 05:24:56",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
