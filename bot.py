@@ -3,6 +3,8 @@ import os
 import time
 import urllib.parse
 import urllib.request
+import statistics
+
 from pathlib import Path
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -10,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 # =========================================================
 # MOMENTUM-ONLY LONG PAPER BOT
-# BINANCE DATA ONLY
+# BINANCE SPOT + BINANCE P2P
 # NO COINGECKO
 # PAPER TRADING ONLY
 # =========================================================
@@ -21,6 +23,8 @@ from zoneinfo import ZoneInfo
 # =========================================================
 
 BASE_URL = "https://data-api.binance.vision"
+
+P2P_BASE_URL = "https://www.binance.com"
 
 DATA_FILE = Path("data/trading_data.json")
 
@@ -54,12 +58,12 @@ SCAN_INTERVAL = int(
 
 
 # =========================================================
-# BINANCE LIVE INR CONVERSION
+# BINANCE P2P INR CONVERSION
 # =========================================================
 
 USDT_INR = None
 
-USDT_INR_SOURCE = "BINANCE SPOT"
+USDT_INR_SOURCE = "BINANCE P2P"
 
 USDT_INR_UPDATED_AT = None
 
@@ -70,6 +74,14 @@ FX_REFRESH_SECONDS = 60
 FX_MAX_AGE_SECONDS = 300
 
 _last_fx_attempt = 0
+
+P2P_FIAT = "INR"
+
+P2P_ASSET = "USDT"
+
+P2P_TRADE_TYPE = "SELL"
+
+P2P_AD_LIMIT = 10
 
 
 # =========================================================
@@ -167,6 +179,35 @@ def api_get(path, params=None, timeout=12):
         )
 
 
+def p2p_get(path, params=None):
+
+    query = urllib.parse.urlencode(
+        params or {}
+    )
+
+    url = P2P_BASE_URL + path + (
+        ("?" + query) if query else ""
+    )
+
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0",
+            "Accept": "application/json",
+            "Origin": "https://www.binance.com"
+        }
+    )
+
+    with urllib.request.urlopen(
+        req,
+        timeout=12
+    ) as response:
+
+        return json.loads(
+            response.read().decode("utf-8")
+        )
+
+
 def money(value):
 
     return round(
@@ -176,7 +217,114 @@ def money(value):
 
 
 # =========================================================
-# BINANCE ONLY: LIVE USDT / INR
+# BINANCE P2P PRICE EXTRACTION
+# =========================================================
+
+def extract_p2p_prices(data):
+
+    prices = []
+
+    def walk(obj):
+
+        if isinstance(obj, dict):
+
+            adv = obj.get("adv")
+
+            if isinstance(adv, dict):
+
+                try:
+
+                    price = float(
+                        adv.get("price", 0)
+                    )
+
+                    if 50 < price < 200:
+
+                        prices.append(price)
+
+                except (
+                    TypeError,
+                    ValueError
+                ):
+
+                    pass
+
+            for key, value in obj.items():
+
+                if key == "adv":
+                    continue
+
+                if isinstance(
+                    value,
+                    (dict, list)
+                ):
+
+                    walk(value)
+
+        elif isinstance(obj, list):
+
+            for item in obj:
+
+                walk(item)
+
+    walk(data)
+
+    return prices
+
+
+# =========================================================
+# BINANCE P2P INR RATE
+# =========================================================
+
+def get_p2p_prices():
+
+    data = p2p_get(
+        "/bapi/c2c/v1/public/c2c/agent/ad-list",
+        {
+            "fiat": P2P_FIAT,
+            "asset": P2P_ASSET,
+            "tradeType": P2P_TRADE_TYPE,
+            "limit": P2P_AD_LIMIT
+        }
+    )
+
+    if not isinstance(data, dict):
+
+        raise RuntimeError(
+            "Invalid Binance P2P response."
+        )
+
+    if data.get("success") is False:
+
+        raise RuntimeError(
+            "Binance P2P API unsuccessful."
+        )
+
+    prices = extract_p2p_prices(
+        data.get("data", data)
+    )
+
+    if not prices:
+
+        raise RuntimeError(
+            "No valid USDT/INR P2P advertisements."
+        )
+
+    prices.sort()
+
+    rate = statistics.median(prices)
+
+    if not 50 < rate < 200:
+
+        raise RuntimeError(
+            "Invalid USDT/INR conversion rate."
+        )
+
+    return rate
+
+
+# =========================================================
+# FRESH INR RATE
 # =========================================================
 
 def get_fresh_fx_rate():
@@ -185,10 +333,12 @@ def get_fresh_fx_rate():
         return None
 
     age = (
-        time.time() - USDT_INR_UPDATED_EPOCH
+        time.time()
+        - USDT_INR_UPDATED_EPOCH
     )
 
     if age > FX_MAX_AGE_SECONDS:
+
         return None
 
     return USDT_INR
@@ -203,8 +353,6 @@ def refresh_usdt_inr_rate(force=False):
 
     current_time = time.time()
 
-    # Avoid repeated API calls.
-
     if (
         not force
         and current_time - _last_fx_attempt
@@ -217,55 +365,7 @@ def refresh_usdt_inr_rate(force=False):
 
     try:
 
-        # Check whether USDTINR exists on Binance Spot.
-
-        info = api_get(
-            "/api/v3/exchangeInfo",
-            {"symbol": "USDTINR"},
-            timeout=8
-        )
-
-        symbols = info.get(
-            "symbols",
-            []
-        )
-
-        valid_pair = any(
-
-            item.get("symbol") == "USDTINR"
-
-            and item.get("status") == "TRADING"
-
-            and item.get("baseAsset") == "USDT"
-
-            and item.get("quoteAsset") == "INR"
-
-            for item in symbols
-        )
-
-        if not valid_pair:
-
-            raise RuntimeError(
-                "Binance USDTINR Spot pair is not available."
-            )
-
-        # Fetch live Binance Spot price.
-
-        ticker = api_get(
-            "/api/v3/ticker/price",
-            {"symbol": "USDTINR"},
-            timeout=8
-        )
-
-        rate = float(
-            ticker["price"]
-        )
-
-        if not 50 < rate < 200:
-
-            raise ValueError(
-                "Invalid Binance USDTINR rate."
-            )
+        rate = get_p2p_prices()
 
         USDT_INR = rate
 
@@ -274,7 +374,7 @@ def refresh_usdt_inr_rate(force=False):
         USDT_INR_UPDATED_EPOCH = current_time
 
         print(
-            f"BINANCE LIVE USDT/INR: ₹{rate:.4f}"
+            f"BINANCE P2P LIVE USDT/INR: ₹{rate:.4f}"
         )
 
         return rate
@@ -282,11 +382,11 @@ def refresh_usdt_inr_rate(force=False):
     except Exception as exc:
 
         print(
-            "BINANCE INR CONVERSION ERROR:",
-            str(exc)
+            "BINANCE P2P INR ERROR:",
+            repr(exc)
         )
 
-        if USDT_INR is None:
+        if get_fresh_fx_rate() is None:
 
             print(
                 "INR RATE UNAVAILABLE - NEW BUY BLOCKED"
@@ -304,7 +404,7 @@ def require_fresh_fx_rate():
     if rate is None:
 
         raise RuntimeError(
-            "Fresh Binance USDT/INR rate unavailable. "
+            "Fresh Binance P2P INR rate unavailable. "
             "New BUY blocked."
         )
 
@@ -313,20 +413,15 @@ def require_fresh_fx_rate():
 
 def get_accounting_fx_rate(position=None):
 
-    # Use live rate whenever available.
-
     fresh_rate = get_fresh_fx_rate()
 
     if fresh_rate is not None:
+
         return fresh_rate
 
-    # Existing position: cached rate can be used
-    # for paper accounting if Binance is unavailable.
-
     if USDT_INR is not None:
-        return USDT_INR
 
-    # Use entry rate for legacy positions.
+        return USDT_INR
 
     if position:
 
@@ -338,27 +433,26 @@ def get_accounting_fx_rate(position=None):
         )
 
         if saved_rate > 0:
+
             return saved_rate
 
-        entry_price_usdt = float(
+        entry_usdt = float(
             position.get(
                 "entry_price_usdt",
                 0
             )
         )
 
-        entry_price_inr = float(
+        entry_inr = float(
             position.get(
                 "entry_price_inr",
                 0
             )
         )
 
-        if entry_price_usdt > 0 and entry_price_inr > 0:
+        if entry_usdt > 0 and entry_inr > 0:
 
-            return (
-                entry_price_inr / entry_price_usdt
-            )
+            return entry_inr / entry_usdt
 
     return None
 
@@ -372,7 +466,6 @@ def load_state():
     global USDT_INR
     global USDT_INR_UPDATED_AT
     global USDT_INR_UPDATED_EPOCH
-    global _last_fx_attempt
 
     DATA_FILE.parent.mkdir(
         parents=True,
@@ -452,8 +545,6 @@ def load_state():
                     "More than one open position found."
                 )
 
-            # RESTORE SAVED INR RATE
-
             conversion = state.get(
                 "conversion",
                 {}
@@ -475,7 +566,13 @@ def load_state():
                     )
                 )
 
-                if saved_rate > 0:
+                # Do not restore stale rate as fresh.
+
+                if (
+                    saved_rate > 0
+                    and time.time() - saved_epoch
+                    <= FX_MAX_AGE_SECONDS
+                ):
 
                     USDT_INR = saved_rate
 
@@ -488,8 +585,6 @@ def load_state():
             except Exception:
 
                 pass
-
-            # MIGRATE OLD POSITIONS
 
             for p in state["positions"]:
 
@@ -548,10 +643,6 @@ def load_state():
                         p["entry_fx_rate"] = (
                             entry_inr / entry_usdt
                         )
-
-                    elif USDT_INR:
-
-                        p["entry_fx_rate"] = USDT_INR
 
                 p.setdefault(
                     "entry_time_ist",
@@ -671,6 +762,8 @@ def save_state(
 
     state["error"] = error
 
+    fresh_rate = get_fresh_fx_rate()
+
     state["conversion"] = {
 
         "usdt_inr": (
@@ -679,7 +772,7 @@ def save_state(
             else None
         ),
 
-        "source": "BINANCE SPOT",
+        "source": "BINANCE P2P",
 
         "updated_at": USDT_INR_UPDATED_AT,
 
@@ -691,7 +784,7 @@ def save_state(
 
         "status": (
             "LIVE"
-            if get_fresh_fx_rate() is not None
+            if fresh_rate is not None
             else (
                 "CACHED"
                 if USDT_INR is not None
@@ -770,6 +863,7 @@ def save_state(
         "paper_trading": True,
 
         "short_enabled": False,
+
     }
 
     state["market"] = {
@@ -778,6 +872,7 @@ def save_state(
             "btc_trend",
             "DATA UNAVAILABLE"
         )
+
     }
 
     state.pop("control", None)
@@ -1037,6 +1132,7 @@ def analyze_symbol(symbol):
         "bullish": bullish,
 
         "momentum": momentum,
+
     }
 
 
@@ -1122,6 +1218,7 @@ def get_top_symbols():
         item[1]
 
         for item in eligible[:MAX_COINS]
+
     ]
 
     if "BTCUSDT" not in symbols:
@@ -1166,6 +1263,7 @@ def btc_is_bearish():
             and metrics["macd"] is not None
 
             and metrics["macd"] < 0
+
         )
 
         trend = (
@@ -1181,7 +1279,9 @@ def btc_is_bearish():
                 if metrics["bullish"]
 
                 else "SIDEWAYS"
+
             )
+
         )
 
         return bearish, trend
@@ -1213,9 +1313,8 @@ def open_position(
         BTC_MARKET_FILTER
         and state.get("btc_trend") == "BEARISH"
     ):
-        return
 
-    # REQUIRE LIVE BINANCE INR RATE
+        return
 
     try:
 
@@ -1342,6 +1441,7 @@ def open_position(
         "unrealised_pnl_inr": 0,
 
         "holding_duration_seconds": 0,
+
     }
 
     state["positions"] = [position]
@@ -1461,7 +1561,7 @@ def sell_quantity(
         else:
 
             raise RuntimeError(
-                "No Binance INR rate or saved entry rate for SELL accounting."
+                "No INR rate or saved entry rate for SELL."
             )
 
     if entry_fx_rate <= 0:
@@ -1500,8 +1600,6 @@ def sell_quantity(
         - exit_fee
     )
 
-    # UPDATE CASH
-
     state["cash_inr"] += (
         exit_value - exit_fee
     )
@@ -1522,8 +1620,6 @@ def sell_quantity(
     )
 
     stats["realised_pnl_inr"] += net_pnl
-
-    # UPDATE REMAINING QUANTITY
 
     remaining_qty = (
         current_qty - sell_qty
@@ -1735,11 +1831,7 @@ def update_open_position(state):
 
     position = state["positions"][0]
 
-    # Refresh Binance INR rate.
-
     refresh_usdt_inr_rate()
-
-    # Fetch coin price independently.
 
     price = get_price(
         position["symbol"]
@@ -1817,13 +1909,9 @@ def update_open_position(state):
             net_unrealised
         )
 
-    # Always update USDT market price.
-
     position["current_price_usdt"] = price
 
-    # =====================================================
-    # UPDATE BEST PRICE
-    # =====================================================
+    # BEST PRICE
 
     best_price = max(
 
@@ -1839,9 +1927,7 @@ def update_open_position(state):
 
     position["best_price_usdt"] = best_price
 
-    # =====================================================
     # TRAILING ACTIVATION
-    # =====================================================
 
     position["profit_shield_active"] = (
 
@@ -1894,9 +1980,7 @@ def update_open_position(state):
         )
     )
 
-    # =====================================================
     # PROFIT TARGET +3%
-    # =====================================================
 
     target_price = (
         entry * (1 + TAKE_PROFIT_PCT)
@@ -1912,9 +1996,7 @@ def update_open_position(state):
 
         return
 
-    # =====================================================
     # TRAILING STOP
-    # =====================================================
 
     if (
         trailing > 0
@@ -1929,10 +2011,7 @@ def update_open_position(state):
 
         return
 
-    # =====================================================
-    # STOP LOSS STEP 1: -0.50%
-    # SELL 50% ORIGINAL QUANTITY
-    # =====================================================
+    # STOP LOSS 1: -0.50%
 
     if (
         price <= entry * (
@@ -1961,10 +2040,7 @@ def update_open_position(state):
             "Step 1 Stop Loss -0.50% SELL 50%"
         )
 
-    # =====================================================
-    # STOP LOSS STEP 2: -0.75%
-    # SELL HALF REMAINING
-    # =====================================================
+    # STOP LOSS 2: -0.75%
 
     if (
         price <= entry * (
@@ -1991,10 +2067,7 @@ def update_open_position(state):
             "Step 2 Stop Loss -0.75% SELL HALF REMAINING"
         )
 
-    # =====================================================
-    # STOP LOSS STEP 3: -1.00%
-    # SELL ALL REMAINING
-    # =====================================================
+    # STOP LOSS 3: -1.00%
 
     if price <= entry * (
         1 - STOP_LOSS_FINAL_PCT
@@ -2010,9 +2083,7 @@ def update_open_position(state):
 
         return
 
-    # =====================================================
     # 2 HOUR TIME EXIT
-    # =====================================================
 
     entry_timestamp = float(
         position.get(
@@ -2104,6 +2175,7 @@ def scan_market(state):
 
                     else "BEARISH"
                 ),
+
             }
 
             if metrics["bullish"]:
@@ -2151,9 +2223,7 @@ def scan_market(state):
         f"INR RATE={fx_rate}"
     )
 
-    # =====================================================
     # NEW ENTRY
-    # =====================================================
 
     if (
 
@@ -2179,6 +2249,7 @@ def scan_market(state):
                 float(
                     item[1].get("macd") or 0
                 )
+
             ),
 
             reverse=True
@@ -2210,11 +2281,19 @@ def main():
     )
 
     print(
-        "BINANCE ONLY INR CONVERSION ENABLED"
+        "BINANCE SPOT MARKET DATA ENABLED"
+    )
+
+    print(
+        "BINANCE P2P INR CONVERSION ENABLED"
     )
 
     print(
         "NO COINGECKO"
+    )
+
+    print(
+        "PAPER TRADING ONLY - NO REAL ORDERS"
     )
 
     print(
