@@ -174,37 +174,24 @@
       "net_pnl_inr": -249.76666847,
       "fees_inr": 18.22455042,
       "reason": "Stop Loss"
-    }
-  ],
-  "cash_inr": 1000.8747331456761,
-  "realised_pnl_inr": 8.747331452573775,
-  "total_fees_inr": 142.9720108741839,
-  "positions": [
+    },
     {
+      "time": "2026-12-17T12:37:11.104733+00:00",
       "symbol": "DASHUSDT",
       "strategy": "MOMENTUM",
       "side": "LONG",
-      "entry_time": "2026-12-17T12:06:40.465418+00:00",
-      "entry_timestamp": 1797509200.465422,
-      "entry_price_usdt": 28.12,
       "entry_price_inr": 2530.8,
-      "current_price_usdt": 28.1,
-      "current_price_inr": 2529.0,
-      "quantity": 3.5557391835438485,
-      "invested_inr": 8998.86472571,
-      "entry_fee_inr": 9.0078726,
-      "target_price_inr": 2644.686,
-      "stop_loss_price_inr": 2492.838,
-      "trailing_stop_inr": 0,
-      "best_price_usdt": 28.12,
-      "loss_since_ts": 1797509201.8640327,
-      "loss_duration_seconds": 1773,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -24.40066753,
-      "holding_duration_seconds": 1774
+      "exit_price_inr": 2525.4,
+      "gross_pnl_inr": -19.20099159,
+      "net_pnl_inr": -37.18852793,
+      "fees_inr": 17.98753633,
+      "reason": "30-Minute Continuous Loss Square Off"
     }
   ],
+  "cash_inr": 9971.55880353319,
+  "realised_pnl_inr": -28.44119647268537,
+  "total_fees_inr": 151.95167460830552,
+  "positions": [],
   "peak_equity_inr": 10447.48291842,
   "market_watchlist": [
     {
@@ -215,8 +202,8 @@
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.655,
-      "price_inr": 11.655,
+      "price": 11.709,
+      "price_inr": 11.709,
       "trend": "BULLISH"
     },
     {
@@ -239,20 +226,14 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12199.5,
-      "price_inr": 12199.5,
+      "price": 12187.8,
+      "price_inr": 12187.8,
       "trend": "BEARISH"
     },
     {
       "symbol": "BARDUSDT",
-      "price": 6.966,
-      "price_inr": 6.966,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "BCHUSDT",
-      "price": 16560.0,
-      "price_inr": 16560.0,
+      "price": 6.948,
+      "price_inr": 6.948,
       "trend": "BEARISH"
     },
     {
@@ -266,29 +247,35 @@
       "price": 0.0019053,
       "price_inr": 0.0019053,
       "trend": "BEARISH"
+    },
+    {
+      "symbol": "DRAMBUSDT",
+      "price": 3805.2,
+      "price_inr": 3805.2,
+      "trend": "BEARISH"
     }
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 14,
-      "realised_pnl_inr": 8.747331452573775
+      "trades": 15,
+      "realised_pnl_inr": -28.44119647268537
     }
   },
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T12:35:16.160730+00:00",
+  "last_scan": "2026-12-17T12:37:09.708165+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T12:36:15.266997+00:00",
+  "updated_at": "2026-12-17T12:37:35.125377+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 1000.87473315,
-    "equity_inr": 9993.33912833,
-    "total_pnl_inr": -6.66087167,
-    "realised_pnl_inr": 8.74733145,
-    "unrealised_pnl_inr": -24.40066753,
-    "total_fees_inr": 142.97201087,
+    "cash_inr": 9971.55880353,
+    "equity_inr": 9971.55880353,
+    "total_pnl_inr": -28.44119647,
+    "realised_pnl_inr": -28.44119647,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 151.95167461,
     "peak_equity_inr": 10447.48291842
   },
   "config": {
