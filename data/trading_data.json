@@ -114,37 +114,24 @@
       "net_pnl_inr": -15.76182225,
       "fees_inr": 5.9872254,
       "reason": "30-Minute Continuous Loss Square Off"
-    }
-  ],
-  "cash_inr": 7228.415991382559,
-  "realised_pnl_inr": 228.415991382556,
-  "total_fees_inr": 57.255671663045604,
-  "positions": [
+    },
     {
+      "time": "2026-12-17T09:03:38.357368+00:00",
       "symbol": "FFUSDT",
       "strategy": "MOMENTUM",
       "side": "LONG",
-      "entry_time": "2026-12-17T09:00:53.168125+00:00",
-      "entry_timestamp": 1797498053.1681292,
-      "entry_price_usdt": 0.04356,
       "entry_price_inr": 3.9204,
-      "current_price_usdt": 0.04412,
-      "current_price_inr": 3.9708,
-      "quantity": 764.4628099173553,
-      "invested_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 4.096818,
-      "stop_loss_price_inr": 3.861594,
-      "trailing_stop_inr": 3.94191225,
-      "best_price_usdt": 0.04413,
-      "loss_since_ts": null,
-      "loss_duration_seconds": 0,
-      "profit_shield_active": true,
-      "locked_profit_pct": 0.25,
-      "unrealised_pnl_inr": 32.49339669,
-      "holding_duration_seconds": 59
+      "exit_price_inr": 3.9402,
+      "gross_pnl_inr": 15.13636364,
+      "net_pnl_inr": 9.12422727,
+      "fees_inr": 6.01213636,
+      "reason": "Profit Shield Trailing Stop"
     }
   ],
+  "cash_inr": 10237.540218655286,
+  "realised_pnl_inr": 237.54021865528313,
+  "total_fees_inr": 60.26780802668197,
+  "positions": [],
   "peak_equity_inr": 10264.63293353,
   "market_watchlist": [
     {
@@ -155,8 +142,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12184.2,
-      "price_inr": 12184.2,
+      "price": 12177.9,
+      "price_inr": 12177.9,
       "trend": "BULLISH"
     },
     {
@@ -179,8 +166,8 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8298.0,
-      "price_inr": 8298.0,
+      "price": 8262.0,
+      "price_inr": 8262.0,
       "trend": "BEARISH"
     },
     {
@@ -210,25 +197,25 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 9,
-      "realised_pnl_inr": 228.415991382556
+      "trades": 10,
+      "realised_pnl_inr": 237.54021865528313
     }
   },
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
-  "btc_trend": "SIDEWAYS",
-  "last_scan": "2026-12-17T09:00:53.168081+00:00",
+  "btc_trend": "BEARISH",
+  "last_scan": "2026-12-17T09:03:15.571922+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T09:01:52.912007+00:00",
+  "updated_at": "2026-12-17T09:03:46.364751+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 7228.41599138,
-    "equity_inr": 10263.944917,
-    "total_pnl_inr": 263.944917,
-    "realised_pnl_inr": 228.41599138,
-    "unrealised_pnl_inr": 32.49339669,
-    "total_fees_inr": 57.25567166,
+    "cash_inr": 10237.54021866,
+    "equity_inr": 10237.54021866,
+    "total_pnl_inr": 237.54021866,
+    "realised_pnl_inr": 237.54021866,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 60.26780803,
     "peak_equity_inr": 10264.63293353
   },
   "config": {
@@ -245,6 +232,6 @@
     "short_enabled": false
   },
   "market": {
-    "btc_trend": "SIDEWAYS"
+    "btc_trend": "BEARISH"
   }
 }
