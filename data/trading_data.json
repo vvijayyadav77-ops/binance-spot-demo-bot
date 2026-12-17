@@ -1,9 +1,27 @@
 {
-  "initial_balance": 10000.0,
-  "cash_balance": 10000.0,
-  "total_equity": 10000.0,
-  "realized_pnl": 0.0,
-  "unrealized_pnl": 0.0,
-  "total_fees": 0.0,
-  "open_positions": [],
-  "trades": []
+  "initial_balance_inr": 10000.0,
+  "cash_inr": 10000.0,
+  "realised_pnl_inr": 0.0,
+  "total_fees_inr": 0.0,
+  "positions": [],
+  "trades": [],
+  "strategy_stats": {
+    "momentum": {
+      "buys": 0,
+      "wins": 0,
+      "losses": 0,
+      "pnl_inr": 0.0
+    }
+  },
+  "session_status": "RUNNING",
+  "bot_status": "STARTING",
+  "last_update": null,
+  "last_scan": null,
+  "inr_rate": null,
+  "inr_rate_status": "UNAVAILABLE",
+  "btc_market": "UNKNOWN",
+  "watchlist": {
+    "bullish": [],
+    "bearish": []
+  }
+}
