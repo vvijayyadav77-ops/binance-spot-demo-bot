@@ -126,25 +126,37 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.5527,
       "loss_since_ts": 1797496060.3097472,
-      "loss_duration_seconds": 769,
+      "loss_duration_seconds": 883,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -2.19956912,
-      "holding_duration_seconds": 770
+      "holding_duration_seconds": 884
     }
   ],
   "peak_equity_inr": 10261.5042906,
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8319.6,
-      "price_inr": 8319.6,
+      "price": 8325.9,
+      "price_inr": 8325.9,
       "trend": "BULLISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.259,
-      "price_inr": 11.259,
+      "price": 11.295,
+      "price_inr": 11.295,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "AEROUSDT",
+      "price": 30.078,
+      "price_inr": 30.078,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "ANTBUSDT",
+      "price": 12155.4,
+      "price_inr": 12155.4,
       "trend": "BULLISH"
     },
     {
@@ -154,45 +166,33 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "ARBUSDT",
-      "price": 9.162,
-      "price_inr": 9.162,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "ARKUSDT",
-      "price": 12.366,
-      "price_inr": 12.366,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "AEROUSDT",
-      "price": 30.006,
-      "price_inr": 30.006,
-      "trend": "BEARISH"
-    },
-    {
       "symbol": "ALGOUSDT",
-      "price": 8.757,
-      "price_inr": 8.757,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "ANTBUSDT",
-      "price": 12141.0,
-      "price_inr": 12141.0,
+      "price": 8.748,
+      "price_inr": 8.748,
       "trend": "BEARISH"
     },
     {
       "symbol": "BARDUSDT",
-      "price": 7.101,
-      "price_inr": 7.101,
+      "price": 7.119,
+      "price_inr": 7.119,
       "trend": "BEARISH"
     },
     {
       "symbol": "BFUSDUSDT",
       "price": 89.955,
       "price_inr": 89.955,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "price": 39051.0,
+      "price_inr": 39051.0,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "BNCBUSDT",
+      "price": 219.6,
+      "price_inr": 219.6,
       "trend": "BEARISH"
     }
   ],
@@ -205,9 +205,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T08:39:30.289516+00:00",
+  "last_scan": "2026-12-17T08:41:52.601510+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T08:40:29.644148+00:00",
+  "updated_at": "2026-12-17T08:42:23.522548+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
