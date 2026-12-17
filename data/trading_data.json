@@ -90,37 +90,24 @@
       "net_pnl_inr": 35.42656188,
       "fees_inr": 6.03846503,
       "reason": "2-Hour Target Not Reached - Time Exit"
-    }
-  ],
-  "cash_inr": 7253.189163494531,
-  "realised_pnl_inr": 253.1891634945288,
-  "total_fees_inr": 45.27446362712165,
-  "positions": [
+    },
     {
+      "time": "2026-12-17T08:25:18.541653+00:00",
       "symbol": "UNIUSDT",
       "strategy": "MOMENTUM",
       "side": "LONG",
-      "entry_time": "2026-12-17T06:52:10.457041+00:00",
-      "entry_timestamp": 1797490330.4570456,
-      "entry_price_usdt": 3.973,
       "entry_price_inr": 357.57,
-      "current_price_usdt": 3.967,
-      "current_price_inr": 357.03,
-      "quantity": 8.381575635539894,
-      "invested_inr": 2997.0,
-      "entry_fee_inr": 3.0,
-      "target_price_inr": 373.66065,
-      "stop_loss_price_inr": 352.20645,
-      "trailing_stop_inr": 0,
-      "best_price_usdt": 3.988,
-      "loss_since_ts": 1797494105.9179652,
-      "loss_duration_seconds": 1726,
-      "profit_shield_active": false,
-      "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -10.51852479,
-      "holding_duration_seconds": 5502
+      "exit_price_inr": 357.21,
+      "gross_pnl_inr": -3.01736723,
+      "net_pnl_inr": -9.01134986,
+      "fees_inr": 5.99398263,
+      "reason": "30-Minute Continuous Loss Square Off"
     }
   ],
+  "cash_inr": 10244.177813632967,
+  "realised_pnl_inr": 244.17781363296322,
+  "total_fees_inr": 48.268446259892855,
+  "positions": [],
   "peak_equity_inr": 10261.5042906,
   "market_watchlist": [
     {
@@ -155,8 +142,8 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 30.015,
-      "price_inr": 30.015,
+      "price": 29.979,
+      "price_inr": 29.979,
       "trend": "BEARISH"
     },
     {
@@ -186,25 +173,25 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 7,
-      "realised_pnl_inr": 253.1891634945288
+      "trades": 8,
+      "realised_pnl_inr": 244.17781363296322
     }
   },
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-17T08:22:53.545100+00:00",
+  "last_scan": "2026-12-17T08:25:16.905894+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T08:23:52.831630+00:00",
+  "updated_at": "2026-12-17T08:26:05.583367+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 7253.18916349,
-    "equity_inr": 10245.66311265,
-    "total_pnl_inr": 245.66311265,
-    "realised_pnl_inr": 253.18916349,
-    "unrealised_pnl_inr": -10.51852479,
-    "total_fees_inr": 45.27446363,
+    "cash_inr": 10244.17781363,
+    "equity_inr": 10244.17781363,
+    "total_pnl_inr": 244.17781363,
+    "realised_pnl_inr": 244.17781363,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 48.26844626,
     "peak_equity_inr": 10261.5042906
   },
   "config": {
