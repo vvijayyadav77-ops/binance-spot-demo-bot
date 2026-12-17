@@ -210,72 +210,72 @@
   "market_watchlist": [
     {
       "symbol": "AEROUSDT",
-      "price": 37.300464,
-      "price_inr": 37.300464,
-      "price_usdt": 0.3606,
+      "price": 37.3503785,
+      "price_inr": 37.3503785,
+      "price_usdt": 0.3611,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "APTUSDT",
+      "price": 36.4815245,
+      "price_inr": 36.4815245,
+      "price_usdt": 0.3527,
       "trend": "BULLISH"
     },
     {
       "symbol": "ASTERUSDT",
-      "price": 41.572536,
-      "price_inr": 41.572536,
-      "price_usdt": 0.4019,
+      "price": 41.5498395,
+      "price_inr": 41.5498395,
+      "price_usdt": 0.4017,
       "trend": "BULLISH"
     },
     {
       "symbol": "BFUSDUSDT",
-      "price": 103.398624,
-      "price_inr": 103.398624,
+      "price": 103.393626,
+      "price_inr": 103.393626,
       "price_usdt": 0.9996,
       "trend": "BULLISH"
     },
     {
-      "symbol": "CHIPUSDT",
-      "price": 1.8288192,
-      "price_inr": 1.8288192,
-      "price_usdt": 0.01768,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "DOGSUSDT",
-      "price": 0.00225913,
-      "price_inr": 0.00225913,
-      "price_usdt": 2.184e-05,
+      "symbol": "CFXUSDT",
+      "price": 3.4236985,
+      "price_inr": 3.4236985,
+      "price_usdt": 0.0331,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 9715.0848,
-      "price_inr": 9715.0848,
-      "price_usdt": 93.92,
+      "price": 9707.37475,
+      "price_inr": 9707.37475,
+      "price_usdt": 93.85,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 13.4472,
-      "price_inr": 13.4472,
-      "price_usdt": 0.13,
+      "price": 13.4362065,
+      "price_inr": 13.4362065,
+      "price_usdt": 0.1299,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 10.788792,
-      "price_inr": 10.788792,
-      "price_usdt": 0.1043,
+      "price": 10.7675835,
+      "price_inr": 10.7675835,
+      "price_usdt": 0.1041,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 14260.2384,
-      "price_inr": 14260.2384,
-      "price_usdt": 137.86,
+      "price": 14265.7552,
+      "price_inr": 14265.7552,
+      "price_usdt": 137.92,
       "trend": "BEARISH"
     },
     {
-      "symbol": "APTUSDT",
-      "price": 36.400536,
-      "price_inr": 36.400536,
-      "price_usdt": 0.3519,
+      "symbol": "ARBUSDT",
+      "price": 10.984797,
+      "price_inr": 10.984797,
+      "price_usdt": 0.1062,
       "trend": "BEARISH"
     }
   ],
@@ -288,9 +288,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-17T22:14:16.976366+00:00",
+  "last_scan": "2026-12-17T22:16:09.955253+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T22:15:16.451058+00:00",
+  "updated_at": "2026-12-17T22:16:23.274223+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
@@ -326,8 +326,8 @@
   "conversion": {
     "usdt_inr": 103.435,
     "source": "BINANCE P2P",
-    "updated_at": "2026-12-17T22:14:18.301747+00:00",
-    "updated_at_epoch": 1797545658.3017714,
+    "updated_at": "2026-12-17T22:16:11.263242+00:00",
+    "updated_at_epoch": 1797545771.2632601,
     "refresh_seconds": 60,
     "max_age_seconds": 300,
     "status": "LIVE"
