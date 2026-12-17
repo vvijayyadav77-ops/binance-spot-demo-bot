@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 04:43:42",
-  "last_scan": "2026-12-18 04:42:41",
+  "last_update": "2026-12-18 04:45:14",
+  "last_scan": "2026-12-18 04:44:59",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -33,7 +33,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 5519198.37446
+        "volume_24h": 5524953.76753
       },
       {
         "symbol": "CHIPUSDT",
@@ -46,7 +46,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2736900.79437
+        "volume_24h": 2736645.73366
       }
     ],
     "bearish": [
@@ -61,7 +61,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4122951.75013
+        "volume_24h": 4117827.49442
       },
       {
         "symbol": "MSTRBUSDT",
@@ -74,7 +74,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12481966.42224
+        "volume_24h": 12494452.10931
       },
       {
         "symbol": "LINKUSDT",
@@ -87,7 +87,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14085014.446
+        "volume_24h": 14101770.0671
       },
       {
         "symbol": "ETHUSDT",
@@ -100,7 +100,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 656314085.435439
+        "volume_24h": 656906976.044132
       },
       {
         "symbol": "UNIUSDT",
@@ -113,7 +113,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14331644.31229
+        "volume_24h": 14337546.12986
       }
     ]
   },
@@ -153,7 +153,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 5519198.37446
+          "volume_24h": 5524953.76753
         },
         {
           "symbol": "CHIPUSDT",
@@ -166,7 +166,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2736900.79437
+          "volume_24h": 2736645.73366
         }
       ],
       "bearish": [
@@ -181,7 +181,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4122951.75013
+          "volume_24h": 4117827.49442
         },
         {
           "symbol": "MSTRBUSDT",
@@ -194,7 +194,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12481966.42224
+          "volume_24h": 12494452.10931
         },
         {
           "symbol": "LINKUSDT",
@@ -207,7 +207,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14085014.446
+          "volume_24h": 14101770.0671
         },
         {
           "symbol": "ETHUSDT",
@@ -220,7 +220,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 656314085.435439
+          "volume_24h": 656906976.044132
         },
         {
           "symbol": "UNIUSDT",
@@ -233,13 +233,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14331644.31229
+          "volume_24h": 14337546.12986
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 04:43:42",
+    "last_update": "2026-12-18 04:45:14",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
