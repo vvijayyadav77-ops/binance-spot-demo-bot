@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 05:04:28",
-  "last_scan": "2026-12-18 05:03:29",
+  "last_update": "2026-12-18 05:06:38",
+  "last_scan": "2026-12-18 05:05:46",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -24,31 +24,31 @@
     "bullish": [
       {
         "symbol": "FLOKIUSDT",
-        "price_usdt": 1.528e-05,
-        "ema9": 1.527516333801376e-05,
-        "ema21": 1.5246275177201803e-05,
-        "rsi": 58.76288659793813,
-        "macd": 2.7072957727951308e-08,
-        "signal": 1.1271944574665333e-08,
+        "price_usdt": 1.526e-05,
+        "ema9": 1.5271974897905496e-05,
+        "ema21": 1.5246857531173166e-05,
+        "rsi": 61.29032258064511,
+        "macd": 2.4918247588024865e-08,
+        "signal": 1.4027942921042136e-08,
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2712537.54686537
+        "volume_24h": 2718717.89067319
       }
     ],
     "bearish": [
       {
         "symbol": "币安人生USDT",
-        "price_usdt": 0.4807,
-        "ema9": 0.483114520977955,
-        "ema21": 0.48490583014787236,
-        "rsi": 4.109589041096186,
-        "macd": -0.0016498364999436577,
-        "signal": -0.0011653540212395476,
+        "price_usdt": 0.4802,
+        "ema9": 0.4825318627389517,
+        "ema21": 0.48448092949703714,
+        "rsi": 4.225352112676347,
+        "macd": -0.0018069176771893791,
+        "signal": -0.0012948421619969077,
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4109314.68427
+        "volume_24h": 4108531.64649
       },
       {
         "symbol": "MSTRBUSDT",
@@ -61,7 +61,20 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12551876.21447
+        "volume_24h": 12596658.07172
+      },
+      {
+        "symbol": "INJUSDT",
+        "price_usdt": 4.796,
+        "ema9": 4.856759272268474,
+        "ema21": 4.893471016380635,
+        "rsi": 8.571428571428868,
+        "macd": -0.03520661964635163,
+        "signal": -0.02718621119737431,
+        "volume_confirmed": true,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 4314939.11615
       },
       {
         "symbol": "UNIUSDT",
@@ -74,20 +87,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14541625.68423
-      },
-      {
-        "symbol": "INJUSDT",
-        "price_usdt": 4.837,
-        "ema9": 4.871976248042145,
-        "ema21": 4.903101326596681,
-        "rsi": 9.022556390977726,
-        "macd": -0.030702377013113846,
-        "signal": -0.025192018379236625,
-        "volume_confirmed": true,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 4277650.82777
+        "volume_24h": 14674384.45713
       },
       {
         "symbol": "LINKUSDT",
@@ -100,7 +100,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14294682.77575
+        "volume_24h": 14317722.46567
       }
     ]
   },
@@ -131,31 +131,31 @@
       "bullish": [
         {
           "symbol": "FLOKIUSDT",
-          "price_usdt": 1.528e-05,
-          "ema9": 1.527516333801376e-05,
-          "ema21": 1.5246275177201803e-05,
-          "rsi": 58.76288659793813,
-          "macd": 2.7072957727951308e-08,
-          "signal": 1.1271944574665333e-08,
+          "price_usdt": 1.526e-05,
+          "ema9": 1.5271974897905496e-05,
+          "ema21": 1.5246857531173166e-05,
+          "rsi": 61.29032258064511,
+          "macd": 2.4918247588024865e-08,
+          "signal": 1.4027942921042136e-08,
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2712537.54686537
+          "volume_24h": 2718717.89067319
         }
       ],
       "bearish": [
         {
           "symbol": "币安人生USDT",
-          "price_usdt": 0.4807,
-          "ema9": 0.483114520977955,
-          "ema21": 0.48490583014787236,
-          "rsi": 4.109589041096186,
-          "macd": -0.0016498364999436577,
-          "signal": -0.0011653540212395476,
+          "price_usdt": 0.4802,
+          "ema9": 0.4825318627389517,
+          "ema21": 0.48448092949703714,
+          "rsi": 4.225352112676347,
+          "macd": -0.0018069176771893791,
+          "signal": -0.0012948421619969077,
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4109314.68427
+          "volume_24h": 4108531.64649
         },
         {
           "symbol": "MSTRBUSDT",
@@ -168,7 +168,20 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12551876.21447
+          "volume_24h": 12596658.07172
+        },
+        {
+          "symbol": "INJUSDT",
+          "price_usdt": 4.796,
+          "ema9": 4.856759272268474,
+          "ema21": 4.893471016380635,
+          "rsi": 8.571428571428868,
+          "macd": -0.03520661964635163,
+          "signal": -0.02718621119737431,
+          "volume_confirmed": true,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 4314939.11615
         },
         {
           "symbol": "UNIUSDT",
@@ -181,20 +194,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14541625.68423
-        },
-        {
-          "symbol": "INJUSDT",
-          "price_usdt": 4.837,
-          "ema9": 4.871976248042145,
-          "ema21": 4.903101326596681,
-          "rsi": 9.022556390977726,
-          "macd": -0.030702377013113846,
-          "signal": -0.025192018379236625,
-          "volume_confirmed": true,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 4277650.82777
+          "volume_24h": 14674384.45713
         },
         {
           "symbol": "LINKUSDT",
@@ -207,13 +207,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14294682.77575
+          "volume_24h": 14317722.46567
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:04:28",
+    "last_update": "2026-12-18 05:06:38",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
