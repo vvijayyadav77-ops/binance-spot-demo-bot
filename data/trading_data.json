@@ -112,38 +112,38 @@
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8172.9,
-      "price_inr": 8172.9,
+      "price": 8176.5,
+      "price_inr": 8176.5,
       "trend": "BULLISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.205,
-      "price_inr": 11.205,
+      "price": 11.223,
+      "price_inr": 11.223,
       "trend": "BULLISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 8.856,
-      "price_inr": 8.856,
+      "price": 8.811,
+      "price_inr": 8.811,
       "trend": "BULLISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12132.9,
-      "price_inr": 12132.9,
+      "price": 12144.6,
+      "price_inr": 12144.6,
       "trend": "BULLISH"
     },
     {
       "symbol": "APTUSDT",
-      "price": 29.772,
-      "price_inr": 29.772,
+      "price": 29.727,
+      "price_inr": 29.727,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARKUSDT",
-      "price": 12.321,
-      "price_inr": 12.321,
+      "price": 12.186,
+      "price_inr": 12.186,
       "trend": "BEARISH"
     },
     {
@@ -154,8 +154,8 @@
     },
     {
       "symbol": "BARDUSDT",
-      "price": 7.182,
-      "price_inr": 7.182,
+      "price": 7.065,
+      "price_inr": 7.065,
       "trend": "BEARISH"
     },
     {
@@ -179,10 +179,10 @@
   },
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
-  "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T06:10:05.661306+00:00",
+  "btc_trend": "SIDEWAYS",
+  "last_scan": "2026-12-17T06:12:18.054223+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T06:11:04.575454+00:00",
+  "updated_at": "2026-12-17T06:12:39.942714+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
@@ -207,7 +207,7 @@
     "short_enabled": false
   },
   "market": {
-    "btc_trend": "BULLISH"
+    "btc_trend": "SIDEWAYS"
   },
   "entries_paused": false,
   "last_manual_action": null,
