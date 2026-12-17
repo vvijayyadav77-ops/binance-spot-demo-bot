@@ -1,76 +1,107 @@
+"use strict";
+
 // =====================================
 // CONFIGURATION
 // =====================================
 
 const DATA_URL = "./data/trading_data.json";
 const REFRESH_INTERVAL = 1000;
+const MAX_OPEN_POSITIONS = 1;
+
+let isLoading = false;
+
+
+// =====================================
+// BASIC HELPERS
+// =====================================
 
 function el(id) {
     return document.getElementById(id);
 }
 
-function num(v) {
-    const n = Number(v);
+function num(value) {
+    const n = Number(value);
     return Number.isFinite(n) ? n : 0;
 }
 
-function money(v) {
-    return "₹" + num(v).toLocaleString("en-IN", {
+function money(value) {
+    return "₹" + num(value).toLocaleString("en-IN", {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2
     });
 }
 
-function fixed(v) {
-    return num(v).toFixed(2);
+function fixed(value) {
+    return num(value).toFixed(2);
 }
 
-function escapeHTML(v) {
-    return String(v ?? "").replace(/[&<>"']/g, function (c) {
-        return {
+function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, function (char) {
+        const map = {
             "&": "&amp;",
             "<": "&lt;",
             ">": "&gt;",
             '"': "&quot;",
             "'": "&#39;"
-        }[c];
+        };
+
+        return map[char];
     });
-}
-
-function formatTime(v) {
-    if (!v) return "--";
-
-    const d = new Date(v);
-
-    return isNaN(d.getTime())
-        ? String(v)
-        : d.toLocaleString("en-IN");
 }
 
 function setText(id, value) {
     const node = el(id);
-    if (node) node.textContent = value;
+
+    if (node) {
+        node.textContent = value;
+    }
 }
 
-function setPNL(id, value) {
-    const node = el(id);
-    if (!node) return;
+function formatTime(value) {
+    if (!value) return "--";
 
-    const n = num(value);
+    const date = new Date(value);
 
-    node.textContent = money(n);
+    if (isNaN(date.getTime())) {
+        return String(value);
+    }
 
-    node.classList.toggle("positive", n >= 0);
-    node.classList.toggle("negative", n < 0);
+    return date.toLocaleString("en-IN");
 }
 
 function duration(seconds) {
-    const s = Math.max(0, Math.floor(num(seconds)));
+    const total = Math.max(0, Math.floor(num(seconds)));
 
-    const m = Math.floor(s / 60);
-    const r = s % 60;
+    const minutes = Math.floor(total / 60);
+    const remainingSeconds = total % 60;
 
-    return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")} / 30:00`;
+    return (
+        String(minutes).padStart(2, "0") +
+        ":" +
+        String(remainingSeconds).padStart(2, "0") +
+        " / 30:00"
+    );
+}
+
+
+// =====================================
+// PROFIT AND LOSS COLORS
+// =====================================
+
+function setPNL(id, value) {
+    const node = el(id);
+
+    if (!node) return;
+
+    const amount = num(value);
+
+    node.textContent = money(amount);
+
+    node.classList.remove("positive", "negative");
+
+    node.classList.add(
+        amount >= 0 ? "positive" : "negative"
+    );
 }
 
 
@@ -78,46 +109,75 @@ function duration(seconds) {
 // BOT STATUS
 // =====================================
 
-function updateStatus(d) {
-
-    const status = d.bot_status || "UNKNOWN";
+function updateStatus(data) {
+    const status = data.bot_status || "UNKNOWN";
 
     setText("botStatus", status);
 
     const dot = el("statusDot");
 
     if (dot) {
-        dot.className =
-            "dot " + (status === "RUNNING" ? "online" : "offline");
+        dot.classList.remove("online", "offline");
+
+        dot.classList.add(
+            status === "RUNNING" ? "online" : "offline"
+        );
     }
 
-    setText("sessionStatus", d.session_status || "--");
-    setText("botError", d.error || "None");
+    setText(
+        "sessionStatus",
+        data.session_status || "--"
+    );
+
+    setText(
+        "botError",
+        data.error || "None"
+    );
 }
 
 
 // =====================================
-// ACCOUNT
+// ACCOUNT INFORMATION
 // =====================================
 
-function updateAccount(d) {
-
-    const a = d.account || {};
-    const c = d.config || {};
+function updateAccount(data) {
+    const account = data.account || {};
+    const config = data.config || {};
 
     setText(
         "startingCapital",
-        money(c.initial_balance_inr || d.initial_balance || 10000)
+        money(config.initial_balance_inr ?? data.initial_balance ?? 10000)
     );
 
-    setText("equity", money(a.equity_inr));
-    setText("cash", money(a.cash_inr));
+    setText(
+        "equity",
+        money(account.equity_inr)
+    );
 
-    setPNL("totalPnl", a.total_pnl_inr);
-    setPNL("realisedPnl", a.realised_pnl_inr);
-    setPNL("unrealisedPnl", a.unrealised_pnl_inr);
+    setText(
+        "cash",
+        money(account.cash_inr)
+    );
 
-    setText("fees", money(a.total_fees_inr));
+    setPNL(
+        "totalPnl",
+        account.total_pnl_inr
+    );
+
+    setPNL(
+        "realisedPnl",
+        account.realised_pnl_inr
+    );
+
+    setPNL(
+        "unrealisedPnl",
+        account.unrealised_pnl_inr
+    );
+
+    setText(
+        "fees",
+        money(account.total_fees_inr)
+    );
 }
 
 
@@ -125,15 +185,19 @@ function updateAccount(d) {
 // TRADING RULES
 // =====================================
 
-function updateRules(d) {
+function updateRules(data) {
+    const config = data.config || {};
+    const market = data.market || {};
 
-    const c = d.config || {};
-    const m = d.market || {};
+    const maxPositions =
+        config.max_open_positions ?? MAX_OPEN_POSITIONS;
 
-    setText("maxPositions", c.max_open_positions ?? 1);
+    setText("maxPositions", maxPositions);
 
     const btcTrend =
-        m.btc_trend || d.btc_trend || "DATA UNAVAILABLE";
+        market.btc_trend ||
+        data.btc_trend ||
+        "DATA UNAVAILABLE";
 
     setText("btcTrend", btcTrend);
 
@@ -142,31 +206,24 @@ function updateRules(d) {
     if (btc) {
         btc.classList.remove("positive", "negative");
 
-        if (btcTrend === "BEARISH") {
-            btc.classList.add("negative");
-        }
-
         if (btcTrend === "BULLISH") {
             btc.classList.add("positive");
+        }
+
+        if (btcTrend === "BEARISH") {
+            btc.classList.add("negative");
         }
     }
 
     const shield = el("shieldStatus");
 
     if (shield) {
-        const active = Boolean(c.profit_shield);
+        const active = Boolean(config.profit_shield);
 
         shield.textContent = active ? "ACTIVE" : "INACTIVE";
 
         shield.className =
             "badge " + (active ? "green" : "red");
-    }
-
-    const entryStatus = el("entryStatus");
-
-    if (entryStatus) {
-        entryStatus.textContent = "ENABLED";
-        entryStatus.className = "badge green";
     }
 }
 
@@ -175,63 +232,93 @@ function updateRules(d) {
 // OPEN POSITIONS
 // =====================================
 
-function updatePositions(d) {
+function updatePositions(data) {
+    const positions = Array.isArray(data.positions)
+        ? data.positions
+        : [];
 
-    const list = Array.isArray(d.positions) ? d.positions : [];
+    const maxPositions =
+        num(data.config?.max_open_positions) || MAX_OPEN_POSITIONS;
 
-    setText("positionCount", `${list.length} / 1`);
+    setText(
+        "positionCount",
+        positions.length + " / " + maxPositions
+    );
 
     const body = el("positionsBody");
 
     if (!body) return;
 
-    if (!list.length) {
+    if (positions.length === 0) {
         body.innerHTML =
             '<tr><td colspan="10">No Open Position</td></tr>';
+
         return;
     }
 
-    body.innerHTML = list.slice(0, 1).map(p => {
+    body.innerHTML = positions.map(function (position) {
+        const pnl = num(position.unrealised_pnl_inr);
+        const loss = num(position.loss_duration_seconds);
 
-        const pnl = num(p.unrealised_pnl_inr);
-        const loss = num(p.loss_duration_seconds);
+        const pnlClass = pnl >= 0 ? "positive" : "negative";
+
+        const lossClass = loss > 0 ? "negative" : "positive";
 
         return `
             <tr>
-                <td><strong>${escapeHTML(p.symbol)}</strong></td>
-
-                <td>${escapeHTML(p.strategy || "MOMENTUM")}</td>
-
-                <td>${money(p.entry_price_inr)}</td>
-
-                <td>${money(p.current_price_inr)}</td>
-
-                <td>${money(p.target_price_inr)}</td>
-
-                <td>${money(p.stop_loss_price_inr)}</td>
-
                 <td>
-                    ${num(p.trailing_stop_inr) > 0
-                        ? money(p.trailing_stop_inr)
-                        : "--"}
+                    <strong>${escapeHTML(position.symbol)}</strong>
                 </td>
 
                 <td>
-                    ${num(p.locked_profit_pct) > 0
-                        ? fixed(p.locked_profit_pct) + "%"
-                        : "Not locked"}
+                    ${escapeHTML(position.strategy || "MOMENTUM")}
                 </td>
 
-                <td class="${pnl >= 0 ? "positive" : "negative"}">
+                <td>
+                    ${money(position.entry_price_inr)}
+                </td>
+
+                <td>
+                    ${money(position.current_price_inr)}
+                </td>
+
+                <td>
+                    ${money(position.target_price_inr)}
+                </td>
+
+                <td>
+                    ${money(position.stop_loss_price_inr)}
+                </td>
+
+                <td>
+                    ${
+                        num(position.trailing_stop_inr) > 0
+                            ? money(position.trailing_stop_inr)
+                            : "--"
+                    }
+                </td>
+
+                <td>
+                    ${
+                        num(position.locked_profit_pct) > 0
+                            ? fixed(position.locked_profit_pct) + "%"
+                            : "Not locked"
+                    }
+                </td>
+
+                <td class="${pnlClass}">
                     ${money(pnl)}
                 </td>
 
-                <td class="${loss > 0 ? "negative" : "positive"}">
-                    ${loss > 0 ? duration(loss) : "00:00 / 30:00"}
+                <td class="${lossClass}">
+                    ${
+                        loss > 0
+                            ? duration(loss)
+                            : "00:00 / 30:00"
+                    }
                 </td>
             </tr>
         `;
-
     }).join("");
 }
 
@@ -240,13 +327,19 @@ function updatePositions(d) {
 // MOMENTUM STRATEGY
 // =====================================
 
-function updateStrategy(d) {
+function updateStrategy(data) {
+    const stats = data.strategy_stats || {};
+    const momentum = stats.momentum || {};
 
-    const s = (d.strategy_stats || {}).momentum || {};
+    setText(
+        "momentumTrades",
+        momentum.trades ?? 0
+    );
 
-    setText("momentumTrades", s.trades || 0);
-
-    setPNL("momentumPnl", s.realised_pnl_inr);
+    setPNL(
+        "momentumPnl",
+        momentum.realised_pnl_inr
+    );
 }
 
 
@@ -254,46 +347,72 @@ function updateStrategy(d) {
 // MARKET WATCHLIST
 // =====================================
 
-function updateWatchlist(d) {
-
-    const coins = Array.isArray(d.market_watchlist)
-        ? d.market_watchlist
-        : (Array.isArray(d.watchlist) ? d.watchlist : []);
+function updateWatchlist(data) {
+    const coins = Array.isArray(data.market_watchlist)
+        ? data.market_watchlist
+        : [];
 
     const bullish = coins
-        .filter(x => String(x.trend || "").toUpperCase().includes("BULL"))
+        .filter(function (coin) {
+            return String(coin.trend || "")
+                .toUpperCase()
+                .includes("BULL");
+        })
         .slice(0, 5);
 
     const bearish = coins
-        .filter(x => String(x.trend || "").toUpperCase().includes("BEAR"))
+        .filter(function (coin) {
+            return String(coin.trend || "")
+                .toUpperCase()
+                .includes("BEAR");
+        })
         .slice(0, 5);
 
-    function render(arr, bodyId, label, cls) {
 
+    function renderCoins(list, bodyId, label, className) {
         const body = el(bodyId);
 
         if (!body) return;
 
-        if (!arr.length) {
+        if (list.length === 0) {
             body.innerHTML =
                 `<tr><td colspan="3">No ${label} Coins</td></tr>`;
+
             return;
         }
 
-        body.innerHTML = arr.map(x => `
-            <tr>
-                <td><strong>${escapeHTML(x.symbol)}</strong></td>
+        body.innerHTML = list.map(function (coin) {
+            return `
+                <tr>
+                    <td>
+                        <strong>${escapeHTML(coin.symbol)}</strong>
+                    </td>
 
-                <td>${money(x.price_inr || x.price)}</td>
+                    <td>
+                        ${money(coin.price_inr ?? coin.price)}
+                    </td>
 
-                <td class="${cls}">${label}</td>
-            </tr>
-        `).join("");
+                    <td class="${className}">
+                        ${label}
+                    </td>
+                </tr>
+            `;
+        }).join("");
     }
 
-    render(bullish, "bullishCoinsBody", "BULLISH", "positive");
+    renderCoins(
+        bullish,
+        "bullishCoinsBody",
+        "BULLISH",
+        "positive"
+    );
 
-    render(bearish, "bearishCoinsBody", "BEARISH", "negative");
+    renderCoins(
+        bearish,
+        "bearishCoinsBody",
+        "BEARISH",
+        "negative"
+    );
 }
 
 
@@ -301,50 +420,63 @@ function updateWatchlist(d) {
 // RECENT TRADES
 // =====================================
 
-function updateTrades(d) {
-
+function updateTrades(data) {
     const body = el("tradesBody");
 
     if (!body) return;
 
-    const trades = Array.isArray(d.trades) ? [...d.trades] : [];
+    const trades = Array.isArray(data.trades)
+        ? [...data.trades].reverse().slice(0, 30)
+        : [];
 
-    trades.reverse();
-
-    const recent = trades.slice(0, 30);
-
-    if (!recent.length) {
+    if (trades.length === 0) {
         body.innerHTML =
             '<tr><td colspan="8">No Trades Yet</td></tr>';
+
         return;
     }
 
-    body.innerHTML = recent.map(t => {
+    body.innerHTML = trades.map(function (trade) {
+        const pnl = num(trade.net_pnl_inr);
 
-        const pnl = num(t.net_pnl_inr);
+        const pnlClass =
+            pnl >= 0 ? "positive" : "negative";
 
         return `
             <tr>
-                <td>${formatTime(t.time)}</td>
+                <td>
+                    ${formatTime(trade.time)}
+                </td>
 
-                <td><strong>${escapeHTML(t.symbol)}</strong></td>
+                <td>
+                    <strong>${escapeHTML(trade.symbol)}</strong>
+                </td>
 
-                <td>${escapeHTML(t.strategy || "MOMENTUM")}</td>
+                <td>
+                    ${escapeHTML(trade.strategy || "MOMENTUM")}
+                </td>
 
-                <td>${escapeHTML(t.side || "LONG")}</td>
+                <td>
+                    ${escapeHTML(trade.side || "LONG")}
+                </td>
 
-                <td>${money(t.entry_price_inr)}</td>
+                <td>
+                    ${money(trade.entry_price_inr)}
+                </td>
 
-                <td>${money(t.exit_price_inr)}</td>
+                <td>
+                    ${money(trade.exit_price_inr)}
+                </td>
 
-                <td class="${pnl >= 0 ? "positive" : "negative"}">
+                <td class="${pnlClass}">
                     ${money(pnl)}
                 </td>
 
-                <td>${escapeHTML(t.reason || "--")}</td>
+                <td>
+                    ${escapeHTML(trade.reason || "--")}
+                </td>
             </tr>
         `;
-
     }).join("");
 }
 
@@ -353,91 +485,127 @@ function updateTrades(d) {
 // BOT INFORMATION
 // =====================================
 
-function updateInfo(d) {
-
-    setText("lastUpdate", formatTime(d.updated_at));
-
-    setText("lastScan", formatTime(d.last_scan));
-
-    const t = d.updated_at
-        ? new Date(d.updated_at).getTime()
-        : 0;
-
-    const age = t
-        ? Math.max(0, Math.floor((Date.now() - t) / 1000))
-        : null;
+function updateInfo(data) {
+    setText(
+        "lastUpdate",
+        formatTime(data.updated_at)
+    );
 
     setText(
-        "marketFreshness",
-        age === null
-            ? "No data"
-            : age <= 10
-                ? `JSON updated ${age}s ago`
-                : `STALE: ${age}s old`
+        "lastScan",
+        formatTime(data.last_scan)
     );
+
+    if (!data.updated_at) {
+        setText("marketFreshness", "No data");
+        return;
+    }
+
+    const timestamp = new Date(data.updated_at).getTime();
+
+    if (!Number.isFinite(timestamp)) {
+        setText("marketFreshness", "Invalid timestamp");
+        return;
+    }
+
+    const age = Math.max(
+        0,
+        Math.floor((Date.now() - timestamp) / 1000)
+    );
+
+    if (age <= 10) {
+        setText(
+            "marketFreshness",
+            "JSON updated " + age + "s ago"
+        );
+    } else {
+        setText(
+            "marketFreshness",
+            "STALE: " + age + "s old"
+        );
+    }
 }
 
 
 // =====================================
-// RENDER DASHBOARD
+// RENDER ALL DASHBOARD DATA
 // =====================================
 
-function renderDashboard(d) {
+function renderDashboard(data) {
+    updateStatus(data);
 
-    updateStatus(d);
+    updateAccount(data);
 
-    updateAccount(d);
+    updateRules(data);
 
-    updateRules(d);
+    updatePositions(data);
 
-    updatePositions(d);
+    updateStrategy(data);
 
-    updateStrategy(d);
+    updateWatchlist(data);
 
-    updateWatchlist(d);
+    updateTrades(data);
 
-    updateTrades(d);
-
-    updateInfo(d);
+    updateInfo(data);
 }
 
 
 // =====================================
-// LOAD JSON DATA
+// LOAD JSON
 // =====================================
 
 async function loadDashboard() {
+    if (isLoading) return;
+
+    isLoading = true;
 
     try {
-
         const response = await fetch(
             DATA_URL + "?t=" + Date.now(),
-            { cache: "no-store" }
+            {
+                method: "GET",
+                cache: "no-store"
+            }
         );
 
         if (!response.ok) {
-            throw new Error("HTTP " + response.status);
+            throw new Error("HTTP Error: " + response.status);
         }
 
         const data = await response.json();
 
+        if (!data || typeof data !== "object") {
+            throw new Error("Invalid JSON data");
+        }
+
         renderDashboard(data);
 
-    } catch (err) {
+    } catch (error) {
+        console.error("Dashboard Error:", error);
 
-        console.error("Dashboard fetch error:", err);
+        setText(
+            "botStatus",
+            "DATA CONNECTION ERROR"
+        );
 
-        setText("botStatus", "DATA CONNECTION ERROR");
+        setText(
+            "botError",
+            error.message || "Connection Error"
+        );
 
-        setText("botError", err.message || "Connection Error");
-
-        setText("marketFreshness", "Connection error");
+        setText(
+            "marketFreshness",
+            "Connection Error"
+        );
 
         const dot = el("statusDot");
 
         if (dot) {
             dot.className = "dot offline";
         }
+
+    } finally {
+        isLoading = false;
     }
 }
 
@@ -448,4 +616,7 @@ async function loadDashboard() {
 
 loadDashboard();
 
-setInterval(loadDashboard, REFRESH_INTERVAL);
+setInterval(
+    loadDashboard,
+    REFRESH_INTERVAL
+);
