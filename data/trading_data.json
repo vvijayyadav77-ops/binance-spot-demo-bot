@@ -14,11 +14,11 @@
     }
   },
   "session_status": "RUNNING",
-  "bot_status": "INR RATE UNAVAILABLE",
+  "bot_status": "RUNNING",
   "last_update": "2026-12-18 04:17:57",
   "last_scan": "2026-12-18 04:16:57",
-  "inr_rate": null,
-  "inr_rate_status": "UNAVAILABLE",
+  "inr_rate": 92.09,
+  "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "UNKNOWN",
   "watchlist": {
     "bullish": [
@@ -268,5 +268,6 @@
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
     "trading_side": "LONG ONLY"
-  }
+  },
+  "inr_rate_date": "2026-12-17"
 }
