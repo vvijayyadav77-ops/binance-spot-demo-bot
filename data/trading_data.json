@@ -15,27 +15,13 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 05:09:05",
-  "last_scan": "2026-12-18 05:08:05",
+  "last_update": "2026-12-18 05:10:41",
+  "last_scan": "2026-12-18 05:10:25",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
   "watchlist": {
-    "bullish": [
-      {
-        "symbol": "FLOKIUSDT",
-        "price_usdt": 1.526e-05,
-        "ema9": 1.5271974897905496e-05,
-        "ema21": 1.5246857531173166e-05,
-        "rsi": 61.29032258064511,
-        "macd": 2.4918247588024865e-08,
-        "signal": 1.4027942921042136e-08,
-        "volume_confirmed": true,
-        "bullish": true,
-        "bearish": false,
-        "volume_24h": 2719613.87230178
-      }
-    ],
+    "bullish": [],
     "bearish": [
       {
         "symbol": "MSTRBUSDT",
@@ -48,7 +34,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12609042.68611
+        "volume_24h": 12620385.74505
       },
       {
         "symbol": "币安人生USDT",
@@ -61,7 +47,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4109101.43451
+        "volume_24h": 4108686.09737
       },
       {
         "symbol": "UNIUSDT",
@@ -74,7 +60,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14754638.85795
+        "volume_24h": 14830818.60632
       },
       {
         "symbol": "INJUSDT",
@@ -87,7 +73,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4361477.85593
+        "volume_24h": 4389610.90252
       },
       {
         "symbol": "LINKUSDT",
@@ -100,7 +86,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14387811.2147
+        "volume_24h": 14421430.56944
       }
     ]
   },
@@ -128,21 +114,7 @@
     "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
     "fx_error": null,
     "watchlist": {
-      "bullish": [
-        {
-          "symbol": "FLOKIUSDT",
-          "price_usdt": 1.526e-05,
-          "ema9": 1.5271974897905496e-05,
-          "ema21": 1.5246857531173166e-05,
-          "rsi": 61.29032258064511,
-          "macd": 2.4918247588024865e-08,
-          "signal": 1.4027942921042136e-08,
-          "volume_confirmed": true,
-          "bullish": true,
-          "bearish": false,
-          "volume_24h": 2719613.87230178
-        }
-      ],
+      "bullish": [],
       "bearish": [
         {
           "symbol": "MSTRBUSDT",
@@ -155,7 +127,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12609042.68611
+          "volume_24h": 12620385.74505
         },
         {
           "symbol": "币安人生USDT",
@@ -168,7 +140,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4109101.43451
+          "volume_24h": 4108686.09737
         },
         {
           "symbol": "UNIUSDT",
@@ -181,7 +153,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14754638.85795
+          "volume_24h": 14830818.60632
         },
         {
           "symbol": "INJUSDT",
@@ -194,7 +166,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4361477.85593
+          "volume_24h": 4389610.90252
         },
         {
           "symbol": "LINKUSDT",
@@ -207,13 +179,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14387811.2147
+          "volume_24h": 14421430.56944
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:09:05",
+    "last_update": "2026-12-18 05:10:41",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
