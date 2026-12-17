@@ -14,14 +14,207 @@
     }
   },
   "session_status": "RUNNING",
-  "bot_status": "RUNNING",
-  "last_update": null,
-  "last_scan": null,
+  "bot_status": "INR RATE UNAVAILABLE",
+  "last_update": "2026-12-18 04:15:10",
+  "last_scan": "2026-12-18 04:14:33",
   "inr_rate": null,
   "inr_rate_status": "UNAVAILABLE",
   "btc_market": "UNKNOWN",
   "watchlist": {
-    "bullish": [],
-    "bearish": []
+    "bullish": [
+      {
+        "symbol": "RWUSDUSDT",
+        "price_usdt": 1.0003,
+        "ema9": 1.0002136042641725,
+        "ema21": 1.0001886208420834,
+        "rsi": 57.14285714285714,
+        "macd": 1.711736707643574e-05,
+        "signal": 3.628297919257036e-07,
+        "volume_confirmed": true,
+        "bullish": true,
+        "bearish": false,
+        "volume_24h": 15977316.4016
+      }
+    ],
+    "bearish": [
+      {
+        "symbol": "FETUSDT",
+        "price_usdt": 0.0903,
+        "ema9": 0.09092032009289826,
+        "ema21": 0.09157596788678216,
+        "rsi": 12.499999999999943,
+        "macd": -0.0005713701409815891,
+        "signal": -0.0003345937075344935,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 6564043.38262
+      },
+      {
+        "symbol": "MSTRBUSDT",
+        "price_usdt": 57.77,
+        "ema9": 58.017345274718735,
+        "ema21": 58.25205037678171,
+        "rsi": 16.176470588235304,
+        "macd": -0.22776615452703197,
+        "signal": -0.16019727462936428,
+        "volume_confirmed": true,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 12580000.96434
+      },
+      {
+        "symbol": "NVDABUSDT",
+        "price_usdt": 135.19,
+        "ema9": 135.75904782174993,
+        "ema21": 136.40593343239914,
+        "rsi": 16.46586345381516,
+        "macd": -0.5917309555285328,
+        "signal": -0.44449064696376117,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 56175470.95202
+      },
+      {
+        "symbol": "SOLUSDT",
+        "price_usdt": 57.36,
+        "ema9": 57.503062729199335,
+        "ema21": 57.676243466368376,
+        "rsi": 17.307692307692292,
+        "macd": -0.15719712190425383,
+        "signal": -0.09071525758885413,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 154134866.36728
+      },
+      {
+        "symbol": "RENDERUSDT",
+        "price_usdt": 1.051,
+        "ema9": 1.0528443803781773,
+        "ema21": 1.0561740388195582,
+        "rsi": 20.0,
+        "macd": -0.0030749533436800203,
+        "signal": -0.0021231479576858682,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 2716054.12749
+      }
+    ]
+  },
+  "dashboard": {
+    "capital_inr": 10000.0,
+    "cash_inr": 10000.0,
+    "equity_inr": 10000.0,
+    "realised_pnl_inr": 0.0,
+    "unrealised_pnl_inr": 0.0,
+    "total_fees_inr": 0.0,
+    "open_positions": 0,
+    "positions": [],
+    "trades": [],
+    "strategy_stats": {
+      "momentum": {
+        "buys": 0,
+        "wins": 0,
+        "losses": 0,
+        "pnl_inr": 0.0
+      }
+    },
+    "btc_market": "UNKNOWN",
+    "inr_rate": null,
+    "inr_rate_status": "UNAVAILABLE",
+    "watchlist": {
+      "bullish": [
+        {
+          "symbol": "RWUSDUSDT",
+          "price_usdt": 1.0003,
+          "ema9": 1.0002136042641725,
+          "ema21": 1.0001886208420834,
+          "rsi": 57.14285714285714,
+          "macd": 1.711736707643574e-05,
+          "signal": 3.628297919257036e-07,
+          "volume_confirmed": true,
+          "bullish": true,
+          "bearish": false,
+          "volume_24h": 15977316.4016
+        }
+      ],
+      "bearish": [
+        {
+          "symbol": "FETUSDT",
+          "price_usdt": 0.0903,
+          "ema9": 0.09092032009289826,
+          "ema21": 0.09157596788678216,
+          "rsi": 12.499999999999943,
+          "macd": -0.0005713701409815891,
+          "signal": -0.0003345937075344935,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 6564043.38262
+        },
+        {
+          "symbol": "MSTRBUSDT",
+          "price_usdt": 57.77,
+          "ema9": 58.017345274718735,
+          "ema21": 58.25205037678171,
+          "rsi": 16.176470588235304,
+          "macd": -0.22776615452703197,
+          "signal": -0.16019727462936428,
+          "volume_confirmed": true,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 12580000.96434
+        },
+        {
+          "symbol": "NVDABUSDT",
+          "price_usdt": 135.19,
+          "ema9": 135.75904782174993,
+          "ema21": 136.40593343239914,
+          "rsi": 16.46586345381516,
+          "macd": -0.5917309555285328,
+          "signal": -0.44449064696376117,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 56175470.95202
+        },
+        {
+          "symbol": "SOLUSDT",
+          "price_usdt": 57.36,
+          "ema9": 57.503062729199335,
+          "ema21": 57.676243466368376,
+          "rsi": 17.307692307692292,
+          "macd": -0.15719712190425383,
+          "signal": -0.09071525758885413,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 154134866.36728
+        },
+        {
+          "symbol": "RENDERUSDT",
+          "price_usdt": 1.051,
+          "ema9": 1.0528443803781773,
+          "ema21": 1.0561740388195582,
+          "rsi": 20.0,
+          "macd": -0.0030749533436800203,
+          "signal": -0.0021231479576858682,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 2716054.12749
+        }
+      ]
+    },
+    "bot_status": "INR RATE UNAVAILABLE",
+    "session_status": "RUNNING",
+    "last_update": "2026-12-18 04:15:10",
+    "paper_trading": true,
+    "real_orders_enabled": false,
+    "strategy": "MOMENTUM ONLY",
+    "trading_side": "LONG ONLY"
   }
 }
