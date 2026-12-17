@@ -164,10 +164,35 @@
       "reason": "Profit Shield Trailing Stop"
     }
   ],
-  "cash_inr": 10258.513999927383,
+  "cash_inr": 1025.8513999927382,
   "realised_pnl_inr": 258.51399992326293,
-  "total_fees_inr": 115.73958785665488,
-  "positions": [],
+  "total_fees_inr": 124.97225045658952,
+  "positions": [
+    {
+      "symbol": "FFUSDT",
+      "strategy": "MOMENTUM",
+      "side": "LONG",
+      "entry_time": "2026-12-17T11:34:11.640786+00:00",
+      "entry_timestamp": 1797507251.6407897,
+      "entry_price_usdt": 0.04581,
+      "entry_price_inr": 4.1229,
+      "current_price_usdt": 0.0457,
+      "current_price_inr": 4.113,
+      "quantity": 2237.1219135401566,
+      "invested_inr": 9223.42993733,
+      "entry_fee_inr": 9.2326626,
+      "target_price_inr": 4.3084305,
+      "stop_loss_price_inr": 4.0610565,
+      "trailing_stop_inr": 0,
+      "best_price_usdt": 0.04597,
+      "loss_since_ts": 1797507279.6411047,
+      "loss_duration_seconds": 18,
+      "profit_shield_active": false,
+      "locked_profit_pct": 0.0,
+      "unrealised_pnl_inr": -40.58145197,
+      "holding_duration_seconds": 46
+    }
+  ],
   "peak_equity_inr": 10447.48291842,
   "market_watchlist": [
     {
@@ -240,18 +265,18 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T11:32:16.349449+00:00",
+  "last_scan": "2026-12-17T11:34:11.640742+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T11:33:15.922039+00:00",
+  "updated_at": "2026-12-17T11:34:57.870511+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
-    "cash_inr": 10258.51399993,
-    "equity_inr": 10258.51399993,
-    "total_pnl_inr": 258.51399993,
+    "cash_inr": 1025.85139999,
+    "equity_inr": 10227.13383038,
+    "total_pnl_inr": 227.13383038,
     "realised_pnl_inr": 258.51399992,
-    "unrealised_pnl_inr": 0.0,
-    "total_fees_inr": 115.73958786,
+    "unrealised_pnl_inr": -40.58145197,
+    "total_fees_inr": 124.97225046,
     "peak_equity_inr": 10447.48291842
   },
   "config": {
