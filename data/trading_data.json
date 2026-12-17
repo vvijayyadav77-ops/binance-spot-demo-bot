@@ -104,8 +104,8 @@
       "entry_timestamp": 1797490330.4570456,
       "entry_price_usdt": 3.973,
       "entry_price_inr": 357.57,
-      "current_price_usdt": 3.975,
-      "current_price_inr": 357.75,
+      "current_price_usdt": 3.98,
+      "current_price_inr": 358.2,
       "quantity": 8.381575635539894,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -114,11 +114,11 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 3.982,
       "loss_since_ts": 1797492257.7155645,
-      "loss_duration_seconds": 862,
+      "loss_duration_seconds": 958,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -4.48982507,
-      "holding_duration_seconds": 2789
+      "unrealised_pnl_inr": -0.72188774,
+      "holding_duration_seconds": 2886
     }
   ],
   "peak_equity_inr": 10257.76337026,
@@ -137,8 +137,8 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 30.078,
-      "price_inr": 30.078,
+      "price": 30.096,
+      "price_inr": 30.096,
       "trend": "BULLISH"
     },
     {
@@ -193,17 +193,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T07:37:40.731187+00:00",
+  "last_scan": "2026-12-17T07:40:03.412215+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T07:38:39.964684+00:00",
+  "updated_at": "2026-12-17T07:40:16.465980+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7253.18916349,
-    "equity_inr": 10251.69784711,
-    "total_pnl_inr": 251.69784711,
+    "equity_inr": 10255.46955614,
+    "total_pnl_inr": 255.46955614,
     "realised_pnl_inr": 253.18916349,
-    "unrealised_pnl_inr": -4.48982507,
+    "unrealised_pnl_inr": -0.72188774,
     "total_fees_inr": 45.27446363,
     "peak_equity_inr": 10257.76337026
   },
