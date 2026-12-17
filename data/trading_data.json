@@ -140,24 +140,24 @@
       "entry_timestamp": 1797501067.2507195,
       "entry_price_usdt": 0.4158,
       "entry_price_inr": 37.422,
-      "current_price_usdt": 0.4248,
-      "current_price_inr": 38.232,
+      "current_price_usdt": 0.4255,
+      "current_price_inr": 38.295,
       "quantity": 245.96687538327637,
       "invested_inr": 9204.57241059,
       "entry_fee_inr": 9.2137862,
       "target_price_inr": 39.10599,
       "stop_loss_price_inr": 36.86067,
-      "trailing_stop_inr": 37.98099,
-      "best_price_usdt": 0.4252,
+      "trailing_stop_inr": 38.0256525,
+      "best_price_usdt": 0.4257,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
       "locked_profit_pct": 1.0,
-      "unrealised_pnl_inr": 180.61557728,
-      "holding_duration_seconds": 2662
+      "unrealised_pnl_inr": 196.09599452,
+      "holding_duration_seconds": 2684
     }
   ],
-  "peak_equity_inr": 10436.41440903,
+  "peak_equity_inr": 10447.48291842,
   "market_watchlist": [
     {
       "symbol": "ADAUSDT",
@@ -231,17 +231,17 @@
   "btc_trend": "BULLISH",
   "last_scan": "2026-12-17T10:34:53.279213+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T10:35:29.736147+00:00",
+  "updated_at": "2026-12-17T10:35:51.922000+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 1023.75402187,
-    "equity_inr": 10427.55960152,
-    "total_pnl_inr": 427.55960152,
+    "equity_inr": 10443.05551467,
+    "total_pnl_inr": 443.05551467,
     "realised_pnl_inr": 237.54021866,
-    "unrealised_pnl_inr": 180.61557728,
+    "unrealised_pnl_inr": 196.09599452,
     "total_fees_inr": 69.48159422,
-    "peak_equity_inr": 10436.41440903
+    "peak_equity_inr": 10447.48291842
   },
   "config": {
     "initial_balance_inr": 10000.0,
