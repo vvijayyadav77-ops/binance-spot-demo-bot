@@ -200,35 +200,35 @@
       "entry_timestamp": 1797511143.4429028,
       "entry_price_usdt": 0.2077,
       "entry_price_inr": 18.693,
-      "current_price_usdt": 0.2108,
-      "current_price_inr": 18.972,
+      "current_price_usdt": 0.211,
+      "current_price_inr": 18.99,
       "quantity": 479.61421496050343,
       "invested_inr": 8965.42852026,
       "entry_fee_inr": 8.97440292,
       "target_price_inr": 19.534185,
       "stop_loss_price_inr": 18.412605,
-      "trailing_stop_inr": 18.87714,
-      "best_price_usdt": 0.2108,
+      "trailing_stop_inr": 18.921915,
+      "best_price_usdt": 0.2113,
       "loss_since_ts": null,
       "loss_duration_seconds": 0,
       "profit_shield_active": true,
-      "locked_profit_pct": 0.98507463,
-      "unrealised_pnl_inr": 115.73872217,
-      "holding_duration_seconds": 1859,
+      "locked_profit_pct": 1.22460279,
+      "unrealised_pnl_inr": 124.36314498,
+      "holding_duration_seconds": 1928,
       "original_quantity": 479.61421496050343,
       "original_invested_inr": 8965.42852026,
       "partial_exit_05_done": false,
       "partial_exit_075_done": false,
       "final_stop_done": false,
-      "trailing_stop_usdt": 0.209746
+      "trailing_stop_usdt": 0.2102435
     }
   ],
   "peak_equity_inr": 10447.48291842,
   "market_watchlist": [
     {
       "symbol": "ADAUSDT",
-      "price": 11.682,
-      "price_inr": 11.682,
+      "price": 11.673,
+      "price_inr": 11.673,
       "trend": "BULLISH"
     },
     {
@@ -239,50 +239,50 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12216.6,
-      "price_inr": 12216.6,
+      "price": 12223.8,
+      "price_inr": 12223.8,
       "trend": "BULLISH"
     },
     {
       "symbol": "APTUSDT",
-      "price": 30.447,
-      "price_inr": 30.447,
+      "price": 30.555,
+      "price_inr": 30.555,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 9.315,
-      "price_inr": 9.315,
+      "price": 9.306,
+      "price_inr": 9.306,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8262.0,
-      "price_inr": 8262.0,
+      "price": 8267.4,
+      "price_inr": 8267.4,
       "trend": "BEARISH"
     },
     {
       "symbol": "AEROUSDT",
-      "price": 30.213,
-      "price_inr": 30.213,
-      "trend": "BEARISH"
-    },
-    {
-      "symbol": "ARKUSDT",
-      "price": 12.447,
-      "price_inr": 12.447,
+      "price": 30.276,
+      "price_inr": 30.276,
       "trend": "BEARISH"
     },
     {
       "symbol": "BARDUSDT",
-      "price": 6.921,
-      "price_inr": 6.921,
+      "price": 6.948,
+      "price_inr": 6.948,
+      "trend": "BEARISH"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "price": 39267.0,
+      "price_inr": 39267.0,
       "trend": "BEARISH"
     },
     {
       "symbol": "BNCBUSDT",
-      "price": 222.3,
-      "price_inr": 222.3,
+      "price": 221.4,
+      "price_inr": 221.4,
       "trend": "BEARISH"
     }
   ],
@@ -295,17 +295,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "SIDEWAYS",
-  "last_scan": "2026-12-17T13:09:03.567419+00:00",
+  "last_scan": "2026-12-17T13:10:58.002975+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T13:10:03.133086+00:00",
+  "updated_at": "2026-12-17T13:11:12.114534+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 997.15588035,
-    "equity_inr": 10096.39676658,
-    "total_pnl_inr": 96.39676658,
+    "equity_inr": 10105.02982245,
+    "total_pnl_inr": 105.02982245,
     "realised_pnl_inr": -28.44119647,
-    "unrealised_pnl_inr": 115.73872217,
+    "unrealised_pnl_inr": 124.36314498,
     "total_fees_inr": 160.92607753,
     "peak_equity_inr": 10447.48291842
   },
