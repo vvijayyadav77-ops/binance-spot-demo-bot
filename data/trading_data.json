@@ -92,8 +92,8 @@
       "entry_timestamp": 1797462073.6990688,
       "entry_price_usdt": 0.3903,
       "entry_price_inr": 35.127,
-      "current_price_usdt": 0.3924,
-      "current_price_inr": 35.316,
+      "current_price_usdt": 0.3927,
+      "current_price_inr": 35.343,
       "quantity": 85.31898539584935,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -105,15 +105,15 @@
       "loss_duration_seconds": 0,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": 10.11216295
+      "unrealised_pnl_inr": 12.41347194
     }
   ],
   "peak_equity_inr": 10248.05835015,
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8096.4,
-      "price_inr": 8096.4,
+      "price": 8092.8,
+      "price_inr": 8092.8,
       "trend": "BULLISH"
     },
     {
@@ -130,8 +130,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12077.1,
-      "price_inr": 12077.1,
+      "price": 12067.2,
+      "price_inr": 12067.2,
       "trend": "BULLISH"
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "symbol": "ARKUSDT",
-      "price": 12.276,
-      "price_inr": 12.276,
+      "price": 12.321,
+      "price_inr": 12.321,
       "trend": "BEARISH"
     },
     {
@@ -166,8 +166,8 @@
     },
     {
       "symbol": "CFXUSDT",
-      "price": 2.88,
-      "price_inr": 2.88,
+      "price": 2.8791,
+      "price_inr": 2.8791,
       "trend": "BEARISH"
     }
   ],
@@ -180,17 +180,17 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BULLISH",
-  "last_scan": "2026-12-17T04:40:33.393820+00:00",
+  "last_scan": "2026-12-17T04:42:41.668604+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T04:41:32.644970+00:00",
+  "updated_at": "2026-12-17T04:43:36.379438+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
     "cash_inr": 7217.76260162,
-    "equity_inr": 10230.88788986,
-    "total_pnl_inr": 230.88788986,
+    "equity_inr": 10233.19150246,
+    "total_pnl_inr": 233.19150246,
     "realised_pnl_inr": 217.76260162,
-    "unrealised_pnl_inr": 10.11216295,
+    "unrealised_pnl_inr": 12.41347194,
     "total_fees_inr": 39.2359986,
     "peak_equity_inr": 10248.05835015
   },
