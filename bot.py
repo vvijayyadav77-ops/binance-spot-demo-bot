@@ -1,11 +1,10 @@
 import json
-import os
 import time
 import urllib.parse
 import urllib.request
 
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
 
@@ -20,19 +19,24 @@ from zoneinfo import ZoneInfo
 
 BASE_URL = "https://data-api.binance.vision"
 
+FX_URL = "https://api.frankfurter.dev/v2/rate/USD/INR"
+
 DATA_FILE = Path("data/trading_data.json")
 
 INITIAL_BALANCE_INR = 10000.0
 
 POSITION_FRACTION = 0.90
+
 MAX_OPEN_POSITIONS = 1
 
 INTERVAL = "5m"
 
 CHECK_INTERVAL = 1
+
 SCAN_INTERVAL = 60
 
 MAX_COINS = 100
+
 MIN_24H_VOLUME = 1000000
 
 FEE_RATE = 0.001
@@ -44,11 +48,14 @@ STOP_2_PCT = -0.0075
 STOP_3_PCT = -0.010
 
 TRAILING_ACTIVATION = 0.01
+
 TRAILING_DISTANCE = 0.005
 
 MAX_HOLD_SECONDS = 2 * 60 * 60
 
-FX_REFRESH_SECONDS = 60
+FX_REFRESH_SECONDS = 6 * 60 * 60
+
+FX_MAX_AGE_SECONDS = 48 * 60 * 60
 
 IST = ZoneInfo("Asia/Kolkata")
 
@@ -58,10 +65,16 @@ IST = ZoneInfo("Asia/Kolkata")
 state = {}
 
 last_scan_time = 0
+
 last_fx_time = 0
 
 usdt_inr_rate = None
+
 fx_error = None
+
+fx_rate_date = None
+
+fx_fetch_timestamp = None
 
 watchlist = {
     "bullish": [],
@@ -129,77 +142,119 @@ def load_data():
 
                 state = json.load(f)
 
-        except Exception:
+        except Exception as e:
+
+            print("DATA FILE ERROR:", e)
 
             state = {}
 
     if not state:
 
-        state = {
-            "initial_balance_inr": INITIAL_BALANCE_INR,
-            "cash_inr": INITIAL_BALANCE_INR,
-            "realised_pnl_inr": 0.0,
-            "total_fees_inr": 0.0,
-            "positions": [],
-            "trades": [],
-            "strategy_stats": {
-                "momentum": {
-                    "buys": 0,
-                    "wins": 0,
-                    "losses": 0,
-                    "pnl_inr": 0.0
-                }
-            },
-            "session_status": "RUNNING",
-            "bot_status": "STARTING",
-            "last_update": None,
-            "last_scan": None,
-            "inr_rate": None,
-            "inr_rate_status": "UNAVAILABLE",
-            "btc_market": "UNKNOWN",
-            "watchlist": watchlist
-        }
+        state = {}
 
-    state.setdefault("positions", [])
-    state.setdefault("trades", [])
-    state.setdefault("cash_inr", INITIAL_BALANCE_INR)
-    state.setdefault("realised_pnl_inr", 0.0)
-    state.setdefault("total_fees_inr", 0.0)
+    state.setdefault(
+        "initial_balance_inr",
+        INITIAL_BALANCE_INR
+    )
+
+    state.setdefault(
+        "cash_inr",
+        INITIAL_BALANCE_INR
+    )
+
+    state.setdefault(
+        "realised_pnl_inr",
+        0.0
+    )
+
+    state.setdefault(
+        "total_fees_inr",
+        0.0
+    )
+
+    state.setdefault(
+        "positions",
+        []
+    )
+
+    state.setdefault(
+        "trades",
+        []
+    )
 
     state.setdefault(
         "strategy_stats",
+        {}
+    )
+
+    state["strategy_stats"].setdefault(
+        "momentum",
         {
-            "momentum": {
-                "buys": 0,
-                "wins": 0,
-                "losses": 0,
-                "pnl_inr": 0.0
-            }
+            "buys": 0,
+            "wins": 0,
+            "losses": 0,
+            "pnl_inr": 0.0
         }
     )
 
-    # Remove old strategy statistics if present.
-    state["strategy_stats"].pop("bearish", None)
-    state["strategy_stats"].pop("reversal", None)
+    state["strategy_stats"].pop(
+        "bearish",
+        None
+    )
+
+    state["strategy_stats"].pop(
+        "reversal",
+        None
+    )
+
+    state.setdefault(
+        "session_status",
+        "RUNNING"
+    )
+
+    state.setdefault(
+        "bot_status",
+        "STARTING"
+    )
+
+    state.setdefault(
+        "last_update",
+        None
+    )
+
+    state.setdefault(
+        "last_scan",
+        None
+    )
+
+    state.setdefault(
+        "inr_rate",
+        None
+    )
+
+    state.setdefault(
+        "inr_rate_status",
+        "UNAVAILABLE"
+    )
+
+    state.setdefault(
+        "btc_market",
+        "UNKNOWN"
+    )
+
+    state.setdefault(
+        "watchlist",
+        watchlist
+    )
 
     save_data()
 
 
 # =========================================================
-# BINANCE API
+# GENERIC HTTP REQUEST
 # =========================================================
 
-def api_get(endpoint, params=None):
-
-    if params is None:
-        params = {}
-
-    query = urllib.parse.urlencode(params)
-
-    url = BASE_URL + endpoint
-
-    if query:
-        url += "?" + query
+def http_get(url):
 
     request = urllib.request.Request(
         url,
@@ -220,7 +275,28 @@ def api_get(endpoint, params=None):
 
 
 # =========================================================
-# BINANCE SPOT INR CONVERSION
+# BINANCE SPOT API
+# =========================================================
+
+def api_get(endpoint, params=None):
+
+    if params is None:
+
+        params = {}
+
+    query = urllib.parse.urlencode(params)
+
+    url = BASE_URL + endpoint
+
+    if query:
+
+        url += "?" + query
+
+    return http_get(url)
+
+
+# =========================================================
+# INR CONVERSION - FRANKFURTER
 # =========================================================
 
 def refresh_inr_rate():
@@ -228,69 +304,67 @@ def refresh_inr_rate():
     global usdt_inr_rate
     global last_fx_time
     global fx_error
+    global fx_rate_date
+    global fx_fetch_timestamp
 
-    if unix_time() - last_fx_time < FX_REFRESH_SECONDS:
+    if (
+        usdt_inr_rate is not None
+        and unix_time() - last_fx_time < FX_REFRESH_SECONDS
+    ):
 
-        return usdt_inr_rate is not None
-
-    last_fx_time = unix_time()
+        return True
 
     try:
 
-        # Check whether USDTINR is an active Binance Spot pair.
+        data = http_get(FX_URL)
 
-        exchange_info = api_get(
-            "/api/v3/exchangeInfo",
-            {
-                "symbol": "USDTINR"
-            }
-        )
-
-        symbols = exchange_info.get("symbols", [])
-
-        valid_pair = False
-
-        for item in symbols:
-
-            if (
-                item.get("symbol") == "USDTINR"
-                and item.get("status") == "TRADING"
-                and item.get("baseAsset") == "USDT"
-                and item.get("quoteAsset") == "INR"
-            ):
-
-                valid_pair = True
-                break
-
-        if not valid_pair:
-
-            raise RuntimeError(
-                "USDTINR is not an active Binance Spot pair"
-            )
-
-        ticker = api_get(
-            "/api/v3/ticker/price",
-            {
-                "symbol": "USDTINR"
-            }
-        )
-
-        rate = float(ticker["price"])
+        rate = float(data["rate"])
 
         if rate <= 0:
 
-            raise RuntimeError("Invalid USDTINR price")
+            raise RuntimeError(
+                "Invalid USD/INR reference rate"
+            )
+
+        if data.get("base") != "USD":
+
+            raise RuntimeError(
+                "Unexpected FX base currency"
+            )
+
+        if data.get("quote") != "INR":
+
+            raise RuntimeError(
+                "Unexpected FX quote currency"
+            )
 
         usdt_inr_rate = rate
+
+        fx_rate_date = data.get("date")
+
+        fx_fetch_timestamp = timestamp_ist()
+
+        last_fx_time = unix_time()
 
         fx_error = None
 
         state["inr_rate"] = rate
-        state["inr_rate_status"] = "BINANCE SPOT LIVE"
+
+        state["inr_rate_date"] = fx_rate_date
+
+        state["inr_rate_status"] = (
+            "FRANKFURTER USD/INR REFERENCE"
+        )
 
         print(
-            f"BINANCE SPOT USDT/INR: ₹{rate:.4f}"
+            f"USD/INR REFERENCE RATE: ₹{rate:.4f}"
         )
+
+        print(
+            f"FX RATE DATE: {fx_rate_date}"
+        )
+
+        save_data()
 
         return True
 
@@ -298,16 +372,33 @@ def refresh_inr_rate():
 
         fx_error = str(e)
 
-        usdt_inr_rate = None
+        print(
+            "INR RATE ERROR:",
+            repr(e)
+        )
 
-        state["inr_rate"] = None
+        # Keep a previously fetched rate only
+        # while it remains within the allowed age.
+
+        if (
+            usdt_inr_rate is not None
+            and unix_time() - last_fx_time
+            <= FX_MAX_AGE_SECONDS
+        ):
+
+            state["inr_rate_status"] = (
+                "USING CACHED REFERENCE RATE"
+            )
+
+            return True
 
         state["inr_rate_status"] = "UNAVAILABLE"
 
-        print(
-            "INR RATE ERROR:",
-            fx_error
-        )
+        state["inr_rate"] = None
+
+        usdt_inr_rate = None
+
+        save_data()
 
         return False
 
@@ -320,7 +411,9 @@ def usdt_to_inr(value):
 
     if usdt_inr_rate is None:
 
-        raise RuntimeError("INR rate unavailable")
+        raise RuntimeError(
+            "INR conversion rate unavailable"
+        )
 
     return float(value) * usdt_inr_rate
 
@@ -391,6 +484,7 @@ def calculate_rsi(values, period=14):
         return None
 
     gains = []
+
     losses = []
 
     for i in range(1, len(values)):
@@ -400,14 +494,17 @@ def calculate_rsi(values, period=14):
         if change > 0:
 
             gains.append(change)
+
             losses.append(0)
 
         else:
 
             gains.append(0)
+
             losses.append(abs(change))
 
     avg_gain = sum(gains[-period:]) / period
+
     avg_loss = sum(losses[-period:]) / period
 
     if avg_loss == 0:
@@ -425,38 +522,36 @@ def calculate_macd(values):
 
         return None, None
 
-    fast = []
-    slow = []
+    macd_values = []
 
     for i in range(1, len(values) + 1):
 
-        fast.append(
-            ema(values[:i], 12)
-            if i >= 12 else None
-        )
+        current = values[:i]
 
-        slow.append(
-            ema(values[:i], 26)
-            if i >= 26 else None
-        )
+        if len(current) < 26:
 
-    macd_values = []
+            continue
 
-    for f, s in zip(fast, slow):
+        fast = ema(current, 12)
 
-        if f is not None and s is not None:
+        slow = ema(current, 26)
 
-            macd_values.append(f - s)
+        if fast is not None and slow is not None:
+
+            macd_values.append(
+                fast - slow
+            )
 
     if len(macd_values) < 10:
 
         return None, None
 
-    signal = ema(macd_values, 9)
+    signal = ema(
+        macd_values,
+        9
+    )
 
-    macd_line = macd_values[-1]
-
-    return macd_line, signal
+    return macd_values[-1], signal
 
 
 # =========================================================
@@ -473,7 +568,7 @@ def analyze_symbol(symbol):
 
             return None
 
-        # Ignore the currently forming candle.
+        # Ignore currently forming candle.
 
         closed = candles[:-1]
 
@@ -489,8 +584,15 @@ def analyze_symbol(symbol):
 
         price = closes[-1]
 
-        ema9 = ema(closes[-30:], 9)
-        ema21 = ema(closes[-40:], 21)
+        ema9 = ema(
+            closes[-30:],
+            9
+        )
+
+        ema21 = ema(
+            closes[-40:],
+            21
+        )
 
         previous_ema21 = ema(
             closes[-41:-1],
@@ -537,16 +639,27 @@ def analyze_symbol(symbol):
         )
 
         return {
+
             "symbol": symbol,
+
             "price_usdt": price,
+
             "ema9": ema9,
+
             "ema21": ema21,
+
             "rsi": rsi,
+
             "macd": macd,
+
             "signal": signal,
+
             "volume_confirmed": volume_confirmed,
+
             "bullish": bullish,
+
             "bearish": bearish
+
         }
 
     except Exception as e:
@@ -591,9 +704,12 @@ def scan_market():
 
     global watchlist
 
-    print("Scanning Binance Spot USDT coins...")
+    print(
+        "Scanning Binance Spot USDT coins..."
+    )
 
     bullish_coins = []
+
     bearish_coins = []
 
     try:
@@ -603,6 +719,7 @@ def scan_market():
         candidates = []
 
         excluded = (
+
             "USDCUSDT",
             "FDUSDUSDT",
             "TUSDUSDT",
@@ -610,11 +727,15 @@ def scan_market():
             "DAIUSDT",
             "EURUSDT",
             "BTTCUSDT"
+
         )
 
         for ticker in tickers:
 
-            symbol = ticker.get("symbol", "")
+            symbol = ticker.get(
+                "symbol",
+                ""
+            )
 
             if not symbol.endswith("USDT"):
 
@@ -639,7 +760,10 @@ def scan_market():
             try:
 
                 volume = float(
-                    ticker.get("quoteVolume", 0)
+                    ticker.get(
+                        "quoteVolume",
+                        0
+                    )
                 )
 
             except Exception:
@@ -689,8 +813,11 @@ def scan_market():
         )
 
         watchlist = {
+
             "bullish": bullish_coins[:5],
+
             "bearish": bearish_coins[:5]
+
         }
 
         state["watchlist"] = watchlist
@@ -707,7 +834,10 @@ def scan_market():
 
     except Exception as e:
 
-        print("SCAN ERROR:", e)
+        print(
+            "SCAN ERROR:",
+            repr(e)
+        )
 
 
 # =========================================================
@@ -722,8 +852,7 @@ def get_position_value(position):
     )
 
     return (
-        position["quantity"]
-        * price
+        position["quantity"] * price
     )
 
 
@@ -746,7 +875,9 @@ def get_unrealised_pnl():
 
     for position in state["positions"]:
 
-        current_value = get_position_value(position)
+        current_value = get_position_value(
+            position
+        )
 
         entry_value = (
             position["quantity"]
@@ -813,10 +944,6 @@ def buy_coin(symbol):
     if investment <= 0:
 
         return
-
-    quantity_before_fee = (
-        investment / price_inr
-    )
 
     entry_fee = (
         investment * FEE_RATE
@@ -965,10 +1092,12 @@ def sell_position(position, sell_fraction, reason):
         sell_value * FEE_RATE
     )
 
+    # Correct proportional entry fee allocation.
+
     entry_fee_share = (
         position["entry_fee_inr"]
         * sell_quantity
-        / position["initial_quantity"]
+        / current_quantity
     )
 
     entry_cost = (
@@ -1056,7 +1185,9 @@ def sell_position(position, sell_fraction, reason):
 
         trade["status"] = "CLOSED"
 
-        state["bot_status"] = "WAITING FOR SIGNAL"
+        state["bot_status"] = (
+            "WAITING FOR SIGNAL"
+        )
 
     save_data()
 
@@ -1093,17 +1224,13 @@ def manage_position(position):
         (price_inr - entry) / entry
     )
 
-    # Update highest price.
-
     if price_inr > position["best_price_inr"]:
 
         position["best_price_inr"] = price_inr
 
     best_price = position["best_price_inr"]
 
-    # ---------------------------------
     # TAKE PROFIT +3%
-    # ---------------------------------
 
     if pnl_pct >= TAKE_PROFIT_PCT:
 
@@ -1115,10 +1242,7 @@ def manage_position(position):
 
         return
 
-    # ---------------------------------
     # STOP LOSS -0.50%
-    # SELL 50%
-    # ---------------------------------
 
     if (
         pnl_pct <= STOP_1_PCT
@@ -1137,10 +1261,7 @@ def manage_position(position):
 
         return
 
-    # ---------------------------------
     # STOP LOSS -0.75%
-    # SELL HALF REMAINING
-    # ---------------------------------
 
     if (
         pnl_pct <= STOP_2_PCT
@@ -1159,10 +1280,7 @@ def manage_position(position):
 
         return
 
-    # ---------------------------------
     # STOP LOSS -1.00%
-    # EXIT ALL
-    # ---------------------------------
 
     if pnl_pct <= STOP_3_PCT:
 
@@ -1174,11 +1292,7 @@ def manage_position(position):
 
         return
 
-    # ---------------------------------
     # TRAILING STOP
-    # ACTIVATION +1%
-    # DISTANCE 0.50%
-    # ---------------------------------
 
     if pnl_pct >= TRAILING_ACTIVATION:
 
@@ -1187,8 +1301,7 @@ def manage_position(position):
         position["profit_shield_active"] = True
 
         trailing_stop = (
-            best_price
-            * (1 - TRAILING_DISTANCE)
+            best_price * (1 - TRAILING_DISTANCE)
         )
 
         position["trailing_stop_inr"] = trailing_stop
@@ -1203,9 +1316,7 @@ def manage_position(position):
 
             return
 
-    # ---------------------------------
-    # 2 HOUR TIME EXIT
-    # ---------------------------------
+    # TIME EXIT
 
     holding_time = (
         unix_time()
@@ -1248,13 +1359,17 @@ def check_buy_signal():
 
     if not refresh_inr_rate():
 
-        state["bot_status"] = "INR RATE UNAVAILABLE"
+        state["bot_status"] = (
+            "INR RATE UNAVAILABLE"
+        )
 
         return
 
     if not check_btc_market():
 
-        state["bot_status"] = "BTC MARKET BEARISH - BUY BLOCKED"
+        state["bot_status"] = (
+            "BTC MARKET BEARISH - BUY BLOCKED"
+        )
 
         return
 
@@ -1265,7 +1380,9 @@ def check_buy_signal():
 
     if not bullish:
 
-        state["bot_status"] = "WAITING FOR MOMENTUM SIGNAL"
+        state["bot_status"] = (
+            "WAITING FOR MOMENTUM SIGNAL"
+        )
 
         return
 
@@ -1364,7 +1481,11 @@ def update_dashboard():
 
         "inr_rate": state.get("inr_rate"),
 
+        "inr_rate_date": state.get("inr_rate_date"),
+
         "inr_rate_status": state.get("inr_rate_status"),
+
+        "fx_error": fx_error,
 
         "watchlist": state.get("watchlist"),
 
@@ -1380,7 +1501,11 @@ def update_dashboard():
 
         "strategy": "MOMENTUM ONLY",
 
-        "trading_side": "LONG ONLY"
+        "trading_side": "LONG ONLY",
+
+        "coin_data_source": "BINANCE SPOT",
+
+        "inr_conversion_source": "FRANKFURTER USD/INR REFERENCE"
 
     }
 
@@ -1401,7 +1526,9 @@ def run_bot():
 
     print("\n======================================")
 
-    print("BINANCE SPOT LONG-ONLY PAPER BOT STARTED")
+    print(
+        "BINANCE SPOT LONG-ONLY PAPER BOT STARTED"
+    )
 
     print("======================================")
 
@@ -1415,9 +1542,17 @@ def run_bot():
 
     print("COIN DATA: BINANCE SPOT ONLY")
 
-    print("INR CONVERSION: BINANCE SPOT USDTINR ONLY")
+    print(
+        "INR CONVERSION: FRANKFURTER USD/INR REFERENCE"
+    )
 
-    print("PAPER TRADING ONLY - NO REAL ORDERS")
+    print(
+        "USDT ASSUMED APPROXIMATELY EQUAL TO USD"
+    )
+
+    print(
+        "PAPER TRADING ONLY - NO REAL ORDERS"
+    )
 
     print(
         "TP +3% | SL -0.50%: SELL 50% | "
@@ -1437,6 +1572,8 @@ def run_bot():
 
     print("======================================\n")
 
+    refresh_inr_rate()
+
     state["session_status"] = "RUNNING"
 
     state["bot_status"] = "RUNNING"
@@ -1447,11 +1584,7 @@ def run_bot():
 
         try:
 
-            # Refresh INR rate.
-
             refresh_inr_rate()
-
-            # Scan market every 60 seconds.
 
             if (
                 unix_time() - last_scan_time
@@ -1462,15 +1595,9 @@ def run_bot():
 
                 last_scan_time = unix_time()
 
-            # Manage existing position.
-
             update_positions()
 
-            # Check new BUY signal.
-
             check_buy_signal()
-
-            # Update dashboard JSON.
 
             update_dashboard()
 
@@ -1478,7 +1605,9 @@ def run_bot():
 
         except KeyboardInterrupt:
 
-            print("BOT STOPPED BY USER")
+            print(
+                "BOT STOPPED BY USER"
+            )
 
             state["session_status"] = "STOPPED"
 
