@@ -118,7 +118,7 @@
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": 0.03169972,
-      "holding_duration_seconds": 3191
+      "holding_duration_seconds": 3218
     }
   ],
   "peak_equity_inr": 10257.76337026,
@@ -195,7 +195,7 @@
   "btc_trend": "BULLISH",
   "last_scan": "2026-12-17T07:44:49.429920+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T07:45:22.015696+00:00",
+  "updated_at": "2026-12-17T07:45:49.199458+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
