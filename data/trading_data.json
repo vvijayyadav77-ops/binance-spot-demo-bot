@@ -288,9 +288,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-17T22:02:53.652405+00:00",
+  "last_scan": "2026-12-17T22:04:48.736052+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T22:03:53.223388+00:00",
+  "updated_at": "2026-12-17T22:05:07.135555+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
@@ -326,8 +326,8 @@
   "conversion": {
     "usdt_inr": 103.44,
     "source": "BINANCE P2P",
-    "updated_at": "2026-12-17T22:02:55.211525+00:00",
-    "updated_at_epoch": 1797544975.2115479,
+    "updated_at": "2026-12-17T22:04:50.120045+00:00",
+    "updated_at_epoch": 1797545090.1200702,
     "refresh_seconds": 60,
     "max_age_seconds": 300,
     "status": "LIVE"
