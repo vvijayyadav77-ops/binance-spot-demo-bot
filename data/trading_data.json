@@ -210,9 +210,9 @@
   "market_watchlist": [
     {
       "symbol": "AEROUSDT",
-      "price": 37.052208,
-      "price_inr": 37.052208,
-      "price_usdt": 0.3582,
+      "price": 37.165992,
+      "price_inr": 37.165992,
+      "price_usdt": 0.3593,
       "trend": "BULLISH"
     },
     {
@@ -223,20 +223,6 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "BCHUSDT",
-      "price": 19198.464,
-      "price_inr": 19198.464,
-      "price_usdt": 185.6,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "BNBUSDT",
-      "price": 46175.616,
-      "price_inr": 46175.616,
-      "price_usdt": 446.4,
-      "trend": "BULLISH"
-    },
-    {
       "symbol": "CHIPUSDT",
       "price": 1.8267504,
       "price_inr": 1.8267504,
@@ -244,10 +230,24 @@
       "trend": "BULLISH"
     },
     {
+      "symbol": "DOTUSDT",
+      "price": 60.61584,
+      "price_inr": 60.61584,
+      "price_usdt": 0.586,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "price": 6.1226136,
+      "price_inr": 6.1226136,
+      "price_usdt": 0.05919,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "AAVEUSDT",
-      "price": 9745.0824,
-      "price_inr": 9745.0824,
-      "price_usdt": 94.21,
+      "price": 9737.8416,
+      "price_inr": 9737.8416,
+      "price_usdt": 94.14,
       "trend": "BEARISH"
     },
     {
@@ -266,9 +266,9 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 14227.1376,
-      "price_inr": 14227.1376,
-      "price_usdt": 137.54,
+      "price": 14228.172,
+      "price_inr": 14228.172,
+      "price_usdt": 137.55,
       "trend": "BEARISH"
     },
     {
@@ -288,9 +288,9 @@
   "session_status": "RUNNING",
   "session_started_at": "2026-12-16T08:56:16.975991+00:00",
   "btc_trend": "BEARISH",
-  "last_scan": "2026-12-17T21:55:18.489681+00:00",
+  "last_scan": "2026-12-17T21:57:11.519496+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T21:56:17.865682+00:00",
+  "updated_at": "2026-12-17T21:57:54.938122+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
@@ -326,8 +326,8 @@
   "conversion": {
     "usdt_inr": 103.44,
     "source": "BINANCE P2P",
-    "updated_at": "2026-12-17T21:55:19.861868+00:00",
-    "updated_at_epoch": 1797544519.8618917,
+    "updated_at": "2026-12-17T21:57:12.900972+00:00",
+    "updated_at_epoch": 1797544632.9009907,
     "refresh_seconds": 60,
     "max_age_seconds": 300,
     "status": "LIVE"
