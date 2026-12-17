@@ -210,11 +210,11 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.2077,
       "loss_since_ts": 1797511144.8459177,
-      "loss_duration_seconds": 709,
+      "loss_duration_seconds": 739,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -73.99857973,
-      "holding_duration_seconds": 710
+      "holding_duration_seconds": 740
     }
   ],
   "peak_equity_inr": 10447.48291842,
@@ -291,7 +291,7 @@
   "btc_trend": "SIDEWAYS",
   "last_scan": "2026-12-17T12:50:24.907146+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T12:50:54.368089+00:00",
+  "updated_at": "2026-12-17T12:51:23.931447+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
