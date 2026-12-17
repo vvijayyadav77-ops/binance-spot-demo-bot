@@ -8,24 +8,46 @@ from datetime import datetime, timezone
 
 # =========================================================
 # MOMENTUM-ONLY LONG PAPER BOT
+#
 # 90% AVAILABLE CASH POSITION SIZE
-# One position | SL 1.5% | TP 4.5%
-# 30-minute continuous loss exit
-# 2-hour holding time exit
-# Public Binance market data only. No real orders.
+# ONE POSITION ONLY
+#
+# PROFIT TARGET: +3%
+#
+# STEPWISE STOP LOSS:
+# -0.50% = SELL 50%
+# -0.75% = SELL 50% OF REMAINING
+# -1.00% = SELL ALL REMAINING
+#
+# PROFIT TRAILING:
+# Activation: +1%
+# Distance: 0.50%
+#
+# HOLD TIME EXIT: 2 HOURS
+# PAPER TRADING ONLY
+# =========================================================
+
+
+# =========================================================
+# CONFIGURATION
 # =========================================================
 
 BASE_URL = "https://data-api.binance.vision"
+
 DATA_FILE = Path("data/trading_data.json")
 
 INITIAL_BALANCE_INR = float(
     os.getenv("INITIAL_BALANCE_INR", "10000")
 )
 
-USDT_INR = float(os.getenv("USDT_INR", "90"))
-FEE_RATE = float(os.getenv("FEE_RATE", "0.001"))
+USDT_INR = float(
+    os.getenv("USDT_INR", "90")
+)
 
-# USE 90% OF AVAILABLE CASH
+FEE_RATE = float(
+    os.getenv("FEE_RATE", "0.001")
+)
+
 POSITION_FRACTION = float(
     os.getenv("POSITION_FRACTION", "0.90")
 )
@@ -33,28 +55,53 @@ POSITION_FRACTION = float(
 MAX_OPEN_POSITIONS = 1
 
 INTERVAL = "5m"
-MAX_COINS = int(os.getenv("MAX_COINS", "100"))
+
+MAX_COINS = int(
+    os.getenv("MAX_COINS", "100")
+)
 
 CHECK_INTERVAL = 1
-SCAN_INTERVAL = int(os.getenv("SCAN_INTERVAL", "60"))
 
-LOSS_TIMEOUT_SECONDS = 30 * 60
+SCAN_INTERVAL = int(
+    os.getenv("SCAN_INTERVAL", "60")
+)
+
+
+# =========================================================
+# PROFIT AND LOSS SETTINGS
+# =========================================================
+
+TAKE_PROFIT_PCT = 0.03
+
+STOP_LOSS_1_PCT = 0.005
+
+STOP_LOSS_2_PCT = 0.0075
+
+STOP_LOSS_FINAL_PCT = 0.01
+
+
+# =========================================================
+# PROFIT TRAILING SETTINGS
+# =========================================================
+
+TRAILING_ACTIVATION_PCT = 0.01
+
+TRAILING_DISTANCE_PCT = 0.005
+
+
+# =========================================================
+# TIME EXIT
+# =========================================================
+
 HOLD_TIMEOUT_SECONDS = 2 * 60 * 60
 
-STOP_LOSS_PCT = 0.015
-TAKE_PROFIT_PCT = 0.045
+
+# =========================================================
+# MARKET FILTER
+# =========================================================
 
 BTC_MARKET_FILTER = True
 
-TRAILING_ACTIVATION_PCT = 0.010
-TRAILING_DISTANCE_PCT = 0.0075
-
-PROFIT_LOCK_LEVELS = [
-    (0.010, 0.0025),
-    (0.015, 0.0060),
-    (0.020, 0.0100),
-    (0.025, 0.0150),
-]
 
 EXCLUDED = {
     "USDCUSDT",
@@ -72,12 +119,15 @@ EXCLUDED = {
 # =========================================================
 
 def now_iso():
+
     return datetime.now(timezone.utc).isoformat()
 
 
 def api_get(path, params=None, timeout=12):
 
-    query = urllib.parse.urlencode(params or {})
+    query = urllib.parse.urlencode(
+        params or {}
+    )
 
     url = BASE_URL + path + (
         ("?" + query) if query else ""
@@ -101,7 +151,11 @@ def api_get(path, params=None, timeout=12):
 
 
 def money(value):
-    return round(float(value or 0), 8)
+
+    return round(
+        float(value or 0),
+        8
+    )
 
 
 # =========================================================
@@ -142,6 +196,7 @@ def load_state():
             )
 
             state.setdefault("positions", [])
+
             state.setdefault("trades", [])
 
             state.setdefault(
@@ -174,15 +229,61 @@ def load_state():
                 now_iso()
             )
 
+            # REMOVE OLD CONTROL FIELDS
+
             state.pop("entries_paused", None)
             state.pop("last_manual_action", None)
             state.pop("last_command_id", None)
             state.pop("control", None)
 
-            if len(state["positions"]) > MAX_OPEN_POSITIONS:
+            if len(state["positions"]) > 1:
 
                 raise RuntimeError(
-                    "Saved data contains more than one open position."
+                    "More than one open position found."
+                )
+
+            # MIGRATE EXISTING POSITION
+
+            for p in state["positions"]:
+
+                p.setdefault(
+                    "original_quantity",
+                    p["quantity"]
+                )
+
+                p.setdefault(
+                    "original_invested_inr",
+                    p.get("invested_inr", 0)
+                )
+
+                p.setdefault(
+                    "partial_exit_05_done",
+                    False
+                )
+
+                p.setdefault(
+                    "partial_exit_075_done",
+                    False
+                )
+
+                p.setdefault(
+                    "final_stop_done",
+                    False
+                )
+
+                p.setdefault(
+                    "best_price_usdt",
+                    p["entry_price_usdt"]
+                )
+
+                p.setdefault(
+                    "trailing_stop_usdt",
+                    0
+                )
+
+                p.setdefault(
+                    "profit_shield_active",
+                    False
                 )
 
             return state
@@ -242,19 +343,27 @@ def save_state(
     positions = state["positions"]
 
     unrealised = sum(
-        float(p.get("unrealised_pnl_inr", 0))
+
+        float(
+            p.get("unrealised_pnl_inr", 0)
+        )
+
         for p in positions
     )
 
-    equity = float(state["cash_inr"]) + sum(
+    equity = float(
+        state["cash_inr"]
+    ) + sum(
 
         float(p.get("quantity", 0))
+
         * float(
             p.get(
                 "current_price_usdt",
                 p["entry_price_usdt"]
             )
         )
+
         * USDT_INR
 
         for p in positions
@@ -313,11 +422,17 @@ def save_state(
 
         "max_open_positions": MAX_OPEN_POSITIONS,
 
-        "stop_loss_pct": STOP_LOSS_PCT * 100,
+        "stop_loss_pct": 1.0,
 
-        "take_profit_pct": TAKE_PROFIT_PCT * 100,
+        "stop_loss_1_pct": 0.50,
 
-        "loss_timeout_minutes": 30,
+        "stop_loss_2_pct": 0.75,
+
+        "take_profit_pct": 3.0,
+
+        "trailing_activation_pct": 1.0,
+
+        "trailing_distance_pct": 0.50,
 
         "holding_timeout_minutes": 120,
 
@@ -341,7 +456,9 @@ def save_state(
     }
 
     state.pop("control", None)
+
     state.pop("entries_paused", None)
+
     state.pop("last_manual_action", None)
 
     tmp = DATA_FILE.with_suffix(".tmp")
@@ -371,7 +488,9 @@ def ema(values, period):
 
     alpha = 2 / (period + 1)
 
-    result = sum(values[:period]) / period
+    result = sum(
+        values[:period]
+    ) / period
 
     for value in values[period:]:
 
@@ -389,15 +508,22 @@ def rsi(values, period=14):
         return None
 
     gains = []
+
     losses = []
 
     for i in range(1, period + 1):
 
-        change = values[i] - values[i - 1]
+        change = (
+            values[i] - values[i - 1]
+        )
 
-        gains.append(max(change, 0))
+        gains.append(
+            max(change, 0)
+        )
 
-        losses.append(max(-change, 0))
+        losses.append(
+            max(-change, 0)
+        )
 
     avg_gain = sum(gains) / period
 
@@ -405,7 +531,9 @@ def rsi(values, period=14):
 
     for i in range(period + 1, len(values)):
 
-        change = values[i] - values[i - 1]
+        change = (
+            values[i] - values[i - 1]
+        )
 
         avg_gain = (
             avg_gain * (period - 1)
@@ -422,7 +550,9 @@ def rsi(values, period=14):
 
     rs = avg_gain / avg_loss
 
-    return 100 - (100 / (1 + rs))
+    return 100 - (
+        100 / (1 + rs)
+    )
 
 
 def macd_histogram(values):
@@ -431,9 +561,13 @@ def macd_histogram(values):
         return None
 
     fast = []
+
     slow = []
 
-    for end in range(1, len(values) + 1):
+    for end in range(
+        1,
+        len(values) + 1
+    ):
 
         fast.append(
             ema(values[:end], 12)
@@ -455,11 +589,17 @@ def macd_histogram(values):
     if len(macd_line) < 9:
         return None
 
-    signal = ema(macd_line, 9)
+    signal = ema(
+        macd_line,
+        9
+    )
 
     return (
+
         macd_line[-1] - signal
+
         if signal is not None
+
         else None
     )
 
@@ -499,7 +639,9 @@ def get_closed_candles(
 
 def analyze_symbol(symbol):
 
-    rows, closes, volumes = get_closed_candles(symbol)
+    rows, closes, volumes = (
+        get_closed_candles(symbol)
+    )
 
     if len(closes) < 35:
         return None
@@ -508,7 +650,10 @@ def analyze_symbol(symbol):
 
     e21 = ema(closes, 21)
 
-    previous_e21 = ema(closes[:-1], 21)
+    previous_e21 = ema(
+        closes[:-1],
+        21
+    )
 
     r = rsi(closes, 14)
 
@@ -597,6 +742,7 @@ def get_top_symbols():
 
         if any(
             tag in symbol
+
             for tag in (
                 "UPUSDT",
                 "DOWNUSDT",
@@ -622,7 +768,10 @@ def get_top_symbols():
                 )
             )
 
-        except (TypeError, ValueError):
+        except (
+            TypeError,
+            ValueError
+        ):
 
             continue
 
@@ -632,7 +781,11 @@ def get_top_symbols():
         ):
 
             eligible.append(
-                (quote_volume, symbol, price)
+                (
+                    quote_volume,
+                    symbol,
+                    price
+                )
             )
 
     eligible.sort(
@@ -640,7 +793,9 @@ def get_top_symbols():
     )
 
     symbols = [
+
         item[1]
+
         for item in eligible[:MAX_COINS]
     ]
 
@@ -734,7 +889,6 @@ def open_position(
         metrics["price"]
     )
 
-    # USE 90% OF AVAILABLE CASH
     budget = (
         float(state["cash_inr"])
         * POSITION_FRACTION
@@ -786,7 +940,13 @@ def open_position(
 
             "quantity": quantity,
 
+            "original_quantity": quantity,
+
             "invested_inr": money(
+                principal
+            ),
+
+            "original_invested_inr": money(
                 principal
             ),
 
@@ -802,23 +962,29 @@ def open_position(
 
             "stop_loss_price_inr": money(
                 entry
-                * (1 - STOP_LOSS_PCT)
+                * (1 - STOP_LOSS_FINAL_PCT)
                 * USDT_INR
             ),
 
             "trailing_stop_inr": 0,
 
+            "trailing_stop_usdt": 0,
+
             "best_price_usdt": entry,
-
-            "loss_since_ts": None,
-
-            "loss_duration_seconds": 0,
 
             "profit_shield_active": False,
 
             "locked_profit_pct": 0,
 
+            "partial_exit_05_done": False,
+
+            "partial_exit_075_done": False,
+
+            "final_stop_done": False,
+
             "unrealised_pnl_inr": 0,
+
+            "holding_duration_seconds": 0,
         }
 
     ]
@@ -826,39 +992,54 @@ def open_position(
     print(
         f"OPEN LONG: {symbol} | "
         f"Budget ₹{budget:.2f} | "
-        f"Allocation {POSITION_FRACTION * 100:.0f}%"
+        f"Quantity {quantity:.8f}"
     )
 
 
 # =========================================================
-# CLOSE POSITION
+# SELL QUANTITY / PARTIAL EXIT
 # =========================================================
 
-def close_position(
+def sell_quantity(
     state,
+    position,
+    sell_qty,
     price,
     reason
 ):
 
-    if not state["positions"]:
-        return
-
-    position = state["positions"][0]
-
-    quantity = float(
+    current_qty = float(
         position["quantity"]
     )
+
+    sell_qty = min(
+        float(sell_qty),
+        current_qty
+    )
+
+    if sell_qty <= 0:
+        return
 
     entry = float(
         position["entry_price_usdt"]
     )
 
-    entry_fee = float(
-        position["entry_fee_inr"]
+    total_entry_fee = float(
+        position.get("entry_fee_inr", 0)
+    )
+
+    # PROPORTIONAL ENTRY FEE
+
+    entry_fee = (
+        total_entry_fee
+        * sell_qty
+        / current_qty
     )
 
     exit_value = (
-        quantity * price * USDT_INR
+        sell_qty
+        * price
+        * USDT_INR
     )
 
     exit_fee = (
@@ -867,7 +1048,7 @@ def close_position(
 
     gross_pnl = (
         (price - entry)
-        * quantity
+        * sell_qty
         * USDT_INR
     )
 
@@ -877,6 +1058,8 @@ def close_position(
         - exit_fee
     )
 
+    # UPDATE CASH
+
     state["cash_inr"] += (
         exit_value - exit_fee
     )
@@ -884,6 +1067,8 @@ def close_position(
     state["total_fees_inr"] += exit_fee
 
     state["realised_pnl_inr"] += net_pnl
+
+    # UPDATE STRATEGY STATS
 
     stats = state.setdefault(
         "strategy_stats",
@@ -896,9 +1081,35 @@ def close_position(
         }
     )
 
-    stats["trades"] += 1
-
     stats["realised_pnl_inr"] += net_pnl
+
+    # UPDATE REMAINING POSITION
+
+    remaining_qty = (
+        current_qty - sell_qty
+    )
+
+    position["quantity"] = max(
+        0,
+        remaining_qty
+    )
+
+    position["entry_fee_inr"] = money(
+        max(
+            0,
+            total_entry_fee - entry_fee
+        )
+    )
+
+    position["remaining_invested_inr"] = money(
+        position["original_invested_inr"]
+        * (
+            position["quantity"]
+            / position["original_quantity"]
+        )
+    )
+
+    # TRADE HISTORY
 
     state.setdefault(
         "trades",
@@ -921,6 +1132,10 @@ def close_position(
             price * USDT_INR
         ),
 
+        "quantity_sold": money(
+            sell_qty
+        ),
+
         "gross_pnl_inr": money(
             gross_pnl
         ),
@@ -935,6 +1150,10 @@ def close_position(
 
         "reason": reason,
 
+        "remaining_quantity": money(
+            position["quantity"]
+        ),
+
     })
 
     state["trades"] = (
@@ -942,9 +1161,59 @@ def close_position(
     )
 
     print(
-        f"SQUARE OFF: {position['symbol']} | "
+        f"PARTIAL SELL: {position['symbol']} | "
         f"Reason: {reason} | "
+        f"Sold: {sell_qty:.8f} | "
+        f"Remaining: {position['quantity']:.8f} | "
         f"Net PNL: ₹{net_pnl:.2f}"
+    )
+
+
+# =========================================================
+# CLOSE ALL REMAINING QUANTITY
+# =========================================================
+
+def close_position(
+    state,
+    price,
+    reason
+):
+
+    if not state["positions"]:
+        return
+
+    position = state["positions"][0]
+
+    remaining = float(
+        position["quantity"]
+    )
+
+    if remaining > 0:
+
+        sell_quantity(
+            state,
+            position,
+            remaining,
+            price,
+            reason
+        )
+
+    stats = state.setdefault(
+        "strategy_stats",
+        {}
+    ).setdefault(
+        "momentum",
+        {
+            "trades": 0,
+            "realised_pnl_inr": 0.0
+        }
+    )
+
+    stats["trades"] += 1
+
+    print(
+        f"SQUARE OFF: {position['symbol']} | "
+        f"Reason: {reason}"
     )
 
     state["positions"] = []
@@ -977,6 +1246,12 @@ def update_open_position(state):
         position["entry_fee_inr"]
     )
 
+    if quantity <= 0:
+
+        state["positions"] = []
+
+        return
+
     current_value = (
         quantity * price * USDT_INR
     )
@@ -1006,44 +1281,11 @@ def update_open_position(state):
         net_unrealised
     )
 
-    # CONTINUOUS LOSS TIMER
+    # =====================================================
+    # UPDATE BEST PRICE
+    # =====================================================
 
-    if net_unrealised < 0:
-
-        if not position.get(
-            "loss_since_ts"
-        ):
-
-            position["loss_since_ts"] = time.time()
-
-        position["loss_duration_seconds"] = int(
-
-            time.time()
-            - float(position["loss_since_ts"])
-        )
-
-    else:
-
-        position["loss_since_ts"] = None
-
-        position["loss_duration_seconds"] = 0
-
-    if (
-        position["loss_duration_seconds"]
-        >= LOSS_TIMEOUT_SECONDS
-    ):
-
-        close_position(
-            state,
-            price,
-            "30-Minute Continuous Loss Square Off"
-        )
-
-        return
-
-    # PROFIT SHIELD
-
-    position["best_price_usdt"] = max(
+    best_price = max(
 
         float(
             position.get(
@@ -1055,90 +1297,192 @@ def update_open_position(state):
         price
     )
 
+    position["best_price_usdt"] = best_price
+
     gain_pct = (
-        position["best_price_usdt"] - entry
+        best_price - entry
     ) / entry
 
-    lock_pct = 0.0
-
-    for activation, lock in PROFIT_LOCK_LEVELS:
-
-        if gain_pct >= activation:
-            lock_pct = lock
-
-    position["locked_profit_pct"] = (
-        lock_pct * 100
-    )
+    # =====================================================
+    # PROFIT TRAILING
+    # =====================================================
 
     position["profit_shield_active"] = (
-        gain_pct >= TRAILING_ACTIVATION_PCT
-    )
 
-    trailing = 0
+        best_price >= (
+            entry
+            * (1 + TRAILING_ACTIVATION_PCT)
+        )
+    )
 
     if position["profit_shield_active"]:
 
-        trailing = (
+        trailing_price = (
 
-            float(
-                position["best_price_usdt"]
-            )
-
+            best_price
             * (1 - TRAILING_DISTANCE_PCT)
         )
 
-        trailing = max(
+        old_trailing = float(
+            position.get(
+                "trailing_stop_usdt",
+                0
+            )
+        )
 
-            trailing,
+        # TRAILING STOP NEVER MOVES DOWN
 
-            entry * (1 + lock_pct)
+        trailing_price = max(
+            trailing_price,
+            old_trailing
+        )
+
+        position["trailing_stop_usdt"] = (
+            trailing_price
         )
 
         position["trailing_stop_inr"] = money(
-            trailing * USDT_INR
+            trailing_price * USDT_INR
         )
 
-    # STOP LOSS AND TARGET
+        position["locked_profit_pct"] = money(
+            (
+                trailing_price / entry - 1
+            ) * 100
+        )
 
-    stop_price = (
-        entry * (1 - STOP_LOSS_PCT)
+    trailing = float(
+        position.get(
+            "trailing_stop_usdt",
+            0
+        )
     )
+
+    # =====================================================
+    # PROFIT TARGET +3%
+    # =====================================================
 
     target_price = (
         entry * (1 + TAKE_PROFIT_PCT)
     )
 
-    if price <= stop_price:
+    if price >= target_price:
 
         close_position(
             state,
             price,
-            "Stop Loss"
+            "Profit Target +3%"
         )
 
         return
 
-    elif price >= target_price:
+    # =====================================================
+    # PROFIT TRAILING EXIT
+    # =====================================================
+
+    if (
+        trailing > 0
+        and price <= trailing
+    ):
 
         close_position(
             state,
             price,
-            "Take Profit 1:3"
+            "Profit Trailing Stop 0.50%"
         )
 
         return
 
-    elif trailing and price <= trailing:
+    # =====================================================
+    # STEP 1: -0.50%
+    # SELL 50% ORIGINAL QUANTITY
+    # =====================================================
+
+    if (
+        price <= entry * (
+            1 - STOP_LOSS_1_PCT
+        )
+
+        and not position.get(
+            "partial_exit_05_done",
+            False
+        )
+    ):
+
+        sell_qty = (
+            float(
+                position["original_quantity"]
+            ) * 0.50
+        )
+
+        position["partial_exit_05_done"] = True
+
+        sell_quantity(
+            state,
+            position,
+            sell_qty,
+            price,
+            "Step 1 Stop Loss -0.50% SELL 50%"
+        )
+
+    if not state["positions"]:
+        return
+
+    # =====================================================
+    # STEP 2: -0.75%
+    # SELL 50% REMAINING QUANTITY
+    # =====================================================
+
+    if (
+        price <= entry * (
+            1 - STOP_LOSS_2_PCT
+        )
+
+        and not position.get(
+            "partial_exit_075_done",
+            False
+        )
+    ):
+
+        sell_qty = (
+            float(position["quantity"]) * 0.50
+        )
+
+        position["partial_exit_075_done"] = True
+
+        sell_quantity(
+            state,
+            position,
+            sell_qty,
+            price,
+            "Step 2 Stop Loss -0.75% SELL HALF REMAINING"
+        )
+
+    if not state["positions"]:
+        return
+
+    # =====================================================
+    # STEP 3: -1.00%
+    # SELL ALL REMAINING QUANTITY
+    # =====================================================
+
+    if price <= entry * (
+        1 - STOP_LOSS_FINAL_PCT
+    ):
+
+        position["final_stop_done"] = True
 
         close_position(
             state,
             price,
-            "Profit Shield Trailing Stop"
+            "Final Stop Loss -1.00%"
         )
 
         return
 
+    # =====================================================
     # 2-HOUR TIME EXIT
+    # =====================================================
 
     entry_timestamp = float(
         position.get(
@@ -1160,7 +1504,7 @@ def update_open_position(state):
         close_position(
             state,
             price,
-            "2-Hour Target Not Reached - Time Exit"
+            "2-Hour Time Exit"
         )
 
         return
@@ -1215,7 +1559,6 @@ def scan_market(state):
 
                     else "BEARISH"
                 ),
-
             }
 
             if metrics["bullish"]:
@@ -1247,7 +1590,8 @@ def scan_market(state):
     )
 
     state["market_watchlist"] = (
-        bullish_list[:5] + bearish_list[:5]
+        bullish_list[:5]
+        + bearish_list[:5]
     )
 
     state["last_scan"] = now_iso()
@@ -1255,13 +1599,15 @@ def scan_market(state):
     state["last_scan_symbols"] = len(symbols)
 
     print(
-        f"Scan complete. "
-        f"BTC={btc_trend}, "
-        f"Momentum signals={len(candidates)}, "
-        f"open={len(state['positions'])}"
+        f"Scan complete | "
+        f"BTC={btc_trend} | "
+        f"Momentum signals={len(candidates)} | "
+        f"Open={len(state['positions'])}"
     )
 
+    # =====================================================
     # NEW ENTRY
+    # =====================================================
 
     if (
 
@@ -1313,11 +1659,31 @@ def main():
     print(
         f"Capital ₹{INITIAL_BALANCE_INR:.2f} | "
         f"Allocation {POSITION_FRACTION * 100:.0f}% | "
-        f"Max positions {MAX_OPEN_POSITIONS} | "
-        f"SL {STOP_LOSS_PCT * 100:.2f}% | "
-        f"TP {TAKE_PROFIT_PCT * 100:.2f}% | "
-        f"Loss Exit {LOSS_TIMEOUT_SECONDS // 60} min | "
-        f"Time Exit {HOLD_TIMEOUT_SECONDS // 3600} hours"
+        f"Max Positions {MAX_OPEN_POSITIONS}"
+    )
+
+    print(
+        "PROFIT TARGET: +3%"
+    )
+
+    print(
+        "STOP LOSS 1: -0.50% = SELL 50%"
+    )
+
+    print(
+        "STOP LOSS 2: -0.75% = SELL HALF REMAINING"
+    )
+
+    print(
+        "STOP LOSS 3: -1.00% = SELL ALL REMAINING"
+    )
+
+    print(
+        "TRAILING ACTIVATION: +1%"
+    )
+
+    print(
+        "TRAILING DISTANCE: 0.50%"
     )
 
     next_scan = 0
