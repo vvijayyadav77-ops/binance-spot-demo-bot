@@ -3,52 +3,50 @@ import os
 import time
 import urllib.parse
 import urllib.request
-
 from pathlib import Path
 from datetime import datetime, timezone
 
-
 # =========================================================
-# MOMENTUM PAPER TRADING BOT
-# ONE POSITION | 70% CAPITAL ALLOCATION
+# MOMENTUM-ONLY LONG PAPER BOT
+# 90% AVAILABLE CASH POSITION SIZE
+# One position | SL 1.5% | TP 4.5%
+# 30-minute continuous loss exit
+# 2-hour holding time exit
+# Public Binance market data only. No real orders.
 # =========================================================
 
 BASE_URL = "https://data-api.binance.vision"
-
 DATA_FILE = Path("data/trading_data.json")
 
-INITIAL_BALANCE_INR = 10000.0
+INITIAL_BALANCE_INR = float(
+    os.getenv("INITIAL_BALANCE_INR", "10000")
+)
 
 USDT_INR = float(os.getenv("USDT_INR", "90"))
+FEE_RATE = float(os.getenv("FEE_RATE", "0.001"))
 
-FEE_RATE = 0.001
+# USE 90% OF AVAILABLE CASH
+POSITION_FRACTION = float(
+    os.getenv("POSITION_FRACTION", "0.90")
+)
 
-# 70% CAPITAL PER TRADE
-POSITION_FRACTION = 0.70
-
-# ONLY ONE OPEN POSITION
 MAX_OPEN_POSITIONS = 1
 
 INTERVAL = "5m"
-
 MAX_COINS = int(os.getenv("MAX_COINS", "100"))
 
 CHECK_INTERVAL = 1
-
 SCAN_INTERVAL = int(os.getenv("SCAN_INTERVAL", "60"))
 
 LOSS_TIMEOUT_SECONDS = 30 * 60
-
 HOLD_TIMEOUT_SECONDS = 2 * 60 * 60
 
 STOP_LOSS_PCT = 0.015
-
 TAKE_PROFIT_PCT = 0.045
 
 BTC_MARKET_FILTER = True
 
 TRAILING_ACTIVATION_PCT = 0.010
-
 TRAILING_DISTANCE_PCT = 0.0075
 
 PROFIT_LOCK_LEVELS = [
@@ -77,10 +75,6 @@ def now_iso():
     return datetime.now(timezone.utc).isoformat()
 
 
-def money(value):
-    return round(float(value or 0), 8)
-
-
 def api_get(path, params=None, timeout=12):
 
     query = urllib.parse.urlencode(params or {})
@@ -106,6 +100,10 @@ def api_get(path, params=None, timeout=12):
         )
 
 
+def money(value):
+    return round(float(value or 0), 8)
+
+
 # =========================================================
 # LOAD STATE
 # =========================================================
@@ -119,86 +117,115 @@ def load_state():
 
     if DATA_FILE.exists():
 
-        with DATA_FILE.open(
-            "r",
-            encoding="utf-8"
-        ) as f:
+        try:
 
-            state = json.load(f)
+            with DATA_FILE.open(
+                "r",
+                encoding="utf-8"
+            ) as f:
 
-        state.setdefault(
-            "cash_inr",
-            INITIAL_BALANCE_INR
-        )
+                state = json.load(f)
 
-        state.setdefault(
-            "realised_pnl_inr",
-            0.0
-        )
-
-        state.setdefault(
-            "total_fees_inr",
-            0.0
-        )
-
-        state.setdefault("positions", [])
-
-        state.setdefault("trades", [])
-
-        state.setdefault(
-            "peak_equity_inr",
-            INITIAL_BALANCE_INR
-        )
-
-        state.setdefault("market_watchlist", [])
-
-        state.setdefault(
-            "strategy_stats",
-            {
-                "momentum": {
-                    "trades": 0,
-                    "realised_pnl_inr": 0.0
-                }
-            }
-        )
-
-        state.setdefault(
-            "session_status",
-            "RUNNING"
-        )
-
-        state.setdefault(
-            "session_started_at",
-            now_iso()
-        )
-
-        if len(state["positions"]) > 1:
-
-            raise RuntimeError(
-                "More than one open position found. "
-                "Resolve old positions before restarting."
+            state.setdefault(
+                "cash_inr",
+                INITIAL_BALANCE_INR
             )
 
-        return state
+            state.setdefault(
+                "realised_pnl_inr",
+                0.0
+            )
+
+            state.setdefault(
+                "total_fees_inr",
+                0.0
+            )
+
+            state.setdefault("positions", [])
+            state.setdefault("trades", [])
+
+            state.setdefault(
+                "peak_equity_inr",
+                INITIAL_BALANCE_INR
+            )
+
+            state.setdefault(
+                "market_watchlist",
+                []
+            )
+
+            state.setdefault(
+                "strategy_stats",
+                {
+                    "momentum": {
+                        "trades": 0,
+                        "realised_pnl_inr": 0.0
+                    }
+                }
+            )
+
+            state.setdefault(
+                "session_status",
+                "RUNNING"
+            )
+
+            state.setdefault(
+                "session_started_at",
+                now_iso()
+            )
+
+            state.pop("entries_paused", None)
+            state.pop("last_manual_action", None)
+            state.pop("last_command_id", None)
+            state.pop("control", None)
+
+            if len(state["positions"]) > MAX_OPEN_POSITIONS:
+
+                raise RuntimeError(
+                    "Saved data contains more than one open position."
+                )
+
+            return state
+
+        except RuntimeError:
+            raise
+
+        except Exception as exc:
+
+            raise RuntimeError(
+                f"Could not read {DATA_FILE}: {exc}"
+            ) from exc
 
     return {
+
         "cash_inr": INITIAL_BALANCE_INR,
+
         "realised_pnl_inr": 0.0,
+
         "total_fees_inr": 0.0,
+
         "positions": [],
+
         "trades": [],
+
         "peak_equity_inr": INITIAL_BALANCE_INR,
+
         "market_watchlist": [],
+
         "strategy_stats": {
             "momentum": {
                 "trades": 0,
                 "realised_pnl_inr": 0.0
             }
         },
+
         "session_status": "RUNNING",
+
         "session_started_at": now_iso(),
+
         "last_scan": None,
-        "btc_trend": "DATA UNAVAILABLE"
+
+        "btc_trend": "DATA UNAVAILABLE",
     }
 
 
@@ -219,7 +246,8 @@ def save_state(
         for p in positions
     )
 
-    position_value = sum(
+    equity = float(state["cash_inr"]) + sum(
+
         float(p.get("quantity", 0))
         * float(
             p.get(
@@ -228,12 +256,8 @@ def save_state(
             )
         )
         * USDT_INR
-        for p in positions
-    )
 
-    equity = (
-        float(state["cash_inr"])
-        + position_value
+        for p in positions
     )
 
     state["updated_at"] = now_iso()
@@ -243,10 +267,6 @@ def save_state(
     state["error"] = error
 
     state["account"] = {
-
-        "initial_balance_inr": money(
-            INITIAL_BALANCE_INR
-        ),
 
         "cash_inr": money(
             state["cash_inr"]
@@ -278,7 +298,7 @@ def save_state(
                 ),
                 equity
             )
-        )
+        ),
     }
 
     state["peak_equity_inr"] = (
@@ -289,17 +309,9 @@ def save_state(
 
         "initial_balance_inr": INITIAL_BALANCE_INR,
 
-        "position_fraction": 70,
+        "position_fraction": POSITION_FRACTION * 100,
 
-        "max_investment_inr": money(
-            INITIAL_BALANCE_INR * POSITION_FRACTION
-        ),
-
-        "reserve_inr": money(
-            INITIAL_BALANCE_INR * 0.30
-        ),
-
-        "max_open_positions": 1,
+        "max_open_positions": MAX_OPEN_POSITIONS,
 
         "stop_loss_pct": STOP_LOSS_PCT * 100,
 
@@ -317,15 +329,20 @@ def save_state(
 
         "paper_trading": True,
 
-        "short_enabled": False
+        "short_enabled": False,
     }
 
     state["market"] = {
+
         "btc_trend": state.get(
             "btc_trend",
             "DATA UNAVAILABLE"
         )
     }
+
+    state.pop("control", None)
+    state.pop("entries_paused", None)
+    state.pop("last_manual_action", None)
 
     tmp = DATA_FILE.with_suffix(".tmp")
 
@@ -354,9 +371,7 @@ def ema(values, period):
 
     alpha = 2 / (period + 1)
 
-    result = sum(
-        values[:period]
-    ) / period
+    result = sum(values[:period]) / period
 
     for value in values[period:]:
 
@@ -378,9 +393,7 @@ def rsi(values, period=14):
 
     for i in range(1, period + 1):
 
-        change = (
-            values[i] - values[i - 1]
-        )
+        change = values[i] - values[i - 1]
 
         gains.append(max(change, 0))
 
@@ -392,9 +405,7 @@ def rsi(values, period=14):
 
     for i in range(period + 1, len(values)):
 
-        change = (
-            values[i] - values[i - 1]
-        )
+        change = values[i] - values[i - 1]
 
         avg_gain = (
             avg_gain * (period - 1)
@@ -411,9 +422,7 @@ def rsi(values, period=14):
 
     rs = avg_gain / avg_loss
 
-    return 100 - (
-        100 / (1 + rs)
-    )
+    return 100 - (100 / (1 + rs))
 
 
 def macd_histogram(values):
@@ -422,13 +431,9 @@ def macd_histogram(values):
         return None
 
     fast = []
-
     slow = []
 
-    for end in range(
-        1,
-        len(values) + 1
-    ):
+    for end in range(1, len(values) + 1):
 
         fast.append(
             ema(values[:end], 12)
@@ -439,8 +444,11 @@ def macd_histogram(values):
         )
 
     macd_line = [
+
         a - b
+
         for a, b in zip(fast, slow)
+
         if a is not None and b is not None
     ]
 
@@ -449,10 +457,11 @@ def macd_histogram(values):
 
     signal = ema(macd_line, 9)
 
-    if signal is None:
-        return None
-
-    return macd_line[-1] - signal
+    return (
+        macd_line[-1] - signal
+        if signal is not None
+        else None
+    )
 
 
 # =========================================================
@@ -490,9 +499,7 @@ def get_closed_candles(
 
 def analyze_symbol(symbol):
 
-    rows, closes, volumes = (
-        get_closed_candles(symbol)
-    )
+    rows, closes, volumes = get_closed_candles(symbol)
 
     if len(closes) < 35:
         return None
@@ -501,37 +508,45 @@ def analyze_symbol(symbol):
 
     e21 = ema(closes, 21)
 
-    previous_e21 = ema(
-        closes[:-1],
-        21
-    )
+    previous_e21 = ema(closes[:-1], 21)
 
     r = rsi(closes, 14)
 
     macd = macd_histogram(closes)
 
-    avg_volume = (
-        sum(volumes[-21:-1]) / 20
-    )
+    avg_volume = sum(
+        volumes[-21:-1]
+    ) / 20
 
     volume_ok = (
         volumes[-1] > avg_volume
     )
 
     bullish = bool(
-        e9 is not None
-        and e21 is not None
+
+        e9
+
+        and e21
+
         and e9 > e21
-        and previous_e21 is not None
+
+        and previous_e21
+
         and e21 > previous_e21
     )
 
     momentum = bool(
+
         bullish
+
         and r is not None
+
         and 52 <= r <= 70
+
         and macd is not None
+
         and macd > 0
+
         and volume_ok
     )
 
@@ -551,7 +566,7 @@ def analyze_symbol(symbol):
 
         "bullish": bullish,
 
-        "momentum": momentum
+        "momentum": momentum,
     }
 
 
@@ -607,10 +622,7 @@ def get_top_symbols():
                 )
             )
 
-        except (
-            TypeError,
-            ValueError
-        ):
+        except (TypeError, ValueError):
 
             continue
 
@@ -620,14 +632,12 @@ def get_top_symbols():
         ):
 
             eligible.append(
-                (
-                    quote_volume,
-                    symbol,
-                    price
-                )
+                (quote_volume, symbol, price)
             )
 
-    eligible.sort(reverse=True)
+    eligible.sort(
+        reverse=True
+    )
 
     symbols = [
         item[1]
@@ -644,13 +654,13 @@ def get_price(symbol):
 
     data = api_get(
         "/api/v3/ticker/price",
-        {
-            "symbol": symbol
-        },
+        {"symbol": symbol},
         timeout=8
     )
 
-    return float(data["price"])
+    return float(
+        data["price"]
+    )
 
 
 # =========================================================
@@ -666,22 +676,33 @@ def btc_is_bearish():
         )
 
         if not metrics:
+
             return False, "DATA UNAVAILABLE"
 
         bearish = (
+
             metrics["ema9"] < metrics["ema21"]
+
             and metrics["macd"] is not None
+
             and metrics["macd"] < 0
         )
 
-        if bearish:
-            trend = "BEARISH"
+        trend = (
 
-        elif metrics["bullish"]:
-            trend = "BULLISH"
+            "BEARISH"
 
-        else:
-            trend = "SIDEWAYS"
+            if bearish
+
+            else (
+
+                "BULLISH"
+
+                if metrics["bullish"]
+
+                else "SIDEWAYS"
+            )
+        )
 
         return bearish, trend
 
@@ -700,7 +721,7 @@ def open_position(
     metrics
 ):
 
-    if len(state["positions"]) >= MAX_OPEN_POSITIONS:
+    if state["positions"]:
         return
 
     if (
@@ -709,18 +730,14 @@ def open_position(
     ):
         return
 
-    entry = float(metrics["price"])
-
-    # 70% OF INITIAL CAPITAL
-    maximum_budget = (
-        INITIAL_BALANCE_INR
-        * POSITION_FRACTION
+    entry = float(
+        metrics["price"]
     )
 
-    # ACTUAL AVAILABLE CASH
-    budget = min(
-        float(state["cash_inr"]),
-        maximum_budget
+    # USE 90% OF AVAILABLE CASH
+    budget = (
+        float(state["cash_inr"])
+        * POSITION_FRACTION
     )
 
     if budget < 100:
@@ -741,87 +758,75 @@ def open_position(
 
     state["total_fees_inr"] += fee
 
-    position = {
-
-        "symbol": symbol,
-
-        "strategy": "MOMENTUM",
-
-        "side": "LONG",
-
-        "entry_time": now_iso(),
-
-        "entry_timestamp": time.time(),
-
-        "entry_price_usdt": entry,
-
-        "entry_price_inr": money(
-            entry * USDT_INR
-        ),
-
-        "current_price_usdt": entry,
-
-        "current_price_inr": money(
-            entry * USDT_INR
-        ),
-
-        # FULL COIN QUANTITY
-        "quantity": quantity,
-
-        "coin_quantity": quantity,
-
-        "quantity_display": format(
-            quantity,
-            ".12f"
-        ),
-
-        "invested_inr": money(
-            principal
-        ),
-
-        "investment_inr": money(
-            principal
-        ),
-
-        "entry_fee_inr": money(
-            fee
-        ),
-
-        "target_price_inr": money(
-            entry
-            * (1 + TAKE_PROFIT_PCT)
-            * USDT_INR
-        ),
-
-        "stop_loss_price_inr": money(
-            entry
-            * (1 - STOP_LOSS_PCT)
-            * USDT_INR
-        ),
-
-        "trailing_stop_inr": 0,
-
-        "best_price_usdt": entry,
-
-        "loss_since_ts": None,
-
-        "loss_duration_seconds": 0,
-
-        "profit_shield_active": False,
-
-        "locked_profit_pct": 0,
-
-        "unrealised_pnl_inr": 0
-    }
-
     state["positions"] = [
-        position
+
+        {
+
+            "symbol": symbol,
+
+            "strategy": "MOMENTUM",
+
+            "side": "LONG",
+
+            "entry_time": now_iso(),
+
+            "entry_timestamp": time.time(),
+
+            "entry_price_usdt": entry,
+
+            "entry_price_inr": money(
+                entry * USDT_INR
+            ),
+
+            "current_price_usdt": entry,
+
+            "current_price_inr": money(
+                entry * USDT_INR
+            ),
+
+            "quantity": quantity,
+
+            "invested_inr": money(
+                principal
+            ),
+
+            "entry_fee_inr": money(
+                fee
+            ),
+
+            "target_price_inr": money(
+                entry
+                * (1 + TAKE_PROFIT_PCT)
+                * USDT_INR
+            ),
+
+            "stop_loss_price_inr": money(
+                entry
+                * (1 - STOP_LOSS_PCT)
+                * USDT_INR
+            ),
+
+            "trailing_stop_inr": 0,
+
+            "best_price_usdt": entry,
+
+            "loss_since_ts": None,
+
+            "loss_duration_seconds": 0,
+
+            "profit_shield_active": False,
+
+            "locked_profit_pct": 0,
+
+            "unrealised_pnl_inr": 0,
+        }
+
     ]
 
     print(
         f"OPEN LONG: {symbol} | "
-        f"Investment: ₹{principal:.2f} | "
-        f"Quantity: {quantity:.12f}"
+        f"Budget ₹{budget:.2f} | "
+        f"Allocation {POSITION_FRACTION * 100:.0f}%"
     )
 
 
@@ -853,9 +858,7 @@ def close_position(
     )
 
     exit_value = (
-        quantity
-        * price
-        * USDT_INR
+        quantity * price * USDT_INR
     )
 
     exit_fee = (
@@ -910,10 +913,6 @@ def close_position(
 
         "side": "LONG",
 
-        "quantity": quantity,
-
-        "coin_quantity": quantity,
-
         "entry_price_inr": money(
             entry * USDT_INR
         ),
@@ -921,8 +920,6 @@ def close_position(
         "exit_price_inr": money(
             price * USDT_INR
         ),
-
-        "invested_inr": position["invested_inr"],
 
         "gross_pnl_inr": money(
             gross_pnl
@@ -936,7 +933,8 @@ def close_position(
             entry_fee + exit_fee
         ),
 
-        "reason": reason
+        "reason": reason,
+
     })
 
     state["trades"] = (
@@ -980,9 +978,7 @@ def update_open_position(state):
     )
 
     current_value = (
-        quantity
-        * price
-        * USDT_INR
+        quantity * price * USDT_INR
     )
 
     estimated_exit_fee = (
@@ -990,10 +986,13 @@ def update_open_position(state):
     )
 
     net_unrealised = (
+
         (price - entry)
         * quantity
         * USDT_INR
+
         - entry_fee
+
         - estimated_exit_fee
     )
 
@@ -1003,32 +1002,22 @@ def update_open_position(state):
         price * USDT_INR
     )
 
-    position["quantity"] = quantity
-
-    position["coin_quantity"] = quantity
-
-    position["quantity_display"] = format(
-        quantity,
-        ".12f"
-    )
-
-    position["current_value_inr"] = money(
-        current_value
-    )
-
     position["unrealised_pnl_inr"] = money(
         net_unrealised
     )
 
-    # LOSS TIMER
+    # CONTINUOUS LOSS TIMER
 
     if net_unrealised < 0:
 
-        if not position.get("loss_since_ts"):
+        if not position.get(
+            "loss_since_ts"
+        ):
 
             position["loss_since_ts"] = time.time()
 
         position["loss_duration_seconds"] = int(
+
             time.time()
             - float(position["loss_since_ts"])
         )
@@ -1055,12 +1044,14 @@ def update_open_position(state):
     # PROFIT SHIELD
 
     position["best_price_usdt"] = max(
+
         float(
             position.get(
                 "best_price_usdt",
                 entry
             )
         ),
+
         price
     )
 
@@ -1088,12 +1079,18 @@ def update_open_position(state):
     if position["profit_shield_active"]:
 
         trailing = (
-            position["best_price_usdt"]
+
+            float(
+                position["best_price_usdt"]
+            )
+
             * (1 - TRAILING_DISTANCE_PCT)
         )
 
         trailing = max(
+
             trailing,
+
             entry * (1 + lock_pct)
         )
 
@@ -1141,7 +1138,7 @@ def update_open_position(state):
 
         return
 
-    # TWO-HOUR TIME EXIT
+    # 2-HOUR TIME EXIT
 
     entry_timestamp = float(
         position.get(
@@ -1166,6 +1163,8 @@ def update_open_position(state):
             "2-Hour Target Not Reached - Time Exit"
         )
 
+        return
+
 
 # =========================================================
 # MARKET SCANNER
@@ -1173,73 +1172,130 @@ def update_open_position(state):
 
 def scan_market(state):
 
-    print("SCANNING MARKET...")
-
     symbols = get_top_symbols()
 
-    watchlist = []
+    bullish_list = []
+
+    bearish_list = []
+
+    candidates = []
+
+    btc_bearish, btc_trend = btc_is_bearish()
+
+    state["btc_trend"] = btc_trend
 
     for symbol in symbols:
 
-        if symbol == "BTCUSDT":
-            continue
-
         try:
 
-            metrics = analyze_symbol(symbol)
+            metrics = analyze_symbol(
+                symbol
+            )
 
             if not metrics:
                 continue
 
-            watchlist.append({
+            item = {
 
                 "symbol": symbol,
 
-                "price_usdt": metrics["price"],
+                "price": money(
+                    metrics["price"] * USDT_INR
+                ),
 
-                "rsi": metrics["rsi"],
-
-                "ema9": metrics["ema9"],
-
-                "ema21": metrics["ema21"],
-
-                "macd": metrics["macd"],
-
-                "volume_confirmed": metrics["volume_ok"],
-
-                "momentum": metrics["momentum"],
+                "price_inr": money(
+                    metrics["price"] * USDT_INR
+                ),
 
                 "trend": (
+
                     "BULLISH"
+
                     if metrics["bullish"]
-                    else "SIDEWAYS"
+
+                    else "BEARISH"
+                ),
+
+            }
+
+            if metrics["bullish"]:
+
+                bullish_list.append(item)
+
+            else:
+
+                bearish_list.append(item)
+
+            if metrics["momentum"]:
+
+                candidates.append(
+                    (symbol, metrics)
                 )
-            })
-
-            if (
-                not state["positions"]
-                and metrics["momentum"]
-                and len(state["positions"]) < MAX_OPEN_POSITIONS
-            ):
-
-                open_position(
-                    state,
-                    symbol,
-                    metrics
-                )
-
-                if state["positions"]:
-                    break
 
         except Exception as exc:
 
             print(
-                f"SCAN ERROR {symbol}: {exc}"
+                f"Scan skipped {symbol}: {exc}"
             )
 
-    state["market_watchlist"] = watchlist[:20]
+    bullish_list.sort(
+        key=lambda item: item["symbol"]
+    )
+
+    bearish_list.sort(
+        key=lambda item: item["symbol"]
+    )
+
+    state["market_watchlist"] = (
+        bullish_list[:5] + bearish_list[:5]
+    )
 
     state["last_scan"] = now_iso()
+
+    state["last_scan_symbols"] = len(symbols)
+
+    print(
+        f"Scan complete. "
+        f"BTC={btc_trend}, "
+        f"Momentum signals={len(candidates)}, "
+        f"open={len(state['positions'])}"
+    )
+
+    # NEW ENTRY
+
+    if (
+
+        not state["positions"]
+
+        and not (
+            BTC_MARKET_FILTER
+            and btc_bearish
+        )
+
+        and candidates
+    ):
+
+        candidates.sort(
+
+            key=lambda item: (
+
+                float(
+                    item[1].get("rsi") or 0
+                ),
+
+                float(
+                    item[1].get("macd") or 0
+                )
+            ),
+
+            reverse=True
+        )
+
+        open_position(
+            state,
+            candidates[0][0],
+            candidates[0][1]
+        )
 
 
 # =========================================================
@@ -1250,71 +1306,60 @@ def main():
 
     state = load_state()
 
-    print("=" * 55)
+    print(
+        "Momentum LONG-only paper bot started."
+    )
 
-    print("MOMENTUM PAPER TRADING BOT STARTED")
+    print(
+        f"Capital ₹{INITIAL_BALANCE_INR:.2f} | "
+        f"Allocation {POSITION_FRACTION * 100:.0f}% | "
+        f"Max positions {MAX_OPEN_POSITIONS} | "
+        f"SL {STOP_LOSS_PCT * 100:.2f}% | "
+        f"TP {TAKE_PROFIT_PCT * 100:.2f}% | "
+        f"Loss Exit {LOSS_TIMEOUT_SECONDS // 60} min | "
+        f"Time Exit {HOLD_TIMEOUT_SECONDS // 3600} hours"
+    )
 
-    print("Starting Capital: ₹10,000")
-
-    print("Maximum Investment: ₹7,000")
-
-    print("Reserve: ₹3,000")
-
-    print("Maximum Open Positions: 1")
-
-    print("Strategy: MOMENTUM")
-
-    print("Paper Trading: ON")
-
-    print("=" * 55)
-
-    last_scan = 0
+    next_scan = 0
 
     while True:
 
         try:
 
-            state["session_status"] = "RUNNING"
-
-            # BTC MARKET FILTER
-
-            bearish, trend = btc_is_bearish()
-
-            state["btc_trend"] = trend
-
-            # UPDATE EXISTING POSITION
+            # MANAGE EXISTING POSITION FIRST
 
             if state["positions"]:
 
                 update_open_position(state)
 
-            # SCAN ONLY WHEN NO POSITION EXISTS
+            # SCAN FOR NEW ENTRIES
 
-            current_time = time.time()
-
-            if (
-                not state["positions"]
-                and current_time - last_scan >= SCAN_INTERVAL
-            ):
+            if time.time() >= next_scan:
 
                 scan_market(state)
 
-                last_scan = current_time
+                next_scan = (
+                    time.time() + SCAN_INTERVAL
+                )
 
             save_state(
                 state,
                 "RUNNING"
             )
 
-            time.sleep(CHECK_INTERVAL)
+            time.sleep(
+                CHECK_INTERVAL
+            )
 
         except KeyboardInterrupt:
-
-            print("BOT STOPPED")
 
             save_state(
                 state,
                 "STOPPED"
+            )
+
+            print(
+                "Bot stopped by user."
             )
 
             break
@@ -1322,22 +1367,15 @@ def main():
         except Exception as exc:
 
             print(
-                f"BOT ERROR: {exc}"
+                "Bot loop error:",
+                repr(exc)
             )
 
-            try:
-
-                save_state(
-                    state,
-                    "ERROR",
-                    str(exc)
-                )
-
-            except Exception as save_exc:
-
-                print(
-                    f"SAVE ERROR: {save_exc}"
-                )
+            save_state(
+                state,
+                "RUNNING",
+                str(exc)
+            )
 
             time.sleep(5)
 
