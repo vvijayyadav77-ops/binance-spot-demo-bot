@@ -114,11 +114,11 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 3.982,
       "loss_since_ts": 1797492257.7155645,
-      "loss_duration_seconds": 837,
+      "loss_duration_seconds": 862,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -4.48982507,
-      "holding_duration_seconds": 2764
+      "holding_duration_seconds": 2789
     }
   ],
   "peak_equity_inr": 10257.76337026,
@@ -195,7 +195,7 @@
   "btc_trend": "BULLISH",
   "last_scan": "2026-12-17T07:37:40.731187+00:00",
   "last_scan_symbols": 100,
-  "updated_at": "2026-12-17T07:38:14.938050+00:00",
+  "updated_at": "2026-12-17T07:38:39.964684+00:00",
   "bot_status": "RUNNING",
   "error": null,
   "account": {
