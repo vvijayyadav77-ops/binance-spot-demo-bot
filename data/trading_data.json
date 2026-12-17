@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 04:34:25",
-  "last_scan": "2026-12-18 04:33:25",
+  "last_update": "2026-12-18 04:36:06",
+  "last_scan": "2026-12-18 04:35:44",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -25,31 +25,57 @@
       {
         "symbol": "SAPIENUSDT",
         "price_usdt": 0.04256,
-        "ema9": 0.04251208352449771,
-        "ema21": 0.0425003265706468,
-        "rsi": 68.68686868686885,
-        "macd": 1.7455780571162816e-05,
-        "signal": 4.1877105773456905e-06,
+        "ema9": 0.04252142291264876,
+        "ema21": 0.04250647341119684,
+        "rsi": 66.66666666666666,
+        "macd": 2.0726536474516277e-05,
+        "signal": 7.444927327248961e-06,
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2509554.269308
+        "volume_24h": 2507565.501019
       },
       {
         "symbol": "XLMUSDT",
-        "price_usdt": 0.1228,
-        "ema9": 0.12199973893915496,
-        "ema21": 0.12173775429676516,
-        "rsi": 59.523809523809575,
-        "macd": 0.00024483874136578543,
-        "signal": 0.00012876266783073539,
+        "price_usdt": 0.122,
+        "ema9": 0.12200007810067623,
+        "ema21": 0.12176265655544123,
+        "rsi": 53.19148936170204,
+        "macd": 0.00023521247862057226,
+        "signal": 0.00015014746588633347,
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 7918866.1666
+        "volume_24h": 7935339.56
+      },
+      {
+        "symbol": "ARBUSDT",
+        "price_usdt": 0.1065,
+        "ema9": 0.10639283031697346,
+        "ema21": 0.10637300593339609,
+        "rsi": 52.38095238095244,
+        "macd": -1.964839862891865e-05,
+        "signal": -9.424556444932845e-05,
+        "volume_confirmed": true,
+        "bullish": true,
+        "bearish": false,
+        "volume_24h": 5527112.33552
       }
     ],
     "bearish": [
+      {
+        "symbol": "币安人生USDT",
+        "price_usdt": 0.4836,
+        "ema9": 0.4854062591234095,
+        "ema21": 0.4865092590531238,
+        "rsi": 4.9180327868847655,
+        "macd": -0.0010077768893135275,
+        "signal": -0.000645093731197009,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 4172221.50787
+      },
       {
         "symbol": "MSTRBUSDT",
         "price_usdt": 57.74,
@@ -61,20 +87,33 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12500275.57741
+        "volume_24h": 12494339.21211
       },
       {
         "symbol": "FETUSDT",
-        "price_usdt": 0.0904,
-        "ema9": 0.09054465903620273,
-        "ema21": 0.09115990530043865,
-        "rsi": 14.285714285714207,
-        "macd": -0.0006117320807762366,
-        "signal": -0.000499658198358885,
+        "price_usdt": 0.0902,
+        "ema9": 0.09047621914213749,
+        "ema21": 0.0910741276184972,
+        "rsi": 13.333333333333314,
+        "macd": -0.0006084669866116554,
+        "signal": -0.0005213790562451747,
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 6611363.37606
+        "volume_24h": 6612307.38143
+      },
+      {
+        "symbol": "INJUSDT",
+        "price_usdt": 4.879,
+        "ema9": 4.908531449368488,
+        "ema21": 4.930217251063571,
+        "rsi": 14.545454545454518,
+        "macd": -0.022741344115332573,
+        "signal": -0.019983138974694434,
+        "volume_confirmed": true,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 4246612.4577
       },
       {
         "symbol": "ETHUSDT",
@@ -87,33 +126,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 653713350.846197
-      },
-      {
-        "symbol": "BNBUSDT",
-        "price_usdt": 443.0,
-        "ema9": 443.6962089147365,
-        "ema21": 444.4296557834915,
-        "rsi": 16.000000000000227,
-        "macd": -0.6835316980705102,
-        "signal": -0.5139995361558259,
-        "volume_confirmed": false,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 60967823.77572
-      },
-      {
-        "symbol": "WBETHUSDT",
-        "price_usdt": 1639.52,
-        "ema9": 1643.6444025341602,
-        "ema21": 1648.5028021440978,
-        "rsi": 17.70462633451963,
-        "macd": -4.467676194452679,
-        "signal": -3.327971276281252,
-        "volume_confirmed": false,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 4439779.755235
+        "volume_24h": 654064976.968016
       }
     ]
   },
@@ -145,31 +158,57 @@
         {
           "symbol": "SAPIENUSDT",
           "price_usdt": 0.04256,
-          "ema9": 0.04251208352449771,
-          "ema21": 0.0425003265706468,
-          "rsi": 68.68686868686885,
-          "macd": 1.7455780571162816e-05,
-          "signal": 4.1877105773456905e-06,
+          "ema9": 0.04252142291264876,
+          "ema21": 0.04250647341119684,
+          "rsi": 66.66666666666666,
+          "macd": 2.0726536474516277e-05,
+          "signal": 7.444927327248961e-06,
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2509554.269308
+          "volume_24h": 2507565.501019
         },
         {
           "symbol": "XLMUSDT",
-          "price_usdt": 0.1228,
-          "ema9": 0.12199973893915496,
-          "ema21": 0.12173775429676516,
-          "rsi": 59.523809523809575,
-          "macd": 0.00024483874136578543,
-          "signal": 0.00012876266783073539,
+          "price_usdt": 0.122,
+          "ema9": 0.12200007810067623,
+          "ema21": 0.12176265655544123,
+          "rsi": 53.19148936170204,
+          "macd": 0.00023521247862057226,
+          "signal": 0.00015014746588633347,
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 7918866.1666
+          "volume_24h": 7935339.56
+        },
+        {
+          "symbol": "ARBUSDT",
+          "price_usdt": 0.1065,
+          "ema9": 0.10639283031697346,
+          "ema21": 0.10637300593339609,
+          "rsi": 52.38095238095244,
+          "macd": -1.964839862891865e-05,
+          "signal": -9.424556444932845e-05,
+          "volume_confirmed": true,
+          "bullish": true,
+          "bearish": false,
+          "volume_24h": 5527112.33552
         }
       ],
       "bearish": [
+        {
+          "symbol": "币安人生USDT",
+          "price_usdt": 0.4836,
+          "ema9": 0.4854062591234095,
+          "ema21": 0.4865092590531238,
+          "rsi": 4.9180327868847655,
+          "macd": -0.0010077768893135275,
+          "signal": -0.000645093731197009,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 4172221.50787
+        },
         {
           "symbol": "MSTRBUSDT",
           "price_usdt": 57.74,
@@ -181,20 +220,33 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12500275.57741
+          "volume_24h": 12494339.21211
         },
         {
           "symbol": "FETUSDT",
-          "price_usdt": 0.0904,
-          "ema9": 0.09054465903620273,
-          "ema21": 0.09115990530043865,
-          "rsi": 14.285714285714207,
-          "macd": -0.0006117320807762366,
-          "signal": -0.000499658198358885,
+          "price_usdt": 0.0902,
+          "ema9": 0.09047621914213749,
+          "ema21": 0.0910741276184972,
+          "rsi": 13.333333333333314,
+          "macd": -0.0006084669866116554,
+          "signal": -0.0005213790562451747,
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 6611363.37606
+          "volume_24h": 6612307.38143
+        },
+        {
+          "symbol": "INJUSDT",
+          "price_usdt": 4.879,
+          "ema9": 4.908531449368488,
+          "ema21": 4.930217251063571,
+          "rsi": 14.545454545454518,
+          "macd": -0.022741344115332573,
+          "signal": -0.019983138974694434,
+          "volume_confirmed": true,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 4246612.4577
         },
         {
           "symbol": "ETHUSDT",
@@ -207,39 +259,13 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 653713350.846197
-        },
-        {
-          "symbol": "BNBUSDT",
-          "price_usdt": 443.0,
-          "ema9": 443.6962089147365,
-          "ema21": 444.4296557834915,
-          "rsi": 16.000000000000227,
-          "macd": -0.6835316980705102,
-          "signal": -0.5139995361558259,
-          "volume_confirmed": false,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 60967823.77572
-        },
-        {
-          "symbol": "WBETHUSDT",
-          "price_usdt": 1639.52,
-          "ema9": 1643.6444025341602,
-          "ema21": 1648.5028021440978,
-          "rsi": 17.70462633451963,
-          "macd": -4.467676194452679,
-          "signal": -3.327971276281252,
-          "volume_confirmed": false,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 4439779.755235
+          "volume_24h": 654064976.968016
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 04:34:25",
+    "last_update": "2026-12-18 04:36:06",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
