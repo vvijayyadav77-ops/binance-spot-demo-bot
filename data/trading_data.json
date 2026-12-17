@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 04:48:18",
-  "last_scan": "2026-12-18 04:47:17",
+  "last_update": "2026-12-18 04:50:20",
+  "last_scan": "2026-12-18 04:49:39",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -33,7 +33,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 4583615.0234
+        "volume_24h": 4583665.0034
       },
       {
         "symbol": "ARBUSDT",
@@ -46,7 +46,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 5524816.21133
+        "volume_24h": 5512422.94535
       },
       {
         "symbol": "FLOKIUSDT",
@@ -59,7 +59,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2640162.02601211
+        "volume_24h": 2642336.72672327
       }
     ],
     "bearish": [
@@ -74,7 +74,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4114157.38323
+        "volume_24h": 4113772.98852
       },
       {
         "symbol": "MSTRBUSDT",
@@ -87,7 +87,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 12494501.16952
+        "volume_24h": 12493834.20499
       },
       {
         "symbol": "TRXUSDT",
@@ -100,7 +100,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 22875474.28585
+        "volume_24h": 23034748.9368
       },
       {
         "symbol": "LINKUSDT",
@@ -113,7 +113,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14110054.95145
+        "volume_24h": 14127403.76488
       },
       {
         "symbol": "ETHUSDT",
@@ -126,7 +126,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 657829365.010872
+        "volume_24h": 658604189.756406
       }
     ]
   },
@@ -166,7 +166,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 4583615.0234
+          "volume_24h": 4583665.0034
         },
         {
           "symbol": "ARBUSDT",
@@ -179,7 +179,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 5524816.21133
+          "volume_24h": 5512422.94535
         },
         {
           "symbol": "FLOKIUSDT",
@@ -192,7 +192,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2640162.02601211
+          "volume_24h": 2642336.72672327
         }
       ],
       "bearish": [
@@ -207,7 +207,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4114157.38323
+          "volume_24h": 4113772.98852
         },
         {
           "symbol": "MSTRBUSDT",
@@ -220,7 +220,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 12494501.16952
+          "volume_24h": 12493834.20499
         },
         {
           "symbol": "TRXUSDT",
@@ -233,7 +233,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 22875474.28585
+          "volume_24h": 23034748.9368
         },
         {
           "symbol": "LINKUSDT",
@@ -246,7 +246,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14110054.95145
+          "volume_24h": 14127403.76488
         },
         {
           "symbol": "ETHUSDT",
@@ -259,13 +259,13 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 657829365.010872
+          "volume_24h": 658604189.756406
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 04:48:18",
+    "last_update": "2026-12-18 04:50:20",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
