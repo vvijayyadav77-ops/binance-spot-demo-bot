@@ -52,8 +52,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "POSITION OPEN",
-  "last_update": "2026-12-18 06:06:55",
-  "last_scan": "2026-12-18 06:05:54",
+  "last_update": "2026-12-18 06:08:42",
+  "last_scan": "2026-12-18 06:08:12",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BULLISH / NEUTRAL",
@@ -70,7 +70,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 7145156.0367
+        "volume_24h": 7138667.46894
       },
       {
         "symbol": "ANTBUSDT",
@@ -83,7 +83,20 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 13913408.77779
+        "volume_24h": 13903886.35745
+      },
+      {
+        "symbol": "ADAUSDT",
+        "price_usdt": 0.1293,
+        "ema9": 0.12860238634118956,
+        "ema21": 0.12850618588117438,
+        "rsi": 63.04347826086974,
+        "macd": -6.765490657914541e-05,
+        "signal": -0.00033903296323301095,
+        "volume_confirmed": true,
+        "bullish": true,
+        "bearish": false,
+        "volume_24h": 20802371.70682
       },
       {
         "symbol": "FILUSDT",
@@ -96,20 +109,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 9917136.563597
-      },
-      {
-        "symbol": "ADAUSDT",
-        "price_usdt": 0.1292,
-        "ema9": 0.12842839285413307,
-        "ema21": 0.12842587013791568,
-        "rsi": 58.33333333333363,
-        "macd": -0.00015499047236561259,
-        "signal": -0.00040656116220273594,
-        "volume_confirmed": true,
-        "bullish": true,
-        "bearish": false,
-        "volume_24h": 20820063.3787
+        "volume_24h": 9912446.255703
       },
       {
         "symbol": "NMRUSDT",
@@ -122,7 +122,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2891493.6759
+        "volume_24h": 2890133.8462
       }
     ],
     "bearish": [
@@ -150,7 +150,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 3781728.921294
+        "volume_24h": 3781032.555513
       },
       {
         "symbol": "FRAXUSDT",
@@ -163,7 +163,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 7960445.32278
+        "volume_24h": 7940504.31098
       },
       {
         "symbol": "PROMUSDT",
@@ -176,20 +176,20 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 5343368.69494
+        "volume_24h": 5277688.19123
       },
       {
         "symbol": "LTCUSDT",
-        "price_usdt": 41.11,
-        "ema9": 41.106089143877206,
-        "ema21": 41.287923731222655,
-        "rsi": 32.500000000000014,
-        "macd": -0.18834008959220228,
-        "signal": -0.17610496299419467,
+        "price_usdt": 41.04,
+        "ema9": 41.092854917995915,
+        "ema21": 41.26561879304646,
+        "rsi": 31.901840490797554,
+        "macd": -0.18336882254074993,
+        "signal": -0.17757664078301202,
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 21044998.25412
+        "volume_24h": 21025693.63357
       }
     ]
   },
@@ -269,7 +269,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 7145156.0367
+          "volume_24h": 7138667.46894
         },
         {
           "symbol": "ANTBUSDT",
@@ -282,7 +282,20 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 13913408.77779
+          "volume_24h": 13903886.35745
+        },
+        {
+          "symbol": "ADAUSDT",
+          "price_usdt": 0.1293,
+          "ema9": 0.12860238634118956,
+          "ema21": 0.12850618588117438,
+          "rsi": 63.04347826086974,
+          "macd": -6.765490657914541e-05,
+          "signal": -0.00033903296323301095,
+          "volume_confirmed": true,
+          "bullish": true,
+          "bearish": false,
+          "volume_24h": 20802371.70682
         },
         {
           "symbol": "FILUSDT",
@@ -295,20 +308,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 9917136.563597
-        },
-        {
-          "symbol": "ADAUSDT",
-          "price_usdt": 0.1292,
-          "ema9": 0.12842839285413307,
-          "ema21": 0.12842587013791568,
-          "rsi": 58.33333333333363,
-          "macd": -0.00015499047236561259,
-          "signal": -0.00040656116220273594,
-          "volume_confirmed": true,
-          "bullish": true,
-          "bearish": false,
-          "volume_24h": 20820063.3787
+          "volume_24h": 9912446.255703
         },
         {
           "symbol": "NMRUSDT",
@@ -321,7 +321,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2891493.6759
+          "volume_24h": 2890133.8462
         }
       ],
       "bearish": [
@@ -349,7 +349,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 3781728.921294
+          "volume_24h": 3781032.555513
         },
         {
           "symbol": "FRAXUSDT",
@@ -362,7 +362,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 7960445.32278
+          "volume_24h": 7940504.31098
         },
         {
           "symbol": "PROMUSDT",
@@ -375,26 +375,26 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 5343368.69494
+          "volume_24h": 5277688.19123
         },
         {
           "symbol": "LTCUSDT",
-          "price_usdt": 41.11,
-          "ema9": 41.106089143877206,
-          "ema21": 41.287923731222655,
-          "rsi": 32.500000000000014,
-          "macd": -0.18834008959220228,
-          "signal": -0.17610496299419467,
+          "price_usdt": 41.04,
+          "ema9": 41.092854917995915,
+          "ema21": 41.26561879304646,
+          "rsi": 31.901840490797554,
+          "macd": -0.18336882254074993,
+          "signal": -0.17757664078301202,
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 21044998.25412
+          "volume_24h": 21025693.63357
         }
       ]
     },
     "bot_status": "POSITION OPEN",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 06:06:55",
+    "last_update": "2026-12-18 06:08:42",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
