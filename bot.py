@@ -17,7 +17,12 @@ from zoneinfo import ZoneInfo
 # CONSTITUTION V1.0
 # MOMENTUM ONLY
 # PAPER TRADING ONLY
+#
+# COIN DATA: BINANCE SPOT
+# INR CONVERSION: CURRENCYFREAKS OPEN RATES
+# NO API KEY REQUIRED
 # ============================================================
+
 
 ROOT = Path(__file__).resolve().parent
 
@@ -25,9 +30,8 @@ DATA_FILE = ROOT / "data" / "trading_data.json"
 
 BASE_URL = "https://data-api.binance.vision"
 
-FIAT_URL = (
-    "https://www.binance.com/bapi/fiat/v1/public/"
-    "fiatpayment/agent/get-price"
+CURRENCYFREAKS_URL = (
+    "https://open-rates.currencyfreaks.com/rates"
 )
 
 INTERVAL = "5m"
@@ -58,6 +62,16 @@ TOP_WATCHLIST = 30
 
 TZ = ZoneInfo("Asia/Kolkata")
 
+# CurrencyFreaks free endpoint publishes daily reference rates.
+# Cache locally for 6 hours to avoid unnecessary requests.
+
+CURRENCY_RATE_CACHE_SECONDS = 6 * 60 * 60
+
+_currency_rate_cache = {
+    "data": None,
+    "fetched_at": 0
+}
+
 
 EXCLUDED_BASES = {
     "USDC", "FDUSD", "TUSD", "USDP",
@@ -74,14 +88,17 @@ EXCLUDED_WORDS = ("UP", "DOWN", "BULL", "BEAR")
 # ============================================================
 
 def now_utc():
+
     return datetime.now(timezone.utc)
 
 
 def iso(dt=None):
+
     return (dt or now_utc()).isoformat()
 
 
 def timestamp():
+
     return time.time()
 
 
@@ -92,12 +109,15 @@ def timestamp():
 def safe_float(value, default=0.0):
 
     try:
+
         x = float(value)
 
         if math.isfinite(x):
+
             return x
 
     except (TypeError, ValueError, OverflowError):
+
         pass
 
     return default
@@ -110,16 +130,24 @@ def safe_float(value, default=0.0):
 def http_json(url, timeout=15):
 
     req = urllib.request.Request(
+
         url,
+
         headers={
-            "User-Agent": "Mozilla/5.0 ConstitutionPaperBot/1.0",
+
+            "User-Agent":
+                "Mozilla/5.0 ConstitutionPaperBot/1.0",
+
             "Accept": "application/json"
         }
     )
 
     with urllib.request.urlopen(
+
         req,
+
         timeout=timeout
+
     ) as response:
 
         raw = response.read().decode("utf-8")
@@ -134,6 +162,7 @@ def api(path, params=None):
     url = BASE_URL + path
 
     if query:
+
         url += "?" + query
 
     return http_json(url)
@@ -141,127 +170,223 @@ def api(path, params=None):
 
 # ============================================================
 # INR CONVERSION
+# CURRENCYFREAKS OPEN RATES
+# NO API KEY REQUIRED
+# DAILY USD/INR REFERENCE RATE
 # ============================================================
-
-def get_fiat_quote(business_type):
-
-    params = urllib.parse.urlencode({
-
-        "fiatCurrency": "INR",
-
-        "cryptoCurrency": "USDT",
-
-        "country": "IN",
-
-        "businessType": business_type
-    })
-
-    url = FIAT_URL + "?" + params
-
-    try:
-
-        result = http_json(url)
-
-        if not isinstance(result, dict):
-
-            return None, "INVALID_API_RESPONSE"
-
-        if result.get("code") != "000000":
-
-            return None, (
-                "BINANCE_API_ERROR: "
-                + str(result.get("code"))
-                + " "
-                + str(result.get("message"))
-            )
-
-        data = result.get("data") or {}
-
-        if not isinstance(data, dict):
-
-            return None, "INVALID_DATA_OBJECT"
-
-        price = data.get("bestPrice")
-
-        if isinstance(price, dict):
-
-            price = price.get("price")
-
-        if price is None:
-
-            return None, (
-                "BEST_PRICE_MISSING; "
-                "RESPONSE_KEYS="
-                + str(list(data.keys()))
-            )
-
-        rate = safe_float(price, None)
-
-        if rate is None or rate <= 0:
-
-            return None, "INVALID_BEST_PRICE"
-
-        return rate, None
-
-    except Exception as exc:
-
-        return None, (
-            type(exc).__name__
-            + ": "
-            + str(exc)[:200]
-        )
-
 
 def get_fiat_usdt_inr():
 
-    buy_rate, buy_error = get_fiat_quote("BUY")
+    global _currency_rate_cache
 
-    sell_rate, sell_error = get_fiat_quote("SELL")
+    current_time = time.time()
 
-    available = (
-        buy_rate is not None
-        and sell_rate is not None
+    # --------------------------------------------------------
+    # CACHE CHECK
+    # --------------------------------------------------------
+
+    cached = _currency_rate_cache.get("data")
+
+    cache_age = (
+
+        current_time
+        - _currency_rate_cache.get("fetched_at", 0)
+
     )
 
-    if available:
+    if (
 
-        mid_rate = (buy_rate + sell_rate) / 2
+        cached
 
-        status = "AVAILABLE"
+        and cache_age < CURRENCY_RATE_CACHE_SECONDS
 
-        error = None
+    ):
 
-    else:
+        result = dict(cached)
 
-        mid_rate = None
+        result["cache_used"] = True
 
-        status = "UNAVAILABLE"
+        result["cache_age_seconds"] = int(cache_age)
 
-        error = (
-            f"BUY: {buy_error} | SELL: {sell_error}"
+        return result
+
+    # --------------------------------------------------------
+    # FETCH CURRENCYFREAKS
+    # --------------------------------------------------------
+
+    try:
+
+        result = http_json(
+
+            CURRENCYFREAKS_URL,
+
+            timeout=20
         )
 
-    return {
+        if not isinstance(result, dict):
 
-        "buy": buy_rate,
+            raise ValueError(
+                "INVALID_CURRENCYFREAKS_RESPONSE"
+            )
 
-        "sell": sell_rate,
+        rates = result.get("rates")
 
-        "mid": mid_rate,
+        if not isinstance(rates, dict):
 
-        "source": "BINANCE FIAT REFERENCE API",
+            raise ValueError(
+                "CURRENCYFREAKS_RATES_MISSING"
+            )
 
-        "available": available,
+        base_currency = str(
+            result.get("base", "")
+        ).upper()
 
-        "status": status,
+        if base_currency != "USD":
 
-        "error": error,
+            raise ValueError(
+                "UNEXPECTED_BASE_CURRENCY: "
+                + base_currency
+            )
 
-        "updated_at": iso(),
+        usd_inr = safe_float(
 
-        "updated_at_ist":
-            now_utc().astimezone(TZ).isoformat()
-    }
+            rates.get("INR"),
+
+            None
+        )
+
+        if usd_inr is None or usd_inr <= 0:
+
+            raise ValueError(
+                "INVALID_USD_INR_RATE"
+            )
+
+        rate_date = result.get("date")
+
+        if not rate_date:
+
+            raise ValueError(
+                "RATE_DATE_MISSING"
+            )
+
+        # USDT is treated as approximately equal to USD.
+        # This is a reference conversion, not an actual
+        # USDT/INR exchange execution price.
+
+        usdt_inr = usd_inr
+
+        fetched_at = iso()
+
+        fetched_at_ist = (
+
+            now_utc()
+            .astimezone(TZ)
+            .isoformat()
+
+        )
+
+        conversion = {
+
+            "buy": usdt_inr,
+
+            "sell": usdt_inr,
+
+            "mid": usdt_inr,
+
+            "usd_inr": usd_inr,
+
+            "usdt_inr": usdt_inr,
+
+            "source":
+                "CURRENCYFREAKS OPEN RATES",
+
+            "source_url":
+                CURRENCYFREAKS_URL,
+
+            "base_currency": "USD",
+
+            "target_currency": "INR",
+
+            "usdt_usd_assumption": 1.0,
+
+            "rate_date": rate_date,
+
+            "fetched_at": fetched_at,
+
+            "fetched_at_ist": fetched_at_ist,
+
+            "available": True,
+
+            "status":
+                "AVAILABLE_DAILY_REFERENCE",
+
+            "rate_type":
+                "DAILY_REFERENCE_NOT_LIVE_MARKET",
+
+            "cache_used": False,
+
+            "cache_age_seconds": 0,
+
+            "error": None
+        }
+
+        _currency_rate_cache = {
+
+            "data": conversion,
+
+            "fetched_at": current_time
+        }
+
+        return dict(conversion)
+
+    except Exception as exc:
+
+        error = (
+
+            type(exc).__name__
+            + ": "
+            + str(exc)[:200]
+
+        )
+
+        print(
+
+            "CURRENCYFREAKS ERROR:",
+
+            error
+        )
+
+        return {
+
+            "buy": None,
+
+            "sell": None,
+
+            "mid": None,
+
+            "usd_inr": None,
+
+            "usdt_inr": None,
+
+            "source":
+                "CURRENCYFREAKS OPEN RATES",
+
+            "source_url":
+                CURRENCYFREAKS_URL,
+
+            "available": False,
+
+            "status": "UNAVAILABLE",
+
+            "rate_type":
+                "DAILY_REFERENCE",
+
+            "cache_used": False,
+
+            "error": error,
+
+            "updated_at": iso()
+        }
 
 
 # ============================================================
@@ -313,12 +438,17 @@ def load_state():
     try:
 
         loaded = json.loads(
-            DATA_FILE.read_text(encoding="utf-8")
+
+            DATA_FILE.read_text(
+                encoding="utf-8"
+            )
         )
 
         if not isinstance(loaded, dict):
 
-            raise ValueError("STATE IS NOT A JSON OBJECT")
+            raise ValueError(
+                "STATE IS NOT A JSON OBJECT"
+            )
 
         # Preserve existing data.
 
@@ -326,24 +456,28 @@ def load_state():
 
             loaded.setdefault(key, value)
 
-        # Validate important structures.
-
         if not isinstance(loaded["positions"], list):
+
             loaded["positions"] = []
 
         if not isinstance(loaded["trades"], list):
+
             loaded["trades"] = []
 
         if not isinstance(loaded["watchlist"], list):
+
             loaded["watchlist"] = []
 
         if not isinstance(loaded["market"], dict):
+
             loaded["market"] = {}
 
         if not isinstance(loaded["session"], dict):
+
             loaded["session"] = {}
 
         if not isinstance(loaded["errors"], list):
+
             loaded["errors"] = []
 
         # Normalize old positions.
@@ -351,62 +485,83 @@ def load_state():
         for pos in loaded["positions"]:
 
             if not isinstance(pos, dict):
+
                 continue
 
             pos.setdefault(
+
                 "original_quantity",
+
                 safe_float(pos.get("quantity"))
             )
 
             pos.setdefault(
+
                 "trailing_active",
+
                 False
             )
 
             pos.setdefault(
+
                 "trailing_stop_usdt",
+
                 None
             )
 
             pos.setdefault(
+
                 "trailing_stop_inr",
+
                 None
             )
 
             pos.setdefault(
+
                 "stop_50_done",
+
                 False
             )
 
             pos.setdefault(
+
                 "stop_75_done",
+
                 False
             )
 
             pos.setdefault(
+
                 "highest_price_usdt",
-                safe_float(pos.get("entry_price_usdt"))
+
+                safe_float(
+                    pos.get("entry_price_usdt")
+                )
             )
 
         return loaded
 
     except Exception as exc:
 
-        print("STATE LOAD ERROR:", repr(exc))
-
-        # Do not silently reset a damaged existing portfolio.
-        # Preserve the file and stop trading.
+        print(
+            "STATE LOAD ERROR:",
+            repr(exc)
+        )
 
         raise RuntimeError(
+
             "Existing trading_data.json could not be loaded. "
             "Fix the JSON before starting a new session."
+
         ) from exc
 
 
 def save_state(state):
 
     DATA_FILE.parent.mkdir(
+
         parents=True,
+
         exist_ok=True
     )
 
@@ -415,9 +570,13 @@ def save_state(state):
     tmp.write_text(
 
         json.dumps(
+
             state,
+
             indent=2,
+
             ensure_ascii=False,
+
             allow_nan=False
         ),
 
@@ -434,18 +593,24 @@ def save_state(state):
 def ema(values, period):
 
     if len(values) < period:
+
         return []
 
     k = 2.0 / (period + 1.0)
 
     out = [
+
         sum(values[:period]) / period
+
     ]
 
     for value in values[period:]:
 
         out.append(
-            value * k + out[-1] * (1.0 - k)
+
+            value * k
+            + out[-1] * (1.0 - k)
+
         )
 
     return out
@@ -454,6 +619,7 @@ def ema(values, period):
 def rsi(values, period=14):
 
     if len(values) < period + 1:
+
         return None
 
     gains = []
@@ -491,6 +657,7 @@ def rsi(values, period=14):
         ) / period
 
     if avg_loss == 0:
+
         return 100.0
 
     rs = avg_gain / avg_loss
@@ -505,11 +672,13 @@ def macd_histogram(values):
     e26 = ema(values, 26)
 
     if not e12 or not e26:
+
         return None
 
     aligned12 = e12[14:]
 
     if len(aligned12) < 9:
+
         return None
 
     macd_line = [
@@ -517,11 +686,13 @@ def macd_histogram(values):
         a - b
 
         for a, b in zip(aligned12, e26)
+
     ]
 
     signal = ema(macd_line, 9)
 
     if not signal:
+
         return None
 
     return macd_line[-1] - signal[-1]
@@ -554,6 +725,7 @@ def get_klines(symbol, limit=100):
         row for row in rows
 
         if int(row[6]) < now_ms
+
     ]
 
 
@@ -581,6 +753,7 @@ def analyze_symbol(symbol, current_price):
         float(row[4])
 
         for row in rows
+
     ]
 
     volumes = [
@@ -588,6 +761,7 @@ def analyze_symbol(symbol, current_price):
         float(row[5])
 
         for row in rows
+
     ]
 
     e9 = ema(closes, 9)
@@ -655,14 +829,21 @@ def analyze_symbol(symbol, current_price):
         "eligible": eligible,
 
         "reason":
+
             "ALL_ENTRY_RULES_PASSED"
+
             if eligible
+
             else "ENTRY_RULES_NOT_MET",
 
         "last_closed_candle_utc":
+
             datetime.fromtimestamp(
+
                 int(rows[-1][6]) / 1000,
+
                 timezone.utc
+
             ).isoformat()
     }
 
@@ -683,6 +864,7 @@ def get_market_snapshot():
             safe_float(item["price"])
 
         for item in prices
+
     }
 
     candidates = []
@@ -692,26 +874,35 @@ def get_market_snapshot():
         symbol = ticker.get("symbol", "")
 
         if not symbol.endswith("USDT"):
+
             continue
 
         base = symbol[:-4]
 
         if base in EXCLUDED_BASES:
+
             continue
 
-        if any(word in base for word in EXCLUDED_WORDS):
+        if any(
+            word in base
+            for word in EXCLUDED_WORDS
+        ):
+
             continue
 
         volume = safe_float(
+
             ticker.get("quoteVolume")
         )
 
         if volume < MIN_QUOTE_VOLUME_USDT:
+
             continue
 
         price = price_map.get(symbol, 0)
 
         if price <= 0:
+
             continue
 
         candidates.append({
@@ -723,6 +914,7 @@ def get_market_snapshot():
             "quote_volume_usdt": volume,
 
             "change_24h_pct":
+
                 safe_float(
                     ticker.get("priceChangePercent")
                 )
@@ -731,6 +923,7 @@ def get_market_snapshot():
     candidates.sort(
 
         key=lambda item:
+
             item["quote_volume_usdt"],
 
         reverse=True
@@ -752,6 +945,7 @@ def btc_is_bearish():
         float(row[4])
 
         for row in rows
+
     ]
 
     e9 = ema(closes, 9)
@@ -786,9 +980,13 @@ def btc_is_bearish():
         "macd_histogram": hist,
 
         "ema21_rising":
+
             bool(
+
                 e21
+
                 and len(e21) >= 2
+
                 and e21[-1] > e21[-2]
             )
     }
@@ -816,6 +1014,7 @@ def record_trade(
         "time": iso(),
 
         "time_ist":
+
             now_utc().astimezone(TZ).isoformat(),
 
         "side": side,
@@ -831,6 +1030,7 @@ def record_trade(
         "usdt_inr_reference": rate,
 
         "price_inr_reference":
+
             price_usdt * rate,
 
         "gross_inr": gross,
@@ -853,7 +1053,15 @@ def record_trade(
 
 def paper_buy(state, signal, fiat):
 
-    if not fiat or not fiat.get("buy"):
+    if (
+
+        not fiat
+
+        or not fiat.get("available")
+
+        or not fiat.get("buy")
+
+    ):
 
         return False, "INR_REFERENCE_UNAVAILABLE"
 
@@ -862,14 +1070,19 @@ def paper_buy(state, signal, fiat):
         return False, "POSITION_ALREADY_OPEN"
 
     cash = safe_float(
+
         state.get("cash_inr")
     )
 
     allocation = cash * POSITION_FRACTION
 
-    rate = safe_float(fiat.get("buy"))
+    rate = safe_float(
+
+        fiat.get("buy")
+    )
 
     price_usdt = safe_float(
+
         signal.get("price_quote")
     )
 
@@ -910,6 +1123,7 @@ def paper_buy(state, signal, fiat):
         "entry_time": iso(),
 
         "entry_time_ist":
+
             now_utc().astimezone(TZ).isoformat(),
 
         "highest_price_usdt": price_usdt,
@@ -924,7 +1138,13 @@ def paper_buy(state, signal, fiat):
 
         "stop_75_done": False,
 
-        "entry_reason": signal["reason"]
+        "entry_reason": signal["reason"],
+
+        "inr_conversion_source":
+            fiat.get("source"),
+
+        "inr_conversion_date":
+            fiat.get("rate_date")
     }
 
     state["cash_inr"] = cash - gross - fee
@@ -972,32 +1192,44 @@ def paper_sell(
     reason
 ):
 
+    if not fiat or not fiat.get("available"):
+
+        return False
+
     rate = safe_float(
+
         (fiat or {}).get("sell")
     )
 
     if rate <= 0:
 
         rate = safe_float(
+
             (fiat or {}).get("mid")
         )
 
     if rate <= 0:
+
         return False
 
     if price_usdt <= 0:
+
         return False
 
     current_qty = safe_float(
+
         position.get("quantity")
     )
 
     quantity = min(
+
         safe_float(quantity),
+
         current_qty
     )
 
     if quantity <= 0:
+
         return False
 
     price_inr = price_usdt * rate
@@ -1016,22 +1248,33 @@ def paper_sell(
     )
 
     entry_cost = (
+
         quantity
-        * safe_float(position.get("entry_price_inr"))
+
+        * safe_float(
+            position.get("entry_price_inr")
+        )
     )
 
     entry_fee_share = (
 
-        safe_float(position.get("entry_fee_inr"))
+        safe_float(
+            position.get("entry_fee_inr")
+        )
+
         * quantity
+
         / original_qty
     )
 
     pnl = (
 
         gross
+
         - fee
+
         - entry_cost
+
         - entry_fee_share
     )
 
@@ -1065,7 +1308,9 @@ def paper_sell(
     )
 
     position["quantity"] = max(
+
         0,
+
         current_qty - quantity
     )
 
@@ -1084,6 +1329,7 @@ def manage_position(
 ):
 
     if not state["positions"]:
+
         return
 
     pos = state["positions"][0]
@@ -1091,13 +1337,17 @@ def manage_position(
     symbol = pos["symbol"]
 
     price = safe_float(
+
         prices.get(symbol)
     )
 
     if price <= 0:
+
         return
 
-    # Session square-off.
+    # --------------------------------------------------------
+    # SESSION SQUARE OFF
+    # --------------------------------------------------------
 
     if session_ending:
 
@@ -1114,34 +1364,43 @@ def manage_position(
             fiat,
 
             "SESSION_END_SQUARE_OFF"
+
         ):
 
             state["positions"] = []
 
         return
 
-    # Stop and target calculations use USDT coin price.
-    # INR exchange-rate fluctuations do not trigger stops.
+    # --------------------------------------------------------
+    # PRICE CHANGE
+    # --------------------------------------------------------
 
     entry_usdt = safe_float(
+
         pos.get("entry_price_usdt")
     )
 
     if entry_usdt <= 0:
+
         return
 
     change_pct = (
+
         price / entry_usdt - 1
+
     ) * 100
 
     # --------------------------------------------------------
     # STOP LOSS 1: -0.50%
-    # Sell 50% of current quantity.
+    # SELL 50% OF CURRENT QUANTITY
     # --------------------------------------------------------
 
     if (
+
         change_pct <= -0.50
+
         and not pos.get("stop_50_done")
+
     ):
 
         qty = pos["quantity"] * 0.50
@@ -1159,21 +1418,26 @@ def manage_position(
             fiat,
 
             "STOP_LOSS_MINUS_0.50"
+
         ):
 
             pos["stop_50_done"] = True
 
     if not state["positions"]:
+
         return
 
     # --------------------------------------------------------
     # STOP LOSS 2: -0.75%
-    # Sell 50% of remaining quantity.
+    # SELL 50% OF REMAINING QUANTITY
     # --------------------------------------------------------
 
     if (
+
         change_pct <= -0.75
+
         and not pos.get("stop_75_done")
+
     ):
 
         qty = pos["quantity"] * 0.50
@@ -1191,16 +1455,18 @@ def manage_position(
             fiat,
 
             "STOP_LOSS_MINUS_0.75"
+
         ):
 
             pos["stop_75_done"] = True
 
     if not state["positions"]:
+
         return
 
     # --------------------------------------------------------
     # STOP LOSS 3: -1.00%
-    # Exit all remaining quantity.
+    # EXIT ALL REMAINING QUANTITY
     # --------------------------------------------------------
 
     if change_pct <= -1.00:
@@ -1218,6 +1484,7 @@ def manage_position(
             fiat,
 
             "STOP_LOSS_MINUS_1.00"
+
         ):
 
             state["positions"] = []
@@ -1242,12 +1509,15 @@ def manage_position(
         pos["highest_price_usdt"] = highest
 
     best_gain = (
+
         highest / entry_usdt - 1
+
     ) * 100
 
     # --------------------------------------------------------
     # TRAILING ACTIVATION AT +0.50%
-    # No partial selling at activation.
+    # NO PARTIAL SELLING AT ACTIVATION
+    # TRAILING DISTANCE 0.50%
     # --------------------------------------------------------
 
     if best_gain >= 0.50:
@@ -1255,16 +1525,19 @@ def manage_position(
         pos["trailing_active"] = True
 
         pos["trailing_stop_usdt"] = (
+
             highest * 0.995
         )
 
         sell_rate = safe_float(
+
             (fiat or {}).get("sell")
         )
 
         if sell_rate <= 0:
 
             sell_rate = safe_float(
+
                 (fiat or {}).get("mid")
             )
 
@@ -1296,6 +1569,7 @@ def manage_position(
             fiat,
 
             "TAKE_PROFIT_PLUS_3.00"
+
         ):
 
             state["positions"] = []
@@ -1307,6 +1581,7 @@ def manage_position(
     # --------------------------------------------------------
 
     trail = safe_float(
+
         pos.get("trailing_stop_usdt")
     )
 
@@ -1317,6 +1592,7 @@ def manage_position(
         and trail > 0
 
         and price <= trail
+
     ):
 
         if paper_sell(
@@ -1332,6 +1608,7 @@ def manage_position(
             fiat,
 
             "TRAILING_STOP_FULL_EXIT"
+
         ):
 
             state["positions"] = []
@@ -1344,6 +1621,7 @@ def manage_position(
 def calculate_equity(state, prices, fiat):
 
     cash = safe_float(
+
         state.get("cash_inr")
     )
 
@@ -1352,22 +1630,27 @@ def calculate_equity(state, prices, fiat):
     unrealised = 0
 
     rate = safe_float(
+
         (fiat or {}).get("mid")
     )
 
     for pos in state["positions"]:
 
         price = safe_float(
+
             prices.get(pos["symbol"])
         )
 
         if price <= 0 or rate <= 0:
+
             continue
 
         value = (
 
             safe_float(pos.get("quantity"))
+
             * price
+
             * rate
         )
 
@@ -1376,15 +1659,22 @@ def calculate_equity(state, prices, fiat):
         entry_cost = (
 
             safe_float(pos.get("quantity"))
+
             * safe_float(pos.get("entry_price_inr"))
         )
 
         entry_fee_share = (
 
             safe_float(pos.get("entry_fee_inr"))
+
             * safe_float(pos.get("quantity"))
+
             / max(
-                safe_float(pos.get("original_quantity")),
+
+                safe_float(
+                    pos.get("original_quantity")
+                ),
+
                 1e-18
             )
         )
@@ -1394,8 +1684,11 @@ def calculate_equity(state, prices, fiat):
         unrealised += (
 
             value
+
             - estimated_fee
+
             - entry_cost
+
             - entry_fee_share
         )
 
@@ -1410,10 +1703,16 @@ def calculate_equity(state, prices, fiat):
         "unrealised_pnl_inr": unrealised,
 
         "realised_pnl_inr":
-            safe_float(state.get("realised_pnl_inr")),
+
+            safe_float(
+                state.get("realised_pnl_inr")
+            ),
 
         "total_fees_inr":
-            safe_float(state.get("total_fees_inr"))
+
+            safe_float(
+                state.get("total_fees_inr")
+            )
     }
 
 
@@ -1427,7 +1726,9 @@ def run_session():
 
     start = now_utc()
 
-    end = start + timedelta(hours=SESSION_HOURS)
+    end = start + timedelta(
+        hours=SESSION_HOURS
+    )
 
     state["constitution_version"] = "1.0"
 
@@ -1439,9 +1740,11 @@ def run_session():
 
         "end_utc": iso(end),
 
-        "start_ist": start.astimezone(TZ).isoformat(),
+        "start_ist":
+            start.astimezone(TZ).isoformat(),
 
-        "end_ist": end.astimezone(TZ).isoformat(),
+        "end_ist":
+            end.astimezone(TZ).isoformat(),
 
         "duration_hours": SESSION_HOURS,
 
@@ -1452,7 +1755,9 @@ def run_session():
 
     print("=" * 55)
 
-    print("BINANCE SPOT LONG-ONLY PAPER BOT STARTED")
+    print(
+        "BINANCE SPOT LONG-ONLY PAPER BOT STARTED"
+    )
 
     print(
         f"Capital: ₹{state['initial_balance_inr']:.2f}"
@@ -1462,9 +1767,29 @@ def run_session():
         f"Allocation: {POSITION_FRACTION * 100:.0f}%"
     )
 
-    print(f"Session: {SESSION_HOURS} hours")
+    print(
+        f"Session: {SESSION_HOURS} hours"
+    )
 
-    print("REAL ORDERS: DISABLED")
+    print(
+        "COIN DATA: BINANCE SPOT"
+    )
+
+    print(
+        "INR CONVERSION: CURRENCYFREAKS OPEN RATES"
+    )
+
+    print(
+        "INR RATE: DAILY REFERENCE"
+    )
+
+    print(
+        "API KEY: NOT REQUIRED"
+    )
+
+    print(
+        "REAL ORDERS: DISABLED"
+    )
 
     print("=" * 55)
 
@@ -1474,11 +1799,15 @@ def run_session():
 
         try:
 
-            # INR reference.
+            # ------------------------------------------------
+            # INR REFERENCE RATE
+            # ------------------------------------------------
 
             fiat = get_fiat_usdt_inr()
 
-            # Binance market data.
+            # ------------------------------------------------
+            # BINANCE MARKET DATA
+            # ------------------------------------------------
 
             candidates = get_market_snapshot()
 
@@ -1487,6 +1816,7 @@ def run_session():
                 coin["symbol"]: coin["price_usdt"]
 
                 for coin in candidates
+
             }
 
             if "BTCUSDT" not in prices:
@@ -1499,10 +1829,13 @@ def run_session():
                 )
 
                 prices["BTCUSDT"] = safe_float(
+
                     btc_price["price"]
                 )
 
-            # BTC filter.
+            # ------------------------------------------------
+            # BTC FILTER
+            # ------------------------------------------------
 
             bearish, btc_info = btc_is_bearish()
 
@@ -1510,7 +1843,9 @@ def run_session():
 
             signals = []
 
-            # Scan coins.
+            # ------------------------------------------------
+            # SCAN COINS
+            # ------------------------------------------------
 
             for coin in candidates:
 
@@ -1527,24 +1862,31 @@ def run_session():
 
                         coin["price_usdt"] * fiat["mid"]
 
-                        if fiat.get("mid")
+                        if fiat.get("available")
+
+                        and fiat.get("mid")
 
                         else None
                     )
 
                     signal["change_24h_pct"] = (
+
                         coin["change_24h_pct"]
                     )
 
                     signal["quote_volume_usdt"] = (
+
                         coin["quote_volume_usdt"]
                     )
 
                     signal["btc_market_bearish"] = bearish
 
                     if (
+
                         signal.get("eligible")
+
                         and not bearish
+
                     ):
 
                         signals.append(signal)
@@ -1560,7 +1902,9 @@ def run_session():
                         "eligible": False,
 
                         "reason":
-                            "DATA_ERROR: " + str(exc)[:150],
+
+                            "DATA_ERROR: "
+                            + str(exc)[:150],
 
                         "price_quote": coin["price_usdt"],
 
@@ -1583,7 +1927,9 @@ def run_session():
 
             state["watchlist"] = watch[:TOP_WATCHLIST]
 
-            # Refresh open position price.
+            # ------------------------------------------------
+            # REFRESH OPEN POSITION PRICE
+            # ------------------------------------------------
 
             for pos in state["positions"]:
 
@@ -1597,17 +1943,22 @@ def run_session():
                     )
 
                     prices[pos["symbol"]] = safe_float(
+
                         live["price"]
                     )
 
                 except Exception as exc:
 
                     print(
+
                         "POSITION PRICE ERROR:",
+
                         str(exc)[:150]
                     )
 
-            # Manage existing position.
+            # ------------------------------------------------
+            # MANAGE POSITION
+            # ------------------------------------------------
 
             manage_position(
 
@@ -1620,7 +1971,9 @@ def run_session():
                 session_ending=False
             )
 
-            # Entry conditions.
+            # ------------------------------------------------
+            # ENTRY CONDITIONS
+            # ------------------------------------------------
 
             if (
 
@@ -1628,14 +1981,18 @@ def run_session():
 
                 and not bearish
 
+                and fiat.get("available")
+
                 and fiat.get("buy")
 
                 and signals
+
             ):
 
                 signals.sort(
 
                     key=lambda item:
+
                         safe_float(
                             item.get("quote_volume_usdt")
                         ),
@@ -1652,9 +2009,14 @@ def run_session():
                     fiat
                 )
 
-                print("BUY STATUS:", message)
+                print(
+                    "BUY STATUS:",
+                    message
+                )
 
-            # Equity.
+            # ------------------------------------------------
+            # EQUITY
+            # ------------------------------------------------
 
             equity = calculate_equity(
 
@@ -1665,27 +2027,50 @@ def run_session():
                 fiat
             )
 
-            # Dashboard data.
+            # ------------------------------------------------
+            # DASHBOARD DATA
+            # ------------------------------------------------
 
             state["market"] = {
 
                 "source":
+
                     "Binance Spot Public Market Data",
 
                 "base_url": BASE_URL,
 
                 "btc_market":
-                    "BEARISH" if bearish else "NOT_BEARISH",
+
+                    "BEARISH"
+                    if bearish
+                    else "NOT_BEARISH",
 
                 "btc_indicators": btc_info,
 
                 "usdt_inr": fiat,
 
                 "inr_conversion_status":
-                    fiat.get("status", "UNAVAILABLE"),
+
+                    fiat.get(
+                        "status",
+                        "UNAVAILABLE"
+                    ),
 
                 "inr_conversion_error":
+
                     fiat.get("error"),
+
+                "inr_conversion_source":
+
+                    fiat.get("source"),
+
+                "inr_conversion_rate_date":
+
+                    fiat.get("rate_date"),
+
+                "inr_conversion_rate_type":
+
+                    fiat.get("rate_type"),
 
                 "equity": equity,
 
@@ -1722,16 +2107,20 @@ def run_session():
 
                 f"positions={len(state['positions'])} "
 
-                f"INR={fiat.get('status', 'UNAVAILABLE')} "
+                f"INR={fiat.get('status')} "
 
-                f"RATE={fiat.get('mid')}"
+                f"RATE={fiat.get('mid')} "
+
+                f"RATE_DATE={fiat.get('rate_date')}"
 
             )
 
             if fiat.get("error"):
 
                 print(
+
                     "INR API DETAIL:",
+
                     fiat["error"]
                 )
 
@@ -1740,30 +2129,45 @@ def run_session():
         except Exception as exc:
 
             error_text = (
+
                 type(exc).__name__
+
                 + ": "
+
                 + str(exc)
             )
 
             state["bot_status"] = "DATA_ERROR"
 
-            state["errors"] = [error_text[:500]]
+            state["errors"] = [
+
+                error_text[:500]
+
+            ]
 
             state["last_update"] = iso()
 
             save_state(state)
 
-            print("LOOP ERROR:", repr(exc))
+            print(
+
+                "LOOP ERROR:",
+
+                repr(exc)
+            )
 
             traceback.print_exc()
 
         remaining = (
+
             end - now_utc()
+
         ).total_seconds()
 
         if remaining > 0:
 
             time.sleep(
+
                 min(CHECK_INTERVAL, remaining)
             )
 
@@ -1771,7 +2175,9 @@ def run_session():
     # SESSION END SQUARE OFF
     # ========================================================
 
-    print("SESSION END: STARTING SQUARE OFF")
+    print(
+        "SESSION END: STARTING SQUARE OFF"
+    )
 
     state["bot_status"] = "SESSION_END_SQUARE_OFF"
 
@@ -1781,7 +2187,13 @@ def run_session():
 
     deadline = time.time() + 300
 
-    while state["positions"] and time.time() < deadline:
+    while (
+
+        state["positions"]
+
+        and time.time() < deadline
+
+    ):
 
         try:
 
@@ -1796,7 +2208,10 @@ def run_session():
                 {"symbol": symbol}
             )
 
-            price = safe_float(live["price"])
+            price = safe_float(
+
+                live["price"]
+            )
 
             manage_position(
 
@@ -1823,7 +2238,9 @@ def run_session():
             save_state(state)
 
             print(
+
                 "SQUARE OFF ERROR:",
+
                 repr(exc)
             )
 
