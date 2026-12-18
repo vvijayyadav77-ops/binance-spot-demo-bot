@@ -38,8 +38,8 @@ steps:
       INITIAL_BALANCE_INR: "10000"
       SESSION_HOURS: "5.7"
       MAX_COINS: "100"
-      CHECK_INTERVAL: "5"
-      SAVE_INTERVAL: "10"
+      CHECK_INTERVAL: "15"
+      SAVE_INTERVAL: "30"
       GITHUB_AUTO_PUSH: "true"
     run: python -u bot.py
 
