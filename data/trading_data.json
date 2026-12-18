@@ -21,7 +21,7 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.0747,
       "loss_since_ts": 1797565648.4874153,
-      "loss_duration_seconds": 1362,
+      "loss_duration_seconds": 1444,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -38.14736779
@@ -93,32 +93,32 @@
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8321.4,
-      "price_inr": 8321.4,
+      "price": 8332.2,
+      "price_inr": 8332.2,
       "trend": "BULLISH"
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.878,
-      "price_inr": 31.878,
+      "price": 31.959,
+      "price_inr": 31.959,
       "trend": "BULLISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.207,
-      "price_inr": 9.207,
+      "price": 9.27,
+      "price_inr": 9.27,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 9.522,
-      "price_inr": 9.522,
+      "price": 9.531,
+      "price_inr": 9.531,
       "trend": "BULLISH"
     },
     {
       "symbol": "BCHUSDT",
-      "price": 16209.0,
-      "price_inr": 16209.0,
+      "price": 16227.0,
+      "price_inr": 16227.0,
       "trend": "BULLISH"
     },
     {
@@ -135,20 +135,20 @@
     },
     {
       "symbol": "APTUSDT",
-      "price": 31.086,
-      "price_inr": 31.086,
+      "price": 31.149,
+      "price_inr": 31.149,
       "trend": "BEARISH"
     },
     {
       "symbol": "ASTERUSDT",
-      "price": 35.577,
-      "price_inr": 35.577,
+      "price": 35.541,
+      "price_inr": 35.541,
       "trend": "BEARISH"
     },
     {
       "symbol": "AVAXUSDT",
-      "price": 532.89,
-      "price_inr": 532.89,
+      "price": 532.62,
+      "price_inr": 532.62,
       "trend": "BEARISH"
     }
   ],
@@ -166,8 +166,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "SIDEWAYS",
-  "updated_at": "2026-12-18T04:10:11.279010+00:00",
-  "last_scan": "2026-12-18T04:09:11.324643+00:00",
+  "updated_at": "2026-12-18T04:11:32.833327+00:00",
+  "last_scan": "2026-12-18T04:11:25.056598+00:00",
   "account": {
     "cash_inr": 7040.35170411,
     "equity_inr": 10005.16915377,
