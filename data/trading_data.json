@@ -16,11 +16,11 @@
       "initial_quantity": 2128.930452902191,
       "investment_inr": 9000.0,
       "entry_fee_inr": 9.0,
-      "current_price_inr": 4.2333773,
-      "current_price_usdt": 0.04597,
+      "current_price_inr": 4.228772800000001,
+      "current_price_usdt": 0.04592,
       "target_price_inr": 4.349944822,
       "stop_loss_price_inr": 4.181014926,
-      "best_price_inr": 4.2352191,
+      "best_price_inr": 4.2398236,
       "trailing_stop_inr": null,
       "trailing_active": false,
       "stop_1_done": false,
@@ -52,8 +52,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "POSITION OPEN",
-  "last_update": "2026-12-18 05:48:22",
-  "last_scan": "2026-12-18 05:47:23",
+  "last_update": "2026-12-18 05:50:23",
+  "last_scan": "2026-12-18 05:49:44",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BULLISH / NEUTRAL",
@@ -70,7 +70,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 5133025.298396
+        "volume_24h": 5131923.162634
       }
     ],
     "bearish": [
@@ -85,7 +85,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14131574.643302
+        "volume_24h": 14156399.94093
       },
       {
         "symbol": "SKYUSDT",
@@ -98,7 +98,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 2971044.20897
+        "volume_24h": 2972465.21804
       },
       {
         "symbol": "LTCUSDT",
@@ -111,7 +111,7 @@
         "volume_confirmed": true,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 20993718.33498
+        "volume_24h": 20987288.66695
       },
       {
         "symbol": "EDENUSDT",
@@ -124,7 +124,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 7920462.811621
+        "volume_24h": 7922550.887285
       },
       {
         "symbol": "PAXGUSDT",
@@ -137,16 +137,16 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 3450176.001425
+        "volume_24h": 3448805.400474
       }
     ]
   },
   "dashboard": {
     "capital_inr": 10000.0,
     "cash_inr": 1000.0,
-    "equity_inr": 10012.565852594855,
+    "equity_inr": 10002.763192324468,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": 21.565852594854732,
+    "unrealised_pnl_inr": 11.763192324468037,
     "total_fees_inr": 9.0,
     "open_positions": 1,
     "positions": [
@@ -162,19 +162,19 @@
         "initial_quantity": 2128.930452902191,
         "investment_inr": 9000.0,
         "entry_fee_inr": 9.0,
-        "current_price_inr": 4.2333773,
-        "current_price_usdt": 0.04597,
+        "current_price_inr": 4.228772800000001,
+        "current_price_usdt": 0.04592,
         "target_price_inr": 4.349944822,
         "stop_loss_price_inr": 4.181014926,
-        "best_price_inr": 4.2352191,
+        "best_price_inr": 4.2398236,
         "trailing_stop_inr": null,
         "trailing_active": false,
         "stop_1_done": false,
         "stop_2_done": false,
         "profit_shield_active": false,
-        "pnl_pct": 0.23986044483209568,
-        "unrealised_pnl_inr": 21.565852594854732,
-        "current_value_inr": 9012.565852594855
+        "pnl_pct": 0.13083296990843302,
+        "unrealised_pnl_inr": 11.763192324468037,
+        "current_value_inr": 9002.763192324468
       }
     ],
     "trades": [
@@ -217,7 +217,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 5133025.298396
+          "volume_24h": 5131923.162634
         }
       ],
       "bearish": [
@@ -232,7 +232,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14131574.643302
+          "volume_24h": 14156399.94093
         },
         {
           "symbol": "SKYUSDT",
@@ -245,7 +245,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 2971044.20897
+          "volume_24h": 2972465.21804
         },
         {
           "symbol": "LTCUSDT",
@@ -258,7 +258,7 @@
           "volume_confirmed": true,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 20993718.33498
+          "volume_24h": 20987288.66695
         },
         {
           "symbol": "EDENUSDT",
@@ -271,7 +271,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 7920462.811621
+          "volume_24h": 7922550.887285
         },
         {
           "symbol": "PAXGUSDT",
@@ -284,13 +284,13 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 3450176.001425
+          "volume_24h": 3448805.400474
         }
       ]
     },
     "bot_status": "POSITION OPEN",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:48:22",
+    "last_update": "2026-12-18 05:50:23",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
