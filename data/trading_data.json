@@ -11,8 +11,8 @@
       "entry_timestamp": 1797556262.4088616,
       "entry_price_usdt": 0.1302,
       "entry_price_inr": 11.718,
-      "current_price_usdt": 0.1294,
-      "current_price_inr": 11.646,
+      "current_price_usdt": 0.1292,
+      "current_price_inr": 11.628,
       "quantity": 255.76036866359442,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -21,21 +21,15 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.1307,
       "loss_since_ts": 1797558934.7213752,
-      "loss_duration_seconds": 1260,
+      "loss_duration_seconds": 1357,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -24.3933318
+      "unrealised_pnl_inr": -28.99241475
     }
   ],
   "trades": [],
   "peak_equity_inr": 10008.50921659,
   "market_watchlist": [
-    {
-      "symbol": "ANTBUSDT",
-      "price": 12433.5,
-      "price_inr": 12433.5,
-      "trend": "BULLISH"
-    },
     {
       "symbol": "DOTUSDT",
       "price": 52.56,
@@ -44,8 +38,8 @@
     },
     {
       "symbol": "EDENUSDT",
-      "price": 5.7717,
-      "price_inr": 5.7717,
+      "price": 5.7699,
+      "price_inr": 5.7699,
       "trend": "BULLISH"
     },
     {
@@ -55,21 +49,27 @@
       "trend": "BULLISH"
     },
     {
-      "symbol": "ENAUSDT",
-      "price": 10.692,
-      "price_inr": 10.692,
+      "symbol": "FFUSDT",
+      "price": 4.2057,
+      "price_inr": 4.2057,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "FLOKIUSDT",
+      "price": 0.0013941,
+      "price_inr": 0.0013941,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8297.1,
-      "price_inr": 8297.1,
+      "price": 8310.6,
+      "price_inr": 8310.6,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.619,
-      "price_inr": 11.619,
+      "price": 11.664,
+      "price_inr": 11.664,
       "trend": "BEARISH"
     },
     {
@@ -85,9 +85,9 @@
       "trend": "BEARISH"
     },
     {
-      "symbol": "APTUSDT",
-      "price": 31.41,
-      "price_inr": 31.41,
+      "symbol": "ANTBUSDT",
+      "price": 12411.0,
+      "price_inr": 12411.0,
       "trend": "BEARISH"
     }
   ],
@@ -105,14 +105,14 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BEARISH",
-  "updated_at": "2026-12-18T02:16:35.516311+00:00",
-  "last_scan": "2026-12-18T02:15:37.032159+00:00",
+  "updated_at": "2026-12-18T02:18:12.709662+00:00",
+  "last_scan": "2026-12-18T02:17:49.297562+00:00",
   "account": {
     "cash_inr": 7000.0,
-    "equity_inr": 9978.58525346,
-    "total_pnl_inr": -21.41474654,
+    "equity_inr": 9973.98156682,
+    "total_pnl_inr": -26.01843318,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": -24.3933318,
+    "unrealised_pnl_inr": -28.99241475,
     "total_fees_inr": 3.0,
     "peak_equity_inr": 10008.50921659
   },
