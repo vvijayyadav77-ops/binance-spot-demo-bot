@@ -1,1 +1,19 @@
 
+{
+  "schema_version": 1,
+  "constitution_version": "1.0",
+  "initial_balance_inr": 10000.0,
+  "cash_inr": 10000.0,
+  "realised_pnl_inr": 0.0,
+  "total_fees_inr": 0.0,
+  "positions": [],
+  "trades": [],
+  "watchlist": [],
+  "market": {},
+  "session": {
+    "status": "NOT_STARTED"
+  },
+  "last_update": null,
+  "bot_status": "NOT_STARTED",
+  "errors": []
+}
