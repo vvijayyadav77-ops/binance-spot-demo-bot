@@ -11,8 +11,8 @@
       "entry_timestamp": 1797565609.896434,
       "entry_price_usdt": 0.0745,
       "entry_price_inr": 6.705,
-      "current_price_usdt": 0.074,
-      "current_price_inr": 6.66,
+      "current_price_usdt": 0.0739,
+      "current_price_inr": 6.651,
       "quantity": 446.97986577181206,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -21,10 +21,10 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.0747,
       "loss_since_ts": 1797565648.4874153,
-      "loss_duration_seconds": 552,
+      "loss_duration_seconds": 648,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -26.09097987
+      "unrealised_pnl_inr": -30.10977584
     }
   ],
   "trades": [
@@ -93,8 +93,8 @@
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8329.5,
-      "price_inr": 8329.5,
+      "price": 8308.8,
+      "price_inr": 8308.8,
       "trend": "BULLISH"
     },
     {
@@ -111,8 +111,8 @@
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12411.0,
-      "price_inr": 12411.0,
+      "price": 12425.4,
+      "price_inr": 12425.4,
       "trend": "BULLISH"
     },
     {
@@ -123,8 +123,8 @@
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.592,
-      "price_inr": 11.592,
+      "price": 11.565,
+      "price_inr": 11.565,
       "trend": "BEARISH"
     },
     {
@@ -166,14 +166,14 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "SIDEWAYS",
-  "updated_at": "2026-12-18T03:56:41.276684+00:00",
-  "last_scan": "2026-12-18T03:55:42.355983+00:00",
+  "updated_at": "2026-12-18T03:58:16.922879+00:00",
+  "last_scan": "2026-12-18T03:57:55.123203+00:00",
   "account": {
     "cash_inr": 7040.35170411,
-    "equity_inr": 10017.23761015,
-    "total_pnl_inr": 17.23761015,
+    "equity_inr": 10013.21479135,
+    "total_pnl_inr": 13.21479135,
     "realised_pnl_inr": 40.35170411,
-    "unrealised_pnl_inr": -26.09097987,
+    "unrealised_pnl_inr": -30.10977584,
     "total_fees_inr": 33.05540711,
     "peak_equity_inr": 10045.39734169
   },
