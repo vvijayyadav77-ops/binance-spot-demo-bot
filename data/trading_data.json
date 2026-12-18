@@ -1,7 +1,7 @@
 {
-  "cash_inr": 9911.036441961569,
-  "realised_pnl_inr": -88.96355803843153,
-  "total_fees_inr": 11.916953395356925,
+  "cash_inr": 9836.283631940692,
+  "realised_pnl_inr": -163.71636805930856,
+  "total_fees_inr": 17.845128760701392,
   "positions": [],
   "trades": [
     {
@@ -26,6 +26,18 @@
       "gross_pnl_inr": -47.12264151,
       "net_pnl_inr": -53.07251887,
       "fees_inr": 5.94987736,
+      "reason": "Stop Loss"
+    },
+    {
+      "time": "2026-12-18T03:40:10.231497+00:00",
+      "symbol": "NMRUSDT",
+      "strategy": "MOMENTUM",
+      "side": "LONG",
+      "entry_price_inr": 862.2,
+      "exit_price_inr": 842.4,
+      "gross_pnl_inr": -68.82463466,
+      "net_pnl_inr": -74.75281002,
+      "fees_inr": 5.92817537,
       "reason": "Stop Loss"
     }
   ],
@@ -94,8 +106,8 @@
   ],
   "strategy_stats": {
     "momentum": {
-      "trades": 2,
-      "realised_pnl_inr": -88.96355803843153
+      "trades": 3,
+      "realised_pnl_inr": -163.71636805930856
     },
     "reversal": {
       "trades": 0,
@@ -106,15 +118,15 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "SIDEWAYS",
-  "updated_at": "2026-12-18T03:38:54.744033+00:00",
-  "last_scan": "2026-12-18T03:37:55.734936+00:00",
+  "updated_at": "2026-12-18T03:40:54.273480+00:00",
+  "last_scan": "2026-12-18T03:40:08.678330+00:00",
   "account": {
-    "cash_inr": 9911.03644196,
-    "equity_inr": 9911.03644196,
-    "total_pnl_inr": -88.96355804,
-    "realised_pnl_inr": -88.96355804,
+    "cash_inr": 9836.28363194,
+    "equity_inr": 9836.28363194,
+    "total_pnl_inr": -163.71636806,
+    "realised_pnl_inr": -163.71636806,
     "unrealised_pnl_inr": 0.0,
-    "total_fees_inr": 11.9169534,
+    "total_fees_inr": 17.84512876,
     "peak_equity_inr": 10008.50921659
   },
   "config": {
