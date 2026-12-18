@@ -11,20 +11,20 @@
       "entry_timestamp": 1797567623.3434885,
       "entry_price_usdt": 1.215,
       "entry_price_inr": 109.35,
-      "current_price_usdt": 1.2139,
-      "current_price_inr": 109.251,
+      "current_price_usdt": 1.2166,
+      "current_price_inr": 109.494,
       "quantity": 27.407407407407405,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
       "target_price_inr": 114.27075,
       "stop_loss_price_inr": 107.70975,
       "trailing_stop_inr": 0,
-      "best_price_usdt": 1.215,
+      "best_price_usdt": 1.2166,
       "loss_since_ts": 1797567624.9463758,
-      "loss_duration_seconds": 57,
+      "loss_duration_seconds": 140,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": -8.70762
+      "unrealised_pnl_inr": -2.05428
     }
   ],
   "trades": [
@@ -105,44 +105,44 @@
   "market_watchlist": [
     {
       "symbol": "AAVEUSDT",
-      "price": 8346.6,
-      "price_inr": 8346.6,
+      "price": 8334.9,
+      "price_inr": 8334.9,
       "trend": "BULLISH"
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.923,
-      "price_inr": 31.923,
+      "price": 32.04,
+      "price_inr": 32.04,
       "trend": "BULLISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.252,
-      "price_inr": 9.252,
+      "price": 9.279,
+      "price_inr": 9.279,
       "trend": "BULLISH"
     },
     {
       "symbol": "ARBUSDT",
-      "price": 9.54,
-      "price_inr": 9.54,
+      "price": 9.567,
+      "price_inr": 9.567,
       "trend": "BULLISH"
     },
     {
       "symbol": "BCHUSDT",
-      "price": 16227.0,
-      "price_inr": 16227.0,
+      "price": 16209.0,
+      "price_inr": 16209.0,
       "trend": "BULLISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.547,
-      "price_inr": 11.547,
+      "price": 11.52,
+      "price_inr": 11.52,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12378.6,
-      "price_inr": 12378.6,
+      "price": 12401.1,
+      "price_inr": 12401.1,
       "trend": "BEARISH"
     },
     {
@@ -159,8 +159,8 @@
     },
     {
       "symbol": "AVAXUSDT",
-      "price": 532.89,
-      "price_inr": 532.89,
+      "price": 532.44,
+      "price_inr": 532.44,
       "trend": "BEARISH"
     }
   ],
@@ -178,14 +178,14 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BULLISH",
-  "updated_at": "2026-12-18T04:21:22.036915+00:00",
-  "last_scan": "2026-12-18T04:20:23.343437+00:00",
+  "updated_at": "2026-12-18T04:22:45.787878+00:00",
+  "last_scan": "2026-12-18T04:22:36.452432+00:00",
   "account": {
     "cash_inr": 7014.26072424,
-    "equity_inr": 10008.54739091,
-    "total_pnl_inr": 8.54739091,
+    "equity_inr": 10015.20739091,
+    "total_pnl_inr": 15.20739091,
     "realised_pnl_inr": 14.26072424,
-    "unrealised_pnl_inr": -8.70762,
+    "unrealised_pnl_inr": -2.05428,
     "total_fees_inr": 39.03229302,
     "peak_equity_inr": 10045.39734169
   },
