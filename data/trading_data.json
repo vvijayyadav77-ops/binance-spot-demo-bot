@@ -11,8 +11,8 @@
       "entry_timestamp": 1797567623.3434885,
       "entry_price_usdt": 1.215,
       "entry_price_inr": 109.35,
-      "current_price_usdt": 1.2195,
-      "current_price_inr": 109.755,
+      "current_price_usdt": 1.2208,
+      "current_price_inr": 109.872,
       "quantity": 27.407407407407405,
       "invested_inr": 2997.0,
       "entry_fee_inr": 3.0,
@@ -24,7 +24,7 @@
       "loss_duration_seconds": 0,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
-      "unrealised_pnl_inr": 5.0919
+      "unrealised_pnl_inr": 8.29536
     }
   ],
   "trades": [
@@ -123,8 +123,8 @@
     },
     {
       "symbol": "APTUSDT",
-      "price": 31.284,
-      "price_inr": 31.284,
+      "price": 31.293,
+      "price_inr": 31.293,
       "trend": "BULLISH"
     },
     {
@@ -178,14 +178,14 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BULLISH",
-  "updated_at": "2026-12-18T04:39:08.920167+00:00",
-  "last_scan": "2026-12-18T04:38:10.145712+00:00",
+  "updated_at": "2026-12-18T04:41:07.641916+00:00",
+  "last_scan": "2026-12-18T04:40:24.024556+00:00",
   "account": {
     "cash_inr": 7014.26072424,
-    "equity_inr": 10022.36072424,
-    "total_pnl_inr": 22.36072424,
+    "equity_inr": 10025.56739091,
+    "total_pnl_inr": 25.56739091,
     "realised_pnl_inr": 14.26072424,
-    "unrealised_pnl_inr": 5.0919,
+    "unrealised_pnl_inr": 8.29536,
     "total_fees_inr": 39.03229302,
     "peak_equity_inr": 10045.39734169
   },
