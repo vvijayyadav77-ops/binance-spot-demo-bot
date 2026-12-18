@@ -21,32 +21,32 @@
   "market_watchlist": [
     {
       "symbol": "EDENUSDT",
-      "price": 5.5989,
-      "price_inr": 5.5989,
+      "price": 5.6574,
+      "price_inr": 5.6574,
       "trend": "BULLISH"
     },
     {
       "symbol": "EIGENUSDT",
-      "price": 6.624,
-      "price_inr": 6.624,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "MMTUSDT",
-      "price": 12.231,
-      "price_inr": 12.231,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "MONUSDT",
-      "price": 0.7272,
-      "price_inr": 0.7272,
+      "price": 6.633,
+      "price_inr": 6.633,
       "trend": "BULLISH"
     },
     {
       "symbol": "MUBUSDT",
       "price": 72309.6,
       "price_inr": 72309.6,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "NMRUSDT",
+      "price": 853.2,
+      "price_inr": 853.2,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "RLUSDUSDT",
+      "price": 90.144,
+      "price_inr": 90.144,
       "trend": "BULLISH"
     },
     {
@@ -63,14 +63,14 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.716,
-      "price_inr": 31.716,
+      "price": 31.707,
+      "price_inr": 31.707,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.153,
-      "price_inr": 9.153,
+      "price": 9.135,
+      "price_inr": 9.135,
       "trend": "BEARISH"
     },
     {
@@ -94,8 +94,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BEARISH",
-  "updated_at": "2026-12-18T03:14:30.046187+00:00",
-  "last_scan": "2026-12-18T03:13:30.371415+00:00",
+  "updated_at": "2026-12-18T03:16:26.114206+00:00",
+  "last_scan": "2026-12-18T03:15:45.074311+00:00",
   "account": {
     "cash_inr": 9964.10896083,
     "equity_inr": 9964.10896083,
