@@ -1,6 +1,7 @@
 /* =========================================================
    BINANCE CONSTITUTION PAPER BOT — DASHBOARD
    LONG ONLY | MOMENTUM | PAPER TRADING
+   DISPLAY CURRENCY: INR
    ========================================================= */
 
 const CONFIG = {
@@ -28,7 +29,11 @@ function number(value, fallback = 0) {
 
 function firstValue(object, keys, fallback = undefined) {
     for (const key of keys) {
-        if (object && object[key] !== undefined && object[key] !== null) {
+        if (
+            object &&
+            object[key] !== undefined &&
+            object[key] !== null
+        ) {
             return object[key];
         }
     }
@@ -36,14 +41,15 @@ function firstValue(object, keys, fallback = undefined) {
 }
 
 function formatINR(value) {
-    return "₹" + number(value).toLocaleString("en-IN", {
+    if (value === null || value === undefined ||
+        !Number.isFinite(Number(value))) {
+        return "—";
+    }
+
+    return "₹" + Number(value).toLocaleString("en-IN", {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2
     });
-}
-
-function formatUSDT(value) {
-    return "$" + number(value).toFixed(6);
 }
 
 function formatPercent(value) {
@@ -93,19 +99,36 @@ function formatTime(value) {
     });
 }
 
-function getRate() {
-    const market = botData.market || {};
 
-    return number(firstValue(market, [
+/* =========================================================
+   INR CONVERSION
+   BOT FORMAT: market.usdt_inr.mid
+   ========================================================= */
+
+function getConversion() {
+    return botData.market?.usdt_inr || {};
+}
+
+function getRate() {
+    const conversion = getConversion();
+
+    return number(firstValue(conversion, [
+        "mid",
+        "buy",
+        "sell",
         "usdt_inr",
-        "usd_inr",
-        "inr_rate",
-        "conversion_rate"
-    ], firstValue(botData, [
-        "usdt_inr",
-        "usd_inr",
-        "inr_rate"
-    ], 0)));
+        "usd_inr"
+    ], 0));
+}
+
+function getBuyRate() {
+    const conversion = getConversion();
+    return number(conversion.buy, getRate());
+}
+
+function getSellRate() {
+    const conversion = getConversion();
+    return number(conversion.sell, getRate());
 }
 
 function getSymbol(item) {
@@ -114,6 +137,11 @@ function getSymbol(item) {
         "coin",
         "asset"
     ], ""));
+}
+
+function usdtToINR(price, rate = getRate()) {
+    if (price <= 0 || rate <= 0) return null;
+    return price * rate;
 }
 
 
@@ -132,21 +160,24 @@ async function loadBotData() {
             throw new Error("JSON HTTP " + response.status);
         }
 
-        botData = await response.json();
+        const data = await response.json();
+
+        if (!data || typeof data !== "object") {
+            throw new Error("INVALID JSON DATA");
+        }
+
+        botData = data;
         lastJSONUpdate = new Date();
 
         renderDashboard();
 
-        setText(
-            "livePriceStatus",
-            "JSON CONNECTED"
-        );
+        setText("jsonConnectionStatus", "JSON CONNECTED");
 
     } catch (error) {
         console.error("Dashboard JSON error:", error);
 
         setText("botStatus", "DATA CONNECTION ERROR");
-        setText("livePriceStatus", "JSON CONNECTION FAILED");
+        setText("jsonConnectionStatus", "JSON CONNECTION FAILED");
     }
 }
 
@@ -162,48 +193,59 @@ function renderMetrics() {
     const realised = number(botData.realised_pnl_inr);
     const fees = number(botData.total_fees_inr);
 
+    const market = botData.market || {};
+    const equityData = market.equity || {};
+
+    const rate = getRate();
+
     const positions = Array.isArray(botData.positions)
         ? botData.positions
         : [];
 
-    const rate = getRate();
-
     let positionValue = 0;
-    let unrealised = 0;
+    let fallbackUnrealised = 0;
 
     positions.forEach(position => {
         const symbol = getSymbol(position);
-
-        const entryPrice = number(firstValue(position, [
-            "entry_price_usdt",
-            "entry_price",
-            "buy_price_usdt"
-        ]));
-
-        const quantity = number(firstValue(position, [
-            "quantity",
-            "qty",
-            "remaining_quantity"
-        ]));
+        const quantity = number(position.quantity);
 
         const currentPrice = getLivePrice(symbol, position);
 
-        const entryValue = number(firstValue(position, [
-            "invested_inr",
-            "cost_inr",
-            "entry_value_inr"
-        ], entryPrice * quantity * rate));
+        if (currentPrice > 0 && rate > 0) {
+            const value = currentPrice * quantity * rate;
+            positionValue += value;
 
-        const currentValue = currentPrice > 0 && rate > 0
-            ? currentPrice * quantity * rate
-            : entryValue;
+            const entryCost =
+                quantity * number(position.entry_price_inr);
 
-        positionValue += currentValue;
+            const originalQty = Math.max(
+                number(position.original_quantity),
+                0.000000000001
+            );
 
-        unrealised += currentValue - entryValue;
+            const entryFeeShare =
+                number(position.entry_fee_inr) *
+                quantity / originalQty;
+
+            const estimatedExitFee = value * 0.001;
+
+            fallbackUnrealised +=
+                value -
+                estimatedExitFee -
+                entryCost -
+                entryFeeShare;
+        }
     });
 
-    const equity = cash + positionValue;
+    const equity = number(
+        equityData.equity_inr,
+        cash + positionValue
+    );
+
+    const unrealised = number(
+        equityData.unrealised_pnl_inr,
+        fallbackUnrealised
+    );
 
     setText("initial", formatINR(initial));
     setText("cash", formatINR(cash));
@@ -226,28 +268,23 @@ function renderStatus() {
 
     const session = botData.session || {};
 
-    const sessionStatus = safeText(firstValue(session, [
-        "status",
-        "session_status"
-    ], status));
+    const sessionStatus = safeText(
+        session.status,
+        status
+    );
 
     setText("botStatus", status);
     setText("sessionStatus", sessionStatus);
 
-    const start = firstValue(session, [
-        "start_time",
-        "started_at",
-        "start"
-    ]);
+    setText(
+        "sessionStart",
+        formatTime(session.start_ist || session.start_utc)
+    );
 
-    const end = firstValue(session, [
-        "scheduled_end",
-        "end_time",
-        "end"
-    ]);
-
-    setText("sessionStart", formatTime(start));
-    setText("sessionEnd", formatTime(end));
+    setText(
+        "sessionEnd",
+        formatTime(session.end_ist || session.end_utc)
+    );
 
     setText(
         "lastUpdate",
@@ -262,68 +299,54 @@ function renderStatus() {
 
 function renderMarket() {
     const market = botData.market || {};
+    const conversion = getConversion();
 
     const rate = getRate();
 
     const btcStatus = firstValue(market, [
-        "btc_status",
         "btc_market",
+        "btc_status",
         "btc_trend"
     ], "—");
 
     const rateSource = firstValue(market, [
-        "rate_source",
-        "conversion_source",
-        "inr_source"
-    ], "—");
+        "inr_conversion_source"
+    ], conversion.source || "—");
 
-    const rateTime = firstValue(market, [
-        "rate_updated_at",
-        "rate_time",
-        "conversion_updated_at"
+    const rateTime = firstValue(conversion, [
+        "fetched_at_ist",
+        "fetched_at"
     ]);
 
-    const buyRate = firstValue(market, [
-        "buy_rate",
-        "usdt_inr_buy"
-    ], rate);
-
-    const sellRate = firstValue(market, [
-        "sell_rate",
-        "usdt_inr_sell"
-    ], rate);
-
     setText("btc", safeText(btcStatus));
-    setText("rate", rate > 0 ? formatINR(rate) : "Unavailable");
+
+    setText(
+        "rate",
+        rate > 0 ? formatINR(rate) : "Unavailable"
+    );
 
     setText(
         "buyRate",
-        number(buyRate) > 0 ? formatINR(buyRate) : "—"
+        getBuyRate() > 0 ? formatINR(getBuyRate()) : "—"
     );
 
     setText(
         "sellRate",
-        number(sellRate) > 0 ? formatINR(sellRate) : "—"
+        getSellRate() > 0 ? formatINR(getSellRate()) : "—"
     );
 
     setText("rateSource", safeText(rateSource));
+
     setText("rateTime", formatTime(rateTime));
 
     setText(
         "scanCount",
-        safeText(firstValue(market, [
-            "scanned_coins",
-            "scan_count",
-            "coins_scanned"
-        ], 0))
+        safeText(market.scan_count, "0")
     );
 
     setText(
         "buySignals",
-        safeText(firstValue(market, [
-            "buy_signals",
-            "buy_signal_count"
-        ], 0))
+        safeText(market.buy_signal_count, "0")
     );
 }
 
@@ -332,26 +355,24 @@ function renderMarket() {
    LIVE BINANCE PRICE
    ========================================================= */
 
-function getLivePrice(symbol, position = {}) {
+function getLivePrice(symbol, item = {}) {
     if (!symbol) return 0;
 
     const live = number(livePrices[symbol]);
 
     if (live > 0) return live;
 
-    const market = botData.market || {};
-    const stored = market.live_prices_usdt || {};
+    const stored = botData.market?.live_prices_usdt || {};
 
     if (number(stored[symbol]) > 0) {
         return number(stored[symbol]);
     }
 
-    return number(firstValue(position, [
+    return number(firstValue(item, [
+        "price_quote",
         "current_price_usdt",
-        "current_price",
-        "entry_price_usdt",
-        "entry_price"
-    ]));
+        "entry_price_usdt"
+    ], 0));
 }
 
 async function refreshLivePrices() {
@@ -378,30 +399,47 @@ async function refreshLivePrices() {
 
         symbols.add("BTCUSDT");
 
-        if (symbols.size === 0) return;
+        const symbolArray = [...symbols];
 
-        const response = await fetch(
-            CONFIG.BINANCE_URL + "/api/v3/ticker/price",
-            { cache: "no-store" }
+        if (!symbolArray.length) return;
+
+        const query = encodeURIComponent(
+            JSON.stringify(symbolArray)
         );
+
+        const url =
+            CONFIG.BINANCE_URL +
+            "/api/v3/ticker/price?symbols=" +
+            query;
+
+        const response = await fetch(url, {
+            cache: "no-store"
+        });
 
         if (!response.ok) {
             throw new Error("Binance HTTP " + response.status);
         }
 
-        const allPrices = await response.json();
+        const prices = await response.json();
 
-        const needed = new Set(symbols);
+        if (!Array.isArray(prices)) {
+            throw new Error("INVALID BINANCE PRICE RESPONSE");
+        }
 
-        allPrices.forEach(item => {
-            if (needed.has(item.symbol)) {
-                livePrices[item.symbol] = number(item.price);
+        prices.forEach(item => {
+            const price = number(item.price);
+
+            if (item.symbol && price > 0) {
+                livePrices[item.symbol] = price;
             }
         });
 
         renderDashboard();
 
-        setText("livePriceStatus", "BINANCE LIVE PRICE CONNECTED");
+        setText(
+            "livePriceStatus",
+            "BINANCE LIVE PRICE CONNECTED"
+        );
 
         setText(
             "livePriceTime",
@@ -412,7 +450,11 @@ async function refreshLivePrices() {
 
     } catch (error) {
         console.error("Binance live price error:", error);
-        setText("livePriceStatus", "BINANCE PRICE CONNECTION ERROR");
+
+        setText(
+            "livePriceStatus",
+            "BINANCE PRICE CONNECTION ERROR"
+        );
     }
 }
 
@@ -436,59 +478,90 @@ function renderPosition() {
     const html = positions.map(position => {
         const symbol = getSymbol(position);
 
-        const entry = number(firstValue(position, [
-            "entry_price_usdt",
-            "entry_price"
-        ]));
+        const entry = number(position.entry_price_usdt);
 
         const current = getLivePrice(symbol, position);
 
-        const quantity = number(firstValue(position, [
-            "quantity",
-            "qty",
-            "remaining_quantity"
-        ]));
+        const quantity = number(position.quantity);
 
-        const target = number(firstValue(position, [
-            "target_price_usdt",
-            "target_price"
-        ]));
+        const entryINR = usdtToINR(entry, rate);
 
-        const stop = number(firstValue(position, [
-            "stop_loss_price_usdt",
-            "stop_loss_price"
-        ]));
+        const currentINR = usdtToINR(current, rate);
 
-        const entryINR = entry * rate;
-        const currentINR = current * rate;
+        // Actual strategy levels
+        const targetINR = usdtToINR(entry * 1.03, rate);
 
-        const pnl = (current - entry) * quantity * rate;
+        const stop50INR = usdtToINR(entry * 0.995, rate);
 
-        const pnlClass = pnl >= 0 ? "positive" : "negative";
+        const stop75INR = usdtToINR(entry * 0.9925, rate);
+
+        const finalStopINR = usdtToINR(entry * 0.99, rate);
+
+        const trailing = number(
+            position.trailing_stop_usdt
+        );
+
+        const trailingINR = trailing > 0
+            ? usdtToINR(trailing, rate)
+            : null;
+
+        const originalQty = Math.max(
+            number(position.original_quantity),
+            0.000000000001
+        );
+
+        const entryCost =
+            quantity * number(position.entry_price_inr);
+
+        const entryFeeShare =
+            number(position.entry_fee_inr) *
+            quantity / originalQty;
+
+        const currentValue = currentINR !== null
+            ? currentINR * quantity
+            : null;
+
+        const exitFee = currentValue !== null
+            ? currentValue * 0.001
+            : 0;
+
+        const pnl = currentValue !== null
+            ? currentValue - exitFee - entryCost - entryFeeShare
+            : null;
+
+        const pnlClass =
+            pnl === null ? "" :
+            pnl >= 0 ? "positive" : "negative";
+
+        const trailingStatus = position.trailing_active
+            ? "ACTIVE"
+            : "NOT ACTIVE";
 
         return `
           <div class="position-card">
+
             <h3>${escapeHTML(symbol)}</h3>
 
             <div class="grid info">
+
               <div>
                 <label>Entry Price</label>
-                <b>${formatUSDT(entry)}</b>
-              </div>
-
-              <div>
-                <label>Current Price</label>
-                <b>${formatUSDT(current)}</b>
-              </div>
-
-              <div>
-                <label>Entry INR Reference</label>
                 <b>${formatINR(entryINR)}</b>
               </div>
 
               <div>
-                <label>Current INR Reference</label>
+                <label>Current Price</label>
                 <b>${formatINR(currentINR)}</b>
+              </div>
+
+              <div>
+                <label>Entry Price (USDT Reference)</label>
+                <b>${entry.toFixed(6)} USDT</b>
+              </div>
+
+              <div>
+                <label>Current Price (USDT Reference)</label>
+                <b>${current.toFixed(6)} USDT</b>
               </div>
 
               <div>
@@ -497,19 +570,39 @@ function renderPosition() {
               </div>
 
               <div>
-                <label>Target</label>
-                <b>${formatUSDT(target)}</b>
+                <label>Take Profit (+3%)</label>
+                <b>${formatINR(targetINR)}</b>
               </div>
 
               <div>
-                <label>Stop Loss</label>
-                <b>${formatUSDT(stop)}</b>
+                <label>Stop Loss Stage 1 (-0.50%)</label>
+                <b>${formatINR(stop50INR)}</b>
+                <small>${position.stop_50_done ? "EXECUTED" : "SELL 50%"}</small>
+              </div>
+
+              <div>
+                <label>Stop Loss Stage 2 (-0.75%)</label>
+                <b>${formatINR(stop75INR)}</b>
+                <small>${position.stop_75_done ? "EXECUTED" : "SELL 50% REMAINING"}</small>
+              </div>
+
+              <div>
+                <label>Final Stop Loss (-1.00%)</label>
+                <b>${formatINR(finalStopINR)}</b>
+                <small>EXIT REMAINING QUANTITY</small>
+              </div>
+
+              <div>
+                <label>Trailing Stop</label>
+                <b>${formatINR(trailingINR)}</b>
+                <small>${trailingStatus}</small>
               </div>
 
               <div>
                 <label>Unrealised P&amp;L</label>
                 <b class="${pnlClass}">${formatINR(pnl)}</b>
               </div>
+
             </div>
           </div>
         `;
@@ -543,91 +636,82 @@ function renderWatchlist() {
 
         const price = getLivePrice(symbol, item);
 
-        const inrPrice = price * rate;
+        const inrPrice = usdtToINR(price, rate);
 
-        const change = number(firstValue(item, [
-            "price_change_percent",
-            "change_24h",
-            "priceChangePercent",
-            "change_percent"
-        ]));
+        const change = number(item.change_24h_pct);
 
-        const rsi = number(item.rsi);
+        const rsi = item.rsi === null
+            ? null
+            : number(item.rsi);
 
-        const ema9 = number(firstValue(item, [
-            "ema9",
-            "ema_9"
-        ]));
+        const ema9 = number(item.ema9);
+        const ema21 = number(item.ema21);
 
-        const ema21 = number(firstValue(item, [
-            "ema21",
-            "ema_21"
-        ]));
+        const checks = item.checks || {};
 
-        const macd = firstValue(item, [
-            "macd",
-            "macd_status",
-            "macd_signal"
-        ], "—");
-
-        const volume = firstValue(item, [
-            "volume_confirmed",
-            "volume",
-            "volume_status"
-        ], "—");
-
-        const signal = firstValue(item, [
-            "signal",
-            "buy_status",
-            "entry_status",
-            "status"
-        ], "WATCH");
-
-        const passed = (
-            signal === true ||
-            String(signal).toUpperCase().includes("BUY PASS") ||
-            String(signal).toUpperCase() === "BUY"
+        const macdPassed = Boolean(
+            checks.macd_histogram_positive
         );
 
-        const signalClass = passed ? "positive" : "negative";
+        const volumePassed = Boolean(
+            checks.volume_confirmation
+        );
 
-        let macdText = macd;
+        const eligible = Boolean(item.eligible);
 
-        if (typeof macd === "boolean") {
-            macdText = macd ? "BULLISH" : "BEARISH";
+        const btcBearish = Boolean(
+            item.btc_market_bearish
+        );
+
+        let signalText = "WATCH";
+
+        let passed = false;
+
+        if (btcBearish && eligible) {
+            signalText = "BUY BLOCKED - BTC BEARISH";
+        } else if (eligible) {
+            signalText = "BUY PASS";
+            passed = true;
+        } else {
+            signalText = safeText(
+                item.reason,
+                "ENTRY RULES NOT MET"
+            );
         }
 
-        let volumeText = volume;
-
-        if (typeof volume === "boolean") {
-            volumeText = volume ? "PASS" : "FAIL";
-        }
+        const signalClass = passed
+            ? "positive"
+            : "negative";
 
         return `
           <tr>
+
             <td>${escapeHTML(symbol)}</td>
 
-            <td>${formatUSDT(price)}</td>
+            <td>${formatINR(inrPrice)}</td>
 
-            <td>${rate > 0 ? formatINR(inrPrice) : "—"}</td>
+            <td>${formatPercent(change)}</td>
 
-            <td class="${change >= 0 ? "positive" : "negative"}">
-              ${formatPercent(change)}
-            </td>
-
-            <td>${rsi.toFixed(2)}</td>
+            <td>${rsi === null ? "—" : rsi.toFixed(2)}</td>
 
             <td>
               ${ema9.toFixed(6)} / ${ema21.toFixed(6)}
             </td>
 
-            <td>${escapeHTML(macdText)}</td>
+            <td class="${macdPassed ? "positive" : "negative"}">
+              ${macdPassed ? "BULLISH" : "NOT PASSED"}
+            </td>
 
-            <td>${escapeHTML(volumeText)}</td>
+            <td class="${volumePassed ? "positive" : "negative"}">
+              ${volumePassed ? "PASS" : "FAIL"}
+            </td>
+
+            <td>${formatINR(inrPrice)}</td>
 
             <td class="${signalClass}">
-              ${escapeHTML(passed ? "BUY PASS" : signal)}
+              ${escapeHTML(signalText)}
             </td>
+
           </tr>
         `;
     }).join("");
@@ -660,51 +744,33 @@ function renderTrades() {
     const html = recentTrades.map(trade => {
         const symbol = getSymbol(trade);
 
-        const side = safeText(trade.side, "—").toUpperCase();
+        const side = safeText(
+            trade.side,
+            "—"
+        ).toUpperCase();
 
-        const quantity = number(firstValue(trade, [
-            "quantity",
-            "qty"
-        ]));
+        const quantity = number(trade.quantity);
 
-        const price = number(firstValue(trade, [
-            "price_usdt",
-            "price",
-            "execution_price"
-        ]));
+        const price = number(trade.price_quote);
 
-        const tradeRate = number(firstValue(trade, [
-            "usdt_inr_rate",
-            "inr_rate",
-            "conversion_rate"
-        ], rate));
+        const tradeRate = number(
+            trade.usdt_inr_reference,
+            rate
+        );
 
-        const fee = number(firstValue(trade, [
-            "fee_inr",
-            "fee",
-            "fees"
-        ]));
+        const priceINR = usdtToINR(price, tradeRate);
 
-        const pnl = number(firstValue(trade, [
-            "realised_pnl_inr",
-            "realized_pnl_inr",
-            "pnl_inr"
-        ]));
+        const fee = number(trade.fee_inr);
 
-        const reason = safeText(firstValue(trade, [
-            "reason",
-            "exit_reason",
-            "entry_reason"
-        ]));
+        const pnl = number(trade.realised_pnl_inr);
 
-        const time = firstValue(trade, [
-            "time",
-            "timestamp",
-            "created_at"
-        ]);
+        const reason = safeText(trade.reason);
+
+        const time = trade.time_ist || trade.time;
 
         return `
           <tr>
+
             <td>${formatTime(time)}</td>
 
             <td>${escapeHTML(side)}</td>
@@ -713,11 +779,9 @@ function renderTrades() {
 
             <td>${quantity.toFixed(8)}</td>
 
-            <td>${formatUSDT(price)}</td>
+            <td>${formatINR(priceINR)}</td>
 
-            <td>${tradeRate > 0
-                ? formatINR(price * tradeRate)
-                : "—"}</td>
+            <td>${formatINR(trade.gross_inr)}</td>
 
             <td>${formatINR(fee)}</td>
 
@@ -726,6 +790,7 @@ function renderTrades() {
             </td>
 
             <td>${escapeHTML(reason)}</td>
+
           </tr>
         `;
     }).join("");
@@ -762,4 +827,7 @@ async function startDashboard() {
     setInterval(refreshLivePrices, CONFIG.PRICE_REFRESH_MS);
 }
 
-document.addEventListener("DOMContentLoaded", startDashboard);
+document.addEventListener(
+    "DOMContentLoaded",
+    startDashboard
+);
