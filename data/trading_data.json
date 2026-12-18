@@ -21,7 +21,7 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.1306,
       "loss_since_ts": 1797557242.2550144,
-      "loss_duration_seconds": 550,
+      "loss_duration_seconds": 660,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -3.69745853
@@ -32,8 +32,8 @@
   "market_watchlist": [
     {
       "symbol": "ADAUSDT",
-      "price": 11.727,
-      "price_inr": 11.727,
+      "price": 11.718,
+      "price_inr": 11.718,
       "trend": "BULLISH"
     },
     {
@@ -50,8 +50,8 @@
     },
     {
       "symbol": "ARBUSDT",
-      "price": 9.567,
-      "price_inr": 9.567,
+      "price": 9.549,
+      "price_inr": 9.549,
       "trend": "BULLISH"
     },
     {
@@ -62,20 +62,20 @@
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8316.0,
-      "price_inr": 8316.0,
+      "price": 8311.5,
+      "price_inr": 8311.5,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.207,
-      "price_inr": 9.207,
+      "price": 9.18,
+      "price_inr": 9.18,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12395.7,
-      "price_inr": 12395.7,
+      "price": 12368.7,
+      "price_inr": 12368.7,
       "trend": "BEARISH"
     },
     {
@@ -105,8 +105,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BULLISH",
-  "updated_at": "2026-12-18T01:36:32.584525+00:00",
-  "last_scan": "2026-12-18T01:35:33.555267+00:00",
+  "updated_at": "2026-12-18T01:38:22.416995+00:00",
+  "last_scan": "2026-12-18T01:37:46.602408+00:00",
   "account": {
     "cash_inr": 7000.0,
     "equity_inr": 9999.30184332,
