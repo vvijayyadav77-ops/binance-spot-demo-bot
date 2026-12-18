@@ -15,8 +15,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
-  "last_update": "2026-12-18 05:32:10",
-  "last_scan": "2026-12-18 05:31:11",
+  "last_update": "2026-12-18 05:34:07",
+  "last_scan": "2026-12-18 05:33:29",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BEARISH",
@@ -33,7 +33,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 2507369.453412
+        "volume_24h": 2506595.957869
       }
     ],
     "bearish": [
@@ -48,7 +48,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 13886301.402199
+        "volume_24h": 13921146.365918
       },
       {
         "symbol": "TRXUSDT",
@@ -61,20 +61,33 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 23091639.06079
+        "volume_24h": 23180746.86333
       },
       {
-        "symbol": "ETHUSDT",
-        "price_usdt": 1436.45,
-        "ema9": 1446.0810356137642,
-        "ema21": 1459.4799610217506,
-        "rsi": 11.96218406328353,
-        "macd": -12.752717929995242,
-        "signal": -9.750417470826275,
+        "symbol": "NEARUSDT",
+        "price_usdt": 2.234,
+        "ema9": 2.2491435271336284,
+        "ema21": 2.2704678870466735,
+        "rsi": 12.500000000000355,
+        "macd": -0.02022886593728135,
+        "signal": -0.015200552096016,
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 697622708.780146
+        "volume_24h": 39163764.6119
+      },
+      {
+        "symbol": "ETHUSDT",
+        "price_usdt": 1437.69,
+        "ema9": 1444.4046916121627,
+        "ema21": 1457.585304169913,
+        "rsi": 12.586206896551644,
+        "macd": -12.804309629324507,
+        "signal": -10.361475544392636,
+        "volume_confirmed": false,
+        "bullish": false,
+        "bearish": true,
+        "volume_24h": 698159643.536632
       },
       {
         "symbol": "WBETHUSDT",
@@ -87,20 +100,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 4725071.941779
-      },
-      {
-        "symbol": "NEARUSDT",
-        "price_usdt": 2.231,
-        "ema9": 2.252937351265178,
-        "ema21": 2.2741512703969073,
-        "rsi": 13.40206185567034,
-        "macd": -0.019628643817189317,
-        "signal": -0.013943586227909175,
-        "volume_confirmed": false,
-        "bullish": false,
-        "bearish": true,
-        "volume_24h": 39034887.4087
+        "volume_24h": 4729008.341961
       }
     ]
   },
@@ -140,7 +140,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 2507369.453412
+          "volume_24h": 2506595.957869
         }
       ],
       "bearish": [
@@ -155,7 +155,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 13886301.402199
+          "volume_24h": 13921146.365918
         },
         {
           "symbol": "TRXUSDT",
@@ -168,20 +168,33 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 23091639.06079
+          "volume_24h": 23180746.86333
         },
         {
-          "symbol": "ETHUSDT",
-          "price_usdt": 1436.45,
-          "ema9": 1446.0810356137642,
-          "ema21": 1459.4799610217506,
-          "rsi": 11.96218406328353,
-          "macd": -12.752717929995242,
-          "signal": -9.750417470826275,
+          "symbol": "NEARUSDT",
+          "price_usdt": 2.234,
+          "ema9": 2.2491435271336284,
+          "ema21": 2.2704678870466735,
+          "rsi": 12.500000000000355,
+          "macd": -0.02022886593728135,
+          "signal": -0.015200552096016,
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 697622708.780146
+          "volume_24h": 39163764.6119
+        },
+        {
+          "symbol": "ETHUSDT",
+          "price_usdt": 1437.69,
+          "ema9": 1444.4046916121627,
+          "ema21": 1457.585304169913,
+          "rsi": 12.586206896551644,
+          "macd": -12.804309629324507,
+          "signal": -10.361475544392636,
+          "volume_confirmed": false,
+          "bullish": false,
+          "bearish": true,
+          "volume_24h": 698159643.536632
         },
         {
           "symbol": "WBETHUSDT",
@@ -194,26 +207,13 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 4725071.941779
-        },
-        {
-          "symbol": "NEARUSDT",
-          "price_usdt": 2.231,
-          "ema9": 2.252937351265178,
-          "ema21": 2.2741512703969073,
-          "rsi": 13.40206185567034,
-          "macd": -0.019628643817189317,
-          "signal": -0.013943586227909175,
-          "volume_confirmed": false,
-          "bullish": false,
-          "bearish": true,
-          "volume_24h": 39034887.4087
+          "volume_24h": 4729008.341961
         }
       ]
     },
     "bot_status": "BTC MARKET BEARISH - BUY BLOCKED",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 05:32:10",
+    "last_update": "2026-12-18 05:34:07",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
