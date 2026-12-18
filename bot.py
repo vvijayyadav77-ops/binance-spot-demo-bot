@@ -191,7 +191,30 @@ def get_fiat_quote(business_type):
 
     except Exception as e:
         return None, f"{type(e).__name__}: {e}"
+def get_fiat_usdt_inr():
+    buy_rate, buy_error = get_fiat_quote("BUY")
+    sell_rate, sell_error = get_fiat_quote("SELL")
 
+    if buy_rate is not None and sell_rate is not None:
+        mid_rate = (buy_rate + sell_rate) / 2
+
+        return {
+            "buy": buy_rate,
+            "sell": sell_rate,
+            "mid": mid_rate,
+            "source": "BINANCE FIAT REFERENCE API",
+            "available": True,
+            "error": None
+        }
+
+    return {
+        "buy": buy_rate,
+        "sell": sell_rate,
+        "mid": None,
+        "source": "BINANCE FIAT REFERENCE API",
+        "available": False,
+        "error": f"BUY: {buy_error} | SELL: {sell_error}"
+    }
 
 # ============================================================
 # STATE
