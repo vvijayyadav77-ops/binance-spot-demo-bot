@@ -16,8 +16,8 @@
       "initial_quantity": 2128.930452902191,
       "investment_inr": 9000.0,
       "entry_fee_inr": 9.0,
-      "current_price_inr": 4.2158802,
-      "current_price_usdt": 0.04578,
+      "current_price_inr": 4.226931,
+      "current_price_usdt": 0.0459,
       "target_price_inr": 4.349944822,
       "stop_loss_price_inr": 4.181014926,
       "best_price_inr": 4.245349,
@@ -52,8 +52,8 @@
   },
   "session_status": "RUNNING",
   "bot_status": "POSITION OPEN",
-  "last_update": "2026-12-18 06:02:16",
-  "last_scan": "2026-12-18 06:01:17",
+  "last_update": "2026-12-18 06:03:38",
+  "last_scan": "2026-12-18 06:03:35",
   "inr_rate": 92.09,
   "inr_rate_status": "FRANKFURTER USD/INR REFERENCE",
   "btc_market": "BULLISH / NEUTRAL",
@@ -70,7 +70,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 7104729.39282
+        "volume_24h": 7132518.61828
       },
       {
         "symbol": "FFUSDT",
@@ -83,7 +83,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 5166486.896155
+        "volume_24h": 5165240.17277
       },
       {
         "symbol": "PUMPUSDT",
@@ -96,7 +96,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 12602170.640765
+        "volume_24h": 12591947.94393
       },
       {
         "symbol": "ADAUSDT",
@@ -109,7 +109,7 @@
         "volume_confirmed": true,
         "bullish": true,
         "bearish": false,
-        "volume_24h": 20739683.96459
+        "volume_24h": 20770034.29019
       }
     ],
     "bearish": [
@@ -137,7 +137,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 14242723.885594
+        "volume_24h": 14265944.516826
       },
       {
         "symbol": "MOVRUSDT",
@@ -150,7 +150,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 3791384.153859
+        "volume_24h": 3785328.20798
       },
       {
         "symbol": "SKYUSDT",
@@ -163,7 +163,7 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 2982628.53516
+        "volume_24h": 2982167.82167
       },
       {
         "symbol": "FRAXUSDT",
@@ -176,16 +176,16 @@
         "volume_confirmed": false,
         "bullish": false,
         "bearish": true,
-        "volume_24h": 8131310.02702
+        "volume_24h": 8038050.48198
       }
     ]
   },
   "dashboard": {
     "capital_inr": 10000.0,
     "cash_inr": 1000.0,
-    "equity_inr": 9975.31574356738,
+    "equity_inr": 9998.842128216313,
     "realised_pnl_inr": 0.0,
-    "unrealised_pnl_inr": -15.684256432619804,
+    "unrealised_pnl_inr": 7.842128216312631,
     "total_fees_inr": 9.0,
     "open_positions": 1,
     "positions": [
@@ -201,8 +201,8 @@
         "initial_quantity": 2128.930452902191,
         "investment_inr": 9000.0,
         "entry_fee_inr": 9.0,
-        "current_price_inr": 4.2158802,
-        "current_price_usdt": 0.04578,
+        "current_price_inr": 4.226931,
+        "current_price_usdt": 0.0459,
         "target_price_inr": 4.349944822,
         "stop_loss_price_inr": 4.181014926,
         "best_price_inr": 4.245349,
@@ -211,9 +211,9 @@
         "stop_1_done": false,
         "stop_2_done": false,
         "profit_shield_active": false,
-        "pnl_pct": -0.17444395987788966,
-        "unrealised_pnl_inr": -15.684256432619804,
-        "current_value_inr": 8975.31574356738
+        "pnl_pct": 0.08722197993895535,
+        "unrealised_pnl_inr": 7.842128216312631,
+        "current_value_inr": 8998.842128216313
       }
     ],
     "trades": [
@@ -256,7 +256,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 7104729.39282
+          "volume_24h": 7132518.61828
         },
         {
           "symbol": "FFUSDT",
@@ -269,7 +269,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 5166486.896155
+          "volume_24h": 5165240.17277
         },
         {
           "symbol": "PUMPUSDT",
@@ -282,7 +282,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 12602170.640765
+          "volume_24h": 12591947.94393
         },
         {
           "symbol": "ADAUSDT",
@@ -295,7 +295,7 @@
           "volume_confirmed": true,
           "bullish": true,
           "bearish": false,
-          "volume_24h": 20739683.96459
+          "volume_24h": 20770034.29019
         }
       ],
       "bearish": [
@@ -323,7 +323,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 14242723.885594
+          "volume_24h": 14265944.516826
         },
         {
           "symbol": "MOVRUSDT",
@@ -336,7 +336,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 3791384.153859
+          "volume_24h": 3785328.20798
         },
         {
           "symbol": "SKYUSDT",
@@ -349,7 +349,7 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 2982628.53516
+          "volume_24h": 2982167.82167
         },
         {
           "symbol": "FRAXUSDT",
@@ -362,13 +362,13 @@
           "volume_confirmed": false,
           "bullish": false,
           "bearish": true,
-          "volume_24h": 8131310.02702
+          "volume_24h": 8038050.48198
         }
       ]
     },
     "bot_status": "POSITION OPEN",
     "session_status": "RUNNING",
-    "last_update": "2026-12-18 06:02:16",
+    "last_update": "2026-12-18 06:03:38",
     "paper_trading": true,
     "real_orders_enabled": false,
     "strategy": "MOMENTUM ONLY",
