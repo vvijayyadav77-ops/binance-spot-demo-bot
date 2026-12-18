@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.0",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 999.9999999999991,
-  "realised_pnl_inr": 0.0,
-  "total_fees_inr": 8.991008991008991,
-  "positions": [
-    {
-      "symbol": "RLUSDUSDT",
-      "quantity": 97.45233545040568,
-      "original_quantity": 97.45233545040568,
-      "entry_price_usdt": 1.0012,
-      "entry_usdt_inr": 92.15,
-      "entry_price_inr": 92.26058000000002,
-      "entry_gross_inr": 8991.008991008992,
-      "entry_fee_inr": 8.991008991008991,
-      "entry_time": "2026-12-18T12:34:35.178225+00:00",
-      "entry_time_ist": "2026-12-18T18:04:35.178228+05:30",
-      "highest_price_usdt": 1.0012,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "CURRENCYFREAKS OPEN RATES",
-      "inr_conversion_date": "2026-12-18"
-    }
-  ],
+  "cash_inr": 9980.223731522172,
+  "realised_pnl_inr": -19.776268477828985,
+  "total_fees_inr": 17.98022193547563,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -43,6 +21,22 @@
       "fee_inr": 8.991008991008991,
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
+      "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-18T18:36:25.196566+00:00",
+      "time_ist": "2026-12-19T00:06:25.196583+05:30",
+      "side": "SELL",
+      "symbol": "RLUSDUSDT",
+      "quantity": 97.45233545040568,
+      "price_quote": 1.001,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 92.15,
+      "price_inr_reference": 92.24215,
+      "gross_inr": 8989.212944466639,
+      "fee_inr": 8.989212944466638,
+      "realised_pnl_inr": -19.776268477828985,
+      "reason": "SESSION_END_SQUARE_OFF",
       "mode": "PAPER"
     }
   ],
@@ -927,7 +921,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-18T18:36:23.486866+00:00",
+  "last_update": "2026-12-18T18:36:25.196597+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": []
 }
