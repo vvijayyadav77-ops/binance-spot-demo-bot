@@ -21,26 +21,26 @@
   "market_watchlist": [
     {
       "symbol": "EDENUSDT",
-      "price": 5.7105,
-      "price_inr": 5.7105,
+      "price": 5.6448,
+      "price_inr": 5.6448,
       "trend": "BULLISH"
     },
     {
       "symbol": "FFUSDT",
-      "price": 4.2066,
-      "price_inr": 4.2066,
+      "price": 4.1796,
+      "price_inr": 4.1796,
       "trend": "BULLISH"
     },
     {
-      "symbol": "FRAXUSDT",
-      "price": 30.627,
-      "price_inr": 30.627,
+      "symbol": "MMTUSDT",
+      "price": 12.231,
+      "price_inr": 12.231,
       "trend": "BULLISH"
     },
     {
       "symbol": "NMRUSDT",
-      "price": 831.6,
-      "price_inr": 831.6,
+      "price": 829.8,
+      "price_inr": 829.8,
       "trend": "BULLISH"
     },
     {
@@ -63,14 +63,14 @@
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.761,
-      "price_inr": 31.761,
+      "price": 31.707,
+      "price_inr": 31.707,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.108,
-      "price_inr": 9.108,
+      "price": 9.117,
+      "price_inr": 9.117,
       "trend": "BEARISH"
     },
     {
@@ -94,8 +94,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BEARISH",
-  "updated_at": "2026-12-18T02:34:27.338550+00:00",
-  "last_scan": "2026-12-18T02:33:28.132694+00:00",
+  "updated_at": "2026-12-18T02:36:36.099220+00:00",
+  "last_scan": "2026-12-18T02:35:41.041864+00:00",
   "account": {
     "cash_inr": 9964.10896083,
     "equity_inr": 9964.10896083,
