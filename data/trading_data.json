@@ -44,8 +44,8 @@
     },
     {
       "symbol": "APTUSDT",
-      "price": 31.455,
-      "price_inr": 31.455,
+      "price": 31.356,
+      "price_inr": 31.356,
       "trend": "BULLISH"
     },
     {
@@ -56,8 +56,8 @@
     },
     {
       "symbol": "ASTERUSDT",
-      "price": 35.775,
-      "price_inr": 35.775,
+      "price": 35.784,
+      "price_inr": 35.784,
       "trend": "BULLISH"
     },
     {
@@ -80,8 +80,8 @@
     },
     {
       "symbol": "BCHUSDT",
-      "price": 16344.0,
-      "price_inr": 16344.0,
+      "price": 16326.0,
+      "price_inr": 16326.0,
       "trend": "BEARISH"
     },
     {
@@ -105,8 +105,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "SIDEWAYS",
-  "updated_at": "2026-12-18T01:14:13.287685+00:00",
-  "last_scan": "2026-12-18T01:13:14.748185+00:00",
+  "updated_at": "2026-12-18T01:15:54.163837+00:00",
+  "last_scan": "2026-12-18T01:15:28.995294+00:00",
   "account": {
     "cash_inr": 7000.0,
     "equity_inr": 10003.90552995,
