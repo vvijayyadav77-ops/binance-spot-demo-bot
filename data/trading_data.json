@@ -925,9 +925,9 @@
     "start_ist": "2026-12-18T18:23:46.753851+05:30",
     "end_ist": "2026-12-19T00:05:46.753851+05:30",
     "duration_hours": 5.7,
-    "status": "RUNNING"
+    "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-18T18:36:22.067475+00:00",
-  "bot_status": "RUNNING",
+  "last_update": "2026-12-18T18:36:23.486866+00:00",
+  "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": []
 }
