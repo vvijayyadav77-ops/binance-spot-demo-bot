@@ -1,17 +1,46 @@
 {
-  "initial_balance_inr": 10000.0,
-  "cash_inr": 10000.0,
-  "realised_pnl_inr": 0.0,
-  "total_fees_inr": 0.0,
-  "positions": [],
-  "trades": [],
-  "strategy_stats": {
-    "momentum": {
-      "buys": 0,
-      "wins": 0,
-      "losses": 0,
-      "pnl_inr": 0.0
+    "cash_inr": 10000,
+    "realised_pnl_inr": 0,
+    "total_fees_inr": 0,
+    "positions": [],
+    "trades": [],
+    "peak_equity_inr": 10000,
+    "market_watchlist": [],
+    "strategy_stats": {
+        "momentum": {
+            "trades": 0,
+            "realised_pnl_inr": 0
+        },
+        "reversal": {
+            "trades": 0,
+            "realised_pnl_inr": 0
+        }
+    },
+    "session_start": null,
+    "session_status": "RUNNING",
+    "bot_status": "RUNNING",
+    "btc_trend": "UNKNOWN",
+    "updated_at": null,
+    "last_scan": null,
+    "account": {
+        "cash_inr": 10000,
+        "invested_inr": 0,
+        "equity_inr": 10000,
+        "realised_pnl_inr": 0,
+        "unrealised_pnl_inr": 0,
+        "total_pnl_inr": 0,
+        "total_fees_inr": 0,
+        "peak_equity_inr": 10000
+    },
+    "config": {
+        "max_coins": 100,
+        "max_open_positions": 3,
+        "profit_shield": true,
+        "btc_market_filter": true,
+        "short_strategy": false,
+        "portfolio_protection": false,
+        "continuous_loss_exit_minutes": 10,
+        "profit_weakness_exit": true,
+        "live_trading": false
     }
-  },
-  "session_status": "RUNNING"
 }
