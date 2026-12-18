@@ -20,63 +20,63 @@
   "peak_equity_inr": 10008.50921659,
   "market_watchlist": [
     {
+      "symbol": "ANTBUSDT",
+      "price": 12421.8,
+      "price_inr": 12421.8,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "EIGENUSDT",
+      "price": 6.714,
+      "price_inr": 6.714,
+      "trend": "BULLISH"
+    },
+    {
+      "symbol": "MONUSDT",
+      "price": 0.72504,
+      "price_inr": 0.72504,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "MUBUSDT",
-      "price": 72371.7,
-      "price_inr": 72371.7,
+      "price": 72428.4,
+      "price_inr": 72428.4,
       "trend": "BULLISH"
     },
     {
       "symbol": "NMRUSDT",
-      "price": 852.3,
-      "price_inr": 852.3,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "price": 90.153,
-      "price_inr": 90.153,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 3.7809,
-      "price_inr": 3.7809,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "TSLABUSDT",
-      "price": 33655.5,
-      "price_inr": 33655.5,
+      "price": 862.2,
+      "price_inr": 862.2,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8268.3,
-      "price_inr": 8268.3,
+      "price": 8296.2,
+      "price_inr": 8296.2,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.52,
-      "price_inr": 11.52,
+      "price": 11.529,
+      "price_inr": 11.529,
       "trend": "BEARISH"
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.734,
-      "price_inr": 31.734,
+      "price": 31.824,
+      "price_inr": 31.824,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.171,
-      "price_inr": 9.171,
+      "price": 9.189,
+      "price_inr": 9.189,
       "trend": "BEARISH"
     },
     {
-      "symbol": "ANTBUSDT",
-      "price": 12405.6,
-      "price_inr": 12405.6,
+      "symbol": "APTUSDT",
+      "price": 31.176,
+      "price_inr": 31.176,
       "trend": "BEARISH"
     }
   ],
@@ -94,8 +94,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BEARISH",
-  "updated_at": "2026-12-18T03:25:37.417748+00:00",
-  "last_scan": "2026-12-18T03:24:38.360934+00:00",
+  "updated_at": "2026-12-18T03:27:37.854250+00:00",
+  "last_scan": "2026-12-18T03:26:49.807437+00:00",
   "account": {
     "cash_inr": 9964.10896083,
     "equity_inr": 9964.10896083,
