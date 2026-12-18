@@ -1,0 +1,49 @@
+{
+  "constitution_version": "1.0",
+  "mode": "PAPER_ONLY",
+  "exchange": "BINANCE_SPOT",
+  "direction": "LONG_ONLY",
+  "strategy": "MOMENTUM",
+  "initial_balance_inr": 10000,
+  "position_fraction": 0.9,
+  "max_open_positions": 1,
+  "interval": "5m",
+  "max_coins": 100,
+  "fee_rate": 0.001,
+  "entry": {
+    "ema9_above_ema21": true,
+    "ema21_rising": true,
+    "rsi_min_inclusive": 52,
+    "rsi_max_inclusive": 70,
+    "macd_histogram_positive": true,
+    "volume_above_previous_20_closed_candle_average": true,
+    "btc_bearish_filter": true,
+    "closed_candle_only": true
+  },
+  "profit": {
+    "trailing_activation_pct": 0.5,
+    "trailing_distance_pct": 0.5,
+    "sell_partial_on_profit": false,
+    "take_profit_full_exit_pct": 3.0
+  },
+  "loss": {
+    "minus_0_50_sell_fraction_of_remaining": 0.5,
+    "minus_0_75_sell_fraction_of_remaining": 0.5,
+    "minus_1_00_sell_all_remaining": true
+  },
+  "session": {
+    "duration_hours_default": 5.7,
+    "square_off_all_positions_at_end": true,
+    "square_off_retry_seconds": 300
+  },
+  "inr_conversion": {
+    "provider": "Binance Fiat public reference quote",
+    "fiat": "INR",
+    "crypto": "USDT",
+    "country": "IN",
+    "hardcoded_fallback": false,
+    "buy_blocked_when_quote_unavailable": true,
+    "label_as_spot_pair": false,
+    "note": "Indicative Binance fiat reference quote; not a Binance Spot USDTINR order-book pair."
+  }
+}

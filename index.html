@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binance Constitution Paper Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>BINANCE PAPER TRADING</h1><p>LONG-ONLY · MOMENTUM · CONSTITUTION V1.0</p></div>
+  <div id="botStatus" class="pill">Loading status…</div>
+</header>
+<main>
+  <section class="grid metrics">
+    <article><span>Initial Capital</span><strong id="initial">—</strong></article>
+    <article><span>Available Cash</span><strong id="cash">—</strong></article>
+    <article><span>Equity</span><strong id="equity">—</strong></article>
+    <article><span>Realised P&amp;L</span><strong id="realised">—</strong></article>
+    <article><span>Unrealised P&amp;L</span><strong id="unrealised">—</strong></article>
+    <article><span>Total Fees</span><strong id="fees">—</strong></article>
+  </section>
+
+  <section class="panel">
+    <h2>Market & INR Conversion</h2>
+    <div class="grid info">
+      <div><label>BTC Market</label><b id="btc">—</b></div>
+      <div><label>USDT/INR Reference</label><b id="rate">—</b></div>
+      <div><label>BUY Quote</label><b id="buyRate">—</b></div>
+      <div><label>SELL Quote</label><b id="sellRate">—</b></div>
+      <div><label>Conversion Source</label><b id="rateSource">—</b></div>
+      <div><label>Rate Updated</label><b id="rateTime">—</b></div>
+      <div><label>Scanned Coins</label><b id="scanCount">—</b></div>
+      <div><label>BUY Signals</label><b id="buySignals">—</b></div>
+    </div>
+    <p class="notice">INR is calculated from Binance's indicative Fiat reference quote, not a Binance Spot USDT/INR order book. It can differ from P2P or an executable conversion rate.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Open Position</h2>
+    <div id="position">No open position</div>
+  </section>
+
+  <section class="panel">
+    <h2>Session</h2>
+    <div class="grid info">
+      <div><label>Start (IST)</label><b id="sessionStart">—</b></div>
+      <div><label>Scheduled End (IST)</label><b id="sessionEnd">—</b></div>
+      <div><label>Session Status</label><b id="sessionStatus">—</b></div>
+      <div><label>Last Update</label><b id="lastUpdate">—</b></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Live Watchlist — Buy / Sell Quality</h2>
+    <p class="muted">BUY PASS means every entry filter passed. WATCH / NO BUY means at least one condition failed. This is a rule-check status, not a prediction.</p>
+    <div class="table-wrap">
+      <table><thead><tr>
+        <th>Symbol</th><th>Binance Price (USDT)</th><th>INR Reference</th><th>24h %</th>
+        <th>RSI</th><th>EMA 9/21</th><th>MACD</th><th>Volume</th><th>Signal</th>
+      </tr></thead><tbody id="watchRows"><tr><td colspan="9">Waiting for data…</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Recent Paper Trades</h2>
+    <div class="table-wrap">
+      <table><thead><tr><th>Time</th><th>Side</th><th>Symbol</th><th>Quantity</th><th>Price (USDT)</th><th>INR Reference</th><th>Fee</th><th>Realised P&amp;L</th><th>Reason</th></tr></thead>
+      <tbody id="tradeRows"><tr><td colspan="9">No trades yet</td></tr></tbody></table>
+    </div>
+  </section>
+  <footer>Paper simulation only · No live orders · Data file refreshes when GitHub Actions commits a new snapshot.</footer>
+</main>
+<script src="script.js"></script>
+</body></html>
