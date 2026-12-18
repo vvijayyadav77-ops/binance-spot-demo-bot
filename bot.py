@@ -141,108 +141,56 @@ def safe_float(value, default=0.0):
 # BINANCE INR CONVERSION
 # ============================================================
 
-def get_fiat_quote(side):
-
-    params = {
+def get_fiat_quote(business_type):
+    params = urllib.parse.urlencode({
         "fiatCurrency": "INR",
         "cryptoCurrency": "USDT",
         "country": "IN",
-        "businessType": side
+        "businessType": business_type
+    })
+
+    url = (
+        "https://www.binance.com/bapi/fiat/v1/public/"
+        "fiatpayment/agent/get-price?" + params
+    )
+
+    headers = {
+        "User-Agent": "Mozilla/5.0",
+        "Accept": "application/json"
     }
 
-    url = FIAT_URL + "?" + urllib.parse.urlencode(params)
-
-    payload = http_json(url, timeout=12)
-
-    if not isinstance(payload, dict):
-
-        raise ValueError("Invalid Binance Fiat response")
-
-    if payload.get("success") is False:
-
-        raise ValueError(
-            str(payload.get("message", "Binance Fiat API failed"))
+    try:
+        request = urllib.request.Request(
+            url,
+            headers=headers
         )
 
-    data = payload.get("data")
+        with urllib.request.urlopen(request, timeout=15) as response:
+            raw = response.read().decode("utf-8")
 
-    if not isinstance(data, dict):
+        result = json.loads(raw)
 
-        raise ValueError(
-            "Binance Fiat response missing data"
-        )
-
-    rate = safe_float(data.get("bestPrice"))
-
-    if rate <= 0:
-
-        raise ValueError(
-            "Binance Fiat bestPrice missing or invalid"
-        )
-
-    return rate
-
-
-def get_fiat_usdt_inr():
-
-    result = {
-        "buy": None,
-        "sell": None,
-        "mid": None,
-        "source": "Binance Fiat Reference API",
-        "is_spot_pair": False,
-        "status": "UNAVAILABLE",
-        "error": None,
-        "updated_at": iso()
-    }
-
-    errors = []
-
-    for side in ("BUY", "SELL"):
-
-        try:
-
-            rate = get_fiat_quote(side)
-
-            result[side.lower()] = rate
-
-        except Exception as exc:
-
-            errors.append(
-                side + ": " + str(exc)[:200]
+        if result.get("code") != "000000":
+            return None, (
+                f"Binance API error: "
+                f"{result.get('code')} - {result.get('message')}"
             )
 
-    buy = result["buy"]
-    sell = result["sell"]
+        data = result.get("data") or {}
+        price = data.get("bestPrice")
 
-    if buy and sell:
+        if isinstance(price, dict):
+            price = price.get("price")
 
-        result["mid"] = (buy + sell) / 2
+        rate = float(price)
 
-    elif buy:
+        if not math.isfinite(rate) or rate <= 0:
+            return None, f"Invalid Binance rate: {price}"
 
-        result["mid"] = buy
+        return rate, None
 
-    elif sell:
-
-        result["mid"] = sell
-
-    if result["mid"]:
-
-        result["status"] = "AVAILABLE"
-
-    if errors:
-
-        result["error"] = " | ".join(errors)
-
-    if not result["mid"]:
-
-        result["error"] = (
-            result["error"] or
-            "Both INR reference quotes unavailable"
-        )
-
-    return result
+    except Exception as e:
+        return None, f"{type(e).__name__}: {e}"
 
 
 # ============================================================
