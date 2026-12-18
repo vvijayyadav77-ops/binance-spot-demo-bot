@@ -2,6 +2,7 @@ name: Binance Constitution Paper Bot
 
 on:
   workflow_dispatch:
+
   schedule:
     - cron: "0 0,6,12,18 * * *"
 
@@ -18,34 +19,70 @@ jobs:
     timeout-minutes: 350
 
     steps:
+      # ==========================================
+      # CHECKOUT
+      # ==========================================
+
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      # ==========================================
+      # PYTHON
+      # ==========================================
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      # ==========================================
+      # GIT CONFIGURATION
+      # ==========================================
+
       - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      # ==========================================
+      # RUN PAPER TRADING BOT
+      # ==========================================
+
       - name: Run paper trading session
         env:
           INITIAL_BALANCE_INR: "10000"
+
           SESSION_HOURS: "5.7"
+
           MAX_COINS: "100"
+
           CHECK_INTERVAL: "15"
+
           SAVE_INTERVAL: "30"
+
+          GITHUB_AUTO_PUSH: "true"
+
+          GITHUB_PUSH_INTERVAL: "60"
+
         run: python -u bot.py
+
+      # ==========================================
+      # FINAL SAVE AND PUSH
+      # ==========================================
 
       - name: Final commit and push
         if: always()
         run: |
           git add data/trading_data.json
-          git diff --cached --quiet || git commit -m "Final paper trading session update"
-          git pull --rebase origin main
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Final paper trading session update"
+          fi
+
+          git pull --rebase --autostash origin main
+
           git push origin HEAD:main
