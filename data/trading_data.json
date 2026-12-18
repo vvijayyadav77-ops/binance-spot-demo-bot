@@ -867,14 +867,16 @@
     "trading_mode": "PAPER_ONLY"
   },
   "session": {
-    "start_utc": "2026-12-18T10:18:59.685223+00:00",
-    "end_utc": "2026-12-18T16:00:59.685223+00:00",
-    "start_ist": "2026-12-18T15:48:59.685223+05:30",
-    "end_ist": "2026-12-18T21:30:59.685223+05:30",
+    "start_utc": "2026-12-18T10:25:14.935150+00:00",
+    "end_utc": "2026-12-18T16:07:14.935150+00:00",
+    "start_ist": "2026-12-18T15:55:14.935150+05:30",
+    "end_ist": "2026-12-18T21:37:14.935150+05:30",
     "duration_hours": 5.7,
     "status": "RUNNING"
   },
-  "last_update": "2026-12-18T10:21:56.187244+00:00",
-  "bot_status": "RUNNING",
-  "errors": []
+  "last_update": "2026-12-18T10:27:14.942511+00:00",
+  "bot_status": "DATA_ERROR",
+  "errors": [
+    "name 'get_fiat_usdt_inr' is not defined"
+  ]
 }
