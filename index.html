@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Profit Shield Trading Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div>
+        <h1>PROFIT SHIELD</h1>
+        <p>Binance Spot LONG-Only Paper Trading</p>
+    </div>
+
+    <div class="status-box">
+        <span id="botStatus">CONNECTING</span>
+        <small id="lastUpdated">Waiting for data...</small>
+    </div>
+
+</header>
+
+
+<main>
+
+    <!-- ACCOUNT OVERVIEW -->
+
+    <section>
+
+        <h2>Account Overview</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <span>Starting Capital</span>
+                <h2 id="startingCapital">₹10,000</h2>
+            </div>
+
+            <div class="card">
+                <span>Available Cash</span>
+                <h2 id="cash">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Invested Amount</span>
+                <h2 id="invested">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Total Equity</span>
+                <h2 id="equity">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Realised P/L</span>
+                <h2 id="realised">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Unrealised P/L</span>
+                <h2 id="unrealised">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Total P/L</span>
+                <h2 id="totalPnl">₹0</h2>
+            </div>
+
+            <div class="card">
+                <span>Total Fees</span>
+                <h2 id="fees">₹0</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STRATEGY STATUS -->
+
+    <section>
+
+        <h2>Trading Configuration</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <span>Momentum Strategy</span>
+                <h3 id="momentumStatus">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>Reversal Strategy</span>
+                <h3 id="reversalStatus">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>Profit Shield</span>
+                <h3 id="shieldStatus">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>BTC Protection</span>
+                <h3 id="btcProtection">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>10 Minute Loss Exit</span>
+                <h3 id="lossProtection">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>Weak Coin Profit Booking</span>
+                <h3 id="weakExit">ON</h3>
+            </div>
+
+            <div class="card">
+                <span>Short Trading</span>
+                <h3 class="negative">OFF</h3>
+            </div>
+
+            <div class="card">
+                <span>Live Trading</span>
+                <h3 class="negative">OFF</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BTC MARKET -->
+
+    <section>
+
+        <h2>BTC Market Protection</h2>
+
+        <div class="market-card">
+
+            <h3>BTC TREND</h3>
+
+            <h1 id="btcTrend">WAITING</h1>
+
+            <p id="btcMessage">
+                Waiting for BTC market data
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- OPEN POSITIONS -->
+
+    <section>
+
+        <h2>Open Positions</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Coin</th>
+                        <th>Strategy</th>
+                        <th>Entry Price</th>
+                        <th>Current Price</th>
+                        <th>Investment</th>
+                        <th>Target</th>
+                        <th>Stop Loss</th>
+                        <th>Trailing Stop</th>
+                        <th>Unrealised P/L</th>
+                        <th>Shield</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="positionsTable">
+
+                    <tr>
+                        <td colspan="10">
+                            No Open Positions
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- MARKET WATCHLIST -->
+
+    <section>
+
+        <h2>Market Watchlist</h2>
+
+        <div class="watch-grid">
+
+            <div class="watch-card">
+
+                <h3>BULLISH COINS</h3>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Coin</th>
+                                <th>INR Price</th>
+                                <th>RSI</th>
+                                <th>Volume</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="bullishTable"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <div class="watch-card">
+
+                <h3>BEARISH COINS</h3>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Coin</th>
+                                <th>INR Price</th>
+                                <th>RSI</th>
+                                <th>Volume</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="bearishTable"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRADE HISTORY -->
+
+    <section>
+
+        <h2>Trade History</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Coin</th>
+                        <th>Strategy</th>
+                        <th>Side</th>
+                        <th>Entry</th>
+                        <th>Exit</th>
+                        <th>Gross P/L</th>
+                        <th>Net P/L</th>
+                        <th>Fees</th>
+                        <th>Reason</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tradesTable">
+
+                    <tr>
+                        <td colspan="10">
+                            No Trades Yet
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- SESSION -->
+
+    <section>
+
+        <h2>Session Information</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <span>Session Status</span>
+                <h3 id="sessionStatus">RUNNING</h3>
+            </div>
+
+            <div class="card">
+                <span>Session Started</span>
+                <h3 id="sessionStart">--</h3>
+            </div>
+
+            <div class="card">
+                <span>Last Market Scan</span>
+                <h3 id="lastScan">--</h3>
+            </div>
+
+            <div class="card">
+                <span>Peak Equity</span>
+                <h3 id="peakEquity">₹0</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        PAPER TRADING ONLY |
+        NO REAL ORDERS |
+        BINANCE MARKET DATA
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
