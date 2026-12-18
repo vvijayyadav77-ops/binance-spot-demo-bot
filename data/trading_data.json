@@ -914,16 +914,14 @@
     "trading_mode": "PAPER_ONLY"
   },
   "session": {
-    "start_utc": "2026-12-18T12:53:46.753851+00:00",
-    "end_utc": "2026-12-18T18:35:46.753851+00:00",
-    "start_ist": "2026-12-18T18:23:46.753851+05:30",
-    "end_ist": "2026-12-19T00:05:46.753851+05:30",
+    "start_utc": "2026-12-18T21:44:25.229780+00:00",
+    "end_utc": "2026-12-19T03:26:25.229780+00:00",
+    "start_ist": "2026-12-19T03:14:25.229780+05:30",
+    "end_ist": "2026-12-19T08:56:25.229780+05:30",
     "duration_hours": 5.7,
-    "status": "COMPLETED_ALL_POSITIONS_CLOSED",
-    "actual_end_utc": "2026-12-18T18:36:26.478160+00:00",
-    "actual_end_ist": "2026-12-19T00:06:26.478162+05:30"
+    "status": "RUNNING"
   },
-  "last_update": "2026-12-18T18:36:26.478171+00:00",
-  "bot_status": "SESSION_COMPLETED",
+  "last_update": "2026-12-18T21:44:25.229811+00:00",
+  "bot_status": "RUNNING",
   "errors": []
 }
