@@ -20,9 +20,15 @@
   "peak_equity_inr": 10008.50921659,
   "market_watchlist": [
     {
+      "symbol": "EIGENUSDT",
+      "price": 6.633,
+      "price_inr": 6.633,
+      "trend": "BULLISH"
+    },
+    {
       "symbol": "FFUSDT",
-      "price": 4.1877,
-      "price_inr": 4.1877,
+      "price": 4.185,
+      "price_inr": 4.185,
       "trend": "BULLISH"
     },
     {
@@ -33,50 +39,44 @@
     },
     {
       "symbol": "MUBUSDT",
-      "price": 72355.5,
-      "price_inr": 72355.5,
+      "price": 72175.5,
+      "price_inr": 72175.5,
       "trend": "BULLISH"
     },
     {
       "symbol": "NMRUSDT",
-      "price": 830.7,
-      "price_inr": 830.7,
-      "trend": "BULLISH"
-    },
-    {
-      "symbol": "RLUSDUSDT",
-      "price": 90.144,
-      "price_inr": 90.144,
+      "price": 837.0,
+      "price_inr": 837.0,
       "trend": "BULLISH"
     },
     {
       "symbol": "AAVEUSDT",
-      "price": 8256.6,
-      "price_inr": 8256.6,
+      "price": 8257.5,
+      "price_inr": 8257.5,
       "trend": "BEARISH"
     },
     {
       "symbol": "ADAUSDT",
-      "price": 11.511,
-      "price_inr": 11.511,
+      "price": 11.529,
+      "price_inr": 11.529,
       "trend": "BEARISH"
     },
     {
       "symbol": "AEROUSDT",
-      "price": 31.743,
-      "price_inr": 31.743,
+      "price": 31.707,
+      "price_inr": 31.707,
       "trend": "BEARISH"
     },
     {
       "symbol": "ALGOUSDT",
-      "price": 9.153,
-      "price_inr": 9.153,
+      "price": 9.144,
+      "price_inr": 9.144,
       "trend": "BEARISH"
     },
     {
       "symbol": "ANTBUSDT",
-      "price": 12372.3,
-      "price_inr": 12372.3,
+      "price": 12364.2,
+      "price_inr": 12364.2,
       "trend": "BEARISH"
     }
   ],
@@ -94,8 +94,8 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BEARISH",
-  "updated_at": "2026-12-18T03:01:11.601396+00:00",
-  "last_scan": "2026-12-18T03:00:12.471366+00:00",
+  "updated_at": "2026-12-18T03:03:09.365084+00:00",
+  "last_scan": "2026-12-18T03:02:24.878793+00:00",
   "account": {
     "cash_inr": 9964.10896083,
     "equity_inr": 9964.10896083,
