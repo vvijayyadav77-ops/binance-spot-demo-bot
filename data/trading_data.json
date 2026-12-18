@@ -21,7 +21,7 @@
       "trailing_stop_inr": 0,
       "best_price_usdt": 0.1306,
       "loss_since_ts": 1797557242.2550144,
-      "loss_duration_seconds": 414,
+      "loss_duration_seconds": 416,
       "profit_shield_active": false,
       "locked_profit_pct": 0.0,
       "unrealised_pnl_inr": -5.997
@@ -105,7 +105,7 @@
   "session_status": "RUNNING",
   "bot_status": "RUNNING",
   "btc_trend": "BULLISH",
-  "updated_at": "2026-12-18T01:34:16.262715+00:00",
+  "updated_at": "2026-12-18T01:34:19.176824+00:00",
   "last_scan": "2026-12-18T01:33:20.162262+00:00",
   "account": {
     "cash_inr": 7000.0,
