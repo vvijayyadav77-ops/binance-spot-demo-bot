@@ -111,24 +111,18 @@ function getConversion() {
 
 function getRate() {
     const conversion = getConversion();
-
-    return number(firstValue(conversion, [
-        "mid",
-        "buy",
-        "sell",
-        "usdt_inr",
-        "usd_inr"
-    ], 0));
+    if (!conversion.available) return 0;
+    return number(conversion.mid, 0);
 }
 
 function getBuyRate() {
     const conversion = getConversion();
-    return number(conversion.buy, getRate());
+    return conversion.available ? number(conversion.buy, 0) : 0;
 }
 
 function getSellRate() {
     const conversion = getConversion();
-    return number(conversion.sell, getRate());
+    return conversion.available ? number(conversion.sell, 0) : 0;
 }
 
 function getSymbol(item) {
@@ -189,69 +183,42 @@ async function loadBotData() {
 function renderMetrics() {
     const initial = number(botData.initial_balance_inr);
     const cash = number(botData.cash_inr);
-
     const realised = number(botData.realised_pnl_inr);
     const fees = number(botData.total_fees_inr);
-
-    const market = botData.market || {};
-    const equityData = market.equity || {};
-
     const rate = getRate();
-
-    const positions = Array.isArray(botData.positions)
-        ? botData.positions
-        : [];
+    const positions = Array.isArray(botData.positions) ? botData.positions : [];
 
     let positionValue = 0;
-    let fallbackUnrealised = 0;
+    let unrealised = 0;
+    let valuationAvailable = true;
 
     positions.forEach(position => {
         const symbol = getSymbol(position);
         const quantity = number(position.quantity);
-
         const currentPrice = getLivePrice(symbol, position);
 
-        if (currentPrice > 0 && rate > 0) {
-            const value = currentPrice * quantity * rate;
-            positionValue += value;
-
-            const entryCost =
-                quantity * number(position.entry_price_inr);
-
-            const originalQty = Math.max(
-                number(position.original_quantity),
-                0.000000000001
-            );
-
-            const entryFeeShare =
-                number(position.entry_fee_inr) *
-                quantity / originalQty;
-
-            const estimatedExitFee = value * 0.001;
-
-            fallbackUnrealised +=
-                value -
-                estimatedExitFee -
-                entryCost -
-                entryFeeShare;
+        if (currentPrice <= 0 || rate <= 0) {
+            valuationAvailable = false;
+            return;
         }
+
+        const value = currentPrice * quantity * rate;
+        const originalQty = Math.max(number(position.original_quantity), 1e-12);
+        const entryCost = quantity * number(position.entry_price_inr);
+        const entryFeeShare = number(position.entry_fee_inr) * quantity / originalQty;
+        const estimatedExitFee = value * 0.001;
+
+        positionValue += value;
+        unrealised += value - estimatedExitFee - entryCost - entryFeeShare;
     });
 
-    const equity = number(
-        equityData.equity_inr,
-        cash + positionValue
-    );
-
-    const unrealised = number(
-        equityData.unrealised_pnl_inr,
-        fallbackUnrealised
-    );
-
+    const equity = valuationAvailable ? cash + positionValue : null;
     setText("initial", formatINR(initial));
     setText("cash", formatINR(cash));
-    setText("equity", formatINR(equity));
+    setText("equity", equity === null ? "Unavailable" : formatINR(equity));
     setText("realised", formatINR(realised));
-    setText("unrealised", formatINR(unrealised));
+    setText("unrealised", positions.length && !valuationAvailable
+        ? "Unavailable" : formatINR(unrealised));
     setText("fees", formatINR(fees));
 }
 
@@ -336,6 +303,14 @@ function renderMarket() {
     );
 
     setText("rateSource", safeText(rateSource));
+
+    setText(
+        "adsCount",
+        conversion.available
+            ? safeText(conversion.buy_ads_count, "0") + " buy-side / " +
+              safeText(conversion.sell_ads_count, "0") + " sell-side"
+            : "Unavailable"
+    );
 
     setText("rateTime", formatTime(rateTime));
 
@@ -617,105 +592,53 @@ function renderPosition() {
    ========================================================= */
 
 function renderWatchlist() {
-    const watchlist = Array.isArray(botData.watchlist)
-        ? botData.watchlist
-        : [];
-
-    if (watchlist.length === 0) {
-        setHTML(
-            "watchRows",
-            '<tr><td colspan="9">Waiting for watchlist data…</td></tr>'
-        );
+    const watchlist = Array.isArray(botData.watchlist) ? botData.watchlist : [];
+    if (!watchlist.length) {
+        setHTML("watchRows", '<tr><td colspan="9">Waiting for watchlist data…</td></tr>');
         return;
     }
 
     const rate = getRate();
-
     const html = watchlist.map(item => {
         const symbol = getSymbol(item);
-
         const price = getLivePrice(symbol, item);
-
-        const inrPrice = usdtToINR(price, rate);
-
+        const inrPrice = rate > 0 ? usdtToINR(price, rate) : null;
         const change = number(item.change_24h_pct);
-
-        const rsi = item.rsi === null
-            ? null
-            : number(item.rsi);
-
+        const rsiValue = item.rsi === null || item.rsi === undefined
+            ? null : number(item.rsi);
         const ema9 = number(item.ema9);
         const ema21 = number(item.ema21);
-
         const checks = item.checks || {};
-
-        const macdPassed = Boolean(
-            checks.macd_histogram_positive
-        );
-
-        const volumePassed = Boolean(
-            checks.volume_confirmation
-        );
-
+        const macdPassed = Boolean(checks.macd_histogram_positive);
+        const volumeRatio = number(item.volume_ratio);
         const eligible = Boolean(item.eligible);
+        const btcBearish = Boolean(item.btc_market_bearish);
 
-        const btcBearish = Boolean(
-            item.btc_market_bearish
-        );
-
-        let signalText = "WATCH";
-
+        let signalText = safeText(item.reason, "WATCH");
         let passed = false;
-
-        if (btcBearish && eligible) {
-            signalText = "BUY BLOCKED - BTC BEARISH";
+        if (eligible && btcBearish) {
+            signalText = "BUY BLOCKED — BTC BEARISH";
+        } else if (eligible && rate <= 0) {
+            signalText = "BUY BLOCKED — INR QUOTE UNAVAILABLE";
         } else if (eligible) {
             signalText = "BUY PASS";
             passed = true;
-        } else {
-            signalText = safeText(
-                item.reason,
-                "ENTRY RULES NOT MET"
-            );
         }
-
-        const signalClass = passed
-            ? "positive"
-            : "negative";
 
         return `
           <tr>
-
             <td>${escapeHTML(symbol)}</td>
-
+            <td>${price > 0 ? price.toLocaleString("en-US", {maximumFractionDigits: 8}) + " USDT" : "—"}</td>
             <td>${formatINR(inrPrice)}</td>
-
-            <td>${formatPercent(change)}</td>
-
-            <td>${rsi === null ? "—" : rsi.toFixed(2)}</td>
-
-            <td>
-              ${ema9.toFixed(6)} / ${ema21.toFixed(6)}
-            </td>
-
-            <td class="${macdPassed ? "positive" : "negative"}">
-              ${macdPassed ? "BULLISH" : "NOT PASSED"}
-            </td>
-
-            <td class="${volumePassed ? "positive" : "negative"}">
-              ${volumePassed ? "PASS" : "FAIL"}
-            </td>
-
-            <td>${formatINR(inrPrice)}</td>
-
-            <td class="${signalClass}">
-              ${escapeHTML(signalText)}
-            </td>
-
+            <td class="${change >= 0 ? "positive" : "negative"}">${formatPercent(change)}</td>
+            <td>${rsiValue === null ? "—" : rsiValue.toFixed(2)}</td>
+            <td>${ema9.toFixed(6)} / ${ema21.toFixed(6)}</td>
+            <td class="${macdPassed ? "positive" : "negative"}">${macdPassed ? "BULLISH" : "NOT PASSED"}</td>
+            <td>${volumeRatio > 0 ? volumeRatio.toFixed(2) + "x avg" : "—"}</td>
+            <td class="${passed ? "positive" : "negative"}">${escapeHTML(signalText)}</td>
           </tr>
         `;
     }).join("");
-
     setHTML("watchRows", html);
 }
 
