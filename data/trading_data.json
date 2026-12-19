@@ -2799,16 +2799,15 @@
     "trading_mode": "PAPER_ONLY"
   },
   "session": {
-    "start_utc": "2026-12-19T11:58:52.637394+00:00",
-    "end_utc": "2026-12-19T17:40:52.637394+00:00",
-    "start_ist": "2026-12-19T17:28:52.637394+05:30",
-    "end_ist": "2026-12-19T23:10:52.637394+05:30",
+    "start_utc": "2026-12-19T17:41:16.597274+00:00",
+    "end_utc": "2026-12-19T23:23:16.597274+00:00",
+    "start_ist": "2026-12-19T23:11:16.597274+05:30",
+    "end_ist": "2026-12-20T04:53:16.597274+05:30",
     "duration_hours": 5.7,
-    "status": "COMPLETED_ALL_POSITIONS_CLOSED",
-    "actual_end_utc": "2026-12-19T17:41:01.135243+00:00",
-    "actual_end_ist": "2026-12-19T23:11:01.135247+05:30"
+    "status": "RUNNING"
   },
-  "last_update": "2026-12-19T17:41:01.135255+00:00",
-  "bot_status": "SESSION_COMPLETED",
-  "errors": []
+  "last_update": "2026-12-19T17:41:16.597302+00:00",
+  "bot_status": "RUNNING",
+  "errors": [],
+  "symbol_cooldowns": {}
 }
