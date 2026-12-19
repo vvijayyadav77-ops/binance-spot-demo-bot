@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 5629.034398026295,
-  "realised_pnl_inr": 237.20977260264362,
-  "total_fees_inr": 687.847596808641,
-  "positions": [
-    {
-      "symbol": "ANTBUSDT",
-      "quantity": 0.2920161154842622,
-      "original_quantity": 0.5840322309685244,
-      "entry_price_usdt": 154.36,
-      "entry_usdt_inr": 102.13,
-      "entry_price_inr": 15764.7868,
-      "entry_gross_inr": 9207.143605547144,
-      "entry_fee_inr": 9.207143605547143,
-      "entry_time": "2026-12-19T15:50:55.375642+00:00",
-      "entry_time_ist": "2026-12-19T21:20:55.375644+05:30",
-      "highest_price_usdt": 154.49,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 10228.183848007622,
+  "realised_pnl_inr": 228.1838480076251,
+  "total_fees_inr": 692.4513500118255,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -1836,6 +1814,22 @@
       "realised_pnl_inr": -3.1799486781276434,
       "reason": "STOP_LOSS_MINUS_0.50",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-19T17:40:59.892633+00:00",
+      "time_ist": "2026-12-19T23:10:59.892642+05:30",
+      "side": "SELL",
+      "symbol": "ANTBUSDT",
+      "quantity": 0.2920161154842622,
+      "price_quote": 153.36,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.8,
+      "price_inr_reference": 15765.408000000001,
+      "gross_inr": 4603.753203184511,
+      "fee_inr": 4.603753203184511,
+      "realised_pnl_inr": -9.025924595018537,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -2812,7 +2806,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-19T17:40:57.323756+00:00",
+  "last_update": "2026-12-19T17:40:59.892655+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": []
 }
