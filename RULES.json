@@ -1,14 +1,15 @@
 {
-  "constitution_version": "1.0",
+  "constitution_version": "1.1",
   "mode": "PAPER_ONLY",
   "exchange": "BINANCE_SPOT",
   "direction": "LONG_ONLY",
-  "strategy": "MOMENTUM",
+  "strategy": "MOMENTUM_ONLY",
   "initial_balance_inr": 10000,
   "position_fraction": 0.9,
   "max_open_positions": 1,
   "interval": "5m",
   "max_coins": 100,
+  "minimum_quote_volume_usdt": 1000000,
   "fee_rate": 0.001,
   "entry": {
     "ema9_above_ema21": true,
@@ -18,13 +19,16 @@
     "macd_histogram_positive": true,
     "volume_above_previous_20_closed_candle_average": true,
     "btc_bearish_filter": true,
-    "closed_candle_only": true
+    "closed_candle_only": true,
+    "all_conditions_required": true,
+    "candidate_selection": "highest_momentum_score_then_quote_volume"
   },
   "profit": {
     "trailing_activation_pct": 0.5,
     "trailing_distance_pct": 0.5,
     "sell_partial_on_profit": false,
-    "take_profit_full_exit_pct": 3.0
+    "take_profit_full_exit_pct": 3,
+    "trailing_stop_moves_only_up": true
   },
   "loss": {
     "minus_0_50_sell_fraction_of_remaining": 0.5,
@@ -37,13 +41,17 @@
     "square_off_retry_seconds": 300
   },
   "inr_conversion": {
-    "provider": "Binance Fiat public reference quote",
+    "provider": "Binance P2P public ads",
     "fiat": "INR",
     "crypto": "USDT",
-    "country": "IN",
+    "reference_order_inr": 1000,
+    "cache_seconds": 45,
     "hardcoded_fallback": false,
+    "daily_fx_fallback": false,
     "buy_blocked_when_quote_unavailable": true,
-    "label_as_spot_pair": false,
-    "note": "Indicative Binance fiat reference quote; not a Binance Spot USDTINR order-book pair."
+    "sell_exit_blocked_when_quote_unavailable": true,
+    "buy_quote_trade_type": "SELL",
+    "sell_quote_trade_type": "BUY",
+    "note": "Indicative P2P advertisement reference; not a Binance Spot USDT/INR order-book price."
   }
 }
