@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "constitution_version": "1.0",
+  "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
   "cash_inr": 7651.500502108201,
   "realised_pnl_inr": -110.35393532647922,
@@ -1016,14 +1016,14 @@
     "trading_mode": "PAPER_ONLY"
   },
   "session": {
-    "start_utc": "2026-12-18T21:44:25.229780+00:00",
-    "end_utc": "2026-12-19T03:26:25.229780+00:00",
-    "start_ist": "2026-12-19T03:14:25.229780+05:30",
-    "end_ist": "2026-12-19T08:56:25.229780+05:30",
+    "start_utc": "2026-12-19T00:33:58.698215+00:00",
+    "end_utc": "2026-12-19T06:15:58.698215+00:00",
+    "start_ist": "2026-12-19T06:03:58.698215+05:30",
+    "end_ist": "2026-12-19T11:45:58.698215+05:30",
     "duration_hours": 5.7,
     "status": "RUNNING"
   },
-  "last_update": "2026-12-19T00:31:12.707641+00:00",
+  "last_update": "2026-12-19T00:33:58.698245+00:00",
   "bot_status": "RUNNING",
   "errors": []
 }
