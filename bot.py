@@ -257,7 +257,7 @@ def default_state():
 
         "schema_version": 2,
 
-        "constitution_version": "1.0",
+        "constitution_version": "1.1",
 
         "initial_balance_inr": INITIAL_BALANCE_INR,
 
