@@ -2052,9 +2052,11 @@
     "start_ist": "2026-12-19T11:46:17.994121+05:30",
     "end_ist": "2026-12-19T17:28:17.994121+05:30",
     "duration_hours": 5.7,
-    "status": "SQUARE_OFF_PENDING"
+    "status": "COMPLETED_ALL_POSITIONS_CLOSED",
+    "actual_end_utc": "2026-12-19T11:58:37.447258+00:00",
+    "actual_end_ist": "2026-12-19T17:28:37.447261+05:30"
   },
-  "last_update": "2026-12-19T11:58:36.201724+00:00",
-  "bot_status": "SESSION_END_SQUARE_OFF",
+  "last_update": "2026-12-19T11:58:37.447268+00:00",
+  "bot_status": "SESSION_COMPLETED",
   "errors": []
 }
