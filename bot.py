@@ -109,6 +109,26 @@ def timestamp():
     return time.time()
 
 
+def symbol_is_in_cooldown(state, symbol):
+    """Return True while a symbol is inside its persisted stop-loss cooldown."""
+    cooldowns = state.get("symbol_cooldowns", {})
+    if not isinstance(cooldowns, dict):
+        return False
+
+    expiry_text = cooldowns.get(symbol)
+    if not expiry_text:
+        return False
+
+    try:
+        expiry = datetime.fromisoformat(str(expiry_text).replace("Z", "+00:00"))
+        if expiry.tzinfo is None:
+            expiry = expiry.replace(tzinfo=timezone.utc)
+        return now_utc() < expiry.astimezone(timezone.utc)
+    except (TypeError, ValueError):
+        # Invalid legacy entries should not permanently block a symbol.
+        return False
+
+
 # ============================================================
 # SAFE NUMBER
 # ============================================================
@@ -269,6 +289,8 @@ def default_state():
 
         "positions": [],
 
+        "symbol_cooldowns": {},
+
         "trades": [],
 
         "watchlist": [],
@@ -306,6 +328,9 @@ def load_state():
 
         if not isinstance(loaded["positions"], list):
             loaded["positions"] = []
+
+        if not isinstance(loaded.get("symbol_cooldowns"), dict):
+            loaded["symbol_cooldowns"] = {}
 
         if not isinstance(loaded["trades"], list):
             loaded["trades"] = []
@@ -996,6 +1021,10 @@ def paper_buy(state, signal, fiat):
     if state["positions"]:
         return False, "POSITION_ALREADY_OPEN"
 
+    symbol = str(signal.get("symbol", ""))
+    if symbol and symbol_is_in_cooldown(state, symbol):
+        return False, "STOP_LOSS_COOLDOWN_ACTIVE"
+
     cash = safe_float(state.get("cash_inr"))
 
     allocation = cash * POSITION_FRACTION
@@ -1284,6 +1313,14 @@ def manage_position(
             "STOP_LOSS_MINUS_1.00"
         ):
 
+            # Block this symbol for 3 hours after a completed stop-loss trade.
+            state.setdefault("symbol_cooldowns", {})[symbol] = iso(
+                now_utc() + timedelta(hours=3)
+            )
+            print(
+                f"STOP-LOSS COOLDOWN: {symbol} blocked until "
+                f"{state['symbol_cooldowns'][symbol]}"
+            )
             state["positions"] = []
 
         return
@@ -1643,6 +1680,12 @@ def run_session():
             )
 
             # ENTRY CONDITIONS
+            # Filter AFTER position management so a signal generated earlier
+            # in this loop cannot immediately re-enter a stopped-out symbol.
+            signals = [
+                item for item in signals
+                if not symbol_is_in_cooldown(state, item.get("symbol"))
+            ]
 
             if (
                 not state["positions"]
