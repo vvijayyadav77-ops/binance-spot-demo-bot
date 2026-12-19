@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 1048.8189214643023,
-  "realised_pnl_inr": 488.18921464304015,
-  "total_fees_inr": 425.5159820424524,
-  "positions": [
-    {
-      "symbol": "AAVEUSDT",
-      "quantity": 0.9538619182802316,
-      "original_quantity": 0.9538619182802316,
-      "entry_price_usdt": 96.44,
-      "entry_usdt_inr": 102.51,
-      "entry_price_inr": 9886.064400000001,
-      "entry_gross_inr": 9429.940352825908,
-      "entry_fee_inr": 9.42994035282591,
-      "entry_time": "2026-12-19T10:41:20.387872+00:00",
-      "entry_time_ist": "2026-12-19T16:11:20.387874+05:30",
-      "highest_price_usdt": 96.92,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 10474.965594509153,
+  "realised_pnl_inr": 474.96559450915623,
+  "total_fees_inr": 434.95156429775255,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -1084,6 +1062,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-19T11:58:36.201703+00:00",
+      "time_ist": "2026-12-19T17:28:36.201713+05:30",
+      "side": "SELL",
+      "symbol": "AAVEUSDT",
+      "quantity": 0.9538619182802316,
+      "price_quote": 96.16,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.87,
+      "price_inr_reference": 9891.9792,
+      "gross_inr": 9435.58225530015,
+      "fee_inr": 9.435582255300151,
+      "realised_pnl_inr": -13.223620133883927,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -2060,7 +2054,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-19T11:58:33.721417+00:00",
+  "last_update": "2026-12-19T11:58:36.201724+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": []
 }
