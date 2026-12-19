@@ -895,43 +895,36 @@ def btc_is_bearish():
     ]
 
     e9 = ema(closes, 9)
-
     e21 = ema(closes, 21)
-
     hist = macd_histogram(closes)
 
-    bearish = bool(
-
-        e9
-
+    indicators_valid = bool(
+        len(rows) >= 35
+        and e9
         and e21
-
         and len(e21) >= 2
-
-        and e9[-1] < e21[-1]
-
-        and e21[-1] <= e21[-2]
-
         and hist is not None
-
-        and hist < 0
     )
 
+    # Fail closed: unknown BTC trend must block new entries.
+    bearish = True
+
+    if indicators_valid:
+        bearish = bool(
+            e9[-1] < e21[-1]
+            and e21[-1] <= e21[-2]
+            and hist < 0
+        )
+
     return bearish, {
-
+        "status": "VALID" if indicators_valid else "UNAVAILABLE_BLOCKED",
         "ema9": e9[-1] if e9 else None,
-
         "ema21": e21[-1] if e21 else None,
-
         "macd_histogram": hist,
-
         "ema21_rising": bool(
-            e21
-            and len(e21) >= 2
-            and e21[-1] > e21[-2]
+            e21 and len(e21) >= 2 and e21[-1] > e21[-2]
         )
     }
-
 
 # ============================================================
 # TRADE HISTORY
