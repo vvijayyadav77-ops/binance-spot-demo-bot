@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 # ============================================================
 # BINANCE SPOT LONG-ONLY PAPER BOT
-# CONSTITUTION V1.0
+# CONSTITUTION V1.1
 # MOMENTUM ONLY
 # PAPER TRADING ONLY
 #
@@ -86,7 +86,8 @@ EXCLUDED_BASES = {
     "USDC", "FDUSD", "TUSD", "USDP",
     "DAI", "EUR", "BUSD", "UST",
     "USDE", "USDS", "USDD",
-    "AEUR", "EURI", "USDT"
+    "AEUR", "EURI", "USDT",
+    "USD1", "RLUSD", "BFUSD", "XUSD"
 }
 
 EXCLUDED_WORDS = ("UP", "DOWN", "BULL", "BEAR")
@@ -140,6 +141,8 @@ def http_json(url, timeout=15, payload=None):
     if payload is not None:
         data = json.dumps(payload).encode("utf-8")
         headers["Content-Type"] = "application/json"
+        headers["Origin"] = "https://p2p.binance.com"
+        headers["Referer"] = "https://p2p.binance.com/"
 
     req = urllib.request.Request(
         url, data=data, headers=headers,
