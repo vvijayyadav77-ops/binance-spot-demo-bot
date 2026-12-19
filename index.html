@@ -8,7 +8,7 @@
 </head>
 <body>
 <header>
-  <div><h1>BINANCE PAPER TRADING</h1><p>LONG-ONLY · MOMENTUM · CONSTITUTION V1.0</p></div>
+  <div><h1>BINANCE PAPER TRADING</h1><p>LONG-ONLY · MOMENTUM · CONSTITUTION V1.1</p></div>
   <div id="botStatus" class="pill">Loading status…</div>
 </header>
 <main>
@@ -25,15 +25,16 @@
     <h2>Market & INR Conversion</h2>
     <div class="grid info">
       <div><label>BTC Market</label><b id="btc">—</b></div>
-      <div><label>USDT/INR Reference</label><b id="rate">—</b></div>
+      <div><label>USDT/INR P2P Mid Reference</label><b id="rate">—</b></div>
       <div><label>BUY Quote</label><b id="buyRate">—</b></div>
       <div><label>SELL Quote</label><b id="sellRate">—</b></div>
       <div><label>Conversion Source</label><b id="rateSource">—</b></div>
+      <div><label>BUY / SELL Ads</label><b id="adsCount">—</b></div>
       <div><label>Rate Updated</label><b id="rateTime">—</b></div>
       <div><label>Scanned Coins</label><b id="scanCount">—</b></div>
       <div><label>BUY Signals</label><b id="buySignals">—</b></div>
     </div>
-    <p class="notice">INR is calculated from Binance's indicative Fiat reference quote, not a Binance Spot USDT/INR order book. It can differ from P2P or an executable conversion rate.</p>
+    <p class="notice">INR uses live indicative Binance P2P USDT/INR advertisements. BUY and SELL are calculated separately from the best eligible ads; this is not a Binance Spot order-book price or a guaranteed executable fill.</p>
   </section>
 
   <section class="panel">
