@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 # PAPER TRADING ONLY
 #
 # BINANCE SPOT PUBLIC MARKET DATA
-# CURRENCYFREAKS DAILY INR REFERENCE
+# BINANCE P2P LIVE INDICATIVE INR ADS
 # AUTOMATIC GITHUB JSON PUBLISHING
 # NO API KEY REQUIRED
 # ============================================================
@@ -32,9 +32,7 @@ DATA_FILE = ROOT / "data" / "trading_data.json"
 
 BASE_URL = "https://data-api.binance.vision"
 
-CURRENCYFREAKS_URL = (
-    "https://open-rates.currencyfreaks.com/rates"
-)
+P2P_URL = "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search"
 
 INTERVAL = "5m"
 
@@ -73,7 +71,7 @@ TOP_WATCHLIST = 30
 
 TZ = ZoneInfo("Asia/Kolkata")
 
-CURRENCY_RATE_CACHE_SECONDS = 6 * 60 * 60
+CURRENCY_RATE_CACHE_SECONDS = 45
 
 _currency_rate_cache = {
     "data": None,
@@ -132,21 +130,23 @@ def safe_float(value, default=0.0):
 # HTTP
 # ============================================================
 
-def http_json(url, timeout=15):
+def http_json(url, timeout=15, payload=None):
+
+    data = None
+    headers = {
+        "User-Agent": "Mozilla/5.0 ConstitutionPaperBot/1.0",
+        "Accept": "application/json"
+    }
+    if payload is not None:
+        data = json.dumps(payload).encode("utf-8")
+        headers["Content-Type"] = "application/json"
 
     req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 ConstitutionPaperBot/1.0",
-            "Accept": "application/json"
-        }
+        url, data=data, headers=headers,
+        method="POST" if data is not None else "GET"
     )
-
     with urllib.request.urlopen(req, timeout=timeout) as response:
-
-        raw = response.read().decode("utf-8")
-
-        return json.loads(raw)
+        return json.loads(response.read().decode("utf-8"))
 
 
 def api(path, params=None):
@@ -162,151 +162,85 @@ def api(path, params=None):
 
 
 # ============================================================
-# INR CONVERSION
-# CURRENCYFREAKS OPEN RATES
-# DAILY USD/INR REFERENCE
+# INR CONVERSION — LIVE BINANCE P2P PUBLIC ADS
+# Our BUY = advertiser SELL; our SELL = advertiser BUY.
 # ============================================================
 
+def fetch_p2p_prices(trade_type, trans_amount="1000"):
+    payload = {
+        "page": 1, "rows": 20, "payTypes": [],
+        "asset": "USDT", "fiat": "INR", "tradeType": trade_type,
+        "transAmount": trans_amount, "publisherType": None
+    }
+    response = http_json(P2P_URL, timeout=20, payload=payload)
+    if not isinstance(response, dict) or not response.get("success"):
+        raise ValueError("BINANCE_P2P_UNSUCCESSFUL_RESPONSE")
+    ads = response.get("data")
+    if not isinstance(ads, list):
+        raise ValueError("BINANCE_P2P_ADS_MISSING")
+    prices = []
+    for row in ads:
+        adv = row.get("adv") or {}
+        price = safe_float(adv.get("price"), 0)
+        minimum = safe_float(adv.get("minSingleTransAmount"), 0)
+        maximum = safe_float(adv.get("maxSingleTransAmount"), float("inf"))
+        if price <= 0:
+            continue
+        if minimum and minimum > safe_float(trans_amount):
+            continue
+        if maximum and maximum < safe_float(trans_amount):
+            continue
+        prices.append(price)
+    if not prices:
+        raise ValueError("NO_ELIGIBLE_BINANCE_P2P_ADS_" + trade_type)
+    prices.sort(reverse=(trade_type == "BUY"))
+    selected = sorted(prices[:5])
+    middle = len(selected) // 2
+    reference = selected[middle] if len(selected) % 2 else (selected[middle-1] + selected[middle]) / 2
+    return reference, len(prices)
+
+
 def get_fiat_usdt_inr():
-
     global _currency_rate_cache
-
     current_time = time.time()
-
     cached = _currency_rate_cache.get("data")
-
-    cache_age = (
-        current_time
-        - _currency_rate_cache.get("fetched_at", 0)
-    )
-
+    cache_age = current_time - _currency_rate_cache.get("fetched_at", 0)
     if cached and cache_age < CURRENCY_RATE_CACHE_SECONDS:
-
         result = dict(cached)
-
         result["cache_used"] = True
-
         result["cache_age_seconds"] = int(cache_age)
-
         return result
-
     try:
-
-        result = http_json(
-            CURRENCYFREAKS_URL,
-            timeout=20
-        )
-
-        if not isinstance(result, dict):
-            raise ValueError("INVALID_CURRENCYFREAKS_RESPONSE")
-
-        rates = result.get("rates")
-
-        if not isinstance(rates, dict):
-            raise ValueError("CURRENCYFREAKS_RATES_MISSING")
-
-        base_currency = str(
-            result.get("base", "")
-        ).upper()
-
-        if base_currency != "USD":
-            raise ValueError(
-                "UNEXPECTED_BASE_CURRENCY: " + base_currency
-            )
-
-        usd_inr = safe_float(rates.get("INR"), None)
-
-        if usd_inr is None or usd_inr <= 0:
-            raise ValueError("INVALID_USD_INR_RATE")
-
-        rate_date = result.get("date")
-
-        if not rate_date:
-            raise ValueError("RATE_DATE_MISSING")
-
-        # USDT is assumed approximately equal to USD.
-        # This is NOT a live USDT/INR exchange rate.
-
-        usdt_inr = usd_inr
-
+        buy_rate, buy_count = fetch_p2p_prices("SELL")
+        sell_rate, sell_count = fetch_p2p_prices("BUY")
+        if buy_rate <= 0 or sell_rate <= 0:
+            raise ValueError("INVALID_BINANCE_P2P_RATE")
+        mid_rate = (buy_rate + sell_rate) / 2
         conversion = {
-
-            "buy": usdt_inr,
-            "sell": usdt_inr,
-            "mid": usdt_inr,
-
-            "usd_inr": usd_inr,
-            "usdt_inr": usdt_inr,
-
-            "source": "CURRENCYFREAKS OPEN RATES",
-            "source_url": CURRENCYFREAKS_URL,
-
-            "base_currency": "USD",
-            "target_currency": "INR",
-
-            "usdt_usd_assumption": 1.0,
-
-            "rate_date": rate_date,
-
+            "buy": buy_rate, "sell": sell_rate, "mid": mid_rate,
+            "usdt_inr": mid_rate, "source": "BINANCE P2P PUBLIC ADS",
+            "source_url": P2P_URL, "available": True,
+            "status": "LIVE_P2P_INDICATIVE",
+            "rate_type": "LIVE_P2P_AD_REFERENCE_NOT_SPOT_ORDER_BOOK",
+            "reference_order_inr": 1000,
+            "buy_ads_count": buy_count, "sell_ads_count": sell_count,
+            "buy_quality": "MEDIAN_OF_BEST_5_ELIGIBLE_ADS",
+            "sell_quality": "MEDIAN_OF_BEST_5_ELIGIBLE_ADS",
             "fetched_at": iso(),
-
-            "fetched_at_ist": (
-                now_utc().astimezone(TZ).isoformat()
-            ),
-
-            "available": True,
-
-            "status": "AVAILABLE_DAILY_REFERENCE",
-
-            "rate_type": "DAILY_REFERENCE_NOT_LIVE_MARKET",
-
-            "cache_used": False,
-
-            "cache_age_seconds": 0,
-
-            "error": None
+            "fetched_at_ist": now_utc().astimezone(TZ).isoformat(),
+            "cache_used": False, "cache_age_seconds": 0, "error": None
         }
-
-        _currency_rate_cache = {
-            "data": conversion,
-            "fetched_at": current_time
-        }
-
+        _currency_rate_cache = {"data": conversion, "fetched_at": current_time}
         return dict(conversion)
-
     except Exception as exc:
-
-        error = (
-            type(exc).__name__
-            + ": "
-            + str(exc)[:200]
-        )
-
-        print("CURRENCYFREAKS ERROR:", error)
-
+        error = type(exc).__name__ + ": " + str(exc)[:200]
+        print("BINANCE P2P ERROR:", error)
         return {
-
-            "buy": None,
-            "sell": None,
-            "mid": None,
-
-            "usd_inr": None,
-            "usdt_inr": None,
-
-            "source": "CURRENCYFREAKS OPEN RATES",
-            "source_url": CURRENCYFREAKS_URL,
-
-            "available": False,
-
-            "status": "UNAVAILABLE",
-
-            "rate_type": "DAILY_REFERENCE",
-
-            "cache_used": False,
-
-            "error": error,
-
-            "updated_at": iso()
+            "buy": None, "sell": None, "mid": None, "usdt_inr": None,
+            "source": "BINANCE P2P PUBLIC ADS", "source_url": P2P_URL,
+            "available": False, "status": "UNAVAILABLE",
+            "rate_type": "LIVE_P2P_AD_REFERENCE",
+            "cache_used": False, "error": error, "updated_at": iso()
         }
 
 
@@ -830,6 +764,15 @@ def analyze_symbol(symbol, current_price):
     }
 
     eligible = all(checks.values())
+    ema_spread_pct = ((e9[-1] / e21[-1] - 1) * 100) if e21[-1] > 0 else 0
+    volume_ratio = (volumes[-1] / avg_vol) if avg_vol > 0 else 0
+    rsi_strength = max(0, 1 - abs(current_rsi - 60) / 20) if current_rsi is not None else 0
+    momentum_score = (
+        max(0, ema_spread_pct) * 10
+        + min(volume_ratio, 5) * 2
+        + rsi_strength
+        + (1 if hist is not None and hist > 0 else 0)
+    )
 
     return {
 
@@ -848,6 +791,9 @@ def analyze_symbol(symbol, current_price):
         "volume": volumes[-1],
 
         "average_volume_20": avg_vol,
+        "volume_ratio": volume_ratio,
+        "ema_spread_pct": ema_spread_pct,
+        "momentum_score": momentum_score,
 
         "checks": checks,
 
@@ -1509,7 +1455,7 @@ def run_session():
 
     end = start + timedelta(hours=SESSION_HOURS)
 
-    state["constitution_version"] = "1.0"
+    state["constitution_version"] = "1.1"
 
     state["bot_status"] = "RUNNING"
 
@@ -1546,9 +1492,9 @@ def run_session():
 
     print("COIN DATA: BINANCE SPOT")
 
-    print("INR CONVERSION: CURRENCYFREAKS OPEN RATES")
+    print("INR CONVERSION: BINANCE P2P PUBLIC ADS")
 
-    print("INR RATE: DAILY REFERENCE")
+    print("INR RATE: LIVE INDICATIVE BUY/SELL QUOTES")
 
     print("API KEY: NOT REQUIRED")
 
@@ -1660,6 +1606,7 @@ def run_session():
 
                 key=lambda item: (
                     bool(item.get("eligible")),
+                    safe_float(item.get("momentum_score")),
                     safe_float(item.get("quote_volume_usdt"))
                 ),
 
@@ -1709,12 +1656,12 @@ def run_session():
                 and signals
             ):
 
+                # Rank passed signals by momentum strength, not turnover alone.
                 signals.sort(
-
-                    key=lambda item: safe_float(
-                        item.get("quote_volume_usdt")
+                    key=lambda item: (
+                        safe_float(item.get("momentum_score")),
+                        safe_float(item.get("quote_volume_usdt"))
                     ),
-
                     reverse=True
                 )
 
@@ -1762,6 +1709,8 @@ def run_session():
                 "inr_conversion_rate_date": fiat.get("rate_date"),
 
                 "inr_conversion_rate_type": fiat.get("rate_type"),
+                "inr_conversion_buy_ads": fiat.get("buy_ads_count"),
+                "inr_conversion_sell_ads": fiat.get("sell_ads_count"),
 
                 "equity": equity,
 
