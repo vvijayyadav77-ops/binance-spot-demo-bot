@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 9422.93454676699,
-  "realised_pnl_inr": 2161.836326649557,
-  "total_fees_inr": 1010.7724914885403,
-  "positions": [
-    {
-      "symbol": "BCHUSDT",
-      "quantity": 0.14573501684737003,
-      "original_quantity": 0.5829400673894801,
-      "entry_price_usdt": 183.6,
-      "entry_usdt_inr": 102.26,
-      "entry_price_inr": 18774.936,
-      "entry_gross_inr": 10944.662457073176,
-      "entry_fee_inr": 10.944662457073177,
-      "entry_time": "2026-12-20T05:08:03.854826+00:00",
-      "entry_time_ist": "2026-12-20T10:38:03.854830+05:30",
-      "highest_price_usdt": 184.0,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 12170.14605919622,
+  "realised_pnl_inr": 2170.146059196225,
+  "total_fees_inr": 1013.5224529624434,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -2556,6 +2534,22 @@
       "realised_pnl_inr": -6.68596348187598,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-20T10:49:07.668870+00:00",
+      "time_ist": "2026-12-20T16:19:07.668888+05:30",
+      "side": "SELL",
+      "symbol": "BCHUSDT",
+      "quantity": 0.14573501684737003,
+      "price_quote": 183.2,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.0,
+      "price_inr_reference": 18869.6,
+      "gross_inr": 2749.9614739031335,
+      "fee_inr": 2.7499614739031335,
+      "realised_pnl_inr": 8.309732546668009,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -3532,7 +3526,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-20T10:49:05.648088+00:00",
+  "last_update": "2026-12-20T10:49:07.668904+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
