@@ -3466,10 +3466,10 @@
     "start_ist": "2026-12-20T04:53:47.967485+05:30",
     "end_ist": "2026-12-20T10:35:47.967485+05:30",
     "duration_hours": 5.7,
-    "status": "RUNNING"
+    "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-20T05:06:09.099778+00:00",
-  "bot_status": "RUNNING",
+  "last_update": "2026-12-20T05:06:10.480125+00:00",
+  "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
