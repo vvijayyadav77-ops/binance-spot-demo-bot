@@ -3460,10 +3460,12 @@
     "start_ist": "2026-12-20T04:53:47.967485+05:30",
     "end_ist": "2026-12-20T10:35:47.967485+05:30",
     "duration_hours": 5.7,
-    "status": "SQUARE_OFF_PENDING"
+    "status": "COMPLETED_ALL_POSITIONS_CLOSED",
+    "actual_end_utc": "2026-12-20T05:06:13.887291+00:00",
+    "actual_end_ist": "2026-12-20T10:36:13.887294+05:30"
   },
-  "last_update": "2026-12-20T05:06:12.578001+00:00",
-  "bot_status": "SESSION_END_SQUARE_OFF",
+  "last_update": "2026-12-20T05:06:13.887303+00:00",
+  "bot_status": "SESSION_COMPLETED",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
