@@ -4042,10 +4042,10 @@
     "start_ist": "2026-12-21T04:46:53.319891+05:30",
     "end_ist": "2026-12-21T10:28:53.319891+05:30",
     "duration_hours": 5.7,
-    "status": "RUNNING"
+    "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-21T04:59:38.871555+00:00",
-  "bot_status": "RUNNING",
+  "last_update": "2026-12-21T04:59:40.168174+00:00",
+  "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
