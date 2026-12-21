@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 10927.382341599565,
-  "realised_pnl_inr": 4100.9972630809525,
-  "total_fees_inr": 1318.1836096506058,
-  "positions": [
-    {
-      "symbol": "XAUTUSDT",
-      "quantity": 0.008482493189283817,
-      "original_quantity": 0.03392997275713527,
-      "entry_price_usdt": 3653.6,
-      "entry_usdt_inr": 102.3,
-      "entry_price_inr": 373763.27999999997,
-      "entry_gross_inr": 12681.77790801752,
-      "entry_fee_inr": 12.681777908017521,
-      "entry_time": "2026-12-21T05:01:11.663571+00:00",
-      "entry_time_ist": "2026-12-21T10:31:11.663574+05:30",
-      "highest_price_usdt": 3653.6,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 14095.223963363365,
+  "realised_pnl_inr": 4095.223963363368,
+  "total_fees_inr": 1321.354622285004,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -3132,6 +3110,22 @@
       "realised_pnl_inr": -8.889278190645669,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-21T10:42:48.066170+00:00",
+      "time_ist": "2026-12-21T16:12:48.066187+05:30",
+      "side": "SELL",
+      "symbol": "XAUTUSDT",
+      "quantity": 0.008482493189283817,
+      "price_quote": 3629.42,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.0,
+      "price_inr_reference": 373830.26,
+      "gross_inr": 3171.0126343981983,
+      "fee_inr": 3.1710126343981986,
+      "realised_pnl_inr": -5.7732997175844645,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -4108,7 +4102,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-21T10:42:45.494930+00:00",
+  "last_update": "2026-12-21T10:42:48.066204+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
