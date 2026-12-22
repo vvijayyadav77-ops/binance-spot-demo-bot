@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 1571.176230840923,
-  "realised_pnl_inr": 5711.762308409251,
-  "total_fees_inr": 1734.5835725666943,
-  "positions": [
-    {
-      "symbol": "RWUSDUSDT",
-      "quantity": 138.11495101674342,
-      "original_quantity": 138.11495101674342,
-      "entry_price_usdt": 1.0002,
-      "entry_usdt_inr": 102.26,
-      "entry_price_inr": 102.280452,
-      "entry_gross_inr": 14126.459617950377,
-      "entry_fee_inr": 14.126459617950378,
-      "entry_time": "2026-12-22T03:51:51.943372+00:00",
-      "entry_time_ist": "2026-12-22T09:21:51.943374+05:30",
-      "highest_price_usdt": 1.0002,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 15807.626176102603,
+  "realised_pnl_inr": 5807.626176102605,
+  "total_fees_inr": 1748.8342732126018,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -3804,6 +3782,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-22T05:57:47.022388+00:00",
+      "time_ist": "2026-12-22T11:27:47.022404+05:30",
+      "side": "SELL",
+      "symbol": "RWUSDUSDT",
+      "quantity": 138.11495101674342,
+      "price_quote": 1.0,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.18,
+      "price_inr_reference": 103.18,
+      "gross_inr": 14250.700645907587,
+      "fee_inr": 14.250700645907587,
+      "realised_pnl_inr": 95.86386769335463,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -4780,7 +4774,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-22T05:57:44.860124+00:00",
+  "last_update": "2026-12-22T05:57:47.022419+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
