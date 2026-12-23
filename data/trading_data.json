@@ -7450,10 +7450,10 @@
     "start_ist": "2026-12-23T18:55:49.881703+05:30",
     "end_ist": "2026-12-24T00:37:49.881703+05:30",
     "duration_hours": 5.7,
-    "status": "RUNNING"
+    "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-23T19:08:10.400642+00:00",
-  "bot_status": "RUNNING",
+  "last_update": "2026-12-23T19:08:11.636527+00:00",
+  "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
