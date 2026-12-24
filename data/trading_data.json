@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 10323.967999379365,
-  "realised_pnl_inr": 8751.705205291053,
-  "total_fees_inr": 4281.323594933206,
-  "positions": [
-    {
-      "symbol": "GOOGLBUSDT",
-      "quantity": 0.283728397758501,
-      "original_quantity": 0.567456795517002,
-      "entry_price_usdt": 293.22,
-      "entry_usdt_inr": 101.2,
-      "entry_price_inr": 29673.864000000005,
-      "entry_gross_inr": 16838.63577604733,
-      "entry_fee_inr": 16.83863577604733,
-      "entry_time": "2026-12-24T18:02:51.260980+00:00",
-      "entry_time_ist": "2026-12-24T23:32:51.260982+05:30",
-      "highest_price_usdt": 293.22,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 18841.79352002932,
+  "realised_pnl_inr": 8841.793520029321,
+  "total_fees_inr": 4289.849946805728,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-18T22:26:04.440770+00:00",
-      "time_ist": "2026-12-19T03:56:04.440786+05:30",
-      "side": "SELL",
-      "symbol": "BTCUSDT",
-      "quantity": 0.0010541225290755223,
-      "price_quote": 45744.37,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 92.19,
-      "price_inr_reference": 4217173.4703,
-      "gross_inr": 4445.417564062834,
-      "fee_inr": 4.445417564062834,
-      "realised_pnl_inr": -35.3189786318704,
-      "reason": "STOP_LOSS_MINUS_0.50",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-18T22:32:48.422208+00:00",
       "time_ist": "2026-12-19T04:02:48.422224+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 23.400303265081227,
       "reason": "STOP_LOSS_MINUS_0.50",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-24T19:15:44.660416+00:00",
+      "time_ist": "2026-12-25T00:45:44.660430+05:30",
+      "side": "SELL",
+      "symbol": "GOOGLBUSDT",
+      "quantity": 0.283728397758501,
+      "price_quote": 291.9,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.95,
+      "price_inr_reference": 30051.105,
+      "gross_inr": 8526.351872522479,
+      "fee_inr": 8.52635187252248,
+      "realised_pnl_inr": 90.08831473826785,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-24T19:15:42.544801+00:00",
+  "last_update": "2026-12-24T19:15:44.660449+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
