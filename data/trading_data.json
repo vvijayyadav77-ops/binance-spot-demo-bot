@@ -2,32 +2,10 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 10268.722622556486,
-  "realised_pnl_inr": 8688.688459681523,
-  "total_fees_inr": 3913.251336167299,
-  "positions": [
-    {
-      "symbol": "ETHFIUSDT",
-      "quantity": 228.95049766007892,
-      "original_quantity": 457.90099532015785,
-      "entry_price_usdt": 0.3609,
-      "entry_usdt_inr": 101.8,
-      "entry_price_inr": 36.73962,
-      "entry_gross_inr": 16823.10856568438,
-      "entry_fee_inr": 16.82310856568438,
-      "entry_time": "2026-12-24T10:51:34.102605+00:00",
-      "entry_time_ist": "2026-12-24T16:21:34.102607+05:30",
-      "highest_price_usdt": 0.361,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 18654.4010886607,
+  "realised_pnl_inr": 8654.401088660703,
+  "total_fees_inr": 3921.645408705942,
+  "positions": [],
   "trades": [
     {
       "time": "2026-12-18T12:34:35.178239+00:00",
@@ -7532,6 +7510,22 @@
       "realised_pnl_inr": -22.346733929658512,
       "reason": "STOP_LOSS_MINUS_0.50",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-24T11:14:16.036147+00:00",
+      "time_ist": "2026-12-24T16:44:16.036164+05:30",
+      "side": "SELL",
+      "symbol": "ETHFIUSDT",
+      "quantity": 228.95049766007892,
+      "price_quote": 0.3586,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.24,
+      "price_inr_reference": 36.663264,
+      "gross_inr": 8394.072538642855,
+      "fee_inr": 8.394072538642854,
+      "realised_pnl_inr": -34.2873710208205,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -8508,7 +8502,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-24T11:14:13.297181+00:00",
+  "last_update": "2026-12-24T11:14:16.036181+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
