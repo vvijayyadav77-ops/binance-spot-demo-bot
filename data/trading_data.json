@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 2276.504169822096,
-  "realised_pnl_inr": 12765.041698221006,
-  "total_fees_inr": 5101.682184846275,
-  "positions": [
-    {
-      "symbol": "MORPHOUSDT",
-      "quantity": 128.82281383958139,
-      "original_quantity": 128.82281383958139,
-      "entry_price_usdt": 1.568,
-      "entry_usdt_inr": 101.33,
-      "entry_price_inr": 158.88544000000002,
-      "entry_gross_inr": 20468.06945893998,
-      "entry_fee_inr": 20.46806945893998,
-      "entry_time": "2026-12-25T18:52:04.311778+00:00",
-      "entry_time_ist": "2026-12-26T00:22:04.311780+05:30",
-      "highest_price_usdt": 1.57,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 22973.85941380697,
+  "realised_pnl_inr": 12973.859413806962,
+  "total_fees_inr": 5122.400258163577,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T12:00:57.144717+00:00",
-      "time_ist": "2026-12-19T17:30:57.144719+05:30",
-      "side": "SELL",
-      "symbol": "LISTAUSDT",
-      "quantity": 209.0588492385789,
-      "price_quote": 0.1082,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.88,
-      "price_inr_reference": 11.131616,
-      "gross_inr": 2327.1628311257523,
-      "fee_inr": 2.327162831125752,
-      "realised_pnl_inr": -32.03159046993295,
-      "reason": "STOP_LOSS_MINUS_0.75",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T12:00:57.144729+00:00",
       "time_ist": "2026-12-19T17:30:57.144730+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-25T19:05:35.408304+00:00",
+      "time_ist": "2026-12-26T00:35:35.408323+05:30",
+      "side": "SELL",
+      "symbol": "MORPHOUSDT",
+      "quantity": 128.82281383958139,
+      "price_quote": 1.564,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.83,
+      "price_inr_reference": 160.82612,
+      "gross_inr": 20718.073317302176,
+      "fee_inr": 20.718073317302178,
+      "realised_pnl_inr": 208.81771558595636,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-25T19:05:32.852418+00:00",
+  "last_update": "2026-12-25T19:05:35.408343+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
