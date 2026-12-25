@@ -8980,10 +8980,12 @@
     "start_ist": "2026-12-25T18:53:14.097979+05:30",
     "end_ist": "2026-12-26T00:35:14.097979+05:30",
     "duration_hours": 5.7,
-    "status": "SQUARE_OFF_PENDING"
+    "status": "COMPLETED_ALL_POSITIONS_CLOSED",
+    "actual_end_utc": "2026-12-25T19:05:36.752236+00:00",
+    "actual_end_ist": "2026-12-26T00:35:36.752239+05:30"
   },
-  "last_update": "2026-12-25T19:05:35.408343+00:00",
-  "bot_status": "SESSION_END_SQUARE_OFF",
+  "last_update": "2026-12-25T19:05:36.752248+00:00",
+  "bot_status": "SESSION_COMPLETED",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
