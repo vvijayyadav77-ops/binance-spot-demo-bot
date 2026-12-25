@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 2073.136872669553,
-  "realised_pnl_inr": 10731.368726695548,
-  "total_fees_inr": 4601.950470464473,
-  "positions": [
-    {
-      "symbol": "OPGUSDT",
-      "quantity": 1195.463620538478,
-      "original_quantity": 1195.463620538478,
-      "entry_price_usdt": 0.1536,
-      "entry_usdt_inr": 101.51,
-      "entry_price_inr": 15.591935999999999,
-      "entry_gross_inr": 18639.59226176423,
-      "entry_fee_inr": 18.639592261764232,
-      "entry_time": "2026-12-25T11:01:03.274973+00:00",
-      "entry_time_ist": "2026-12-25T16:31:03.274975+05:30",
-      "highest_price_usdt": 0.1536,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 20823.690328292603,
+  "realised_pnl_inr": 10823.6903282926,
+  "total_fees_inr": 4620.719793242874,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T03:22:25.228705+00:00",
-      "time_ist": "2026-12-19T08:52:25.228707+05:30",
-      "side": "SELL",
-      "symbol": "STRKUSDT",
-      "quantity": 508.52453645282594,
-      "price_quote": 0.04578,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 103.3,
-      "price_inr_reference": 4.729074,
-      "gross_inr": 2404.8501637011113,
-      "fee_inr": 2.4048501637011115,
-      "realised_pnl_inr": -5.706871097395713,
-      "reason": "STOP_LOSS_MINUS_0.75",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T03:25:57.637204+00:00",
       "time_ist": "2026-12-19T08:55:57.637217+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-25T11:01:07.180350+00:00",
+      "time_ist": "2026-12-25T16:31:07.180367+05:30",
+      "side": "SELL",
+      "symbol": "OPGUSDT",
+      "quantity": 1195.463620538478,
+      "price_quote": 0.1537,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.15,
+      "price_inr_reference": 15.700455000000002,
+      "gross_inr": 18769.32277840145,
+      "fee_inr": 18.76932277840145,
+      "realised_pnl_inr": 92.3216015970526,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-25T11:01:04.634576+00:00",
+  "last_update": "2026-12-25T11:01:07.180384+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
