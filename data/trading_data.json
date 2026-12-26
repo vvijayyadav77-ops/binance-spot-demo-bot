@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 2365.9715545567537,
-  "realised_pnl_inr": 13659.715545567575,
-  "total_fees_inr": 5270.527452976048,
-  "positions": [
-    {
-      "symbol": "ANTBUSDT",
-      "quantity": 1.3199813846225414,
-      "original_quantity": 1.3199813846225414,
-      "entry_price_usdt": 157.92,
-      "entry_usdt_inr": 102.05,
-      "entry_price_inr": 16115.735999999999,
-      "entry_gross_inr": 21272.471519491337,
-      "entry_fee_inr": 21.272471519491337,
-      "entry_time": "2026-12-26T06:48:23.553253+00:00",
-      "entry_time_ist": "2026-12-26T12:18:23.553255+05:30",
-      "highest_price_usdt": 157.92,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 23687.97322552037,
+  "realised_pnl_inr": 13687.973225520365,
+  "total_fees_inr": 5291.870797992028,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T12:06:45.049172+00:00",
-      "time_ist": "2026-12-19T17:36:45.049188+05:30",
-      "side": "SELL",
-      "symbol": "LISTAUSDT",
-      "quantity": 418.7174669845101,
-      "price_quote": 0.1067,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.87,
-      "price_inr_reference": 10.976229,
-      "gross_inr": 4595.938803921922,
-      "fee_inr": 4.595938803921922,
-      "realised_pnl_inr": -12.59568256177523,
-      "reason": "STOP_LOSS_MINUS_0.50",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T12:09:04.346489+00:00",
       "time_ist": "2026-12-19T17:39:04.346503+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-26T10:59:36.499727+00:00",
+      "time_ist": "2026-12-26T16:29:36.499742+05:30",
+      "side": "SELL",
+      "symbol": "ANTBUSDT",
+      "quantity": 1.3199813846225414,
+      "price_quote": 157.92,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.39,
+      "price_inr_reference": 16169.4288,
+      "gross_inr": 21343.345015979598,
+      "fee_inr": 21.343345015979597,
+      "realised_pnl_inr": 28.257679952790095,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-26T10:59:34.180248+00:00",
+  "last_update": "2026-12-26T10:59:36.499761+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
