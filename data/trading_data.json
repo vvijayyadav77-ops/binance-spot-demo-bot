@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 2393.920923251049,
-  "realised_pnl_inr": 13939.2092325105,
-  "total_fees_inr": 5442.446326714531,
-  "positions": [
-    {
-      "symbol": "AAVEUSDT",
-      "quantity": 2.233132209659911,
-      "original_quantity": 2.233132209659911,
-      "entry_price_usdt": 94.95,
-      "entry_usdt_inr": 101.51,
-      "entry_price_inr": 9638.3745,
-      "entry_gross_inr": 21523.76454471474,
-      "entry_fee_inr": 21.52376454471474,
-      "entry_time": "2026-12-26T17:36:39.720290+00:00",
-      "entry_time_ist": "2026-12-26T23:06:39.720292+05:30",
-      "highest_price_usdt": 95.12,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 24110.27246546927,
+  "realised_pnl_inr": 14110.272465469267,
+  "total_fees_inr": 5464.184416346381,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T13:27:14.608653+00:00",
-      "time_ist": "2026-12-19T18:57:14.608655+05:30",
-      "side": "BUY",
-      "symbol": "MMTUSDT",
-      "quantity": 432.0618871168859,
-      "price_quote": 0.2088,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.02,
-      "price_inr_reference": 21.301776,
-      "gross_inr": 9203.68553750119,
-      "fee_inr": 9.203685537501189,
-      "realised_pnl_inr": 0,
-      "reason": "MOMENTUM_ENTRY",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T13:28:24.420569+00:00",
       "time_ist": "2026-12-19T18:58:24.420583+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-26T18:25:00.742840+00:00",
+      "time_ist": "2026-12-26T23:55:00.742854+05:30",
+      "side": "SELL",
+      "symbol": "AAVEUSDT",
+      "quantity": 2.233132209659911,
+      "price_quote": 94.96,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.51,
+      "price_inr_reference": 9734.3496,
+      "gross_inr": 21738.08963185007,
+      "fee_inr": 21.73808963185007,
+      "realised_pnl_inr": 171.0632329587655,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-26T18:24:58.099696+00:00",
+  "last_update": "2026-12-26T18:25:00.742870+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
