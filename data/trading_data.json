@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 18345.95758234942,
-  "realised_pnl_inr": 13626.035423485104,
-  "total_fees_inr": 5201.361377065345,
-  "positions": [
-    {
-      "symbol": "FORMUSDT",
-      "quantity": 426.9567521662366,
-      "original_quantity": 1707.8270086649463,
-      "entry_price_usdt": 0.1222,
-      "entry_usdt_inr": 101.1,
-      "entry_price_inr": 12.35442,
-      "entry_gross_inr": 21099.212152390384,
-      "entry_fee_inr": 21.099212152390386,
-      "entry_time": "2026-12-26T00:01:21.345008+00:00",
-      "entry_time_ist": "2026-12-26T05:31:21.345010+05:30",
-      "highest_price_usdt": 0.1226,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 23652.491542459044,
+  "realised_pnl_inr": 13652.491542459034,
+  "total_fees_inr": 5206.67322287126,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T12:03:15.910061+00:00",
-      "time_ist": "2026-12-19T17:33:15.910064+05:30",
-      "side": "BUY",
-      "symbol": "LISTAUSDT",
-      "quantity": 839.0325567813214,
-      "price_quote": 0.1081,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.18,
-      "price_inr_reference": 11.045658000000001,
-      "gross_inr": 9267.666673072059,
-      "fee_inr": 9.267666673072059,
-      "realised_pnl_inr": 0,
-      "reason": "MOMENTUM_ENTRY",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T12:04:25.225676+00:00",
       "time_ist": "2026-12-19T17:34:25.225689+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 23.8713484137211,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-26T04:21:36.510218+00:00",
+      "time_ist": "2026-12-26T09:51:36.510232+05:30",
+      "side": "SELL",
+      "symbol": "FORMUSDT",
+      "quantity": 426.9567521662366,
+      "price_quote": 0.1212,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.65,
+      "price_inr_reference": 12.441180000000001,
+      "gross_inr": 5311.84580591554,
+      "fee_inr": 5.3118458059155405,
+      "realised_pnl_inr": 26.45611897393112,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-26T04:21:33.579924+00:00",
+  "last_update": "2026-12-26T04:21:36.510251+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
