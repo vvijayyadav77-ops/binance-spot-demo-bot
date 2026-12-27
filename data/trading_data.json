@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 14931.287054364819,
-  "realised_pnl_inr": 17092.590088568122,
-  "total_fees_inr": 5918.029360696458,
-  "positions": [
-    {
-      "symbol": "BARUSDT",
-      "quantity": 719.6428119749193,
-      "original_quantity": 1439.2856239498385,
-      "entry_price_usdt": 0.166,
-      "entry_usdt_inr": 101.7,
-      "entry_price_inr": 16.8822,
-      "entry_gross_inr": 24298.307760645966,
-      "entry_fee_inr": 24.29830776064597,
-      "entry_time": "2026-12-27T02:15:29.477719+00:00",
-      "entry_time_ist": "2026-12-27T07:45:29.477721+05:30",
-      "highest_price_usdt": 0.166,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 27212.694688565545,
+  "realised_pnl_inr": 17212.69468856554,
+  "total_fees_inr": 5930.323062031994,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-19T19:13:17.225695+00:00",
-      "time_ist": "2026-12-20T00:43:17.225709+05:30",
-      "side": "SELL",
-      "symbol": "WLDUSDT",
-      "quantity": 86.90986493296494,
-      "price_quote": 0.2581,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 103.15,
-      "price_inr_reference": 26.623015000000002,
-      "gross_inr": 2313.8026377582996,
-      "fee_inr": 2.3138026377583,
-      "realised_pnl_inr": -10.54625685534183,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-19T19:13:17.225773+00:00",
       "time_ist": "2026-12-20T00:43:17.225775+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 67.472234783002,
       "reason": "STOP_LOSS_MINUS_0.50",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-27T03:16:26.653648+00:00",
+      "time_ist": "2026-12-27T08:46:26.653655+05:30",
+      "side": "SELL",
+      "symbol": "BARUSDT",
+      "quantity": 719.6428119749193,
+      "price_quote": 0.166,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.91,
+      "price_inr_reference": 17.08306,
+      "gross_inr": 12293.701335536263,
+      "fee_inr": 12.293701335536264,
+      "realised_pnl_inr": 120.10459999742031,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-27T03:16:24.189155+00:00",
+  "last_update": "2026-12-27T03:16:26.653667+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
