@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 14719.232256968997,
-  "realised_pnl_inr": 16727.655702907334,
-  "total_fees_inr": 6754.733422312851,
-  "positions": [
-    {
-      "symbol": "BELUSDT",
-      "quantity": 1469.2860840338305,
-      "original_quantity": 2938.572168067661,
-      "entry_price_usdt": 0.08,
-      "entry_usdt_inr": 102.06,
-      "entry_price_inr": 8.1648,
-      "entry_gross_inr": 23992.85403783884,
-      "entry_fee_inr": 23.99285403783884,
-      "entry_time": "2026-12-27T18:26:21.013421+00:00",
-      "entry_time_ist": "2026-12-27T23:56:21.013424+05:30",
-      "highest_price_usdt": 0.0804,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 26845.456887185042,
+  "realised_pnl_inr": 16845.456887185042,
+  "total_fees_inr": 6766.87178530606,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-21T01:56:12.198583+00:00",
-      "time_ist": "2026-12-21T07:26:12.198598+05:30",
-      "side": "SELL",
-      "symbol": "CKBUSDT",
-      "quantity": 80474.30896279388,
-      "price_quote": 0.001459,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 103.4,
-      "price_inr_reference": 0.1508606,
-      "gross_inr": 12140.402534712463,
-      "fee_inr": 12.140402534712463,
-      "realised_pnl_inr": 278.7807894599132,
-      "reason": "TRAILING_STOP_FULL_EXIT",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-21T01:56:12.198642+00:00",
       "time_ist": "2026-12-21T07:26:12.198643+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 42.27026748880773,
       "reason": "STOP_LOSS_MINUS_0.50",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-27T18:36:29.271172+00:00",
+      "time_ist": "2026-12-28T00:06:29.271187+05:30",
+      "side": "SELL",
+      "symbol": "BELUSDT",
+      "quantity": 1469.2860840338305,
+      "price_quote": 0.0802,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.01,
+      "price_inr_reference": 8.261402,
+      "gross_inr": 12138.362993209257,
+      "fee_inr": 12.138362993209258,
+      "realised_pnl_inr": 117.8011842777086,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-27T18:36:26.644084+00:00",
+  "last_update": "2026-12-27T18:36:29.271209+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
