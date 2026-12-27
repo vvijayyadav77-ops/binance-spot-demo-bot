@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 21237.525488851417,
-  "realised_pnl_inr": 17433.11587147037,
-  "total_fees_inr": 6321.272295378898,
-  "positions": [
-    {
-      "symbol": "INJUSDT",
-      "quantity": 11.601620975731368,
-      "original_quantity": 46.40648390292547,
-      "entry_price_usdt": 5.215,
-      "entry_usdt_inr": 102.3,
-      "entry_price_inr": 533.4945,
-      "entry_gross_inr": 24757.603926549273,
-      "entry_fee_inr": 24.757603926549272,
-      "entry_time": "2026-12-27T08:56:39.453152+00:00",
-      "entry_time_ist": "2026-12-27T14:26:39.453154+05:30",
-      "highest_price_usdt": 5.221,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 27393.622219226647,
+  "realised_pnl_inr": 17393.622219226647,
+  "total_fees_inr": 6327.434554368263,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-20T00:55:51.015137+00:00",
-      "time_ist": "2026-12-20T06:25:51.015139+05:30",
-      "side": "BUY",
-      "symbol": "BARDUSDT",
-      "quantity": 1056.1658043912637,
-      "price_quote": 0.0947,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.03,
-      "price_inr_reference": 9.662241000000002,
-      "gross_inr": 10204.92853798725,
-      "fee_inr": 10.204928537987252,
-      "realised_pnl_inr": 0,
-      "reason": "MOMENTUM_ENTRY",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-20T01:03:54.890504+00:00",
       "time_ist": "2026-12-20T06:33:54.890521+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": -43.00079210047481,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-27T10:44:51.796433+00:00",
+      "time_ist": "2026-12-27T16:14:51.796451+05:30",
+      "side": "SELL",
+      "symbol": "INJUSDT",
+      "quantity": 11.601620975731368,
+      "price_quote": 5.182,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.5,
+      "price_inr_reference": 531.1550000000001,
+      "gross_inr": 6162.258989364595,
+      "fee_inr": 6.162258989364595,
+      "realised_pnl_inr": -39.493652243725066,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9003,7 +8981,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-27T10:44:49.236949+00:00",
+  "last_update": "2026-12-27T10:44:51.796466+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
