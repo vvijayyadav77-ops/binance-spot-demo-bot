@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 3288.871398161046,
-  "realised_pnl_inr": 22888.713981610494,
-  "total_fees_inr": 8288.910357573419,
-  "positions": [
-    {
-      "symbol": "TAOUSDT",
-      "quantity": 1.631908079285517,
-      "original_quantity": 1.631908079285517,
-      "entry_price_usdt": 177.3,
-      "entry_usdt_inr": 102.2,
-      "entry_price_inr": 18120.06,
-      "entry_gross_inr": 29570.272311138327,
-      "entry_fee_inr": 29.57027231113833,
-      "entry_time": "2026-12-28T21:32:16.383932+00:00",
-      "entry_time_ist": "2026-12-29T03:02:16.383934+05:30",
-      "highest_price_usdt": 177.3,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 33185.110585509574,
+  "realised_pnl_inr": 23185.110585509552,
+  "total_fees_inr": 8318.83652292612,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-22T08:37:14.677527+00:00",
-      "time_ist": "2026-12-22T14:07:14.677529+05:30",
-      "side": "SELL",
-      "symbol": "BMTUSDT",
-      "quantity": 1749.9360520483926,
-      "price_quote": 0.01917,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.95,
-      "price_inr_reference": 1.9735515,
-      "gross_inr": 3453.588920424183,
-      "fee_inr": 3.453588920424183,
-      "realised_pnl_inr": -19.901885174972826,
-      "reason": "STOP_LOSS_MINUS_0.75",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-22T08:37:14.677535+00:00",
       "time_ist": "2026-12-22T14:07:14.677536+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-28T21:41:09.575152+00:00",
+      "time_ist": "2026-12-29T03:11:09.575167+05:30",
+      "side": "SELL",
+      "symbol": "TAOUSDT",
+      "quantity": 1.631908079285517,
+      "price_quote": 176.6,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.84,
+      "price_inr_reference": 18338.144,
+      "gross_inr": 29926.165352701228,
+      "fee_inr": 29.92616535270123,
+      "realised_pnl_inr": 296.3966038990591,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-28T21:41:06.654040+00:00",
+  "last_update": "2026-12-28T21:41:09.575185+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
