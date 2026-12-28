@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 2980.6436563890093,
-  "realised_pnl_inr": 19806.436563890155,
-  "total_fees_inr": 7482.738966983567,
-  "positions": [
-    {
-      "symbol": "UUSDT",
-      "quantity": 261.2380138240918,
-      "original_quantity": 261.2380138240918,
-      "entry_price_usdt": 1.00063,
-      "entry_usdt_inr": 102.52,
-      "entry_price_inr": 102.58458759999999,
-      "entry_gross_inr": 26798.993913587554,
-      "entry_fee_inr": 26.798993913587555,
-      "entry_time": "2026-12-28T08:21:37.988276+00:00",
-      "entry_time_ist": "2026-12-28T13:51:37.988280+05:30",
-      "highest_price_usdt": 1.00067,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 29877.91754174983,
+  "realised_pnl_inr": 19877.917541749834,
+  "total_fees_inr": 7509.663165067011,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-22T00:38:16.350324+00:00",
-      "time_ist": "2026-12-22T06:08:16.350339+05:30",
-      "side": "SELL",
-      "symbol": "FETUSDT",
-      "quantity": 412.0577824771635,
-      "price_quote": 0.0788,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 103.75,
-      "price_inr_reference": 8.1755,
-      "gross_inr": 3368.77840064205,
-      "fee_inr": 3.3687784006420505,
-      "realised_pnl_inr": 24.89887994663011,
-      "reason": "STOP_LOSS_MINUS_0.75",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-22T02:16:42.044955+00:00",
       "time_ist": "2026-12-22T07:46:42.044971+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-28T11:18:11.328630+00:00",
+      "time_ist": "2026-12-28T16:48:11.328642+05:30",
+      "side": "SELL",
+      "symbol": "UUSDT",
+      "quantity": 261.2380138240918,
+      "price_quote": 1.00062,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.0,
+      "price_inr_reference": 103.06386,
+      "gross_inr": 26924.198083444266,
+      "fee_inr": 26.924198083444267,
+      "realised_pnl_inr": 71.48097785967933,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-28T11:18:08.353473+00:00",
+  "last_update": "2026-12-28T11:18:11.328661+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
