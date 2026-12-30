@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 25563.935477890824,
-  "realised_pnl_inr": 23010.62313544026,
-  "total_fees_inr": 10015.349904370396,
-  "positions": [
-    {
-      "symbol": "ICPUSDT",
-      "quantity": 50.47151130730568,
-      "original_quantity": 201.88604522922273,
-      "entry_price_usdt": 1.438,
-      "entry_usdt_inr": 102.5,
-      "entry_price_inr": 147.39499999999998,
-      "entry_gross_inr": 29756.99363656128,
-      "entry_fee_inr": 29.756993636561283,
-      "entry_time": "2026-12-30T09:07:10.315167+00:00",
-      "entry_time_ist": "2026-12-30T14:37:10.315169+05:30",
-      "highest_price_usdt": 1.44,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 33026.80399913634,
+  "realised_pnl_inr": 23026.803999136315,
+  "total_fees_inr": 10022.820243230502,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-23T04:33:57.496779+00:00",
-      "time_ist": "2026-12-23T10:03:57.496793+05:30",
-      "side": "SELL",
-      "symbol": "MONUSDT",
-      "quantity": 16867.1857422169,
-      "price_quote": 0.008167,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.93,
-      "price_inr_reference": 0.8406293100000001,
-      "gross_inr": 14179.050712121632,
-      "fee_inr": 14.179050712121633,
-      "realised_pnl_inr": 229.9562583770106,
-      "reason": "SESSION_END_SQUARE_OFF",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-23T05:50:58.272653+00:00",
       "time_ist": "2026-12-23T11:20:58.272655+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": -45.42104167470542,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-30T11:23:47.898937+00:00",
+      "time_ist": "2026-12-30T16:53:47.898955+05:30",
+      "side": "SELL",
+      "symbol": "ICPUSDT",
+      "quantity": 50.47151130730568,
+      "price_quote": 1.437,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.0,
+      "price_inr_reference": 148.011,
+      "gross_inr": 7470.338860105621,
+      "fee_inr": 7.470338860105621,
+      "realised_pnl_inr": 16.180863696055084,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-30T11:23:45.368079+00:00",
+  "last_update": "2026-12-30T11:23:47.898971+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
