@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 3602.3335174527265,
-  "realised_pnl_inr": 26023.335174527267,
-  "total_fees_inr": 10623.631745455974,
-  "positions": [
-    {
-      "symbol": "PAXGUSDT",
-      "quantity": 0.09013054767016775,
-      "original_quantity": 0.09013054767016775,
-      "entry_price_usdt": 3521.68,
-      "entry_usdt_inr": 102.04,
-      "entry_price_inr": 359352.2272,
-      "entry_gross_inr": 32388.613044030553,
-      "entry_fee_inr": 32.388613044030556,
-      "entry_time": "2026-12-30T19:13:17.063192+00:00",
-      "entry_time_ist": "2026-12-31T00:43:17.063194+05:30",
-      "highest_price_usdt": 3525.0,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 36235.32317413771,
+  "realised_pnl_inr": 26235.323174137666,
+  "total_fees_inr": 10656.297400767971,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-23T10:31:39.105122+00:00",
-      "time_ist": "2026-12-23T16:01:39.105134+05:30",
-      "side": "SELL",
-      "symbol": "WLFIUSDT",
-      "quantity": 9983.963771458544,
-      "price_quote": 0.0067,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.7,
-      "price_inr_reference": 0.6880900000000001,
-      "gross_inr": 6869.86563150291,
-      "fee_inr": 6.86986563150291,
-      "realised_pnl_inr": -82.39815220403554,
-      "reason": "STOP_LOSS_MINUS_0.50",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-23T10:31:39.105154+00:00",
       "time_ist": "2026-12-23T16:01:39.105156+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-30T19:36:59.301909+00:00",
+      "time_ist": "2026-12-31T01:06:59.301925+05:30",
+      "side": "SELL",
+      "symbol": "PAXGUSDT",
+      "quantity": 0.09013054767016775,
+      "price_quote": 3511.88,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.2,
+      "price_inr_reference": 362426.016,
+      "gross_inr": 32665.65531199698,
+      "fee_inr": 32.66565531199698,
+      "realised_pnl_inr": 211.9879996103982,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-30T19:36:56.111950+00:00",
+  "last_update": "2026-12-30T19:36:59.301945+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
