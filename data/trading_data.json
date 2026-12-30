@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 25548.233133810143,
-  "realised_pnl_inr": 22925.83468963561,
-  "total_fees_inr": 9423.439230329801,
-  "positions": [
-    {
-      "symbol": "DOTUSDT",
-      "quantity": 138.6893855048921,
-      "original_quantity": 554.7575420195684,
-      "entry_price_usdt": 0.521,
-      "entry_usdt_inr": 102.0,
-      "entry_price_inr": 53.142,
-      "entry_gross_inr": 29480.925298003905,
-      "entry_fee_inr": 29.480925298003907,
-      "entry_time": "2026-12-30T00:50:13.591151+00:00",
-      "entry_time_ist": "2026-12-30T06:20:13.591153+05:30",
-      "highest_price_usdt": 0.521,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 32983.41769036094,
+  "realised_pnl_inr": 22983.417690360926,
+  "total_fees_inr": 9430.881857513536,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-22T16:26:23.920527+00:00",
-      "time_ist": "2026-12-22T21:56:23.920545+05:30",
-      "side": "SELL",
-      "symbol": "OPUSDT",
-      "quantity": 556.5934362657564,
-      "price_quote": 0.0596,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.79,
-      "price_inr_reference": 6.126284,
-      "gross_inr": 3409.849463099923,
-      "fee_inr": 3.409849463099923,
-      "realised_pnl_inr": -9.336345610363773,
-      "reason": "STOP_LOSS_MINUS_0.75",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-22T18:08:56.735997+00:00",
       "time_ist": "2026-12-22T23:38:56.736017+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 35.46061107593529,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-30T05:00:12.403553+00:00",
+      "time_ist": "2026-12-30T10:30:12.403569+05:30",
+      "side": "SELL",
+      "symbol": "DOTUSDT",
+      "quantity": 138.6893855048921,
+      "price_quote": 0.52,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.2,
+      "price_inr_reference": 53.664,
+      "gross_inr": 7442.62718373453,
+      "fee_inr": 7.442627183734531,
+      "realised_pnl_inr": 57.58300072531826,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-30T05:00:09.787629+00:00",
+  "last_update": "2026-12-30T05:00:12.403588+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
