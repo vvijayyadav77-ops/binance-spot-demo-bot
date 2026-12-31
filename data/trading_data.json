@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 4470.4400428878635,
-  "realised_pnl_inr": 34704.40042887861,
-  "total_fees_inr": 13017.30427622382,
-  "positions": [
-    {
-      "symbol": "HBARUSDT",
-      "quantity": 9191.38414655886,
-      "original_quantity": 9191.38414655886,
-      "entry_price_usdt": 0.04302,
-      "entry_usdt_inr": 101.65,
-      "entry_price_inr": 4.3729830000000005,
-      "entry_gross_inr": 40193.7666193714,
-      "entry_fee_inr": 40.1937666193714,
-      "entry_time": "2026-12-31T19:34:12.019777+00:00",
-      "entry_time_ist": "2027-01-01T01:04:12.019779+05:30",
-      "highest_price_usdt": 0.04316,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 45349.13984028035,
+  "realised_pnl_inr": 35349.139840280324,
+  "total_fees_inr": 13058.223895640629,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-24T13:40:42.513822+00:00",
-      "time_ist": "2026-12-24T19:10:42.513824+05:30",
-      "side": "BUY",
-      "symbol": "GRAMUSDT",
-      "quantity": 220.61848460869743,
-      "price_quote": 0.74,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 101.2,
-      "price_inr_reference": 74.888,
-      "gross_inr": 16521.677075376134,
-      "fee_inr": 16.521677075376136,
-      "realised_pnl_inr": 0,
-      "reason": "MOMENTUM_ENTRY",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-24T14:20:42.642763+00:00",
       "time_ist": "2026-12-24T19:50:42.642778+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-31T19:50:51.022969+00:00",
+      "time_ist": "2027-01-01T01:20:51.022985+05:30",
+      "side": "SELL",
+      "symbol": "HBARUSDT",
+      "quantity": 9191.38414655886,
+      "price_quote": 0.04316,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.15,
+      "price_inr_reference": 4.451954,
+      "gross_inr": 40919.6194168093,
+      "fee_inr": 40.9196194168093,
+      "realised_pnl_inr": 644.7394114017136,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-31T19:50:48.011163+00:00",
+  "last_update": "2026-12-31T19:50:51.023004+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
