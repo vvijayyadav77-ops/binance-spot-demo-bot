@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 4088.605112834964,
-  "realised_pnl_inr": 30886.051128349576,
-  "total_fees_inr": 11330.10697654414,
-  "positions": [
-    {
-      "symbol": "NVDABUSDT",
-      "quantity": 2.619799078140427,
-      "original_quantity": 2.619799078140427,
-      "entry_price_usdt": 137.03,
-      "entry_usdt_inr": 102.4,
-      "entry_price_inr": 14031.872000000001,
-      "entry_gross_inr": 36760.685330184475,
-      "entry_fee_inr": 36.76068533018447,
-      "entry_time": "2026-12-31T02:28:31.484913+00:00",
-      "entry_time_ist": "2026-12-31T07:58:31.484915+05:30",
-      "highest_price_usdt": 137.56,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 41045.68614640515,
+  "realised_pnl_inr": 31045.6861464051,
+  "total_fees_inr": 11367.10105165282,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-23T22:50:51.929373+00:00",
-      "time_ist": "2026-12-24T04:20:51.929389+05:30",
-      "side": "SELL",
-      "symbol": "MMTUSDT",
-      "quantity": 237.22515906825765,
-      "price_quote": 0.1493,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 103.19,
-      "price_inr_reference": 15.406266999999998,
-      "gross_inr": 3654.754139723048,
-      "fee_inr": 3.654754139723048,
-      "realised_pnl_inr": 8.863104860739174,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-23T22:50:51.929475+00:00",
       "time_ist": "2026-12-24T04:20:51.929478+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-31T05:08:37.206743+00:00",
+      "time_ist": "2026-12-31T10:38:37.206759+05:30",
+      "side": "SELL",
+      "symbol": "NVDABUSDT",
+      "quantity": 2.619799078140427,
+      "price_quote": 137.11,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.99,
+      "price_inr_reference": 14120.958900000001,
+      "gross_inr": 36994.07510867886,
+      "fee_inr": 36.99407510867886,
+      "realised_pnl_inr": 159.6350180555233,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-31T05:08:34.285596+00:00",
+  "last_update": "2026-12-31T05:08:37.206779+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
