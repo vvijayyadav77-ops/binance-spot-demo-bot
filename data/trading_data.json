@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 4159.768718977627,
-  "realised_pnl_inr": 31597.68718977634,
-  "total_fees_inr": 12228.287439155527,
-  "positions": [
-    {
-      "symbol": "SOMIUSDT",
-      "quantity": 1903.157006388,
-      "original_quantity": 1903.157006388,
-      "entry_price_usdt": 0.1921,
-      "entry_usdt_inr": 102.3,
-      "entry_price_inr": 19.65183,
-      "entry_gross_inr": 37400.51795284589,
-      "entry_fee_inr": 37.40051795284589,
-      "entry_time": "2026-12-31T11:04:07.300327+00:00",
-      "entry_time_ist": "2026-12-31T16:34:07.300330+05:30",
-      "highest_price_usdt": 0.1958,
-      "trailing_active": true,
-      "trailing_stop_usdt": 0.194821,
-      "trailing_stop_inr": 20.0275988,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 42462.16639558836,
+  "realised_pnl_inr": 32462.16639558834,
+  "total_fees_inr": 12266.628177570552,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-24T05:42:34.460650+00:00",
-      "time_ist": "2026-12-24T11:12:34.460667+05:30",
-      "side": "SELL",
-      "symbol": "ZILUSDT",
-      "quantity": 37786.70557412003,
-      "price_quote": 0.001091,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.7,
-      "price_inr_reference": 0.1120457,
-      "gross_inr": 4233.837876746181,
-      "fee_inr": 4.233837876746181,
-      "realised_pnl_inr": -29.63312689844101,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-24T05:42:34.460784+00:00",
       "time_ist": "2026-12-24T11:12:34.460786+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2026-12-31T11:24:28.354501+00:00",
+      "time_ist": "2026-12-31T16:54:28.354517+05:30",
+      "side": "SELL",
+      "symbol": "SOMIUSDT",
+      "quantity": 1903.157006388,
+      "price_quote": 0.1958,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.89,
+      "price_inr_reference": 20.145862,
+      "gross_inr": 38340.738415025764,
+      "fee_inr": 38.34073841502576,
+      "realised_pnl_inr": 864.4792058120009,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2026-12-31T11:24:25.730223+00:00",
+  "last_update": "2026-12-31T11:24:28.354538+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
