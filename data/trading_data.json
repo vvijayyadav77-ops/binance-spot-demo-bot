@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 4635.099795897491,
-  "realised_pnl_inr": 36350.99795897497,
-  "total_fees_inr": 13681.541326490054,
-  "positions": [
-    {
-      "symbol": "SKYUSDT",
-      "quantity": 9303.183998202858,
-      "original_quantity": 9303.183998202858,
-      "entry_price_usdt": 0.04387,
-      "entry_usdt_inr": 102.11,
-      "entry_price_inr": 4.4795657,
-      "entry_gross_inr": 41674.223939138385,
-      "entry_fee_inr": 41.674223939138386,
-      "entry_time": "2027-01-01T08:05:54.777068+00:00",
-      "entry_time_ist": "2027-01-01T13:35:54.777070+05:30",
-      "highest_price_usdt": 0.04443,
-      "trailing_active": true,
-      "trailing_stop_usdt": 0.04420785,
-      "trailing_stop_inr": 4.530420468,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 46922.025153508315,
+  "realised_pnl_inr": 36922.02515350827,
+  "total_fees_inr": 13723.870581102277,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-24T17:54:30.887861+00:00",
-      "time_ist": "2026-12-24T23:24:30.887876+05:30",
-      "side": "SELL",
-      "symbol": "ZROUSDT",
-      "quantity": 64.00317303078201,
-      "price_quote": 0.641,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.08,
-      "price_inr_reference": 65.43328,
-      "gross_inr": 4187.937541811608,
-      "fee_inr": 4.187937541811608,
-      "realised_pnl_inr": -24.937240132309995,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-24T17:54:30.887953+00:00",
       "time_ist": "2026-12-24T23:24:30.887955+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2027-01-01T11:44:03.167288+00:00",
+      "time_ist": "2027-01-01T17:14:03.167305+05:30",
+      "side": "SELL",
+      "symbol": "SKYUSDT",
+      "quantity": 9303.183998202858,
+      "price_quote": 0.04439,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.5,
+      "price_inr_reference": 4.549975,
+      "gross_inr": 42329.25461222305,
+      "fee_inr": 42.329254612223046,
+      "realised_pnl_inr": 571.027194533301,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2027-01-01T11:44:00.827929+00:00",
+  "last_update": "2027-01-01T11:44:03.167325+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
