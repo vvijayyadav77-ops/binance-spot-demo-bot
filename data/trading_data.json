@@ -9002,10 +9002,10 @@
     "start_ist": "2027-01-02T01:07:51.593481+05:30",
     "end_ist": "2027-01-02T06:49:51.593481+05:30",
     "duration_hours": 5.7,
-    "status": "RUNNING"
+    "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2027-01-02T01:20:18.625710+00:00",
-  "bot_status": "RUNNING",
+  "last_update": "2027-01-02T01:20:20.029454+00:00",
+  "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
     "EIGENUSDT": "2026-12-19T21:54:29.742843+00:00",
