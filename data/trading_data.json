@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 43611.89002502117,
-  "realised_pnl_inr": 46162.22733246789,
-  "total_fees_inr": 14912.196626275982,
-  "positions": [
-    {
-      "symbol": "REDUSDT",
-      "quantity": 1174.2279999826599,
-      "original_quantity": 4696.9119999306395,
-      "entry_price_usdt": 0.10499,
-      "entry_usdt_inr": 101.7,
-      "entry_price_inr": 10.677483,
-      "entry_gross_inr": 50151.198031755404,
-      "entry_fee_inr": 50.151198031755406,
-      "entry_time": "2027-01-02T01:18:48.189033+00:00",
-      "entry_time_ist": "2027-01-02T06:48:48.189034+05:30",
-      "highest_price_usdt": 0.10499,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": true,
-      "stop_75_done": true,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 56299.627892248085,
+  "realised_pnl_inr": 46299.62789224802,
+  "total_fees_inr": 14924.897064581513,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-25T14:38:41.797636+00:00",
-      "time_ist": "2026-12-25T20:08:41.797653+05:30",
-      "side": "SELL",
-      "symbol": "MMTUSDT",
-      "quantity": 295.2290340280961,
-      "price_quote": 0.1546,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.0,
-      "price_inr_reference": 15.769199999999998,
-      "gross_inr": 4655.525683395853,
-      "fee_inr": 4.655525683395853,
-      "realised_pnl_inr": -34.46016615337945,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-25T14:38:41.797741+00:00",
       "time_ist": "2026-12-25T20:08:41.797742+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 127.65013682740847,
       "reason": "STOP_LOSS_MINUS_0.75",
       "mode": "PAPER"
+    },
+    {
+      "time": "2027-01-02T01:20:22.426714+00:00",
+      "time_ist": "2027-01-02T06:50:22.426733+05:30",
+      "side": "SELL",
+      "symbol": "REDUSDT",
+      "quantity": 1174.2279999826599,
+      "price_quote": 0.1041,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 103.9,
+      "price_inr_reference": 10.815990000000001,
+      "gross_inr": 12700.43830553245,
+      "fee_inr": 12.700438305532451,
+      "realised_pnl_inr": 137.40055978012882,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2027-01-02T01:20:20.029454+00:00",
+  "last_update": "2027-01-02T01:20:22.426751+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
