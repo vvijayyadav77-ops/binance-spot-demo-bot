@@ -2,49 +2,11 @@
   "schema_version": 1,
   "constitution_version": "1.1",
   "initial_balance_inr": 10000.0,
-  "cash_inr": 5530.291443797284,
-  "realised_pnl_inr": 45302.91443797282,
-  "total_fees_inr": 15581.268630344523,
-  "positions": [
-    {
-      "symbol": "XAUTUSDT",
-      "quantity": 0.13730984633097282,
-      "original_quantity": 0.13730984633097282,
-      "entry_price_usdt": 3546.39,
-      "entry_usdt_inr": 102.11,
-      "entry_price_inr": 362121.88289999997,
-      "entry_gross_inr": 49722.900094081524,
-      "entry_fee_inr": 49.722900094081524,
-      "entry_time": "2027-01-02T09:22:06.602988+00:00",
-      "entry_time_ist": "2027-01-02T14:52:06.602992+05:30",
-      "highest_price_usdt": 3548.59,
-      "trailing_active": false,
-      "trailing_stop_usdt": null,
-      "trailing_stop_inr": null,
-      "stop_50_done": false,
-      "stop_75_done": false,
-      "entry_reason": "ALL_ENTRY_RULES_PASSED",
-      "inr_conversion_source": "BINANCE P2P PUBLIC ADS",
-      "inr_conversion_date": null
-    }
-  ],
+  "cash_inr": 55592.79949480101,
+  "realised_pnl_inr": 45592.79949480093,
+  "total_fees_inr": 15631.381251016199,
+  "positions": [],
   "trades": [
-    {
-      "time": "2026-12-25T17:34:40.836437+00:00",
-      "time_ist": "2026-12-25T23:04:40.836453+05:30",
-      "side": "SELL",
-      "symbol": "GRAMUSDT",
-      "quantity": 65.68967967218595,
-      "price_quote": 0.732,
-      "quote_asset": "USDT",
-      "usdt_inr_reference": 102.34,
-      "price_inr_reference": 74.91288,
-      "gross_inr": 4921.003090520905,
-      "fee_inr": 4.921003090520905,
-      "realised_pnl_inr": -32.40135829827694,
-      "reason": "STOP_LOSS_MINUS_1.00",
-      "mode": "PAPER"
-    },
     {
       "time": "2026-12-25T17:34:40.836542+00:00",
       "time_ist": "2026-12-25T23:04:40.836544+05:30",
@@ -8028,6 +7990,22 @@
       "realised_pnl_inr": 0,
       "reason": "MOMENTUM_ENTRY",
       "mode": "PAPER"
+    },
+    {
+      "time": "2027-01-02T11:14:11.989034+00:00",
+      "time_ist": "2027-01-02T16:44:11.989049+05:30",
+      "side": "SELL",
+      "symbol": "XAUTUSDT",
+      "quantity": 0.13730984633097282,
+      "price_quote": 3548.47,
+      "quote_asset": "USDT",
+      "usdt_inr_reference": 102.85,
+      "price_inr_reference": 364960.13949999993,
+      "gross_inr": 50112.620671675395,
+      "fee_inr": 50.112620671675394,
+      "realised_pnl_inr": 289.88505682810955,
+      "reason": "SESSION_END_SQUARE_OFF",
+      "mode": "PAPER"
     }
   ],
   "watchlist": [
@@ -9004,7 +8982,7 @@
     "duration_hours": 5.7,
     "status": "SQUARE_OFF_PENDING"
   },
-  "last_update": "2027-01-02T11:14:09.417255+00:00",
+  "last_update": "2027-01-02T11:14:11.989068+00:00",
   "bot_status": "SESSION_END_SQUARE_OFF",
   "errors": [],
   "symbol_cooldowns": {
